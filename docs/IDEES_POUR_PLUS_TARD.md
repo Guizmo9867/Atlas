@@ -61,3 +61,9 @@ Avis de Claude (01/10/2026) :
 Idée de Guizmo : le lecteur choisit sa langue, et les passages cités des sources s'affichent traduits dans cette langue (traduction automatique, avec l'original toujours visible à côté). Pour le Snapshot 0, on ne traduit rien : les citations restent dans la langue de la source (journal, 04/10/2026).
 
 Mise à jour du 04/10/2026 : en attendant, chaque source aura à l'audit final une fiche de lecture en français (ce qu'elle dit, où le lire, facilitateur de traduction selon le type : page web, PDF, image) — voir le journal du 04/10/2026.
+
+## 8. Vue 3D, globe et « rideaux » de frontière (21/12/2026)
+
+- **Globe et relief** : l'outil de carte sait afficher un globe et le relief. Le relief a peu changé depuis 1945 : acceptable. **Pas d'images satellite** (elles montrent 2026 : villes, routes, barrages ; contraire à la règle « pas de donnée de 1945, pas de donnée »). *(Guizmo + Claude)*
+- **Eau de l'époque** : avec des sources datées, montrer la mer d'Aral pleine, le Zuiderzee avant les polders, l'absence des grands réservoirs soviétiques d'après 1945. *(Claude)*
+- **Rideaux lumineux** (idée de Guizmo, inspirée des portes de passage des jeux de course) : un voile translucide et lumineux qui monte du sol le long d'une frontière. Vu d'en haut, c'est un trait lumineux ; en inclinant la vue, c'est un mur de lumière. Réservé aux **frontières d'État et aux fronts** (sinon trop chargé). À essayer en maquette ; attention au poids pour les PC modestes. *(Guizmo)*

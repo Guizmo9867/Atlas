@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+
+## 2026-12-21 (nouvelle priorité proposée : le squelette chronologique)
+
+- **Série S préparée** (fiche `docs/lancements/S_squelette_chronologique_lancement.md`, copie `00_LANCEMENT_S.md`) : frontières et noms de villes de 1945 à aujourd'hui, avec leurs vraies dates, avant de remplir les couches détaillées. Subdivisions en pause après le groupe 4 ; campagnes 3.x reportées. **Pas encore lancée** : Guizmo la lance en la transmettant à Ether. *(idée de Guizmo, fiche de Claude)*
+- **3D** : globe et relief possibles plus tard, sans images satellite ; idée des « rideaux » lumineux le long des frontières notée dans `docs/IDEES_POUR_PLUS_TARD.md` §8. *(Guizmo + Claude)*
+
 ## 2026-10-25 (midi : 2.FI envoyé, 2.IS intégré, groupe 3 terminé, boucle automatique)
 
 - **2.FI envoyé sur GitHub** (commit `375845e`) après deux réveils interrompus ; verrous de git mis de côté sans rien supprimer dans `.git/_a_supprimer_par_guizmo/`. *(Claude)*
