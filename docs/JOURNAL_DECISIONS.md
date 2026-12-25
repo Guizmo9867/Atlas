@@ -560,3 +560,9 @@ Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les 
 ## 2026-09-25 et avant
 
 Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabulaire de visualisation, architecture V0).
+
+## 25/12/2026 — S1945 : règle d'affichage des tracés et relecture des sources
+
+- **Guizmo valide la règle C** : un tracé reste affiché tant que sa source datée couvre la date ; un changement seulement politique garde le tracé si Ether le prouve état par état (`trace_inchange`) ; un vrai changement de frontière sans nouveau tracé masque le contour (la fiche reste) ; les fronts disparaissent après leur dernière position connue.
+- **Sources** : 32 grandes sources relues par Claude (WebFetch seul) : 25 ok, 2 limites, 5 non vérifiées (`data/sources/verifications_claude/2026-12-25_S1945.json`). Les autres vont dans « Sources à valider ».
+- **Intégration repoussée au cycle 2 d'Ether** : essai sur copie sans erreur, mais 43 états sans tracé feraient disparaître des pays. Demande : `docs/pour_ether/2026-12-25_S1945_compte_rendu_1.md`.

@@ -29,6 +29,11 @@ if a.essai:
     DATA = DEST / 'data'
 AUJ = datetime.date.today().isoformat()
 lire = lambda p: json.load(open(p, encoding='utf-8'))
+def retrait(p):
+    # garde la mise en forme d'origine du fichier (nombre d'espaces du retrait), pour un diff lisible
+    lignes = open(p, encoding='utf-8').read().split('\n')
+    l = next((x for x in lignes[1:] if x.strip()), '')
+    return len(l) - len(l.lstrip(' ')) or None
 ecrire = lambda p, d, ind=1: (p.parent.mkdir(parents=True, exist_ok=True), p.write_text(json.dumps(d, ensure_ascii=False, indent=ind) + '\n', encoding='utf-8'))
 erreurs, bilan = [], {'etats_fermes': 0, 'etats_ajoutes': 0, 'etats_remplaces': 0, 'relations_ajoutees': 0}
 
@@ -68,7 +73,7 @@ for t in tr['transitions']:
     modifies.add(p)
 if erreurs:
     print('✗ Erreurs bloquantes, rien n’est écrit :'); [print('  -', x) for x in erreurs]; sys.exit(1)
-for p in modifies: ecrire(p, fichiers[p])
+for p in modifies: ecrire(p, fichiers[p], retrait(p))
 
 # --- 2. nouvelles entités ---
 ecrire(DATA / 'chronologie' / f'{NOM}_nouvelles_entites.json', {
@@ -104,7 +109,7 @@ for s in delta.get('completer', []):
     if marque not in x.get('notes', ''): x['notes'] = x.get('notes', '') + marque + str(s.get('note') or s.get('usage') or 'cibles ajoutées') ; cp += 1
 if aj or cp:
     maj, mi = reg['metadata']['version'].split('.'); reg['metadata']['version'] = f'{maj}.{int(mi) + 1}'
-ecrire(RP, reg)
+ecrire(RP, reg, retrait(RP))
 
 # --- 5. copies et rapport ---
 D = DATA / 'sources' / 'deltas_ether'
