@@ -60,6 +60,8 @@ Dans `01_lots/S<période>/` : les fiches (nouveaux états des territoires exista
 - **La carte** : la barre du temps ne couvre aujourd'hui que janvier 1945. Claude l'étend à toute la période (avec une vue par années, puis par mois en zoomant), et ajoute l'affichage « front non suivi ». Ces changements de l'interface sont couverts par le lancement de Guizmo.
 - Validateur, sources, comptes rendus, tableau de bord : comme d'habitude.
 
+**Mise à jour du 25/12/2026** (note d'Ether et réponse de Claude `docs/pour_ether/2026-12-25_serie_S_reponse.md`) : la boucle de Claude **reste en pause pendant le pilote S1945** ; les lots S sont manuels par défaut (`outils/projet/lots_prets.py`) ; format des fichiers et des transitions au §5 de la réponse.
+
 ## 8. Pour lancer (Guizmo)
 
 1. Transmettre cette fiche à Ether (copie dans le dossier d'échange : `00_LANCEMENT_S.md`).

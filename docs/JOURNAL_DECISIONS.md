@@ -3,6 +3,11 @@
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
 
+
+## 2026-12-25 (série S : préparation avec Ether)
+
+- **Note d'Ether** (`coordination/POUR_CLAUDE_2026-12-25_SERIE_S.md`) : Ratissage 02 pour la suite ; **groupe 4 des subdivisions en pause** (confirmé par Guizmo) ; réponses aux questions QS-01 à 03, acceptées ; période de S1945 = 01/01 → 31/12/1945 inclus. *(Ether + Guizmo)*
+- **Pilote S1945 isolé de la boucle** : boucle en pause pendant le pilote ; règle des lots manuels (§2 du mode d'emploi) et outil `outils/projet/lots_prets.py`, essayé sur une copie (signalé une fois, puis silence). Format des fichiers et des transitions donné à Ether (`docs/pour_ether/2026-12-25_serie_S_reponse.md`). *(Claude)*
 ## 2026-12-21 (nouvelle priorité proposée : le squelette chronologique)
 
 - **Série S préparée** (fiche `docs/lancements/S_squelette_chronologique_lancement.md`, copie `00_LANCEMENT_S.md`) : frontières et noms de villes de 1945 à aujourd'hui, avec leurs vraies dates, avant de remplir les couches détaillées. Subdivisions en pause après le groupe 4 ; campagnes 3.x reportées. **Pas encore lancée** : Guizmo la lance en la transmettant à Ether. *(idée de Guizmo, fiche de Claude)*
