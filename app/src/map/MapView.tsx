@@ -38,9 +38,9 @@ const ETAGES = [0, 1, 2]
 const couche = (base: string, d: number) => (d === 0 ? base : `${base}-${d}`)
 const VIDE: FeatureCollection = { type: 'FeatureCollection', features: [] }
 const GROUPES: Record<keyof Calques, string[]> = {
-  territoires: [...ETAGES.flatMap((d) => [...(d > 0 ? [`territoires-masque-${d}`] : []), couche('territoires-fond', d), couche('territoires-hachures', d)]), 'territoires-lisere', 'territoires-contour'],
+  territoires: [...ETAGES.flatMap((d) => [...(d > 0 ? [`territoires-masque-${d}`] : []), couche('territoires-fond', d), couche('territoires-hachures', d)]), 'territoires-lisere', 'territoires-contour', 'etats-halo', 'etats-contour', 'cote-gomme', 'cote-trait'],
   frontieres: ['frontieres'],
-  fronts: ['fronts-bande', 'fronts-trait'],
+  fronts: ['fronts-bande', 'fronts-trait', 'fronts-clic'],
   ponts: ['ponts'],
   evenements: PROFONDEURS.map((p) => `pastilles-${p}`),
   parcours: PROFONDEURS.map((p) => `parcours-${p}`),
@@ -48,7 +48,8 @@ const GROUPES: Record<keyof Calques, string[]> = {
   decoupage: ECHELONS.flatMap((n) => [`subdivisions-zone-${n}`, `subdivisions-${n}`]),
   reperesModernes: ['osm'],
 }
-const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'frontieres', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
+// Ordre = priorité au clic. Les traits (fronts, frontières, bords de zones) passent avant les aplats (demande de Guizmo, 25/12/2026).
+const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
 
 interface Props {
   emprise: [number, number, number, number]
@@ -93,6 +94,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // (enclaves allemandes du Vennbahn, Baarle) passent de l'autre côté du bord et le dessin « bave » : triangles foncés,
           // trait droit à travers la Belgique (signalé par Guizmo le 26/10/2026)
           territoires: { type: 'geojson', data: VIDE, tolerance: 0 },
+          // Copie simplifiée des territoires, seulement pour les TRAITS (les aplats gardent le tracé complet)
+          territoiresLignes: { type: 'geojson', data: VIDE },
           frontieres: { type: 'geojson', data: VIDE },
           ponts: { type: 'geojson', data: VIDE },
           pastilles: { type: 'geojson', data: VIDE },
@@ -119,18 +122,33 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           ]),
           { id: 'territoires-lisere', type: 'line', source: 'territoires', filter: ['!=', ['get', 'lisere'], ''],
             paint: { 'line-color': ['get', 'lisere'] as unknown as string, 'line-width': 3, 'line-opacity': 0.85 } },
-          { id: 'territoires-contour', type: 'line', source: 'territoires', paint: { 'line-color': '#5b5448', 'line-width': 0.8 } },
+          // Hiérarchie des traits (maquette du 26/10/2026, mise en place le 25/12/2026) : zone dans un pays (poche, occupation) = tirets moyens
+          { id: 'territoires-contour', type: 'line', source: 'territoiresLignes', filter: ['>', ['get', 'profondeur'], 0],
+            paint: { 'line-color': '#3d372f', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 8, 1.4] as unknown as number, 'line-dasharray': [5, 3] } },
           // Découpage administratif : style discret (les frontières d'État et les fronts restent très marqués, par-dessus).
           // Zones transparentes : seulement pour cliquer et ouvrir la fiche (département de près, région un peu plus loin).
           ...ECHELONS.map((n) => ({ id: `subdivisions-zone-${n}`, type: 'fill' as const, source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[n],
             filter: ['==', ['get', 'echelon'], n] as maplibregl.FilterSpecification, paint: { 'fill-color': '#000000', 'fill-opacity': 0 } })),
           // échelon 2 : trait fin en pointillé ; échelon 1 : trait gris moyen continu
           { id: 'subdivisions-2', type: 'line', source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[2], filter: ['==', ['get', 'echelon'], 2],
-            layout: { 'line-join': 'round' },
-            paint: { 'line-color': '#8d867b', 'line-width': ['interpolate', ['linear'], ['zoom'], 6.5, 0.7, 9, 1.2] as unknown as number, 'line-dasharray': [4, 3] } },
+            layout: { 'line-cap': 'round', 'line-join': 'round' },
+            paint: { 'line-color': '#9c968a', 'line-width': ['interpolate', ['linear'], ['zoom'], 6.5, 0.9, 9, 1.4] as unknown as number, 'line-dasharray': [0.1, 2.6] } },
           { id: 'subdivisions-1', type: 'line', source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[1], filter: ['==', ['get', 'echelon'], 1],
             layout: { 'line-join': 'round' },
-            paint: { 'line-color': '#6f685d', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 1, 9, 2] as unknown as number } },
+            paint: { 'line-color': '#8a8377', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 9, 1.2] as unknown as number } },
+          // Frontière d'État = gros trait foncé + liseré blanc, au-dessus du découpage ; puis on « gomme » les côtes
+          // (le même trait sur tout le littoral serait trop lourd) et on redessine un trait de côte fin
+          { id: 'etats-halo', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'profondeur'], 0], layout: { 'line-join': 'round' },
+            paint: { 'line-color': '#ffffff', 'line-opacity': 0.75, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 3, 6, 5, 9, 7] as unknown as number } },
+          { id: 'etats-contour', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'profondeur'], 0], layout: { 'line-join': 'round' },
+            paint: { 'line-color': '#1f1b17', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.2, 6, 2.2, 9, 3.2] as unknown as number } },
+          { id: 'cote-gomme', type: 'line', source: 'terres', paint: { 'line-color': '#c6d6dd', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 3.4, 6, 5.4, 9, 7.4] as unknown as number } },
+          { id: 'cote-trait', type: 'line', source: 'terres', paint: { 'line-color': '#5b5448', 'line-width': 0.7 } },
+          // Zones invisibles et larges, seulement pour pouvoir CLIQUER sur un trait (frontière d'État, bord d'une zone)
+          { id: 'etats-clic', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'profondeur'], 0],
+            paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 12 } },
+          { id: 'zones-clic', type: 'line', source: 'territoiresLignes', filter: ['>', ['get', 'profondeur'], 0],
+            paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 10 } },
           // L'eau PAR-DESSUS les territoires : lacs et fleuves restent visibles quel que soit le calque
           { id: 'lacs', type: 'fill', source: 'lacs', paint: { 'fill-color': '#c6d6dd' } },
           { id: 'fleuves-majeurs', type: 'line', source: 'fleuves', filter: ['<=', ['get', 'scalerank'], 6],
@@ -145,6 +163,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
             paint: { 'line-color': '#8b2f2f', 'line-width': 12, 'line-opacity': 0.28, 'line-blur': 2 } },
           { id: 'fronts-trait', type: 'line', source: 'frontieres', filter: ['==', ['get', 'type'], 'ligne_front'],
             paint: { 'line-color': '#8b2f2f', 'line-width': 1.6 } },
+          { id: 'fronts-clic', type: 'line', source: 'frontieres', filter: ['==', ['get', 'type'], 'ligne_front'],
+            paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 16 } },
           { id: 'frontieres', type: 'line', source: 'frontieres', filter: ['!=', ['get', 'type'], 'ligne_front'],
             paint: { 'line-color': '#2a2622', 'line-width': 2.4 } },
           ...PROFONDEURS.map((p) => ({
@@ -165,7 +185,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
               'circle-stroke-width': (i === 'A' ? 2 : 1.4) as number,
             },
           })),
-          { id: 'selection-ligne', type: 'line', source: 'territoires', filter: ['==', ['get', 'entite_id'], ''],
+          { id: 'selection-ligne', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'entite_id'], ''],
             paint: { 'line-color': '#111', 'line-width': 3 } },
           { id: 'ponts', type: 'circle', source: 'ponts',
             paint: { 'circle-radius': 6, 'circle-color': ['match', ['get', 'statut'], 'detruit', '#c0392b', '#ffffff'],
@@ -195,20 +215,34 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-right')
 
     const survol = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12, className: 'survol' })
+    // Ce qu'il y a sous la souris : un objet (ville, front…), une frontière entre deux territoires, ou un aplat.
+    // Un bord d'État qui ne touche qu'un seul territoire est une côte : on l'ignore et on passe à la suite.
+    const choisir = (point: maplibregl.PointLike) => {
+      const trouves = map.queryRenderedFeatures(point, { layers: CLIQUABLES })
+      trouves.sort((a, b) => CLIQUABLES.indexOf(a.layer.id) - CLIQUABLES.indexOf(b.layer.id))
+      const voisins = [...new Set(trouves.filter((f) => f.layer.id === 'etats-clic').map((f) => String(f.properties.entite_id)))]
+      const noms = new Map(trouves.map((f) => [String(f.properties.entite_id), String(f.properties.nom_court ?? f.properties.nom ?? '')]))
+      for (const f of trouves) {
+        if (f.layer.id === 'etats-clic') {
+          if (voisins.length >= 2) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Frontière : ${voisins.map((v) => noms.get(v)).join(' / ')}` }
+          continue
+        }
+        if (f.properties.id) return { selection: { kind: 'evenement', id: String(f.properties.id) } as Selection, titre: String(f.properties.titre ?? '') }
+        const aplat = f.layer.id.startsWith('territoires-fond') || f.layer.id.startsWith('subdivisions-zone')
+        const titre = f.layer.id === 'fronts-clic' ? `Ligne de front : ${f.properties.nom}` : f.layer.id === 'zones-clic' ? `Limite de zone : ${f.properties.nom_court ?? f.properties.nom}` : aplat ? '' : String(f.properties.nom ?? '')
+        return { selection: { kind: 'entite', id: String(f.properties.entite_id) } as Selection, titre }
+      }
+      return null
+    }
     map.on('mousemove', (e) => {
-      const f = map.queryRenderedFeatures(e.point, { layers: CLIQUABLES })[0]
-      map.getCanvas().style.cursor = f ? 'pointer' : ''
-      const titre = f && (f.properties.titre ?? (f.layer.id.startsWith('territoires-fond') || f.layer.id.startsWith('subdivisions-zone') ? null : f.properties.nom))
-      if (titre) survol.setLngLat(e.lngLat).setText(String(titre)).addTo(map)
+      const c = choisir(e.point)
+      map.getCanvas().style.cursor = c ? 'pointer' : ''
+      if (c?.titre) survol.setLngLat(e.lngLat).setText(c.titre).addTo(map)
       else survol.remove()
     })
     map.on('click', (e) => {
-      const trouves = map.queryRenderedFeatures(e.point, { layers: CLIQUABLES })
-      trouves.sort((a, b) => CLIQUABLES.indexOf(a.layer.id) - CLIQUABLES.indexOf(b.layer.id))
-      const f = trouves[0]
-      if (!f) return derniers.current.onSelect(null)
-      if (f.properties.id) derniers.current.onSelect({ kind: 'evenement', id: String(f.properties.id) })
-      else derniers.current.onSelect({ kind: 'entite', id: String(f.properties.entite_id) })
+      const c = choisir(e.point)
+      derniers.current.onSelect(c ? c.selection : null)
     })
     const majZoom = () => {
       derniers.current.onZoom(map.getZoom())
@@ -257,6 +291,7 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
   obstacles: React.MutableRefObject<Obstacle[]>, villesVisibles: boolean) {
   const src = (id: string) => map.getSource(id) as maplibregl.GeoJSONSource
   src('territoires').setData(c.territoires)
+  src('territoiresLignes').setData(c.territoires)
   src('frontieres').setData(c.frontieres)
   src('ponts').setData(c.ponts)
   src('pastilles').setData(c.pastilles)
@@ -333,7 +368,7 @@ function visibilite(map: maplibregl.Map, calques: Calques) {
 }
 
 function surligner(map: maplibregl.Map, s: Selection) {
-  map.setFilter('selection-ligne', ['==', ['get', 'entite_id'], s?.kind === 'entite' ? s.id : ''])
+  map.setFilter('selection-ligne', s?.kind === 'limite' ? ['in', ['get', 'entite_id'], ['literal', s.ids]] : ['==', ['get', 'entite_id'], s?.kind === 'entite' ? s.id : ''])
   map.setFilter('selection-pastille', ['==', ['get', 'id'], s?.kind === 'evenement' ? s.id : ''])
 }
 

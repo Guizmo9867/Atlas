@@ -3,7 +3,7 @@ import MapView, { type Calques } from './map/MapView'
 import RegleTemps from './timeline/RegleTemps'
 import type { Marque } from './timeline/Timeline'
 import Fiche from './ui/Fiche'
-import { Barre, Entete, FondCarte, type IdFond } from './ui/Commandes'
+import { Barre, Entete, FondCarte, Legende, type IdFond } from './ui/Commandes'
 import { chargerCorpus, geometriesSeules, type Corpus, type IdCorpus } from './data/corpus'
 import { construireCouches } from './engine/features'
 import { couleurPour } from './theme/palettes'
@@ -51,6 +51,7 @@ export default function App() {
         <Entete fictif={corpus?.fictif ?? false} corpus={idCorpus} setCorpus={setIdCorpus} zoom={zoom} sansGeometrie={couches?.sansGeometrie ?? []} />
         <Barre mode={mode} setMode={setMode} calques={calques} setCalques={setCalques} valeursPresentes={valeursPresentes} />
         <FondCarte fond={fond} setFond={setFond} />
+        <Legende />
         {!corpus && <div className="chargement">Chargement des tracés…</div>}
       </main>
     </div>

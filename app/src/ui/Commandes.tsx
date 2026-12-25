@@ -191,3 +191,35 @@ export function Entete({ fictif, corpus, setCorpus, zoom, sansGeometrie }: {
     </div>
   )
 }
+
+/** Légende des traits (hiérarchie décidée avec Guizmo : du plus fort au plus discret). Cliquer sur un trait ouvre sa fiche et ses sources. */
+const TRAITS: { nom: string; aide?: string; svg: string }[] = [
+  { nom: 'Frontière d’État', aide: 'cliquer dessus : d’où vient le tracé',
+    svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#fff" stroke-width="7" stroke-opacity=".75"/><line x1="2" y1="8" x2="42" y2="8" stroke="#1f1b17" stroke-width="3"/>' },
+  { nom: 'Ligne de front', aide: 'cliquer dessus : fiche et sources',
+    svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#8b2f2f" stroke-width="12" stroke-opacity=".28"/><line x1="2" y1="8" x2="42" y2="8" stroke="#8b2f2f" stroke-width="1.6"/>' },
+  { nom: 'Zone dans un pays', aide: 'occupation, poche, zone libérée',
+    svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#3d372f" stroke-width="1.3" stroke-dasharray="7 4"/>' },
+  { nom: 'Région', aide: 'échelon 1, dès le zoom régional', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#8a8377" stroke-width="1.1"/>' },
+  { nom: 'Département', aide: 'échelon 2, de plus près', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#9c968a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4"/>' },
+  { nom: 'Côte', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#5b5448" stroke-width="0.8"/>' },
+]
+export function Legende() {
+  const [ouvert, setOuvert] = useState(false)
+  return (
+    <div className="legende">
+      {ouvert && <div className="fond-liste legende-liste">
+        <h4>Légende des traits</h4>
+        {TRAITS.map((t) => (
+          <div key={t.nom} className="legende-ligne">
+            <svg width="44" height="16" dangerouslySetInnerHTML={{ __html: t.svg }} />
+            <span><b>{t.nom}</b>{t.aide && <small>{t.aide}</small>}</span>
+          </div>
+        ))}
+      </div>}
+      <button className="fond-carre" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} title="Légende des traits">
+        <i className="legende-apercu" /><span>Légende</span>
+      </button>
+    </div>
+  )
+}

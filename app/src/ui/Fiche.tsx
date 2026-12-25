@@ -54,8 +54,8 @@ function Trace({ meta, corpus }: { meta?: MetaGeometrie; corpus: Corpus }) {
   if (!meta) return <div className="trace"><h4>Tracé</h4><p className="muet">Pas encore de géométrie.</p></div>
   return (
     <div className="trace">
-      <h4>Tracé {meta.statut.startsWith('provisoire') && <span className="provisoire">provisoire</span>}</h4>
-      <p className="muet">{meta.surface_km2 ? `${meta.surface_km2.toLocaleString('fr-FR')} km² · ` : ''}{meta.operations.join(' → ')}
+      <h4>Tracé {String(meta.statut ?? '').startsWith('provisoire') && <span className="provisoire">provisoire</span>}</h4>
+      <p className="muet">{meta.surface_km2 ? `${meta.surface_km2.toLocaleString('fr-FR')} km² · ` : ''}{(meta.operations ?? []).join(' → ')}
         {meta.zone_incertitude_km ? ` · incertitude ≈ ${meta.zone_incertitude_km} km` : ''}</p>
       {meta.reference_temporelle && <p className="temps">
         <strong>Dernière situation connue avant le 01/01/1945 à 00:00</strong> — source : {meta.reference_temporelle.observation_source} ({meta.reference_temporelle.ecart}).
@@ -102,11 +102,38 @@ export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
           <h3>Liens</h3>
           <ul className="liens">{ev.relations.map((r, i) => {
             const nom = r.cible_type === 'entite' ? entiteParId(r.cible_id)?.nom : evenementParId(r.cible_id)?.titre
-            return <li key={i}><em>{r.type}</em> → <button className="lien" onClick={() => onSelect({ kind: r.cible_type, id: r.cible_id })}>{nom ?? r.cible_id}</button></li>
+            return <li key={i}><em>{r.type}</em> → <button className="lien" onClick={() => onSelect({ kind: r.cible_type, id: r.cible_id } as Selection)}>{nom ?? r.cible_id}</button></li>
           })}</ul>
         </>}
         <h3>Sources</h3>
         <Sources refs={ev.sources} corpus={corpus} />
+      </aside>
+    )
+  }
+
+  // Une frontière : le bord commun de deux territoires. Elle n'a pas de fiche à elle ; on montre d'où vient chaque tracé.
+  if (selection.kind === 'limite') {
+    const cotes = selection.ids.map((id) => {
+      const e = entiteParId(id)
+      const etat = e?.etats.find((x) => etatEstActif(x, date))
+      return { id, e, etat, nom: etat?.proprietes?.nom ?? e?.nom_court ?? e?.nom ?? id }
+    })
+    return (
+      <aside className="fiche">
+        <button className="fermer" onClick={onClose} aria-label="Fermer">✕</button>
+        <div className="surtitre">Frontière d’État</div>
+        <h2>{cotes.map((c) => c.nom).join(' / ')}</h2>
+        <p className="muet">Ce trait est le bord commun des territoires ci-dessous, à la date affichée. Il vient de leurs tracés : voici d’où vient chacun.</p>
+        {cotes.map((c) => (
+          <div key={c.id}>
+            <h3><button className="lien" onClick={() => onSelect({ kind: 'entite', id: c.id })}>{c.nom}</button></h3>
+            {c.etat?.proprietes?.souverainete_id && <div className="meta">Souveraineté : {LIBELLES[c.etat.proprietes.souverainete_id] ?? c.etat.proprietes.souverainete_id}
+              {c.etat.proprietes.controle_id && c.etat.proprietes.controle_id !== c.etat.proprietes.souverainete_id ? ` · contrôle : ${LIBELLES[c.etat.proprietes.controle_id] ?? c.etat.proprietes.controle_id}` : ''}</div>}
+            {c.etat?.geometrie_ref
+              ? <Trace meta={corpus.geometries[c.etat.geometrie_ref]?.properties as MetaGeometrie | undefined} corpus={corpus} />
+              : <p className="muet">Pas de tracé enregistré.</p>}
+          </div>
+        ))}
       </aside>
     )
   }

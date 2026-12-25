@@ -70,4 +70,6 @@ export type ModeLecture = 'souverainete' | 'controle' | 'alignement'
 export type Selection =
   | { kind: 'entite'; id: string }
   | { kind: 'evenement'; id: string }
+  /** Une frontière entre deux territoires (ou plus) : le bord commun de leurs tracés */
+  | { kind: 'limite'; ids: string[] }
   | null

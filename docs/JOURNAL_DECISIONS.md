@@ -4,6 +4,11 @@ Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les 
 
 
 
+
+## 2026-12-25 (carte : traits cliquables, hiérarchie des traits, légende)
+
+- **Les traits sont cliquables** (demande de Guizmo) : une ligne de front ouvre sa fiche et ses sources ; une frontière d'État ouvre une fiche « Frontière » (les deux territoires et d'où vient chacun de leurs tracés) ; le bord d'une zone (poche, occupation) ouvre la fiche de la zone. Les côtes ne sont pas cliquables. *(Guizmo, fait par Claude)*
+- **Hiérarchie des traits** de la maquette du 26/10 mise en place : frontière d'État = gros trait noir avec liseré blanc ; front = bande rouge ; zone dans un pays = tirets ; région = trait gris fin ; département = pointillés gris ; côte = trait fin. **Bouton « Légende »** à côté de « Fond ». Les couleurs restent pour plus tard (routes, rail, eau). Guizmo veut une carte lisible avant d'ajouter plaques, codes pays et anecdotes. *(Guizmo + Claude)*
 ## 2026-12-25 (série S : préparation avec Ether)
 
 - **Note d'Ether** (`coordination/POUR_CLAUDE_2026-12-25_SERIE_S.md`) : Ratissage 02 pour la suite ; **groupe 4 des subdivisions en pause** (confirmé par Guizmo) ; réponses aux questions QS-01 à 03, acceptées ; période de S1945 = 01/01 → 31/12/1945 inclus. *(Ether + Guizmo)*
