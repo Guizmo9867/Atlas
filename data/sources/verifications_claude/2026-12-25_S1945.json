@@ -2,7 +2,7 @@
  "lot": "S1945",
  "date": "2026-12-25",
  "auteur": "Claude",
- "methode": "Relecture par sous-agents (WebFetch seulement) de 32 sources choisies parmi celles des grands changements, sur décision de Guizmo du 25/12/2026 ; les 148 autres restent « non_verifiee » et vont dans « Sources à valider ».",
+ "methode": "Relecture par sous-agents (WebFetch seulement) de 32 sources choisies parmi celles des grands changements, sur décision de Guizmo du 25/12/2026 ; les 148 autres restent « non_verifiee » et vont dans « Sources à valider ». Cycle 2 (26/12/2026) : Claude a relu les pièces d'Ether pour les 9 points signalés ; une page refusée à l'outil de Claude reste « limite » même avec la capture texte d'Ether.",
  "resultats": [
   {
    "id": "src-s1945-atp2",
@@ -11,8 +11,9 @@
   },
   {
    "id": "src-s1945-gezo",
-   "statut": "limite",
-   "commentaire": "Accord du 26 juillet 1945 modifiant le protocole de 1944 : la France entre, quatre zones, Berlin à quatre. Rien sur un accord distinct pour les mouvements de troupes."
+   "statut": "ok",
+   "commentaire": "Accord du 26 juillet 1945 (CVCE, §2-3 et zone française) : quatre zones, Berlin à quatre. Ether a retiré l'allusion à un accord distinct sur les mouvements de troupes (cycle 2).",
+   "cycle": 2
   },
   {
    "id": "src-s1945-pot",
@@ -26,8 +27,9 @@
   },
   {
    "id": "src-s1945-tz",
-   "statut": "non_verifiee",
-   "commentaire": "Page refusée à l'outil de lecture."
+   "statut": "limite",
+   "commentaire": "Page VHS toujours refusée à l'outil de Claude. Passage « ab 1. September 1945 » cité par Ether (capture texte) et recoupé par une page secondaire sur Vienne.",
+   "cycle": 2
   },
   {
    "id": "src-s1945-wienatz",
@@ -81,18 +83,21 @@
   },
   {
    "id": "src-s1945-dp1",
-   "statut": "non_verifiee",
-   "commentaire": "Page refusée à l'outil de lecture (robots.txt illisible)."
+   "statut": "limite",
+   "commentaire": "Page toujours refusée à l'outil de Claude. Phrase citée par Ether (capture texte) : « Dunkerque, Lorient et Saint-Nazaire se rendent entre le 9 et le 11 mai 1945 », recoupée par trois pièces locales (9, 10 et 11 mai).",
+   "cycle": 2
   },
   {
    "id": "src-s1945-hugend",
-   "statut": "non_verifiee",
-   "commentaire": "Seul le début du PDF est lisible par l'outil ; la page 160 n'a pas pu être relue."
+   "statut": "ok",
+   "commentaire": "Claude a lu l'extrait d'image de la page (p. 154 imprimée, vue 160) : « it was April 13 when the last German soldier left Hungarian soil at Pinkamindszent ».",
+   "cycle": 2
   },
   {
    "id": "src-s1945-hue",
    "statut": "limite",
-   "commentaire": "Télégramme du 27 mars 1945 (Debrecen) : espoir d'un départ prochain vers Budapest ; le transfert « début avril » n'est donné que par une note des éditeurs."
+   "commentaire": "Le transfert « début avril » ne vient que de la note éditoriale 1 du FRUS. Ether le garde au mois et ajoute deux chronologies hongroises (11 et 12 avril), pas encore relues par Claude.",
+   "cycle": 2
   },
   {
    "id": "src-s1945-cd",
@@ -107,7 +112,8 @@
   {
    "id": "src-s1945-pov1",
    "statut": "ok",
-   "commentaire": "IPN : TRJN créé le 28 juin 1945 (le passage n'est pas au premier paragraphe : locator à corriger)."
+   "commentaire": "IPN : TRJN créé le 28 juin 1945 par Bierut. Locator corrigé par Ether (après la légende de l'affiche du PKWN).",
+   "cycle": 2
   },
   {
    "id": "src-s1945-arm",
@@ -132,7 +138,8 @@
   {
    "id": "src-s1945-roa",
    "statut": "ok",
-   "commentaire": "Agerpres : administration roumaine rétablie le 9 mars 1945 (« Transylvanie du Nord-Est »), assemblée de Cluj le 13 mars."
+   "commentaire": "Agerpres : administration roumaine rétablie le 9 mars 1945 en « Transylvanie du Nord-Est » (libellé corrigé par Ether ; portée spatiale limitée).",
+   "cycle": 2
   },
   {
    "id": "src-s1945-rom",
@@ -151,8 +158,9 @@
   },
   {
    "id": "src-s1945-plj",
-   "statut": "non_verifiee",
-   "commentaire": "Page ELI en erreur ; la date de publication (7 avril) n'a pas pu être confirmée."
+   "statut": "ok",
+   "commentaire": "Notice officielle ELI (Dz.U. 1945 nr 11 poz. 57) : décret du 30 mars 1945, entrée en vigueur le 7 avril 1945 (champ entryIntoForce) ; n° 11 daté du 7 avril 1945.",
+   "cycle": 2
   },
   {
    "id": "src-s1945-eas",
@@ -161,8 +169,10 @@
   },
   {
    "id": "src-s1945-skg",
-   "statut": "non_verifiee",
-   "commentaire": "Page refusée à l'outil de lecture (robots.txt inaccessible)."
+   "statut": "limite",
+   "commentaire": "Page toujours refusée à l'outil de Claude. Première phrase citée par Ether : libération de Bratislava le 4 avril 1945.",
+   "cycle": 2
   }
- ]
+ ],
+ "date_maj": "2026-12-26"
 }

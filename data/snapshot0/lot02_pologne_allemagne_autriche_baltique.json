@@ -30,8 +30,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "etat_souverain_sous_regime_nazi",
           "proprietes": {
@@ -54,10 +54,170 @@
               "locator": "carte",
               "usage": "contrôle/administration allemande en Europe à comparer avec le noyau de 1937"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Cessation militaire à 23 h 01 HEC. Contrôles alliés locaux. La décision sur l’autorité suprême est ultérieure.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-cap",
+                  "locator": "Act of Military Surrender, Reims, art. 2",
+                  "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-08-01"
+              }
+            ],
+            "nature": "Périmètre de référence du 31 décembre 1937 employé par les Alliés pour organiser l’occupation. Aucune assimilation aux limites effectivement tenues. Arrêt prudent au protocole de Potsdam qui traite séparément les territoires orientaux.",
+            "couverture_source": {
+              "du": "1944-09-12",
+              "au": "1945-08-01"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-08",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-06-05",
+            "precision": "exacte"
+          },
+          "statut": "capitulation_militaire",
+          "proprietes": {
+            "souverainete_id": "allemagne",
+            "note": "Cessation militaire à 23 h 01 HEC. Contrôles alliés locaux. La décision sur l’autorité suprême est ultérieure."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-cap",
+              "locator": "Act of Military Surrender, Reims, art. 2",
+              "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+            },
+            {
+              "source_id": "src-frus-1945-v03-d380",
+              "locator": "Zones d’occupation de l’Allemagne, protocole du 12 septembre 1944, puis accord du 26 juillet 1945",
+              "usage": "Le protocole de 1944 porte sur les limites de 1937. Seule cette enveloppe de référence reste lisible lors de la capitulation."
+            },
+            {
+              "source_id": "src-s1945-gerdec",
+              "locator": "Déclaration de Berlin du 5 juin 1945, préambule et article 2 d",
+              "usage": "Autorité suprême sans annexion. Limite de 1937 comme référence pour l’évacuation, sans conclure au contrôle uniforme."
+            },
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-05-07",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-de-allemagne-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1945-06-05",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-frus-1945-v03-d380",
+            "locator": "Zones d’occupation de l’Allemagne, protocole du 12 septembre 1944, puis accord du 26 juillet 1945",
+            "usage": "Le protocole de 1944 porte sur les limites de 1937. Seule cette enveloppe de référence reste lisible lors de la capitulation."
+          },
+          "motif_trace": "Le protocole de 1944 porte sur les limites de 1937. Seule cette enveloppe de référence reste lisible lors de la capitulation."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-06-05",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "autorite_supreme_quadripartite",
+          "proprietes": {
+            "souverainete_id": "allemagne",
+            "note": "Référence de 1937, gouvernement suprême allié, contrôle par zones, aucun transfert de souveraineté inféré.",
+            "puissances": [
+              "urss",
+              "etats_unis",
+              "royaume_uni",
+              "france"
+            ]
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-gerdec",
+              "locator": "Déclaration de Berlin du 5 juin 1945, préambule et article 2 d",
+              "usage": "Autorité suprême sans annexion. Limite de 1937 comme référence pour l’évacuation, sans conclure au contrôle uniforme."
+            },
+            {
+              "source_id": "src-s1945-reich",
+              "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+              "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+            },
+            {
+              "source_id": "src-s1945-gerdec",
+              "locator": "Déclaration de Berlin du 5 juin 1945, préambule et article 2 d",
+              "usage": "La déclaration du 5 juin réemploie le 31 décembre 1937. Arrêter ce dessin au 1er août, y compris si l’état politique reste ouvert."
+            },
+            {
+              "source_id": "src-frus-1945-v03-d380",
+              "locator": "Zones d’occupation de l’Allemagne, protocole du 12 septembre 1944, puis accord du 26 juillet 1945",
+              "usage": "Périmètre allié de référence au 31 décembre 1937. La répartition entre Alliés ne représente ni la souveraineté ni la ligne de combat."
+            },
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-06-05",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-de-allemagne-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-s1945-gerdec",
+            "locator": "Déclaration de Berlin du 5 juin 1945, préambule et article 2 d",
+            "usage": "La déclaration du 5 juin réemploie le 31 décembre 1937. Arrêter ce dessin au 1er août, y compris si l’état politique reste ouvert."
+          },
+          "motif_trace": "La déclaration du 5 juin réemploie le 31 décembre 1937. Arrêter ce dessin au 1er août, y compris si l’état politique reste ouvert."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-05-07",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot.  etat-03 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-at-autriche",
@@ -72,8 +232,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-27",
+            "precision": "exacte"
           },
           "statut": "territoire_incorpore_de_facto_au_reich_statut_juridique_conteste",
           "proprietes": {
@@ -94,10 +254,289 @@
               "locator": "carte",
               "usage": "administration allemande effective"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Gouvernement Renner à Vienne. Portée nationale de son autorité encore limitée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-aus1",
+                  "locator": "Séance commémorative, déclaration de 1945",
+                  "usage": "Déclaration d’indépendance du 27 avril."
+                },
+                {
+                  "source_id": "src-s1945-reich",
+                  "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+                  "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "La relation d’avant 1938 est échue. La référence alliée de mai ne prouve pas l’emprise en janvier. Nouveaux objets autrichiens dès le 27 avril."
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04-27",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-08-08",
+            "precision": "exacte"
+          },
+          "statut": "republique_proclamee",
+          "proprietes": {
+            "souverainete_id": "autriche",
+            "note": "Gouvernement Renner à Vienne. Portée nationale de son autorité encore limitée.",
+            "siege_id": "ville-at-wien"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-aus1",
+              "locator": "Séance commémorative, déclaration de 1945",
+              "usage": "Déclaration d’indépendance du 27 avril."
+            },
+            {
+              "source_id": "src-s1945-reich",
+              "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+              "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+            },
+            {
+              "source_id": "src-s1945-ohm2692360",
+              "locator": "Relation 2692360, tags et 333 chemins, journal QS-03",
+              "usage": "Candidat de contour uniquement. Chronologie et portée contrôlées séparément."
+            },
+            {
+              "source_id": "src-s1945-lic",
+              "locator": "Copyright and Acknowledgements, licences par objet",
+              "usage": "CC0 par défaut, vérifier les exceptions et l’attribution par élément."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-04-27",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-at-autriche-1945-04-27",
+          "geometrie_valid_to": {
+            "date": "1945-08-08",
+            "precision": "exacte"
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-08-08",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-10-20",
+            "precision": "exacte"
+          },
+          "statut": "occupation_quadripartite",
+          "proprietes": {
+            "souverainete_id": "autriche",
+            "note": "Découpage allié. Distinguer accord, mouvements de troupes et contrôle commun de Vienne.",
+            "siege_id": "ville-at-wien",
+            "puissances": [
+              "etats_unis",
+              "royaume_uni",
+              "france",
+              "urss"
+            ]
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-atp2",
+              "locator": "Accord du 9 juillet, art. 1 à 7",
+              "usage": "Quatre zones et secteurs de Vienne. Approbations requises, pas de prise de possession uniforme le 9."
+            },
+            {
+              "source_id": "src-s1945-wienatz",
+              "locator": "Austria, Occupation 1945",
+              "usage": "Découpage autrichien du 8 août, à distinguer du déploiement."
+            },
+            {
+              "source_id": "src-s1945-ohm2692360",
+              "locator": "Relation 2692360, tags et 333 chemins, journal QS-03",
+              "usage": "Candidat de contour uniquement. Chronologie et portée contrôlées séparément."
+            },
+            {
+              "source_id": "src-s1945-lic",
+              "locator": "Copyright and Acknowledgements, licences par objet",
+              "usage": "CC0 par défaut, vérifier les exceptions et l’attribution par élément."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-07-09",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-at-autriche-1945-08-08",
+          "geometrie_valid_to": {
+            "date": "1945-10-20",
+            "precision": "exacte"
+          }
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1945-10-20",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-12-20",
+            "precision": "exacte"
+          },
+          "statut": "gouvernement_provisoire_reconnu",
+          "proprietes": {
+            "souverainete_id": "autriche",
+            "administration_id": "autriche",
+            "note": "Autorité civile étendue à toute l’Autriche sous le Conseil allié, contrôle par zones.",
+            "siege_id": "ville-at-wien",
+            "puissances": [
+              "etats_unis",
+              "royaume_uni",
+              "france",
+              "urss"
+            ]
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-allo",
+              "locator": "FRUS III, doc. 438, §1",
+              "usage": "Extension nationale du gouvernement provisoire annoncée le 20 octobre."
+            },
+            {
+              "source_id": "src-s1945-koaustria",
+              "locator": "FRUS, Erhardt, Vienne 11 septembre",
+              "usage": "Première réunion formelle du Conseil allié le 11 septembre."
+            },
+            {
+              "source_id": "src-s1945-atp2",
+              "locator": "Accord du 9 juillet, art. 1 à 7",
+              "usage": "Quatre zones et secteurs de Vienne. Approbations requises, pas de prise de possession uniforme le 9."
+            },
+            {
+              "source_id": "src-s1945-wienatz",
+              "locator": "Austria, Occupation 1945",
+              "usage": "Découpage autrichien du 8 août, à distinguer du déploiement."
+            },
+            {
+              "source_id": "src-s1945-ohm2692360",
+              "locator": "Relation 2692360, tags et 333 chemins, journal QS-03",
+              "usage": "Candidat de contour uniquement. Chronologie et portée contrôlées séparément."
+            },
+            {
+              "source_id": "src-s1945-lic",
+              "locator": "Copyright and Acknowledgements, licences par objet",
+              "usage": "CC0 par défaut, vérifier les exceptions et l’attribution par élément."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-10-20",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-at-autriche-1945-10-20",
+          "geometrie_valid_to": {
+            "date": "1945-12-20",
+            "precision": "exacte"
+          }
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1945-12-20",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_sous_occupation",
+          "proprietes": {
+            "souverainete_id": "autriche",
+            "administration_id": "autriche",
+            "note": "Gouvernement fédéral de Leopold Figl. Les zones de contrôle alliées subsistent.",
+            "siege_id": "ville-at-wien",
+            "puissances": [
+              "etats_unis",
+              "royaume_uni",
+              "france",
+              "urss"
+            ]
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-figl",
+              "locator": "Leopold Figl, fonctions",
+              "usage": "Prise de fonction du chancelier le 20 décembre."
+            },
+            {
+              "source_id": "src-s1945-hkg",
+              "locator": "FRUS III, doc. 470, formation du cabinet",
+              "usage": "Formation du cabinet Figl après les élections. Limite de la qualification de gouvernement provisoire."
+            },
+            {
+              "source_id": "src-s1945-allo",
+              "locator": "FRUS III, doc. 438, §1",
+              "usage": "Extension nationale du gouvernement provisoire annoncée le 20 octobre."
+            },
+            {
+              "source_id": "src-s1945-atp2",
+              "locator": "Accord du 9 juillet, art. 1 à 7",
+              "usage": "Quatre zones et secteurs de Vienne. Approbations requises, pas de prise de possession uniforme le 9."
+            },
+            {
+              "source_id": "src-s1945-wienatz",
+              "locator": "Austria, Occupation 1945",
+              "usage": "Découpage autrichien du 8 août, à distinguer du déploiement."
+            },
+            {
+              "source_id": "src-s1945-ohm2692360",
+              "locator": "Relation 2692360, tags et 333 chemins, journal QS-03",
+              "usage": "Candidat de contour uniquement. Chronologie et portée contrôlées séparément."
+            },
+            {
+              "source_id": "src-s1945-lic",
+              "locator": "Copyright and Acknowledgements, licences par objet",
+              "usage": "CC0 par défaut, vérifier les exceptions et l’attribution par élément."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-at-autriche-1945-12-20",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "territoire-pl-pologne",
@@ -112,8 +551,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-01",
+            "precision": "exacte"
           },
           "statut": "etat_souverain_frontieres_et_controle_partiellement_contestes",
           "proprietes": {
@@ -144,10 +583,161 @@
               "locator": "Annex 1, point 7 (mémorandum du 11/01/1945)",
               "usage": "position américaine : restauration de la frontière polono-tchécoslovaque d'avant 1938 (Teschen, Spiš, Orava)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Siège du gouvernement provisoire transféré à Varsovie. Autorités en exil concurrentes. Pas de changement de capitale de droit.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-arm",
+                  "locator": "Ghetto de Varsovie, conclusion",
+                  "usage": "Entrée soviétique à Varsovie le 17 janvier."
+                },
+                {
+                  "source_id": "src-s1945-vkk1",
+                  "locator": "Kalendarium 1945, 1 II",
+                  "usage": "Gouvernement provisoire et présidence de la KRN transférés de Lublin à Varsovie."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Intersection de deux périodes disjointes. Le gouvernement à Varsovie ne valide pas cette enveloppe composite."
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-02-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-06-28",
+            "precision": "exacte"
+          },
+          "statut": "gouvernement_provisoire_a_varsovie",
+          "proprietes": {
+            "souverainete_id": "pologne",
+            "note": "Siège du gouvernement provisoire transféré à Varsovie. Autorités en exil concurrentes. Pas de changement de capitale de droit.",
+            "siege_id": "ville-pl-warszawa"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-arm",
+              "locator": "Ghetto de Varsovie, conclusion",
+              "usage": "Entrée soviétique à Varsovie le 17 janvier."
+            },
+            {
+              "source_id": "src-s1945-vkk1",
+              "locator": "Kalendarium 1945, 1 II",
+              "usage": "Gouvernement provisoire et présidence de la KRN transférés de Lublin à Varsovie."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null,
+          "preuve_trace": null,
+          "motif_trace": "Le changement de siège à Varsovie ne confirme pas le raccord des deux relations utilisées au Snapshot."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-06-28",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "statut": "gouvernement_unite_nationale",
+          "proprietes": {
+            "souverainete_id": "pologne",
+            "administration_id": "pologne",
+            "note": "Gouvernement provisoire d’unité nationale, contrôle militaire local non uniforme.",
+            "siege_id": "ville-pl-warszawa"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-pov1",
+              "locator": "IPN, I. Siwińska, après la légende du placard du PKWN, paragraphe commençant par « Tymczasowy Rząd »",
+              "usage": "Gouvernement provisoire d’unité nationale formé le 28 juin."
+            },
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null,
+          "preuve_trace": null,
+          "motif_trace": "La formation du cabinet ne documente pas la bordure exacte du territoire avant Potsdam."
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "administration_territoires_occidentaux",
+          "proprietes": {
+            "souverainete_id": "pologne",
+            "administration_id": "pologne",
+            "note": "Extension administrative occidentale provisoire, sans anticiper le règlement de paix ni la convention orientale.",
+            "siege_id": "ville-pl-warszawa"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s1945-pot",
+            "locator": "Protocole du 1er août, V et VIII B",
+            "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+          },
+          "motif_trace": "Le ressort administratif polonais s’étend vers l’ouest. Cette décision porte sur le dessin opérationnel du Snapshot, sans affirmer une frontière souveraine définitive."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · contour masqué.  etat-03 · contour masqué.  etat-04 · contour masqué."
+        }
+      }
     },
     {
       "entite_id": "frontiere-pl-su-est",
@@ -189,7 +779,17 @@
               "locator": "",
               "usage": "contexte diplomatique de la ligne Curzon et désaccord sur la frontière"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Ligne opérationnelle dérivée de deux polygones corrigés. Le report de la convention ne garantit pas chaque segment intermédiaire."
+          }
         }
       ],
       "relations": []
@@ -233,7 +833,25 @@
               "locator": "passages Petserimaa/Narva",
               "usage": "transferts administratifs de 1944 de l'Estonie soviétique vers la RSFSR"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              },
+              {
+                "du": "1945-02-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation postérieure au point initial. Aucun raccord supposé. Transferts estoniens, début au mois de janvier. Reprise prudente en février sans présenter le 1er février comme un événement.",
+            "couverture_source": {
+              "du": "1945-01",
+              "au": "1991-08-20"
+            }
+          }
         }
       ],
       "relations": []
@@ -282,7 +900,25 @@
               "locator": "map 31, situation au 31/12/1944",
               "usage": "contrôle militaire soviétique/allemand et poche de Courlande"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              },
+              {
+                "du": "1945-01-16",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation postérieure au point initial. Aucun raccord supposé. Reprise au 16 janvier pour le contour letton, sans en déduire la date juridique du transfert d’Abrene.",
+            "couverture_source": {
+              "du": "1945-01-16",
+              "au": "1991-08-20"
+            }
+          }
         }
       ],
       "relations": []
@@ -300,8 +936,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "zone_sous_controle_militaire_allemand",
           "proprietes": {
@@ -320,10 +956,92 @@
               "locator": "map 31",
               "usage": "limites approximatives de la poche de Courlande au 31/12/1944"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Capitulation signée. Reddition et désarmement ultérieurs possibles.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-kurl1",
+                  "locator": "Contexte, capitulation de Courlande",
+                  "usage": "Signature le 8 mai, fin effective des résistances discutée."
+                },
+                {
+                  "source_id": "src-s1945-cou",
+                  "locator": "Latvijas reokupācija, Kurzeme",
+                  "usage": "Retour de l’Armée rouge, combats de Courlande jusqu’en mai."
+                },
+                {
+                  "source_id": "src-s1945-cap",
+                  "locator": "Act of Military Surrender, Reims, art. 2",
+                  "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Poche de Courlande, contour tiré de la position de fin décembre. Les combats ultérieurs ne fixent pas son pourtour."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-su-lettonie",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Capitulation signée. Reddition et désarmement ultérieurs possibles.",
+            "sources": [
+              {
+                "source_id": "src-s1945-kurl1",
+                "locator": "Contexte, capitulation de Courlande",
+                "usage": "Signature le 8 mai, fin effective des résistances discutée."
+              },
+              {
+                "source_id": "src-s1945-cou",
+                "locator": "Latvijas reokupācija, Kurzeme",
+                "usage": "Retour de l’Armée rouge, combats de Courlande jusqu’en mai."
+              },
+              {
+                "source_id": "src-s1945-cap",
+                "locator": "Act of Military Surrender, Reims, art. 2",
+                "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+              }
+            ]
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     },
     {
       "entite_id": "territoire-su-lituanie",
@@ -364,7 +1082,21 @@
               "locator": "",
               "usage": "cession et occupation de Memel par l'Allemagne en mars 1939"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-28"
+              }
+            ],
+            "nature": "Limite lituanienne sans Klaipėda. Arrêt le 28 janvier, faute de tracé successeur validé.",
+            "couverture_source": {
+              "du": "1940-08-05",
+              "au": "1945-01-28"
+            }
+          }
         }
       ],
       "relations": []
@@ -382,8 +1114,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-01-28",
+            "precision": "exacte"
           },
           "statut": "territoire_sous_souverainete_et_controle_allemands_apres_cession_sous_ultimatum",
           "proprietes": {
@@ -405,10 +1137,124 @@
               "locator": "section pré-guerre",
               "usage": "contexte de l'annexion allemande de Memel"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Prise de la ville, évacuation encore incomplète du territoire. Pas de souveraineté déduite de l’opération.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-ltret",
+                  "locator": "Klaipėdos krašto atitekimas Lietuvai",
+                  "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+                },
+                {
+                  "source_id": "src-s1945-mem",
+                  "locator": "Résumé anglais, 26–28 janvier",
+                  "usage": "Évacuation allemande et prise de positions soviétique à Memel."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Différence de relations lituaniennes échues en 1939. Les prises de la ville et de la flèche ne reconfirment pas le périmètre de Memel."
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-01-28",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-02-04",
+            "precision": "exacte"
+          },
+          "statut": "prise_sovietique_partielle",
+          "proprietes": {
+            "note": "Prise de la ville, évacuation encore incomplète du territoire. Pas de souveraineté déduite de l’opération.",
+            "controle_local": {
+              "ville": "urss"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-ltret",
+              "locator": "Klaipėdos krašto atitekimas Lietuvai",
+              "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+            },
+            {
+              "source_id": "src-s1945-mem",
+              "locator": "Résumé anglais, 26–28 janvier",
+              "usage": "Évacuation allemande et prise de positions soviétique à Memel."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null,
+          "preuve_trace": null,
+          "motif_trace": "La prise de la ville ne démontre ni la conservation ni le déplacement de toute l’ancienne limite de Memel."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-02-04",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "controle_sovietique",
+          "proprietes": {
+            "controle_id": "urss",
+            "note": "Prise de la flèche. Rattachement à la RSS lituanienne documenté sans date d’effet juridique sûre."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-ltret",
+              "locator": "Klaipėdos krašto atitekimas Lietuvai",
+              "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+            },
+            {
+              "source_id": "src-s1945-mem",
+              "locator": "Résumé anglais, 26–28 janvier",
+              "usage": "Évacuation allemande et prise de positions soviétique à Memel."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null,
+          "preuve_trace": null,
+          "motif_trace": "La prise de la flèche ne précise pas le périmètre juridique du rattachement."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-01-28",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement. etat-02 · contour masqué.  etat-03 · contour masqué."
+        }
+      }
     },
     {
       "entite_id": "territoire-de-dantzig",
@@ -423,8 +1269,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-03-30",
+            "precision": "exacte"
           },
           "statut": "ancienne_ville_libre_annexee_par_allemagne",
           "proprietes": {
@@ -441,10 +1287,213 @@
               "locator": "",
               "usage": "statut de ville libre avant-guerre et annexion allemande de 1939"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Contrôle soviétique du centre annoncé, combats en périphérie. Statut de l’ancienne ville libre traité séparément.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-gdna",
+                  "locator": "WojennyDzień, ouverture",
+                  "usage": "Annonce du 30 mars, combats périphériques prolongés."
+                },
+                {
+                  "source_id": "src-s1945-pru",
+                  "locator": "Dernière offensive soviétique, Danzig et Königsberg",
+                  "usage": "Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              },
+              {
+                "du": "1945-04-07",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Ancienne ville libre comme unité de lecture. Le décret inclut la totalité de son territoire, ensuite distingué à Potsdam. Seule cette enveloppe est maintenue à partir du 7 avril, sans extrapolation en mars.",
+            "couverture_source": {
+              "du": "1945-04-07",
+              "au": null
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-03-30",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-04-07",
+            "precision": "exacte"
+          },
+          "statut": "prise_du_centre",
+          "proprietes": {
+            "controle_id": "urss",
+            "note": "Contrôle soviétique du centre annoncé, combats en périphérie. Statut de l’ancienne ville libre traité séparément."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-gdna",
+              "locator": "WojennyDzień, ouverture",
+              "usage": "Annonce du 30 mars, combats périphériques prolongés."
+            },
+            {
+              "source_id": "src-s1945-pru",
+              "locator": "Dernière offensive soviétique, Danzig et Königsberg",
+              "usage": "Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null,
+          "preuve_trace": null,
+          "motif_trace": "Contrôle du centre de Dantzig. Le texte sur l’intégralité de la Ville libre ne s’applique que le 7 avril."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-04-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "statut": "administration_polonaise",
+          "proprietes": {
+            "administration_id": "pologne",
+            "note": "Droit interne polonais appliqué à l’ancienne ville libre. Ne vaut pas titre souverain définitif."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-dan",
+              "locator": "p. 74, décret 57, art. 2, 3 et 5",
+              "usage": "Territoire de l’ancienne ville libre incorporé au dispositif polonais et usage de Gdańsk à la publication."
+            },
+            {
+              "source_id": "src-s1945-plj",
+              "locator": "ELI, DU 1945 n° 11, pos. 57, champ « Date of entry into force »",
+              "usage": "Entrée en vigueur le 7 avril confirmée séparément par la fiche API et la manchette du n° 11."
+            },
+            {
+              "source_id": "src-s1945-eli57",
+              "locator": "DU/1945/57, clés entryIntoForce et validFrom",
+              "usage": "Deux champs officiels confirment l’effet au 7 avril. Le 30 mars est la date de l’acte."
+            },
+            {
+              "source_id": "src-s1945-du11",
+              "locator": "Manchette du n° 11, puis table des décrets, position 57",
+              "usage": "Parution à Varsovie le 7 avril. Rapprocher de l’article 5 du décret et de la fiche ELI."
+            },
+            {
+              "source_id": "src-s1945-dan",
+              "locator": "p. 74, décret 57, art. 2, 3 et 5",
+              "usage": "L’article 2 du décret vise la totalité de l’ancienne Ville libre. Garder ce périmètre local, sans lui substituer celui de la voïvodie."
+            },
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-03-30",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-de-dantzig-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-s1945-dan",
+            "locator": "p. 74, décret 57, art. 2, 3 et 5",
+            "usage": "L’article 2 du décret vise la totalité de l’ancienne Ville libre. Garder ce périmètre local, sans lui substituer celui de la voïvodie."
+          },
+          "motif_trace": "L’article 2 du décret vise la totalité de l’ancienne Ville libre. Garder ce périmètre local, sans lui substituer celui de la voïvodie."
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "administration_polonaise_potsdam",
+          "proprietes": {
+            "administration_id": "pologne",
+            "note": "Administration polonaise confirmée à Potsdam, souveraineté non tranchée."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+            },
+            {
+              "source_id": "src-s1945-dan",
+              "locator": "p. 74, décret 57, art. 2, 3 et 5",
+              "usage": "Territoire de l’ancienne ville libre incorporé au dispositif polonais et usage de Gdańsk à la publication."
+            },
+            {
+              "source_id": "src-s1945-pot",
+              "locator": "Protocole du 1er août, V et VIII B",
+              "usage": "Potsdam distingue encore l’ancienne Ville libre dans la zone administrée par la Pologne. Garder son périmètre de référence."
+            },
+            {
+              "source_id": "src-s1945-eli57",
+              "locator": "DU/1945/57, clés entryIntoForce et validFrom",
+              "usage": "Deux champs officiels confirment l’effet au 7 avril. Le 30 mars est la date de l’acte."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-08-01",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-de-dantzig-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-s1945-pot",
+            "locator": "Protocole du 1er août, V et VIII B",
+            "usage": "Potsdam distingue encore l’ancienne Ville libre dans la zone administrée par la Pologne. Garder son périmètre de référence."
+          },
+          "motif_trace": "Potsdam distingue encore l’ancienne Ville libre dans la zone administrée par la Pologne. Garder son périmètre de référence."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-03-30",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · contour masqué.  etat-03 · reprise bornée du tracé du Snapshot.  etat-04 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "ligne_front-de-su-est-europe",
@@ -459,8 +1508,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "ligne_de_contact",
           "proprietes": {
@@ -477,10 +1526,123 @@
               "locator": "map 31",
               "usage": "position du front oriental arrêtée au 31/12/1944"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Carte du 31 décembre. Offensive du 12 janvier. Fin générale à 23 h 01 HEC, décalage calendaire possible et résistances locales.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-cap",
+                  "locator": "Act of Military Surrender, Reims, art. 2",
+                  "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+                },
+                {
+                  "source_id": "src-s1945-war",
+                  "locator": "1945 Key Dates, 12 janvier",
+                  "usage": "Début de l’offensive de la Vistule et de la Nida."
+                },
+                {
+                  "source_id": "src-s1945-kurl1",
+                  "locator": "Contexte, capitulation de Courlande",
+                  "usage": "Signature le 8 mai, fin effective des résistances discutée."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Dernière observation disponible au point initial. Aucun prolongement jusqu’au cessez-le-feu."
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-05-07",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "1945-05-07",
+              "precision": "exacte"
+            },
+            "motif": "Carte du 31 décembre. Offensive du 12 janvier. Fin générale à 23 h 01 HEC, décalage calendaire possible et résistances locales.",
+            "sources": [
+              {
+                "source_id": "src-s1945-cap",
+                "locator": "Act of Military Surrender, Reims, art. 2",
+                "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+              },
+              {
+                "source_id": "src-s1945-war",
+                "locator": "1945 Key Dates, 12 janvier",
+                "usage": "Début de l’offensive de la Vistule et de la Nida."
+              },
+              {
+                "source_id": "src-s1945-kurl1",
+                "locator": "Contexte, capitulation de Courlande",
+                "usage": "Signature le 8 mai, fin effective des résistances discutée."
+              }
+            ]
+          },
+          "suivi_front": {
+            "derniere_position": "1945-01-01",
+            "precision_position": "reprise du Snapshot à 00 h, carte antérieure",
+            "traces": [
+              {
+                "geometry_id": "geom-ligne_front-de-su-est-europe-1945-01-01",
+                "valid_to": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "sources": [
+                  {
+                    "source_id": "src-westpoint-russian-balkan-baltic-1944",
+                    "locator": "map 31",
+                    "usage": "position du front oriental arrêtée au 31/12/1944"
+                  }
+                ],
+                "motif": "Fin exclusive de la seule observation au pas du jour. Ne date pas un mouvement militaire."
+              }
+            ],
+            "sans_position": [
+              {
+                "valid_from": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "valid_to": {
+                  "date": "1945-05-08",
+                  "precision": "exacte"
+                }
+              }
+            ],
+            "fin_front": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "note": "Carte du 31 décembre. Offensive du 12 janvier. Fin générale à 23 h 01 HEC, décalage calendaire possible et résistances locales."
+          },
+          "incertitudes": ""
+        }
+      }
     }
   ],
   "geometries_a_creer": [

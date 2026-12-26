@@ -48,6 +48,7 @@ fichiers = {p: lire(p) for p in sorted((DATA / 'snapshot0').glob('*.json'))}
 ou = {e['entite_id']: (p, e) for p, d in fichiers.items() for e in d.get('entites', [])}
 nouveaux_ids = {e['entite_id'] for e in ne['entites']}
 modifies = set()
+ajoutes = {(t['entite_id'], x['etat_id']) for t in tr['transitions'] for x in t.get('nouveaux_etats', [])}
 for t in tr['transitions']:
     eid = t['entite_id']
     if eid not in ou: erreurs.append(f'{eid} : entité introuvable'); continue
@@ -71,6 +72,21 @@ for t in tr['transitions']:
         if not any(x.get('type') == r['type'] and x.get('cible_id') == r['cible_id'] for x in rel): rel.append(r); bilan['relations_ajoutees'] += 1
     e.setdefault('chronologie', {})[NOM] = {k: t[k] for k in ('dates', 'fin_entite', 'suivi_front', 'incertitudes') if k in t}
     modifies.add(p)
+# --- 1 bis. fenêtres d'affichage des tracés du Snapshot (règle C du 25/12/2026) ---
+# Chaque tracé du Snapshot n'est montré que dans les fenêtres que sa source couvre (fin exclusive). On les pose sur
+# les anciens états qui utilisent ce tracé ; les états ajoutés par le lot portent eux-mêmes geometrie_valid_to.
+bilan['fenetres_posees'] = 0
+for lim in tr.get('limites_de_publication_snapshot', []):
+    fen = lim.get('fenetres_1945') or [{'du': '1945-01-01', 'au': lim['valid_to']['date']}]
+    trouve = False
+    for p, d in fichiers.items():
+        for e in d.get('entites', []):
+            for st in e['etats']:
+                if st.get('geometrie_ref') != lim['geometry_id'] or (e['entite_id'], st['etat_id']) in ajoutes: continue
+                st['affichage_trace'] = {'lot': NOM, 'fenetres': fen, 'nature': lim.get('nature', ''),
+                                         **({'couverture_source': lim['couverture_source']} if lim.get('couverture_source') else {})}
+                bilan['fenetres_posees'] += 1; modifies.add(p); trouve = True
+    if not trouve: erreurs.append(f"limite d'affichage : tracé {lim['geometry_id']} utilisé par aucun ancien état")
 if erreurs:
     print('✗ Erreurs bloquantes, rien n’est écrit :'); [print('  -', x) for x in erreurs]; sys.exit(1)
 for p in modifies: ecrire(p, fichiers[p], retrait(p))

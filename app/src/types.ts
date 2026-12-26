@@ -16,6 +16,10 @@ export interface Etat {
   geometrie_ref?: string
   zone_incertitude?: Geometry
   sources: RefSource[]
+  /** Série S : le tracé de cet état n'est affiché qu'à l'intérieur de ces fenêtres (fin exclusive). Absent = toute la durée de l'état. */
+  affichage_trace?: { lot: string; fenetres: { du: string; au?: string }[]; nature?: string }
+  /** Série S : le tracé repris (frontière prouvée inchangée) cesse d'être affiché à cette date (exclusive). */
+  geometrie_valid_to?: DateFloue
 }
 
 export interface Relation { type: string; cible_type: 'entite' | 'evenement'; cible_id: string; note?: string }

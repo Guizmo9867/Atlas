@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **26/12/2026 — S1945 intégré (pilote de la série S, cycle 2 d'Ether)** : la barre du temps couvre toute l'année 1945. Règle C de Guizmo : un contour n'est montré que si sa source couvre la date (`affichage_trace` sur les anciens états, `geometrie_valid_to` sur les reprises) ; sinon la fiche reste, sans contour. Le découpage administratif n'est montré qu'au 1er janvier. Lien direct vers une date : `?date=1945-06-01`. Boucle toujours en pause ; S1946-1949 pas lancé.
 - **21/12/2026 — nouvelle priorité prête, pas encore lancée : série S, le squelette chronologique** (frontières et noms de villes, 1945 → aujourd'hui, pilote S1945 en mode manuel). Fiche `docs/lancements/S_squelette_chronologique_lancement.md`. Boucle automatique **en pause depuis le 27/10/2026** ; groupe 4 (2.DE, 2.AT) ouvert mais pas encore livré. Lancement par Guizmo (« on lance la série S »).
 
 - **Frontières** : lots 01 à 04 intégrés (74 territoires, 4 lignes de front).

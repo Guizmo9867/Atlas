@@ -54,8 +54,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-05",
+            "precision": "exacte"
           },
           "statut": "etat_occupe_par_allemagne",
           "proprietes": {
@@ -72,10 +72,97 @@
               "locator": "à préciser",
               "usage": "Contrôle allemand direct au Snapshot 0"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Gouvernement Buhl. Bornholm échappe à la reddition du 5.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-dn",
+                  "locator": "Befrielsen, capitulation et exception de Bornholm",
+                  "usage": "Libération danoise le 5 mai sauf Bornholm, reddition aux Soviétiques le 9."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1944-06-17",
+              "au": "1999-04-07"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-05",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere_sauf_bornholm",
+          "proprietes": {
+            "souverainete_id": "danemark",
+            "administration_id": "danemark",
+            "controle_id": "danemark",
+            "note": "Gouvernement Buhl. Bornholm échappe à la reddition du 5."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-dn",
+              "locator": "Befrielsen, capitulation et exception de Bornholm",
+              "usage": "Libération danoise le 5 mai sauf Bornholm, reddition aux Soviétiques le 9."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2851793 · 1944-06-17 → 1999-04-07",
+              "usage": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-05-04",
+            "precision": "exacte"
+          },
+          "geometrie_ref": "geom-territoire-dk-danemark-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2851793 · 1944-06-17 → 1999-04-07",
+            "usage": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai."
+          },
+          "motif_trace": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-05-04",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-05-05",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-dk-feroe",
@@ -90,8 +177,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-16",
+            "precision": "exacte"
           },
           "statut": "territoire_danois_defendu_par_royaume_uni",
           "proprietes": {
@@ -109,10 +196,159 @@
               "locator": "à préciser",
               "usage": "Statut et gestion féroïenne pendant la guerre"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin formelle selon KVF. Les réguliers partent en septembre. Contrôle intermédiaire à préciser.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-fo1",
+                  "locator": "Tórshavn during World War 2, Operation Valentine",
+                  "usage": "Terme de l’occupation britannique donné au 16 mai. Distinguer les départs matériels."
+                },
+                {
+                  "source_id": "src-s1945-fee",
+                  "locator": "Garrison, Tórshavn",
+                  "usage": "Départ des derniers réguliers en septembre, distinct de la fin de l’occupation en mai."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1035",
+              "au": "1999-04-07"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-16",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-09",
+            "precision": "mois"
+          },
+          "statut": "fin_occupation_britannique",
+          "proprietes": {
+            "souverainete_id": "danemark",
+            "administration_id": "feroe",
+            "parent_id": "territoire-dk-danemark",
+            "note": "Fin formelle selon KVF. Les réguliers partent en septembre. Contrôle intermédiaire à préciser."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-fo1",
+              "locator": "Tórshavn during World War 2, Operation Valentine",
+              "usage": "Terme de l’occupation britannique donné au 16 mai. Distinguer les départs matériels."
+            },
+            {
+              "source_id": "src-s1945-fee",
+              "locator": "Garrison, Tórshavn",
+              "usage": "Départ des derniers réguliers en septembre, distinct de la fin de l’occupation en mai."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2828341 · 1035 → 1999-04-07",
+              "usage": "Fin de l’occupation selon KVF. La même enveloppe insulaire des Féroé couvre le 16 mai."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-dk-feroe-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1945-09",
+            "precision": "mois"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2828341 · 1035 → 1999-04-07",
+            "usage": "Fin de l’occupation selon KVF. La même enveloppe insulaire des Féroé couvre le 16 mai."
+          },
+          "motif_trace": "Fin de l’occupation selon KVF. La même enveloppe insulaire des Féroé couvre le 16 mai."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-09",
+            "precision": "mois"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "territoire_danois",
+          "proprietes": {
+            "souverainete_id": "danemark",
+            "administration_id": "feroe",
+            "controle_id": "danemark",
+            "parent_id": "territoire-dk-danemark",
+            "note": "Départ de la dernière garnison régulière britannique."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-fee",
+              "locator": "Garrison, Tórshavn",
+              "usage": "Départ des derniers réguliers en septembre, distinct de la fin de l’occupation en mai."
+            },
+            {
+              "source_id": "src-s1945-fo1",
+              "locator": "Tórshavn during World War 2, Operation Valentine",
+              "usage": "Terme de l’occupation britannique donné au 16 mai. Distinguer les départs matériels."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2828341 · 1035 → 1999-04-07",
+              "usage": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-dk-feroe-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2828341 · 1035 → 1999-04-07",
+            "usage": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire."
+          },
+          "motif_trace": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-16",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Jour non établi. etat-02 · reprise bornée du tracé du Snapshot.  etat-03 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-no-norvege",
@@ -127,8 +363,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "etat_allie_majoritairement_occupe",
           "proprietes": {
@@ -150,10 +386,107 @@
               "locator": "à préciser",
               "usage": "Retrait allemand vers Lyngen"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin du gouvernement Quisling. Présence soviétique dans le Finnmark oriental.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-no",
+                  "locator": "Secretaries General in Oslo, introduction",
+                  "usage": "Capitulation le 8 mai et dissolution du gouvernement Quisling."
+                },
+                {
+                  "source_id": "src-s1945-fin2",
+                  "locator": "80-årsmarkering, retrait soviétique",
+                  "usage": "Retrait soviétique en septembre sans jour donné dans ce passage."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1925-08-14",
+              "au": "2004"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-08",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "norvege",
+            "administration_id": "norvege",
+            "controle_id": "norvege",
+            "note": "Fin du gouvernement Quisling. Présence soviétique dans le Finnmark oriental."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-no",
+              "locator": "Secretaries General in Oslo, introduction",
+              "usage": "Capitulation le 8 mai et dissolution du gouvernement Quisling."
+            },
+            {
+              "source_id": "src-s1945-fin2",
+              "locator": "80-årsmarkering, retrait soviétique",
+              "usage": "Retrait soviétique en septembre sans jour donné dans ce passage."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2851798 · 1925-08-14 → 2004",
+              "usage": "Capitulation. La relation norvégienne traverse le 8 mai. Le contrôle de l’Est-Finnmark relève d’une autre fiche."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-no-norvege-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2851798 · 1925-08-14 → 2004",
+            "usage": "Capitulation. La relation norvégienne traverse le 8 mai. Le contrôle de l’Est-Finnmark relève d’une autre fiche."
+          },
+          "motif_trace": "Capitulation. La relation norvégienne traverse le 8 mai. Le contrôle de l’Est-Finnmark relève d’une autre fiche."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-no-est-finnmark",
@@ -168,8 +501,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-09",
+            "precision": "mois"
           },
           "statut": "zone_liberee_presence_sovietique_et_norvegienne",
           "proprietes": {
@@ -188,10 +521,72 @@
               "usage": "Tana, Kirkenes et présence norvégienne"
             }
           ],
-          "zone_incertitude": "Entre Tana et les positions allemandes plus à l’ouest, éviter toute frontière nette sans carte source : zone évacuée/faiblement contrôlée."
+          "zone_incertitude": "Entre Tana et les positions allemandes plus à l’ouest, éviter toute frontière nette sans carte source : zone évacuée/faiblement contrôlée.",
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin de la présence soviétique au cours de septembre.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-fin2",
+                  "locator": "80-årsmarkering, retrait soviétique",
+                  "usage": "Retrait soviétique en septembre sans jour donné dans ce passage."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Est-Finnmark, limite de contrôle approximée par la Tana. La relation nationale ne date pas les positions soviétiques."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-no-norvege",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-09",
+              "precision": "mois"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-09",
+              "precision": "mois"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Fin de la présence soviétique au cours de septembre.",
+            "sources": [
+              {
+                "source_id": "src-s1945-fin2",
+                "locator": "80-årsmarkering, retrait soviétique",
+                "usage": "Retrait soviétique en septembre sans jour donné dans ce passage."
+              }
+            ]
+          },
+          "incertitudes": "Jour non établi."
+        }
+      }
     },
     {
       "entite_id": "territoire-se-suede",
@@ -224,7 +619,21 @@
               "locator": "à préciser",
               "usage": "Neutralité suédoise"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1932-01-30",
+              "au": "1979-07-01"
+            }
+          }
         }
       ],
       "relations": []
@@ -265,7 +674,21 @@
               "locator": "à préciser",
               "usage": "Défense américaine"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1944-06-17",
+              "au": "1979-06-01"
+            }
+          }
         }
       ],
       "relations": []
@@ -301,7 +724,21 @@
               "locator": "à préciser",
               "usage": "Royaume-Uni parmi les puissances alliées"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1922-12-05",
+              "au": "1987-05-15"
+            }
+          }
         }
       ],
       "relations": []
@@ -319,8 +756,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-09",
+            "precision": "exacte"
           },
           "statut": "dependance_couronne_occupee_par_allemagne",
           "proprietes": {
@@ -337,10 +774,96 @@
               "locator": "à préciser",
               "usage": "Occupation allemande de Jersey"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Arrivée britannique à Jersey.",
+              "sources": [
+                {
+                  "source_id": "src-govje-occupation-liberation",
+                  "locator": "History of Liberation, HMS Beagle",
+                  "usage": "Arrivée britannique à Jersey le 9 mai."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1290",
+              "au": "1987-05-14"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-09",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "dependance_liberee",
+          "proprietes": {
+            "souverainete_id": "couronne_britannique",
+            "controle_id": "royaume_uni",
+            "note": "Arrivée britannique à Jersey."
+          },
+          "sources": [
+            {
+              "source_id": "src-govje-occupation-liberation",
+              "locator": "History of Liberation, HMS Beagle",
+              "usage": "Arrivée britannique à Jersey le 9 mai."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2828299 · 1290 → 1987-05-14",
+              "usage": "Changement de garnison à Jersey. La relation du bailliage couvre le 9 mai."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-je-jersey-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2828299 · 1290 → 1987-05-14",
+            "usage": "Changement de garnison à Jersey. La relation du bailliage couvre le 9 mai."
+          },
+          "motif_trace": "Changement de garnison à Jersey. La relation du bailliage couvre le 9 mai."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-09",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-gg-guernesey",
@@ -355,8 +878,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-09",
+            "precision": "exacte"
           },
           "statut": "dependance_couronne_occupee_par_allemagne",
           "proprietes": {
@@ -373,10 +896,140 @@
               "locator": "à préciser",
               "usage": "Occupation allemande des Îles Anglo-Normandes"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Guernesey libérée. Sercq et Aurigny restent distinctes.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-ggg",
+                  "locator": "Liberation Day, détail par île",
+                  "usage": "Libération le 9 mai, Sercq le lendemain, Aurigny le 16."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1290",
+              "au": "1987-05-14"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-09",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-05-16",
+            "precision": "exacte"
+          },
+          "statut": "dependance_partiellement_liberee",
+          "proprietes": {
+            "souverainete_id": "couronne_britannique",
+            "note": "Guernesey libérée. Sercq et Aurigny restent distinctes."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-ggg",
+              "locator": "Liberation Day, détail par île",
+              "usage": "Libération le 9 mai, Sercq le lendemain, Aurigny le 16."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2828270 · 1290 → 1987-05-14",
+              "usage": "Le périmètre du bailliage inclut les îles où la remise est différée. La géométrie ne représente pas les seules îles libérées."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-gg-guernesey-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1945-05-16",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2828270 · 1290 → 1987-05-14",
+            "usage": "Le périmètre du bailliage inclut les îles où la remise est différée. La géométrie ne représente pas les seules îles libérées."
+          },
+          "motif_trace": "Le périmètre du bailliage inclut les îles où la remise est différée. La géométrie ne représente pas les seules îles libérées."
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-05-16",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "dependance_liberee",
+          "proprietes": {
+            "souverainete_id": "couronne_britannique",
+            "controle_id": "royaume_uni",
+            "note": "Reddition à Aurigny, fin de l’exception militaire dans le bailliage."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-ggg",
+              "locator": "Liberation Day, détail par île",
+              "usage": "Libération le 9 mai, Sercq le lendemain, Aurigny le 16."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2828270 · 1290 → 1987-05-14",
+              "usage": "La fin de l’exception à Aurigny ne modifie pas le contour du bailliage daté de part et d’autre du 16 mai."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-gg-guernesey-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2828270 · 1290 → 1987-05-14",
+            "usage": "La fin de l’exception à Aurigny ne modifie pas le contour du bailliage daté de part et d’autre du 16 mai."
+          },
+          "motif_trace": "La fin de l’exception à Aurigny ne modifie pas le contour du bailliage daté de part et d’autre du 16 mai."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-09",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot.  etat-03 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-ie-irlande",
@@ -409,7 +1062,21 @@
               "locator": "à préciser",
               "usage": "Neutralité militaire irlandaise"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1937-12-29",
+              "au": "2006-04-04"
+            }
+          }
         }
       ],
       "relations": []
@@ -427,8 +1094,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-11",
+            "precision": "exacte"
           },
           "statut": "republique_alliee_majoritairement_liberee",
           "proprietes": {
@@ -451,10 +1118,142 @@
               "locator": "à préciser",
               "usage": "Alsace-Lorraine et frontière occidentale"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin des poches du corpus. Alpes suivies à part.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-dp1",
+                  "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+                  "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+                },
+                {
+                  "source_id": "src-s1945-pocf",
+                  "locator": "Libération des poches, paragraphe Saint-Nazaire",
+                  "usage": "Reddition locale à Saint-Nazaire le 11 mai."
+                },
+                {
+                  "source_id": "src-s1945-nazville",
+                  "locator": "Reddition à Bouvron",
+                  "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+                },
+                {
+                  "source_id": "src-s1945-dk9",
+                  "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+                  "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+                },
+                {
+                  "source_id": "src-s1945-caudan",
+                  "locator": "10 mai 1945, prairie de François Bouric",
+                  "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              },
+              {
+                "du": "1945-04-22",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "La relation française de 1945 reprend les mêmes chemins que le périmètre juridique du Snapshot. Après le point initial, aucune publication avant le 22 avril sur cette seule preuve.",
+            "couverture_source": {
+              "du": "1945-04-22",
+              "au": "1946-03-14"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-11",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_liberee",
+          "proprietes": {
+            "souverainete_id": "france",
+            "administration_id": "france",
+            "controle_id": "france",
+            "note": "Fin des poches du corpus. Alpes suivies à part.",
+            "regime_id": "gprf"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-dp1",
+              "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+              "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+            },
+            {
+              "source_id": "src-s1945-pocf",
+              "locator": "Libération des poches, paragraphe Saint-Nazaire",
+              "usage": "Reddition locale à Saint-Nazaire le 11 mai."
+            },
+            {
+              "source_id": "src-s1945-nazville",
+              "locator": "Reddition à Bouvron",
+              "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+            },
+            {
+              "source_id": "src-s1945-dk9",
+              "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+              "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+            },
+            {
+              "source_id": "src-s1945-caudan",
+              "locator": "10 mai 1945, prairie de François Bouric",
+              "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2696301 · 1945-04-22 → 1946-03-14 · r2696299 et r2696301, 694 chemins et rôles identiques",
+              "usage": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-fr-france-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2696301 · 1945-04-22 → 1946-03-14 · r2696299 et r2696301, 694 chemins et rôles identiques",
+            "usage": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément."
+          },
+          "motif_trace": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-11",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-fr-poches-atlantiques",
@@ -469,8 +1268,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-17",
+            "precision": "exacte"
           },
           "statut": "enclaves_sous_controle_allemand",
           "proprietes": {
@@ -492,10 +1291,188 @@
               "locator": "carte 71",
               "usage": "limites des poches au 15/12/1944"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Reddition progressive. Voir les jalons par place, sans emprise commune.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-roye",
+                  "locator": "Cérémonies, anniversaire",
+                  "usage": "Date commémorative de la libération de Royan."
+                },
+                {
+                  "source_id": "src-s1945-royville",
+                  "locator": "Assaut final, mardi 17 avril",
+                  "usage": "Entrée alliée à Royan puis reddition de Michaelles en ville. Aucun effet extrapolé à toute la poche."
+                },
+                {
+                  "source_id": "src-s1945-colf1",
+                  "locator": "Nécropole de Rétaud, poches",
+                  "usage": "Terme de l’offensive sur la poche de Royan, différent de l’anniversaire urbain."
+                },
+                {
+                  "source_id": "src-s1945-dp1",
+                  "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+                  "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+                },
+                {
+                  "source_id": "src-s1945-dk9",
+                  "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+                  "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+                },
+                {
+                  "source_id": "src-s1945-caudan",
+                  "locator": "10 mai 1945, prairie de François Bouric",
+                  "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+                },
+                {
+                  "source_id": "src-s1945-nazville",
+                  "locator": "Reddition à Bouvron",
+                  "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Contours approchés du 15 décembre, calés sur le point initial. Une reddition locale ne prouve pas l’immobilité de chaque poche."
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04-17",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-05-11",
+            "precision": "exacte"
+          },
+          "statut": "poches_residuelles",
+          "proprietes": {
+            "souverainete_id": "france",
+            "controle_id": "allemagne",
+            "parent_id": "territoire-fr-france",
+            "note": "Reddition progressive. Voir les jalons par place, sans emprise commune."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-roye",
+              "locator": "Cérémonies, anniversaire",
+              "usage": "Date commémorative de la libération de Royan."
+            },
+            {
+              "source_id": "src-s1945-royville",
+              "locator": "Assaut final, mardi 17 avril",
+              "usage": "Entrée alliée à Royan puis reddition de Michaelles en ville. Aucun effet extrapolé à toute la poche."
+            },
+            {
+              "source_id": "src-s1945-colf1",
+              "locator": "Nécropole de Rétaud, poches",
+              "usage": "Terme de l’offensive sur la poche de Royan, différent de l’anniversaire urbain."
+            },
+            {
+              "source_id": "src-s1945-dp1",
+              "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+              "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+            },
+            {
+              "source_id": "src-s1945-dk9",
+              "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+              "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+            },
+            {
+              "source_id": "src-s1945-caudan",
+              "locator": "10 mai 1945, prairie de François Bouric",
+              "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+            },
+            {
+              "source_id": "src-s1945-nazville",
+              "locator": "Reddition à Bouvron",
+              "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s1945-royville",
+            "locator": "Assaut final, mardi 17 avril",
+            "usage": "Entrée alliée à Royan puis reddition de Michaelles en ville. Aucun effet extrapolé à toute la poche."
+          },
+          "motif_trace": "L’entrée à Royan et la reddition du commandement en ville changent la situation de la poche. Le dessin collectif antérieur est caduc, y compris si la pointe de Grave tient encore."
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-fr-france",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-04-17",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-11",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Dernière remise du groupe à Saint-Nazaire. Aucune île ajoutée.",
+            "sources": [
+              {
+                "source_id": "src-s1945-pocf",
+                "locator": "Libération des poches, paragraphe Saint-Nazaire",
+                "usage": "Reddition locale à Saint-Nazaire le 11 mai."
+              },
+              {
+                "source_id": "src-s1945-dp1",
+                "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+                "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+              },
+              {
+                "source_id": "src-s1945-nazville",
+                "locator": "Reddition à Bouvron",
+                "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+              },
+              {
+                "source_id": "src-s1945-dk9",
+                "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+                "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+              },
+              {
+                "source_id": "src-s1945-caudan",
+                "locator": "10 mai 1945, prairie de François Bouric",
+                "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+              }
+            ]
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · contour masqué."
+        }
+      }
     },
     {
       "entite_id": "territoire-fr-poche-colmar",
@@ -510,8 +1487,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-09",
+            "precision": "exacte"
           },
           "statut": "zone_sous_controle_militaire_allemand",
           "proprietes": {
@@ -538,10 +1515,82 @@
               "locator": "carte 70, front au 15/12/1944",
               "usage": "sud de la poche de Colmar"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin de la poche, distincte de l’entrée dans Colmar.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-col",
+                  "locator": "Sigolsheim, bataille de la poche",
+                  "usage": "Fin de la bataille de la poche de Colmar."
+                },
+                {
+                  "source_id": "src-s1945-colville",
+                  "locator": "Chronologie, 9 février 1945",
+                  "usage": "Retrait sur la rive droite. Distinguer le jour de la libération de Colmar et la fin de la poche."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-fr-france",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-09",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-02-09",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Fin de la poche, distincte de l’entrée dans Colmar.",
+            "sources": [
+              {
+                "source_id": "src-s1945-col",
+                "locator": "Sigolsheim, bataille de la poche",
+                "usage": "Fin de la bataille de la poche de Colmar."
+              },
+              {
+                "source_id": "src-s1945-colville",
+                "locator": "Chronologie, 9 février 1945",
+                "usage": "Retrait sur la rive droite. Distinguer le jour de la libération de Colmar et la fin de la poche."
+              }
+            ]
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     },
     {
       "entite_id": "territoire-be-belgique",
@@ -556,8 +1605,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-04",
+            "precision": "exacte"
           },
           "statut": "etat_allie_majoritairement_libere",
           "proprietes": {
@@ -579,10 +1628,107 @@
               "locator": "à préciser",
               "usage": "Offensive allemande des Ardennes"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Krewinkel, borne du communiqué américain, non heure de prise. Fin du saillant comme exception territoriale.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-belg1",
+                  "locator": "Krewinkel, communiqué de la Première Armée",
+                  "usage": "Annonce de la prise de Krewinkel. Borne de clôture des Ardennes belges."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Même périmètre juridique belge. Retour de l’administration belge à Eupen dès 1944 et référence belge antérieure à 1940. Le passage du front est suivi séparément. La balise 1945 ne date pas la libération.",
+            "couverture_source": {
+              "du": "1945",
+              "au": "1987-10-06"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-02-04",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "belgique",
+            "administration_id": "belgique",
+            "controle_id": "belgique",
+            "note": "Krewinkel, borne du communiqué américain, non heure de prise. Fin du saillant comme exception territoriale."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-belg1",
+              "locator": "Krewinkel, communiqué de la Première Armée",
+              "usage": "Annonce de la prise de Krewinkel. Borne de clôture des Ardennes belges."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2692857 · 1945 → 1987-10-06 · r2800293 et r2692857, 190 chemins et rôles identiques",
+              "usage": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945."
+            },
+            {
+              "source_id": "src-s1945-zoge",
+              "locator": "1944, 11.09, Eupen under Belgian administration, puis 1945, fin janvier",
+              "usage": "Retour administratif belge à Eupen dès 1944. Le saillant est une emprise militaire temporaire dans la frontière de référence."
+            },
+            {
+              "source_id": "src-s1945-be45",
+              "locator": "Londres, 7 avril, p. 221, mémorandum belge du 26 août 1944",
+              "usage": "Référence belge antérieure à 1940. Une proposition de rectification ultérieure ne modifie pas cette limite en février."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-be-belgique-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2692857 · 1945 → 1987-10-06 · r2800293 et r2692857, 190 chemins et rôles identiques",
+            "usage": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945."
+          },
+          "motif_trace": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-04",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-be-zone-allemande-ardennes",
@@ -597,8 +1743,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-04",
+            "precision": "exacte"
           },
           "statut": "zone_de_controle_militaire_allemand",
           "proprietes": {
@@ -620,10 +1766,72 @@
               "locator": "à préciser",
               "usage": "Contexte"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Krewinkel, borne du communiqué américain, non heure de prise.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-belg1",
+                  "locator": "Krewinkel, communiqué de la Première Armée",
+                  "usage": "Annonce de la prise de Krewinkel. Borne de clôture des Ardennes belges."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-be-belgique",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-04",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-02-04",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Krewinkel, borne du communiqué américain, non heure de prise.",
+            "sources": [
+              {
+                "source_id": "src-s1945-belg1",
+                "locator": "Krewinkel, communiqué de la Première Armée",
+                "usage": "Annonce de la prise de Krewinkel. Borne de clôture des Ardennes belges."
+              }
+            ]
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "territoire-lu-luxembourg",
@@ -638,8 +1846,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-12",
+            "precision": "exacte"
           },
           "statut": "etat_allie_partiellement_reoccupe",
           "proprietes": {
@@ -656,10 +1864,102 @@
               "locator": "à préciser",
               "usage": "Libération puis bataille des Ardennes"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Vianden, dernière localité libérée. Fin du saillant comme exception territoriale.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-viand",
+                  "locator": "Commemoration, Vianden",
+                  "usage": "Dernière ville libérée le 12 février."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Même limite nationale. La continuité est corroborée par le gouvernement luxembourgeois. Le front de Vianden est une question militaire. La balise 1945 ne fixe aucun jour.",
+            "couverture_source": {
+              "du": "1945",
+              "au": "2007"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-02-12",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "luxembourg",
+            "administration_id": "luxembourg",
+            "controle_id": "luxembourg",
+            "note": "Vianden, dernière localité libérée. Fin du saillant comme exception territoriale."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-viand",
+              "locator": "Commemoration, Vianden",
+              "usage": "Dernière ville libérée le 12 février."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2692839 · 1945 → 2007 · r2748545 et r2692839, 56 chemins et rôles identiques",
+              "usage": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants."
+            },
+            {
+              "source_id": "src-s1945-luxlim",
+              "locator": "Après le partage par le traité de Londres du 19 avril 1839",
+              "usage": "Continuité du périmètre national à l’échelle de 1945. Conserver la limite commune avec l’Allemagne telle que représentée au Snapshot."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-lu-luxembourg-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2692839 · 1945 → 2007 · r2748545 et r2692839, 56 chemins et rôles identiques",
+            "usage": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants."
+          },
+          "motif_trace": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-12",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-lu-zone-allemande-ardennes",
@@ -674,8 +1974,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-12",
+            "precision": "exacte"
           },
           "statut": "zone_de_controle_militaire_allemand",
           "proprietes": {
@@ -697,10 +1997,72 @@
               "locator": "à préciser",
               "usage": "Zone touchée par l’offensive"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Vianden, dernière localité libérée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-viand",
+                  "locator": "Commemoration, Vianden",
+                  "usage": "Dernière ville libérée le 12 février."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-lu-luxembourg",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-12",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-02-12",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Vianden, dernière localité libérée.",
+            "sources": [
+              {
+                "source_id": "src-s1945-viand",
+                "locator": "Commemoration, Vianden",
+                "usage": "Dernière ville libérée le 12 février."
+              }
+            ]
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "territoire-nl-pays-bas",
@@ -715,8 +2077,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-05",
+            "precision": "exacte"
           },
           "statut": "etat_allie_partiellement_libere",
           "proprietes": {
@@ -738,10 +2100,107 @@
               "locator": "à préciser",
               "usage": "Front d’hiver et occupation persistante"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Capitulation générale. Exception locale de Texel jusqu’au 20 mai. Amsterdam et siège gouvernemental à La Haye à distinguer.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-le1",
+                  "locator": "Canada Remembers, capitulation",
+                  "usage": "Capitulation générale aux Pays-Bas, sans présumer la fin des combats locaux."
+                },
+                {
+                  "source_id": "src-s1945-tex",
+                  "locator": "Texel Airport, last battleground",
+                  "usage": "Libération locale le 20 mai."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1848-10-14",
+              "au": "1949-04-23"
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-05",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "pays_bas",
+            "administration_id": "pays_bas",
+            "controle_id": "pays_bas",
+            "note": "Capitulation générale. Exception locale de Texel jusqu’au 20 mai. Amsterdam et siège gouvernemental à La Haye à distinguer."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-le1",
+              "locator": "Canada Remembers, capitulation",
+              "usage": "Capitulation générale aux Pays-Bas, sans présumer la fin des combats locaux."
+            },
+            {
+              "source_id": "src-s1945-tex",
+              "locator": "Texel Airport, last battleground",
+              "usage": "Libération locale le 20 mai."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "OHM r2883430 · 1848-10-14 → 1949-04-23",
+              "usage": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie_ref": "geom-territoire-nl-pays-bas-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1946-01-01",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "OHM r2883430 · 1848-10-14 → 1949-04-23",
+            "usage": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel."
+          },
+          "motif_trace": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel."
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-05",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        }
+      }
     },
     {
       "entite_id": "territoire-nl-zone-liberee-sud",
@@ -756,8 +2215,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-05",
+            "precision": "exacte"
           },
           "statut": "zone_liberee",
           "proprietes": {
@@ -780,10 +2239,72 @@
               "locator": "à préciser",
               "usage": "Sud libéré"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "La zone du Sud perd son caractère distinct.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-le1",
+                  "locator": "Canada Remembers, capitulation",
+                  "usage": "Capitulation générale aux Pays-Bas, sans présumer la fin des combats locaux."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-nl-pays-bas",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-05",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-05",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "La zone du Sud perd son caractère distinct.",
+            "sources": [
+              {
+                "source_id": "src-s1945-le1",
+                "locator": "Canada Remembers, capitulation",
+                "usage": "Capitulation générale aux Pays-Bas, sans présumer la fin des combats locaux."
+              }
+            ]
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ligne_front-de-ouest-europe",
@@ -798,8 +2319,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "ligne_de_contact",
           "proprietes": {
@@ -817,10 +2338,158 @@
               "locator": "carte 70, front au 15/12/1944",
               "usage": "sud de la poche de Colmar"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Carte du 31 décembre à midi, sauf secteur de Colmar plus ancien. Fin générale à 23 h 01 HEC. Poches locales distinctes.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-cap",
+                  "locator": "Act of Military Surrender, Reims, art. 2",
+                  "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+                },
+                {
+                  "source_id": "src-s1945-loc",
+                  "locator": "Twelfth Army Group, feuille du 1er janvier",
+                  "usage": "Carte quotidienne candidate. La notice ne vaut pas vectorisation."
+                },
+                {
+                  "source_id": "src-s1945-dp1",
+                  "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+                  "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+                },
+                {
+                  "source_id": "src-s1945-dk9",
+                  "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+                  "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+                },
+                {
+                  "source_id": "src-s1945-caudan",
+                  "locator": "10 mai 1945, prairie de François Bouric",
+                  "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+                },
+                {
+                  "source_id": "src-s1945-nazville",
+                  "locator": "Reddition à Bouvron",
+                  "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Dernière observation disponible au point initial. Aucun prolongement jusqu’au cessez-le-feu."
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-05-07",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "1945-05-07",
+              "precision": "exacte"
+            },
+            "motif": "Carte du 31 décembre à midi, sauf secteur de Colmar plus ancien. Fin générale à 23 h 01 HEC. Poches locales distinctes.",
+            "sources": [
+              {
+                "source_id": "src-s1945-cap",
+                "locator": "Act of Military Surrender, Reims, art. 2",
+                "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+              },
+              {
+                "source_id": "src-s1945-loc",
+                "locator": "Twelfth Army Group, feuille du 1er janvier",
+                "usage": "Carte quotidienne candidate. La notice ne vaut pas vectorisation."
+              },
+              {
+                "source_id": "src-s1945-dp1",
+                "locator": "Chemins de mémoire, « 1945, sorties de guerre », phrase sur les trois poches",
+                "usage": "Résumé à distinguer des remises et cérémonies locales. Les recoupements portent sur Dunkerque le 9, Caudan le 10 et Bouvron le 11."
+              },
+              {
+                "source_id": "src-s1945-dk9",
+                "locator": "Fiche d’exposition 2015, p. 1, premier paragraphe",
+                "usage": "Dunkerque libérée le 9 mai. Ce récit local ne date pas les autres poches."
+              },
+              {
+                "source_id": "src-s1945-caudan",
+                "locator": "10 mai 1945, prairie de François Bouric",
+                "usage": "Remise des armes à Caudan le 10 mai. Distinguer la signature antérieure."
+              },
+              {
+                "source_id": "src-s1945-nazville",
+                "locator": "Reddition à Bouvron",
+                "usage": "Borne locale de remise du commandement, distincte de la signature et de la fin des combats."
+              }
+            ]
+          },
+          "suivi_front": {
+            "derniere_position": "1945-01-01",
+            "precision_position": "reprise du Snapshot à 00 h, carte antérieure",
+            "traces": [
+              {
+                "geometry_id": "geom-ligne_front-de-ouest-europe-1945-01-01",
+                "valid_to": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "sources": [
+                  {
+                    "source_id": "src-loc-12ag-1944-12-31",
+                    "locator": "situation 1200 hrs, 31 December 1944",
+                    "usage": "dernière position du front connue avant le Snapshot"
+                  },
+                  {
+                    "source_id": "src-westpoint-6-12ag-1944-11-12",
+                    "locator": "carte 70, front au 15/12/1944",
+                    "usage": "sud de la poche de Colmar"
+                  }
+                ],
+                "motif": "Fin exclusive de la seule observation au pas du jour. Ne date pas un mouvement militaire."
+              }
+            ],
+            "sans_position": [
+              {
+                "valid_from": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "valid_to": {
+                  "date": "1945-05-08",
+                  "precision": "exacte"
+                }
+              }
+            ],
+            "fin_front": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "note": "Carte du 31 décembre à midi, sauf secteur de Colmar plus ancien. Fin générale à 23 h 01 HEC. Poches locales distinctes."
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     },
     {
       "entite_id": "territoire-de-zone-alliee-ouest",
@@ -835,8 +2504,8 @@
             "precision": "mois"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "zone_sous_controle_militaire_allie",
           "proprietes": {
@@ -853,10 +2522,82 @@
               "locator": "situation 1200 hrs, 31 December 1944",
               "usage": "dernière position du front connue avant le Snapshot"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "La tête de pont de janvier ne délimite plus les occupations.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-cap",
+                  "locator": "Act of Military Surrender, Reims, art. 2",
+                  "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+                },
+                {
+                  "source_id": "src-s1945-reich",
+                  "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+                  "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-de-allemagne",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "La tête de pont de janvier ne délimite plus les occupations.",
+            "sources": [
+              {
+                "source_id": "src-s1945-cap",
+                "locator": "Act of Military Surrender, Reims, art. 2",
+                "usage": "Cessation générale des opérations le 8 mai à 23 h 01, heure d’Europe centrale."
+              },
+              {
+                "source_id": "src-s1945-reich",
+                "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+                "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+              }
+            ]
+          },
+          "incertitudes": "Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement."
+        }
+      }
     },
     {
       "entite_id": "territoire-fr-zone-allemande-nord-est",
@@ -871,8 +2612,8 @@
             "precision": "mois"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-03-19",
+            "precision": "exacte"
           },
           "statut": "zone_sous_controle_militaire_allemand",
           "proprietes": {
@@ -889,10 +2630,82 @@
               "locator": "situation 1200 hrs, 31 December 1944",
               "usage": "dernière position du front connue avant le Snapshot"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Dernier jalon du secteur observé à Lauterbourg. Borne de retrait de la surcouche, pas une date communale universelle.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-vhi",
+                  "locator": "Moselle libérée, Bitche",
+                  "usage": "Dernier jalon mosellan annoncé par le Département."
+                },
+                {
+                  "source_id": "src-s1945-als",
+                  "locator": "Histoire de la ville, seconde libération",
+                  "usage": "Reprise locale de Lauterbourg."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Emprise militaire arrêtée par une carte de situation de décembre. Aucun maintien daté de ce front dans ce secteur."
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-fr-france",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-03-19",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-03-19",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Dernier jalon du secteur observé à Lauterbourg. Borne de retrait de la surcouche, pas une date communale universelle.",
+            "sources": [
+              {
+                "source_id": "src-s1945-vhi",
+                "locator": "Moselle libérée, Bitche",
+                "usage": "Dernier jalon mosellan annoncé par le Département."
+              },
+              {
+                "source_id": "src-s1945-als",
+                "locator": "Histoire de la ville, seconde libération",
+                "usage": "Reprise locale de Lauterbourg."
+              }
+            ]
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement."
+        }
+      }
     }
   ],
   "geometries_a_creer": [

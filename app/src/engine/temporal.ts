@@ -13,9 +13,20 @@ export function normaliser(d: DateFloue | string | undefined): string | null {
   return s
 }
 
+// Le point initial du Snapshot 0 (1er janvier 1945, 0 h) reste toujours consultable : un changement daté seulement
+// au mois ou à l'année (« 1945-01 », « 1945 ») est affiché à partir du 2 janvier, jamais à sa place (QS1945-05).
+const POINT_INITIAL = '1945-01-01'
+function borne(d: DateFloue | string | undefined): string | null {
+  const n = normaliser(d)
+  if (n !== POINT_INITIAL) return n
+  const brut = typeof d === 'string' ? d : d?.date ?? ''
+  const imprecis = brut.length < 10 || (typeof d !== 'string' && !!d?.precision && d.precision !== 'exacte')
+  return imprecis ? ajouterJours(POINT_INITIAL, 1) : n
+}
+
 export function etatEstActif(etat: Etat, date: string): boolean {
-  const debut = normaliser(etat.valid_from)
-  const fin = normaliser(etat.valid_to)
+  const debut = borne(etat.valid_from)
+  const fin = borne(etat.valid_to)
   return (debut === null || debut <= date) && (fin === null || date < fin)
 }
 
@@ -24,6 +35,16 @@ export function etatActif(entite: Entite, date: string): Etat | null {
   const actifs = entite.etats.filter((e) => etatEstActif(e, date))
   if (actifs.length > 1) console.warn(`[Atlas] ${entite.entite_id} : ${actifs.length} états actifs le ${date} (chevauchement)`)
   return actifs[0] ?? null
+}
+
+/** Le tracé de l'état est-il documenté à cette date ? (règle C du 25/12/2026, série S)
+ *  Hors de ses fenêtres d'affichage, ou après geometrie_valid_to, le contour est masqué mais la fiche reste. */
+export function traceVisible(etat: Etat, date: string): boolean {
+  const fin = normaliser(etat.geometrie_valid_to)
+  if (fin && date >= fin) return false
+  const f = etat.affichage_trace?.fenetres
+  if (f && !f.some((w) => { const du = normaliser(w.du), au = normaliser(w.au); return (!du || du <= date) && (!au || date < au) })) return false
+  return true
 }
 
 export type PhaseEvenement = 'futur' | 'en_cours' | 'passe'

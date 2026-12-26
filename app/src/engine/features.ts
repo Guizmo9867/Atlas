@@ -1,8 +1,14 @@
 // Transforme le corpus en couches GeoJSON pour UNE date donnée.
 // Rien n'est stocké « par date » : la carte est toujours recalculée à partir des états valides ce jour-là.
 import type { Feature, FeatureCollection, Geometry, Position } from 'geojson'
-import type { Entite, Evenement, ModeLecture } from '../types'
-import { etatActif, phaseEvenement } from './temporal'
+import type { Entite, Etat, Evenement, ModeLecture } from '../types'
+import { etatActif, phaseEvenement, traceVisible } from './temporal'
+
+// Le découpage administratif (lots 2.x) n'est documenté qu'au point initial du Snapshot 0 (1er janvier 1945, 0 h) :
+// sans fenêtre d'affichage propre, ses contours ne sont pas montrés après (« pas de donnée, pas de tracé »).
+export const FIN_POINT_INITIAL = '1945-01-02'
+const traceDuJour = (e: Entite, et: Etat, date: string) =>
+  traceVisible(et, date) && !(e.type_entite === 'subdivision' && !et.affichage_trace && date >= FIN_POINT_INITIAL)
 import { CAMP_HORS_CORPUS, couleurPour, HACHURE_CLAIRE, HACHURE_NEUTRE, HACHURE_NON_TRANCHE, LISERES } from '../theme/palettes'
 
 const vide = (): FeatureCollection => ({ type: 'FeatureCollection', features: [] })
@@ -40,7 +46,8 @@ export function construireCouches(
   // (le territoire dont il est souverain, sans parent ; ex. hongrie → axis_associe_ww2, royaume_uni → allies_ww2)
   // Territoires presque entièrement couverts (≥ 90 %) par leurs zones « enfants » ce jour-là :
   // de près, leur étiquette s'efface au profit de celles des zones (Italie → Italie du Nord / Italie libérée)
-  const geomDe = (id: string) => { const et = actifs.get(id); return et?.geometrie ?? (et?.geometrie_ref ? geometries[et.geometrie_ref] : undefined) }
+  const parId = new Map(entites.map((e) => [e.entite_id, e]))
+  const geomDe = (id: string) => { const et = actifs.get(id); if (!et || !traceDuJour(parId.get(id)!, et, date)) return undefined; return et.geometrie ?? (et.geometrie_ref ? geometries[et.geometrie_ref] : undefined) }
   const couvert = new Map<string, number>()
   for (const e of entites) {
     // les subdivisions ne « couvrent » pas leur pays : la France garde son nom de près, les départements ont leur propre calque
@@ -59,7 +66,7 @@ export function construireCouches(
   for (const ent of ordonnees) {
     const etat = actifs.get(ent.entite_id)
     if (!etat) continue
-    const geom = etat.geometrie ?? (etat.geometrie_ref ? geometries[etat.geometrie_ref] : undefined)
+    const geom = traceDuJour(ent, etat, date) ? etat.geometrie ?? (etat.geometrie_ref ? geometries[etat.geometrie_ref] : undefined) : undefined
     if (!geom) { c.sansGeometrie.push(ent.entite_id); continue }
     const p = etat.proprietes ?? {}
     // Villes : un point, une priorité d'affichage (A→D) ; souveraineté et contrôle viennent du territoire où elles sont.

@@ -24,7 +24,12 @@ export default function App() {
   useEffect(() => {
     let annule = false
     setSelection(null)
-    chargerCorpus(idCorpus).then((c) => { if (!annule) { setCorpus(c); setDate(c.debut) } })
+    chargerCorpus(idCorpus).then((c) => {
+      if (annule) return
+      // Lien direct vers une date : …/Atlas/?date=1945-06-01 (sinon le début du corpus)
+      const voulu = new URLSearchParams(window.location.search).get('date') ?? ''
+      setCorpus(c); setDate(/^\d{4}-\d{2}-\d{2}$/.test(voulu) && voulu >= c.debut && voulu <= c.fin ? voulu : c.debut)
+    })
     return () => { annule = true }
   }, [idCorpus])
 

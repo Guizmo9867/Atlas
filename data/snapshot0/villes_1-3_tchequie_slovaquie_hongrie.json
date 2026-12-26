@@ -53,8 +53,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-10",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -95,10 +95,94 @@
               "locator": "Cabinet de Beneš en exil en Angleterre entre 1940 et 1945.",
               "usage": "contexte (situation, nom ou périmètre)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Retour du gouvernement du Front national à Prague.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-czgovt",
+                  "locator": "Rok zlomu, Květen, 9 et 10 mai",
+                  "usage": "Entrée soviétique le 9, arrivée du gouvernement du Front national à Prague le 10."
+                },
+                {
+                  "source_id": "src-s1945-prgcap",
+                  "locator": "Fin des combats de Prague, p. 11",
+                  "usage": "Prague est qualifiée de capitale lors des derniers combats."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-10",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "capitale_nationale_siege_retabli",
+          "proprietes": {
+            "nom_local": "Praha",
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "rail",
+              "administration"
+            ],
+            "note": "Retour du gouvernement du Front national à Prague. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Retour du gouvernement du Front national à Prague.",
+            "nom": "Prague"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-czgovt",
+              "locator": "Rok zlomu, Květen, 9 et 10 mai",
+              "usage": "Entrée soviétique le 9, arrivée du gouvernement du Front national à Prague le 10."
+            },
+            {
+              "source_id": "src-s1945-prgcap",
+              "locator": "Fin des combats de Prague, p. 11",
+              "usage": "Prague est qualifiée de capitale lors des derniers combats."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1085",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              14.4214,
+              50.0875
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-10",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     },
     {
       "entite_id": "ville-cz-brno",
@@ -1115,8 +1199,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-05-08",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1163,10 +1247,114 @@
               "locator": "Page PDF 4 : capitale à partir du 14 mars 1939 ; usage de Bratislava depuis 1919 ; Grande Bratislava en 1946.",
               "usage": "preuve locale : capitale, administration (non vérifiée par Claude)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Fin du rang de capitale de l’État de Tiso. Bratislava est le centre slovaque dans la république reconstituée. Borne institutionnelle, pas une date de loi sur le rang régional.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-bratis",
+                  "locator": "Chronologie, p. 4, 1939 et 1945",
+                  "usage": "Capitale de l’État slovaque, libération le 4 avril et retour dans la Tchécoslovaquie."
+                },
+                {
+                  "source_id": "src-s1945-brats",
+                  "locator": "Košice v ústavnom vývoji, résumé",
+                  "usage": "Rang de capitale slovaque après-guerre, distinct d’une capitale d’État indépendant."
+                },
+                {
+                  "source_id": "src-s1945-sltii",
+                  "locator": "Acte du gouvernement de Štefan Tiso, signatures",
+                  "usage": "Capitulation du gouvernement en Autriche, pas une preuve du dernier combat en Slovaquie."
+                },
+                {
+                  "source_id": "src-s1945-skg",
+                  "locator": "Gouvernement slovaque, 80e anniversaire, première phrase sous le titre, « Dnes si pripomíname »",
+                  "usage": "Libération de Bratislava le 4 avril. Le texte ne prouve pas une date juridique de changement du rang de capitale."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-05-08",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "capitale_regionale_proposee",
+          "proprietes": {
+            "importance_atlas": "A",
+            "capitale": "regionale",
+            "roles": [
+              "rail",
+              "port_fluvial",
+              "capitale",
+              "administration"
+            ],
+            "note": "Fin du rang de capitale de l’État de Tiso. Bratislava est le centre slovaque dans la république reconstituée. Borne institutionnelle, pas une date de loi sur le rang régional. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "nom": "Bratislava"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-bratis",
+              "locator": "Chronologie, p. 4, 1939 et 1945",
+              "usage": "Capitale de l’État slovaque, libération le 4 avril et retour dans la Tchécoslovaquie."
+            },
+            {
+              "source_id": "src-s1945-brats",
+              "locator": "Košice v ústavnom vývoji, résumé",
+              "usage": "Rang de capitale slovaque après-guerre, distinct d’une capitale d’État indépendant."
+            },
+            {
+              "source_id": "src-s1945-sltii",
+              "locator": "Acte du gouvernement de Štefan Tiso, signatures",
+              "usage": "Capitulation du gouvernement en Autriche, pas une preuve du dernier combat en Slovaquie."
+            },
+            {
+              "source_id": "src-s1945-skg",
+              "locator": "Gouvernement slovaque, 80e anniversaire, première phrase sous le titre, « Dnes si pripomíname »",
+              "usage": "Libération de Bratislava le 4 avril. Le texte ne prouve pas une date juridique de changement du rang de capitale."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1780",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              17.1093,
+              48.1517
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-05-08",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement."
+        }
+      }
     },
     {
       "entite_id": "ville-sk-kosice",
@@ -1186,8 +1374,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-04",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1237,10 +1425,141 @@
               "locator": "Extrait indexé comparant Košice, Kassa, Kaschau et Cassovie dans le contexte de 1937.",
               "usage": "nom à la date (non vérifiée par Claude)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Siège provisoire du gouvernement tchécoslovaque à Košice. Cassovie reste le libellé français. La forme locale hongroise du Snapshot est remplacée ici par l’usage administratif attesté.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-eas",
+                  "locator": "Ministry of Defence 1918–1989, avril 1945",
+                  "usage": "Nomination du gouvernement tchécoslovaque à Košice."
+                },
+                {
+                  "source_id": "src-s1945-kosi",
+                  "locator": "January 19th, 20th, 23rd and 30th",
+                  "usage": "Entrée le 19 janvier, rattachement le 20, commission civile le 23, conseil slovaque le 30."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04-04",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-05-10",
+            "precision": "exacte"
+          },
+          "statut": "ville_siege_gouvernement",
+          "proprietes": {
+            "nom": "Cassovie",
+            "nom_local": "Košice",
+            "importance_atlas": "B",
+            "roles": [
+              "rail"
+            ],
+            "note": "Siège provisoire du gouvernement tchécoslovaque à Košice. Cassovie reste le libellé français. La forme locale hongroise du Snapshot est remplacée ici par l’usage administratif attesté. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Siège provisoire du gouvernement tchécoslovaque à Košice. Cassovie reste le libellé français. La forme locale hongroise du Snapshot est remplacée ici par l’usage administratif attesté."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-eas",
+              "locator": "Ministry of Defence 1918–1989, avril 1945",
+              "usage": "Nomination du gouvernement tchécoslovaque à Košice."
+            },
+            {
+              "source_id": "src-s1945-kosi",
+              "locator": "January 19th, 20th, 23rd and 30th",
+              "usage": "Entrée le 19 janvier, rattachement le 20, commission civile le 23, conseil slovaque le 30."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q25409",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              21.25,
+              48.7167
+            ]
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-05-10",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_fin_siege_provisoire",
+          "proprietes": {
+            "nom": "Cassovie",
+            "nom_local": "Košice",
+            "importance_atlas": "B",
+            "roles": [
+              "rail"
+            ],
+            "note": "Fin du siège provisoire, maintien de la forme locale tchécoslovaque. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-czgovt",
+              "locator": "Rok zlomu, Květen, 9 et 10 mai",
+              "usage": "Entrée soviétique le 9, arrivée du gouvernement du Front national à Prague le 10."
+            },
+            {
+              "source_id": "src-s1945-kosi",
+              "locator": "January 19th, 20th, 23rd and 30th",
+              "usage": "Entrée le 19 janvier, rattachement le 20, commission civile le 23, conseil slovaque le 30."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q25409",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              21.25,
+              48.7167
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-04-04",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-sk-zilina",
@@ -1993,8 +2312,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04",
+            "precision": "mois"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -2035,10 +2354,104 @@
               "locator": "Offensive du 20 décembre ; prise d'Esztergom et de Párkány et fermeture de l'encerclement le 26 décembre 1944.",
               "usage": "contexte (situation, nom ou périmètre)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Transfert du siège de Debrecen à Budapest en avril. Siège le 11 selon Nullaév et première séance le 12 selon la chronologie hongroise.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-hue",
+                  "locator": "FRUS 1945 IV, doc. 766, note éditoriale 1 au télégramme du 27 mars",
+                  "usage": "Le télégramme annonce un projet. Seule la note des éditeurs situe le transfert au début d’avril."
+                },
+                {
+                  "source_id": "src-s1945-hu11",
+                  "locator": "11. Szerda, deuxième entrée, puis 12. Csütörtök",
+                  "usage": "La chronique distingue le siège du gouvernement le 11 avril et la Commission alliée le 12. Conserver avril pour le transfert des services."
+                },
+                {
+                  "source_id": "src-s1945-hu12",
+                  "locator": "1945. április 12., Ideiglenes Nemzeti Kormány",
+                  "usage": "Première séance à Budapest le 12 avril après le transfert. Ne fixe pas un jour commun de déménagement."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04",
+            "precision": "mois"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_siege_gouvernement",
+          "proprietes": {
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "rail",
+              "port_fluvial",
+              "capitale"
+            ],
+            "note": "Transfert du siège de Debrecen à Budapest en avril. Siège le 11 selon Nullaév et première séance le 12 selon la chronologie hongroise. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Transfert du siège de Debrecen à Budapest en avril. Siège le 11 selon Nullaév et première séance le 12 selon la chronologie hongroise.",
+            "nom": "Budapest"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-hue",
+              "locator": "FRUS 1945 IV, doc. 766, note éditoriale 1 au télégramme du 27 mars",
+              "usage": "Le télégramme annonce un projet. Seule la note des éditeurs situe le transfert au début d’avril."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1781",
+              "usage": "position (coordonnées)"
+            },
+            {
+              "source_id": "src-s1945-hu11",
+              "locator": "11. Szerda, deuxième entrée, puis 12. Csütörtök",
+              "usage": "La chronique distingue le siège du gouvernement le 11 avril et la Commission alliée le 12. Conserver avril pour le transfert des services."
+            },
+            {
+              "source_id": "src-s1945-hu12",
+              "locator": "1945. április 12., Ideiglenes Nemzeti Kormány",
+              "usage": "Première séance à Budapest le 12 avril après le transfert. Ne fixe pas un jour commun de déménagement."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              19.0408,
+              47.4983
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-04",
+              "precision": "mois"
+            }
+          },
+          "incertitudes": "Jour non établi."
+        }
+      }
     },
     {
       "entite_id": "ville-hu-debrecen",

@@ -64,8 +64,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-02-01",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -115,10 +115,93 @@
               "locator": "Archives d'État de Lublin : siège du PKWN à Lublin dès le 27 juillet 1944 ; transformation en gouvernement provisoire le 31 décembre.",
               "usage": "contexte : gouvernements"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Gouvernement provisoire polonais et présidence de la KRN, venus de Lublin.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-vkk1",
+                  "locator": "Kalendarium 1945, 1 II",
+                  "usage": "Gouvernement provisoire et présidence de la KRN transférés de Lublin à Varsovie."
+                },
+                {
+                  "source_id": "src-s1945-arm",
+                  "locator": "Ghetto de Varsovie, conclusion",
+                  "usage": "Entrée soviétique à Varsovie le 17 janvier."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-02-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_siege_gouvernement",
+          "proprietes": {
+            "nom_local": "Warszawa",
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "rail"
+            ],
+            "note": "Gouvernement provisoire polonais et présidence de la KRN, venus de Lublin. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Gouvernement provisoire polonais et présidence de la KRN, venus de Lublin.",
+            "nom": "Varsovie"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-vkk1",
+              "locator": "Kalendarium 1945, 1 II",
+              "usage": "Gouvernement provisoire et présidence de la KRN transférés de Lublin à Varsovie."
+            },
+            {
+              "source_id": "src-s1945-arm",
+              "locator": "Ghetto de Varsovie, conclusion",
+              "usage": "Entrée soviétique à Varsovie le 17 janvier."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q270",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              21.0111,
+              52.23
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-02-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     },
     {
       "entite_id": "ville-pl-krakow",
@@ -421,8 +504,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -459,10 +542,113 @@
               "locator": "Gedanopedia : ferry ferroviaire Gedania construit en 1926 pour le service du port ; saisi en 1939, il garde son trajet sous le nom « Danzig ».",
               "usage": "preuve locale : rail, port_maritime (non vérifiée par Claude)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Forme officielle polonaise attestée par le décret en vigueur, sans dater le premier emploi oral. Dantzig reste un exonyme français.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-dan",
+                  "locator": "p. 74, décret 57, art. 2, 3 et 5",
+                  "usage": "Territoire de l’ancienne ville libre incorporé au dispositif polonais et usage de Gdańsk à la publication."
+                },
+                {
+                  "source_id": "src-s1945-plj",
+                  "locator": "ELI, DU 1945 n° 11, pos. 57, champ « Date of entry into force »",
+                  "usage": "Entrée en vigueur le 7 avril confirmée séparément par la fiche API et la manchette du n° 11."
+                },
+                {
+                  "source_id": "src-s1945-eli57",
+                  "locator": "DU/1945/57, clés entryIntoForce et validFrom",
+                  "usage": "Deux champs officiels confirment l’effet au 7 avril. Le 30 mars est la date de l’acte."
+                },
+                {
+                  "source_id": "src-s1945-du11",
+                  "locator": "Manchette du n° 11, puis table des décrets, position 57",
+                  "usage": "Parution à Varsovie le 7 avril. Rapprocher de l’article 5 du décret et de la fiche ELI."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_forme_administrative_attestee",
+          "proprietes": {
+            "nom": "Gdańsk",
+            "nom_local": "Gdańsk",
+            "importance_atlas": "B",
+            "roles": [
+              "rail",
+              "port_maritime",
+              "construction_navale"
+            ],
+            "note": "Forme officielle polonaise attestée par le décret en vigueur, sans dater le premier emploi oral. Dantzig reste un exonyme français. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-dan",
+              "locator": "p. 74, décret 57, art. 2, 3 et 5",
+              "usage": "Territoire de l’ancienne ville libre incorporé au dispositif polonais et usage de Gdańsk à la publication."
+            },
+            {
+              "source_id": "src-s1945-plj",
+              "locator": "ELI, DU 1945 n° 11, pos. 57, champ « Date of entry into force »",
+              "usage": "Entrée en vigueur le 7 avril confirmée séparément par la fiche API et la manchette du n° 11."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1792",
+              "usage": "position (coordonnées)"
+            },
+            {
+              "source_id": "src-s1945-eli57",
+              "locator": "DU/1945/57, clés entryIntoForce et validFrom",
+              "usage": "Deux champs officiels confirment l’effet au 7 avril. Le 30 mars est la date de l’acte."
+            },
+            {
+              "source_id": "src-s1945-du11",
+              "locator": "Manchette du n° 11, puis table des décrets, position 57",
+              "usage": "Parution à Varsovie le 7 avril. Rapprocher de l’article 5 du décret et de la fiche ELI."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-03-30",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.654,
+              54.3483
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-03-30",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-04-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement."
+        }
+      }
     },
     {
       "entite_id": "ville-pl-gdynia",
@@ -809,8 +995,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-12-01",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -839,10 +1025,80 @@
               "locator": "Fonderie royale de 1796 ; bâtiment de 1912–1914 ; musée nommé Oberschlesisches Museum in Gleiwitz pour 1905–1945.",
               "usage": "preuve locale : industrie"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-hinden",
+                  "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+                  "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-12-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "nom": "Gliwice",
+            "importance_atlas": "B",
+            "roles": [
+              "industrie"
+            ],
+            "note": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-hinden",
+              "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+              "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q105084",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "1945-11-27",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.6658,
+              50.2942
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-11-27",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-12-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-pl-zabrze",
@@ -857,8 +1113,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-12-01",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -892,10 +1148,80 @@
               "locator": "Le musée identifie Zabrze comme Hindenburg pour le sous-camp local d’août 1944.",
               "usage": "nom à la date"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-hinden",
+                  "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+                  "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-12-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "nom": "Zabrze",
+            "importance_atlas": "B",
+            "roles": [
+              "industrie"
+            ],
+            "note": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-hinden",
+              "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+              "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q103892",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "1945-11-27",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.7833,
+              50.3
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-11-27",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-12-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-pl-chorzow",
@@ -1646,8 +1972,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-12-01",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1681,10 +2007,80 @@
               "locator": "Fonds 45/1210/0, Sąd Obwodowy w Koźlu, onglet séries, 6.34 Kandrzin, Heydebreck [Kędzierzyn].",
               "usage": "nom à la date (lecture partielle)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-hinden",
+                  "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+                  "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-12-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "nom": "Kędzierzyn",
+            "importance_atlas": "B",
+            "roles": [
+              "rail"
+            ],
+            "note": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-hinden",
+              "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+              "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1660638",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "1945-11-27",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.2136,
+              50.3458
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-11-27",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-12-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-pl-kozle",
@@ -1702,8 +2098,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-12-01",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1737,10 +2133,80 @@
               "locator": "Fonds 45/1210/0, Sąd Obwodowy w Koźlu, onglet séries, 6.12 Cosel [Koźle] ; série 453742, cote 45/1210/0/6.12.",
               "usage": "nom à la date (lecture partielle)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-hinden",
+                  "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+                  "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-12-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "nom": "Koźle",
+            "importance_atlas": "B",
+            "roles": [
+              "port_fluvial"
+            ],
+            "note": "Forme administrative régionale selon le règlement 449. Même site que le point historique. Première utilisation locale non datée. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-hinden",
+              "locator": "27 novembre, §1 VI nos 29 et 35, XV nos 2 et 6, §2",
+              "usage": "Fixation officielle régionale des quatre noms Kędzierzyn, Koźle, Gliwice et Zabrze au 1er décembre. Période d’usage antérieur inconnue."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q16570466",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "1945-11-27",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.1767,
+              50.3544
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-11-27",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-12-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-ee-tallinn",

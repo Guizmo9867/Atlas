@@ -45,7 +45,17 @@
               "locator": "",
               "usage": "structure fédérale de l'URSS et liste des républiques fédérées"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Frontière soviétique corrigée au Snapshot par deux soustractions. La relation seule ne couvre pas le raccord polonais et le découpage de Porkkala."
+          }
         }
       ],
       "relations": []
@@ -82,7 +92,21 @@
               "locator": "",
               "usage": "structure fédérale de l'URSS et liste des républiques fédérées"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1936-12-05",
+              "au": "1991-12-26"
+            }
+          }
         }
       ],
       "relations": []
@@ -119,7 +143,21 @@
               "locator": "",
               "usage": "intégration à l'URSS puis à la RSFSR, octobre 1944"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1944-10-11",
+              "au": "1961-10-10"
+            }
+          }
         }
       ],
       "relations": []
@@ -168,7 +206,21 @@
               "locator": "",
               "usage": "reconnaissance chinoise de l'indépendance de la Mongolie extérieure le 5 janvier 1946"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+            "couverture_source": {
+              "du": "1924-11-26",
+              "au": "1992-02-12"
+            }
+          }
         }
       ],
       "relations": []
@@ -209,7 +261,21 @@
               "locator": "art. 2 à 4",
               "usage": "Confirmation en 1947 des clauses territoriales de l'armistice"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Finlande avec la zone louée de Porkkala. La différence de relations isole le bail, sans cession de souveraineté.",
+            "couverture_source": {
+              "du": "1944-09-19",
+              "au": "1947-04-18"
+            }
+          }
         }
       ],
       "relations": []
@@ -251,7 +317,21 @@
               "locator": "art. 2",
               "usage": "Confirmation en 1947 du retour de Petsamo à l'URSS décidé par l'armistice de 1944"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Petsamo, partie nord de la différence de 1940 et 1944. Le texte rappelle le transfert à l’armistice.",
+            "couverture_source": {
+              "du": "1944-09-19",
+              "au": "1947-04-18"
+            }
+          }
         }
       ],
       "relations": [
@@ -309,7 +389,21 @@
               "locator": "photo VR1:2307",
               "usage": "gare de Kirkkonummi remise à l’URSS le 03/10/1944"
             }
-          ]
+          ],
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1946-01-01"
+              }
+            ],
+            "nature": "Porkkala, partie sud de la différence de 1940 et 1944. La durée retenue reste celle du support cartographique, sans pousser le bail jusqu’à son terme théorique.",
+            "couverture_source": {
+              "du": "1944-09-19",
+              "au": "1947-04-18"
+            }
+          }
         }
       ],
       "relations": []
@@ -327,8 +421,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-01",
+            "precision": "mois"
           },
           "statut": "zone_sous_controle_militaire_allemand",
           "proprietes": {
@@ -350,10 +444,118 @@
               "locator": "position de la Lätäseno",
               "usage": "position allemande « Sturmbock » sur la Lätäseno"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Abandon de Sturmbock dans les premiers jours de janvier. Emprise résiduelle inconnue.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-sturm",
+                  "locator": "Sturmbock, abandon des fortifications",
+                  "usage": "La ligne de la Lätäseno est évacuée début janvier, bien avant la fin des combats."
+                },
+                {
+                  "source_id": "src-s1945-lapland",
+                  "locator": "National Veterans’ Day, ouverture",
+                  "usage": "Fin de la guerre de Laponie et départ allemand le 27 avril."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "La rivière est localisée, la permanence des forces sur toute sa longueur ne l’est pas. Abandon de Sturmbock début janvier."
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-01",
+            "precision": "mois"
+          },
+          "valid_to": {
+            "date": "1945-04-27",
+            "precision": "exacte"
+          },
+          "statut": "retrait_vers_la_norvege",
+          "proprietes": {
+            "souverainete_id": "finlande",
+            "controle_id": "allemagne",
+            "parent_id": "territoire-fi-finlande",
+            "note": "Abandon de Sturmbock dans les premiers jours de janvier. Emprise résiduelle inconnue."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-sturm",
+              "locator": "Sturmbock, abandon des fortifications",
+              "usage": "La ligne de la Lätäseno est évacuée début janvier, bien avant la fin des combats."
+            },
+            {
+              "source_id": "src-s1945-lapland",
+              "locator": "National Veterans’ Day, ouverture",
+              "usage": "Fin de la guerre de Laponie et départ allemand le 27 avril."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s1945-sturm",
+            "locator": "Sturmbock, abandon des fortifications",
+            "usage": "La ligne de la Lätäseno est évacuée début janvier, bien avant la fin des combats."
+          },
+          "motif_trace": "La ligne militaire de la Lätäseno est abandonnée. Le polygone des positions au-delà de cette ligne ne peut plus servir."
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "precede",
+          "cible_type": "entite",
+          "cible_id": "territoire-fi-finlande",
+          "note": "Fin du régime local, relais documentaire. Aucun transfert de souveraineté implicite."
+        }
+      ],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-01",
+              "precision": "mois"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Départ des dernières troupes, secteur de Kilpisjärvi.",
+            "sources": [
+              {
+                "source_id": "src-s1945-lapland",
+                "locator": "National Veterans’ Day, ouverture",
+                "usage": "Fin de la guerre de Laponie et départ allemand le 27 avril."
+              }
+            ]
+          },
+          "incertitudes": "Jour non établi. Au moins un passage consulté par index, contrôle sur original souhaitable. Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement. etat-02 · contour masqué."
+        }
+      }
     },
     {
       "entite_id": "ligne_front-de-fi-laponie",
@@ -368,8 +570,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-27",
+            "precision": "exacte"
           },
           "statut": "ligne_de_contact",
           "proprietes": {
@@ -389,10 +591,118 @@
               "locator": "position de la Lätäseno",
               "usage": "position allemande « Sturmbock » sur la Lätäseno"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Lätäseno. Abandon dans les premiers jours de janvier. La note du Snapshot qui la fige jusqu’en avril est infirmée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-sturm",
+                  "locator": "Sturmbock, abandon des fortifications",
+                  "usage": "La ligne de la Lätäseno est évacuée début janvier, bien avant la fin des combats."
+                },
+                {
+                  "source_id": "src-s1945-lapland",
+                  "locator": "National Veterans’ Day, ouverture",
+                  "usage": "Fin de la guerre de Laponie et départ allemand le 27 avril."
+                }
+              ]
+            }
+          },
+          "affichage_trace": {
+            "lot": "S1945",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-02"
+              }
+            ],
+            "nature": "Dernière observation disponible au point initial. Aucun prolongement jusqu’au cessez-le-feu."
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            }
+          },
+          "fin_entite": {
+            "date": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            },
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "motif": "Lätäseno. Abandon dans les premiers jours de janvier. La note du Snapshot qui la fige jusqu’en avril est infirmée.",
+            "sources": [
+              {
+                "source_id": "src-s1945-sturm",
+                "locator": "Sturmbock, abandon des fortifications",
+                "usage": "La ligne de la Lätäseno est évacuée début janvier, bien avant la fin des combats."
+              },
+              {
+                "source_id": "src-s1945-lapland",
+                "locator": "National Veterans’ Day, ouverture",
+                "usage": "Fin de la guerre de Laponie et départ allemand le 27 avril."
+              }
+            ]
+          },
+          "suivi_front": {
+            "derniere_position": "1945-01-01",
+            "precision_position": "reprise du Snapshot à 00 h, carte antérieure",
+            "traces": [
+              {
+                "geometry_id": "geom-ligne_front-de-fi-laponie-1945-01-01",
+                "valid_to": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "sources": [
+                  {
+                    "source_id": "src-piirainen-lapland-war",
+                    "locator": "Western Lapland",
+                    "usage": "arrêt de l'avance finlandaise sur la Lätäseno le 29/11/1944 ; retrait allemand vers Kilpisjärvi le 27/04/1945"
+                  },
+                  {
+                    "source_id": "src-metsahallitus-schutzwall-2002",
+                    "locator": "position de la Lätäseno",
+                    "usage": "position allemande « Sturmbock » sur la Lätäseno"
+                  }
+                ],
+                "motif": "Fin exclusive de la seule observation au pas du jour. Ne date pas un mouvement militaire."
+              }
+            ],
+            "sans_position": [
+              {
+                "valid_from": {
+                  "date": "1945-01-02",
+                  "precision": "exacte"
+                },
+                "valid_to": {
+                  "date": "1945-04-27",
+                  "precision": "exacte"
+                }
+              }
+            ],
+            "fin_front": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            },
+            "note": "Lätäseno. Abandon dans les premiers jours de janvier. La note du Snapshot qui la fige jusqu’en avril est infirmée."
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable."
+        }
+      }
     }
   ],
   "geometries_a_creer": [

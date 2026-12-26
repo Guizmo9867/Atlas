@@ -1952,8 +1952,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-04-27",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1992,10 +1992,147 @@
               "locator": "Entrées 1841, 1870 et 1874",
               "usage": "preuve locale : rail"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Siège du gouvernement de la République rétablie. Le rang national de fait est distinct des dispositions constitutionnelles et de la reconnaissance interalliée.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-aus1",
+                  "locator": "Séance commémorative, déclaration de 1945",
+                  "usage": "Déclaration d’indépendance du 27 avril."
+                },
+                {
+                  "source_id": "src-s1945-reich",
+                  "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+                  "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-04-27",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1945-12-19",
+            "precision": "exacte"
+          },
+          "statut": "capitale_nationale_de_fait",
+          "proprietes": {
+            "nom_local": "Wien",
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "capitale",
+              "rail",
+              "port_fluvial",
+              "industrie",
+              "administration"
+            ],
+            "note": "Siège du gouvernement de la République rétablie. Le rang national de fait est distinct des dispositions constitutionnelles et de la reconnaissance interalliée. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Gouvernement provisoire autrichien",
+            "nom": "Vienne"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-aus1",
+              "locator": "Séance commémorative, déclaration de 1945",
+              "usage": "Déclaration d’indépendance du 27 avril."
+            },
+            {
+              "source_id": "src-s1945-reich",
+              "locator": "Chronik 1945, 30 mars, 13 avril, 5 juin, 1–4 juillet, 30 août",
+              "usage": "Prises de Dantzig et Vienne, quatre zones allemandes, redéploiement et commission de la Sarre. Divergences secondaires sur Budapest et l’heure de capitulation, voir réserves."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1741",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              16.3725,
+              48.2083
+            ]
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1945-12-19",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "capitale_federale",
+          "proprietes": {
+            "nom_local": "Wien",
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "capitale",
+              "rail",
+              "port_fluvial",
+              "industrie",
+              "administration"
+            ],
+            "note": "Vienne, capitale fédérale et siège des organes supérieurs du Bund selon l’article 5 en vigueur. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "siege_gouvernement": "Siège fédéral",
+            "nom": "Vienne"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-bvg",
+              "locator": "B-VG art. 5 al. 1, date d’entrée en vigueur 19.12.1945",
+              "usage": "Vienne, capitale fédérale et siège des organes supérieurs, article en vigueur au 19 décembre."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1741",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              16.3725,
+              48.2083
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1945-04-27",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": ""
+        }
+      }
     },
     {
       "entite_id": "ville-at-linz",

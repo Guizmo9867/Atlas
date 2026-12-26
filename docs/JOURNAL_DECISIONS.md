@@ -566,3 +566,10 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - **Guizmo valide la règle C** : un tracé reste affiché tant que sa source datée couvre la date ; un changement seulement politique garde le tracé si Ether le prouve état par état (`trace_inchange`) ; un vrai changement de frontière sans nouveau tracé masque le contour (la fiche reste) ; les fronts disparaissent après leur dernière position connue.
 - **Sources** : 32 grandes sources relues par Claude (WebFetch seul) : 25 ok, 2 limites, 5 non vérifiées (`data/sources/verifications_claude/2026-12-25_S1945.json`). Les autres vont dans « Sources à valider ».
 - **Intégration repoussée au cycle 2 d'Ether** : essai sur copie sans erreur, mais 43 états sans tracé feraient disparaître des pays. Demande : `docs/pour_ether/2026-12-25_S1945_compte_rendu_1.md`.
+
+## 26/12/2026 — S1945 intégré (cycle 2)
+
+- Ether a rempli le tableau des tracés : sur 43 états, 21 reprennent un tracé prouvé inchangé, 5 changent d'emprise, 17 restent incertains (sans contour). Sur 79 tracés du Snapshot, 44 ont une période documentée au-delà du 1er janvier, 35 restent limités au point initial ; 5 reprennent après une interruption (Estonie, Lettonie, Hongrie, France, Dantzig).
+- Intégré par `outils/chronologie/integrer_S.py` (fenêtres `affichage_trace` posées sur les anciens états). Validateur : 0 erreur. 191 sources ajoutées, 6 complétées.
+- Carte : barre du temps du 1er janvier au 31 décembre 1945. Le point initial reste consultable : un changement daté seulement au mois de janvier 1945 s'affiche à partir du 2 janvier (QS1945-05). Le découpage administratif n'est montré qu'au 1er janvier (pas documenté ensuite). Comptage : 73 contours de territoire au 1er janvier, 41 au 1er mars, 43 au 31 décembre (même résultat que la simulation d'Ether).
+- Relecture des 9 points du cycle 2 : 28 sources sur 32 confirmées, 4 limites (pages refusées à l'outil de Claude, capture texte d'Ether seulement).

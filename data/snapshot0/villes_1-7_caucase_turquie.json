@@ -6039,8 +6039,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1945-03-12",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -6073,10 +6073,95 @@
               "locator": "Q183394 (P625)",
               "usage": "position actuelle (repère), recoupée par Claude"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1945": {
+              "motif": "Etchmiadzine, transcription française du russe Эчмиадзин. Jour du décret proposé faute de délai indiqué. La publication récapitulative du 16 août ne date pas la décision.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-vaga",
+                  "locator": "Kommunist 50, p. 1, décret du 12 mars, Erevan",
+                  "usage": "Décret prescrivant le nom Etchmiadzine, sans délai particulier relevé."
+                },
+                {
+                  "source_id": "src-s1945-vg",
+                  "locator": "p. 4, Informations, bas de page, quatrième colonne",
+                  "usage": "Renommage de la ville au titre du décret du 12 mars. Le 16 août est la publication du rappel à l’échelle de l’Union."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1945-03-12",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "C",
+            "roles": [
+              "administration"
+            ],
+            "note": "Etchmiadzine, transcription française du russe Эчмиадзин. Jour du décret proposé faute de délai indiqué. La publication récapitulative du 16 août ne date pas la décision. Point de repérage du Snapshot conservé sur le même site. Autres rôles limités au Snapshot.",
+            "nom": "Etchmiadzine"
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-vaga",
+              "locator": "Kommunist 50, p. 1, décret du 12 mars, Erevan",
+              "usage": "Décret prescrivant le nom Etchmiadzine, sans délai particulier relevé."
+            },
+            {
+              "source_id": "src-s1945-vg",
+              "locator": "p. 4, Informations, bas de page, quatrième colonne",
+              "usage": "Renommage de la ville au titre du décret du 12 mars. Le 16 août est la publication du rappel à l’échelle de l’Union."
+            },
+            {
+              "source_id": "src-17-geonames-reperes",
+              "locator": "GeoNames 616062 ; positions_recherche.json",
+              "usage": "repère actuel et identité ; aucune preuve de rôle historique"
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q183394 (P625)",
+              "usage": "position actuelle (repère), recoupée par Claude"
+            }
+          ],
+          "date_decision": {
+            "date": "1945-03-12",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              44.2925,
+              40.172778
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1945": {
+          "dates": {
+            "decision": {
+              "date": "1945-03-12",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1945-03-12",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement."
+        }
+      }
     },
     {
       "entite_id": "ville-az-gandja",
