@@ -31,3 +31,10 @@ Pour chaque lot de frontières, ce qui compte le plus :
 Les fenêtres de couverture des sources sont utiles mais ne sont plus bloquantes.
 
 Le pilote S1945 est intégré. La suite (S1946-1949) attend le feu vert de Guizmo.
+
+## 3. Précision de Guizmo (26/12, plus tard)
+
+- **On peut aller plus vite** : on note seulement ce qui bouge, avec sa date et sa source. Sans changement trouvé, on ne note rien et la frontière reste telle quelle. Une frontière ne bouge pas « par miracle » : si elle a bougé, la recherche trouve une date.
+- **La même règle vaut pour les villes** (nom, rôle) : seulement les changements datés.
+- **Les subdivisions** (régions, départements…) reprennent une fois arrivés à 2026, en repartant de 1945, l'année la plus compliquée.
+

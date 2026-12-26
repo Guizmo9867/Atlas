@@ -67,3 +67,40 @@ Mise à jour du 04/10/2026 : en attendant, chaque source aura à l'audit final u
 - **Globe et relief** : l'outil de carte sait afficher un globe et le relief. Le relief a peu changé depuis 1945 : acceptable. **Pas d'images satellite** (elles montrent 2026 : villes, routes, barrages ; contraire à la règle « pas de donnée de 1945, pas de donnée »). *(Guizmo + Claude)*
 - **Eau de l'époque** : avec des sources datées, montrer la mer d'Aral pleine, le Zuiderzee avant les polders, l'absence des grands réservoirs soviétiques d'après 1945. *(Claude)*
 - **Rideaux lumineux** (idée de Guizmo, inspirée des portes de passage des jeux de course) : un voile translucide et lumineux qui monte du sol le long d'une frontière. Vu d'en haut, c'est un trait lumineux ; en inclinant la vue, c'est un mur de lumière. Réservé aux **frontières d'État et aux fronts** (sinon trop chargé). À essayer en maquette ; attention au poids pour les PC modestes. *(Guizmo)*
+
+## 9. Retours du 26/12/2026 : rendre l'Atlas compréhensible pour tout le monde (idées de Guizmo, rien de lancé)
+
+Premier avis extérieur (Marianne) : « c'est très pour les pros, on a du mal à comprendre ». Guizmo veut prendre le temps d'y réfléchir point par point avant de lancer quoi que ce soit.
+
+**Fiche d'un pays ou d'une ville (au clic)**
+- D'abord un **résumé simple à la date** (« L'Allemagne au 28 mai 1945, c'était… »), pédagogique.
+- L'historique des états, le tracé et les sources passent **en option** (un bouton qui ouvre une fenêtre ou un onglet). Une source peut être montrée, pas toutes.
+- Pouvoir cliquer sur une **région ou un district** (pas seulement sur le point de la ville), avec un côté plus ludique.
+
+**Barre du temps**
+- Défilement fluide, « comme un panorama », à vitesse réelle.
+- La molette va trop vite avec une souris sensible : à régler.
+- Le site rame quand on change de date : à optimiser.
+- **Plage réglable** : choisir une période (par exemple 2001 → 2004) et la barre ne couvre plus que celle-ci.
+
+**Filtres et couches (le menu du bas, à simplifier)**
+- Catégories d'événements :
+  - militaires, quand ils touchent des flux (troupes, ponts, zones de transit ; exemple : l'Ukraine depuis 2022) ;
+  - politiques, quand ils font bouger des frontières ;
+  - humains (réfugiés, déportations, migrations) ;
+  - micro-histoires ;
+  - plaques d'immatriculation ;
+  - réglementaires (sécurité…).
+- Comparer un même filtre entre deux dates (par exemple, transport routier seul, de 2001 à 2004).
+- Ponts, routes, autoroutes : beaucoup de choses à montrer, à expliquer simplement.
+
+**Fond de carte « vulgarisation »**
+- Une **vue satellite reconstituée** de l'époque, aussi proche du réel que possible.
+- Toujours écrire clairement que ce n'est pas une donnée, mais une reconstitution (même esprit que la vulgarisation scientifique). Voir aussi le §8 (globe 3D, relief).
+
+**Modèle économique (à réfléchir, rien de décidé)**
+- Une partie gratuite et grand public.
+- Une partie payante pour la recherche (historiens, géopolitique).
+- Des offres pour l'enseignement, en France notamment.
+- But de Guizmo : que l'Atlas rapporte un peu d'argent, à terme. Le dossier de financement d'Ether est dans `04_financement/`.
+
