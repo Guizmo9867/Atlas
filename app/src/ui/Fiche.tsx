@@ -1,6 +1,6 @@
-import type { RefSource, Selection } from '../types'
+import type { Entite, RefSource, Selection } from '../types'
 import type { Corpus } from '../data/corpus'
-import { dateCourte, etatEstActif } from '../engine/temporal'
+import { dateCourte, etatEstActif, libelleTrace, traceDuJour } from '../engine/temporal'
 import { LIBELLES } from '../theme/palettes'
 
 const NOMS_PROPRIETES: Record<string, string> = {
@@ -70,6 +70,13 @@ function Trace({ meta, corpus }: { meta?: MetaGeometrie; corpus: Corpus }) {
   )
 }
 
+/** Ce que montre le contour à cette date (documenté, repris faute de changement connu, ou ancien à redessiner). */
+function TraceDuJour({ ent, date }: { ent: Entite; date: string }) {
+  const t = traceDuJour(ent, date)
+  if (!t || t.statut === 'documente') return null
+  return <p className={`trace-statut trace-${t.statut}`}>Contour : {libelleTrace(t.statut)}{t.depuis ? ` (dernière source au ${dateCourte(t.depuis)})` : ''}.</p>
+}
+
 export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
   selection: Selection; date: string; corpus: Corpus; onClose: () => void; onSelect: (s: Selection) => void
 }) {
@@ -129,6 +136,7 @@ export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
             <h3><button className="lien" onClick={() => onSelect({ kind: 'entite', id: c.id })}>{c.nom}</button></h3>
             {c.etat?.proprietes?.souverainete_id && <div className="meta">Souveraineté : {LIBELLES[c.etat.proprietes.souverainete_id] ?? c.etat.proprietes.souverainete_id}
               {c.etat.proprietes.controle_id && c.etat.proprietes.controle_id !== c.etat.proprietes.souverainete_id ? ` · contrôle : ${LIBELLES[c.etat.proprietes.controle_id] ?? c.etat.proprietes.controle_id}` : ''}</div>}
+            {c.e && <TraceDuJour ent={c.e} date={date} />}
             {c.etat?.geometrie_ref
               ? <Trace meta={corpus.geometries[c.etat.geometrie_ref]?.properties as MetaGeometrie | undefined} corpus={corpus} />
               : <p className="muet">Pas de tracé enregistré.</p>}
@@ -149,6 +157,7 @@ export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
       {actif?.proprietes?.nom && actif.proprietes.nom !== ent.nom ? <div className="meta">aujourd’hui : {ent.nom}</div> : null}
       {ent.aliases?.length ? <div className="meta">aussi : {ent.aliases.join(' · ')}</div> : null}
       <div className="meta"><code>{ent.entite_id}</code></div>
+      <TraceDuJour ent={ent} date={date} />
       <h3>Historique des états</h3>
       <ol className="etats">
         {ent.etats.map((e) => (

@@ -47,6 +47,36 @@ export function traceVisible(etat: Etat, date: string): boolean {
   return true
 }
 
+export type StatutTrace = 'documente' | 'presume' | 'a_redessiner' | 'position_ancienne'
+const LIBELLES_TRACE: Record<StatutTrace, string> = {
+  documente: 'tracé documenté à cette date',
+  presume: 'aucun changement de frontière connu depuis : tracé repris',
+  a_redessiner: 'la frontière a changé, nouveau tracé pas encore dessiné : tracé ancien montré',
+  position_ancienne: 'dernière position connue de la ligne de front',
+}
+export const libelleTrace = (s: StatutTrace) => LIBELLES_TRACE[s]
+
+/** Le tracé à montrer à cette date — règle de Guizmo du 26/12/2026 : le squelette ne perd jamais une frontière.
+ *  Sans preuve de changement, la frontière n'a pas changé : on reprend le dernier tracé connu de l'entité.
+ *  Une frontière qui a changé (trace_inchange: false) sans nouveau tracé garde l'ancien, marqué « à redessiner ».
+ *  Une ligne de front garde sa dernière position connue jusqu'à la fin du front (fin de l'état). */
+export function traceDuJour(entite: Entite, date: string): { etat: Etat; statut: StatutTrace; depuis: string | null } | null {
+  const actif = etatActif(entite, date)
+  if (!actif) return null
+  const aTrace = (s: Etat) => !!(s.geometrie || s.geometrie_ref)
+  if (aTrace(actif) && traceVisible(actif, date)) return { etat: actif, statut: 'documente', depuis: null }
+  const debut = (s: Etat) => borne(s.valid_from) ?? ''
+  const avant = entite.etats.filter((s) => debut(s) <= debut(actif)).sort((a, b) => debut(a).localeCompare(debut(b)))
+  const source = aTrace(actif) ? actif : [...avant].reverse().find((s) => s !== actif && aTrace(s))
+  if (!source) return null
+  const change = avant.some((s) => debut(s) > debut(source) && s.trace_inchange === false)
+  const statut: StatutTrace = entite.type_entite === 'ligne_front' ? 'position_ancienne' : change ? 'a_redessiner' : 'presume'
+  const fen = source.affichage_trace?.fenetres
+  // dernier jour couvert par la source du tracé (les fins sont exclusives)
+  const fin = fen?.length ? normaliser(fen[fen.length - 1].au) : normaliser(source.geometrie_valid_to)
+  return { etat: source, statut, depuis: fin && fin <= date ? ajouterJours(fin, -1) : null }
+}
+
 export type PhaseEvenement = 'futur' | 'en_cours' | 'passe'
 
 /** Un événement est « en cours » entre date_precise et date_fin (ou le jour même), « passé » ensuite. */

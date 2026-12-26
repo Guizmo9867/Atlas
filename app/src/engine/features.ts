@@ -1,14 +1,10 @@
 // Transforme le corpus en couches GeoJSON pour UNE date donnée.
 // Rien n'est stocké « par date » : la carte est toujours recalculée à partir des états valides ce jour-là.
 import type { Feature, FeatureCollection, Geometry, Position } from 'geojson'
-import type { Entite, Etat, Evenement, ModeLecture } from '../types'
-import { etatActif, phaseEvenement, traceVisible } from './temporal'
+import type { Entite, Evenement, ModeLecture } from '../types'
+import { etatActif, phaseEvenement, traceDuJour } from './temporal'
 
-// Le découpage administratif (lots 2.x) n'est documenté qu'au point initial du Snapshot 0 (1er janvier 1945, 0 h) :
-// sans fenêtre d'affichage propre, ses contours ne sont pas montrés après (« pas de donnée, pas de tracé »).
-export const FIN_POINT_INITIAL = '1945-01-02'
-const traceDuJour = (e: Entite, et: Etat, date: string) =>
-  traceVisible(et, date) && !(e.type_entite === 'subdivision' && !et.affichage_trace && date >= FIN_POINT_INITIAL)
+
 import { CAMP_HORS_CORPUS, couleurPour, HACHURE_CLAIRE, HACHURE_NEUTRE, HACHURE_NON_TRANCHE, LISERES } from '../theme/palettes'
 
 const vide = (): FeatureCollection => ({ type: 'FeatureCollection', features: [] })
@@ -46,8 +42,9 @@ export function construireCouches(
   // (le territoire dont il est souverain, sans parent ; ex. hongrie → axis_associe_ww2, royaume_uni → allies_ww2)
   // Territoires presque entièrement couverts (≥ 90 %) par leurs zones « enfants » ce jour-là :
   // de près, leur étiquette s'efface au profit de celles des zones (Italie → Italie du Nord / Italie libérée)
-  const parId = new Map(entites.map((e) => [e.entite_id, e]))
-  const geomDe = (id: string) => { const et = actifs.get(id); if (!et || !traceDuJour(parId.get(id)!, et, date)) return undefined; return et.geometrie ?? (et.geometrie_ref ? geometries[et.geometrie_ref] : undefined) }
+  // Tracé du jour de chaque entité (le dernier connu si la source s'arrête avant : le squelette ne perd jamais une frontière)
+  const traces = new Map(entites.map((e) => [e.entite_id, traceDuJour(e, date)]))
+  const geomDe = (id: string) => { const t = traces.get(id)?.etat; return t ? t.geometrie ?? (t.geometrie_ref ? geometries[t.geometrie_ref] : undefined) : undefined }
   const couvert = new Map<string, number>()
   for (const e of entites) {
     // les subdivisions ne « couvrent » pas leur pays : la France garde son nom de près, les départements ont leur propre calque
@@ -66,7 +63,8 @@ export function construireCouches(
   for (const ent of ordonnees) {
     const etat = actifs.get(ent.entite_id)
     if (!etat) continue
-    const geom = traceDuJour(ent, etat, date) ? etat.geometrie ?? (etat.geometrie_ref ? geometries[etat.geometrie_ref] : undefined) : undefined
+    const geom = geomDe(ent.entite_id)
+    const traceStatut = traces.get(ent.entite_id)?.statut ?? 'documente'
     if (!geom) { c.sansGeometrie.push(ent.entite_id); continue }
     const p = etat.proprietes ?? {}
     // Villes : un point, une priorité d'affichage (A→D) ; souveraineté et contrôle viennent du territoire où elles sont.
@@ -100,7 +98,7 @@ export function construireCouches(
       properties: {
         entite_id: ent.entite_id, nom: ent.nom, nom_court: ent.nom_court ?? ent.nom.replace(' (FICTIF)', ''), etat_id: etat.etat_id, statut: etat.statut,
         valeur_mode: valeurMode, couleur: couleurPour(mode, valeurMode), profondeur: profondeur(ent.entite_id), a_enfants: aDesEnfants.has(ent.entite_id),
-        type: ent.type_entite,
+        type: ent.type_entite, trace: traceStatut,
         // Occupation / contrôle concurrent = HACHURES par-dessus la couleur de fond (jamais une nouvelle couleur).
         // Mode souveraineté : hachures à la couleur de l'occupant. Mode alignements : à la couleur du camp de l'occupant.
         // Mode contrôle : rien (le fond montre déjà l'occupant).

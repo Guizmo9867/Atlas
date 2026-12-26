@@ -20,6 +20,8 @@ export interface Etat {
   affichage_trace?: { lot: string; fenetres: { du: string; au?: string }[]; nature?: string }
   /** Série S : le tracé repris (frontière prouvée inchangée) cesse d'être affiché à cette date (exclusive). */
   geometrie_valid_to?: DateFloue
+  /** Série S : true = frontière prouvée inchangée à ce changement d'état, false = elle a changé, null = pas su */
+  trace_inchange?: boolean | null
 }
 
 export interface Relation { type: string; cible_type: 'entite' | 'evenement'; cible_id: string; note?: string }

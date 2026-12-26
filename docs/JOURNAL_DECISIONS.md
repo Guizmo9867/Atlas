@@ -573,3 +573,9 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Intégré par `outils/chronologie/integrer_S.py` (fenêtres `affichage_trace` posées sur les anciens états). Validateur : 0 erreur. 191 sources ajoutées, 6 complétées.
 - Carte : barre du temps du 1er janvier au 31 décembre 1945. Le point initial reste consultable : un changement daté seulement au mois de janvier 1945 s'affiche à partir du 2 janvier (QS1945-05). Le découpage administratif n'est montré qu'au 1er janvier (pas documenté ensuite). Comptage : 73 contours de territoire au 1er janvier, 41 au 1er mars, 43 au 31 décembre (même résultat que la simulation d'Ether).
 - Relecture des 9 points du cycle 2 : 28 sources sur 32 confirmées, 4 limites (pages refusées à l'outil de Claude, capture texte d'Ether seulement).
+
+## 26/12/2026 (soir) — Le squelette ne perd jamais une frontière (Guizmo)
+
+- Guizmo : « le squelette doit être complet ; s'il n'y a rien qui montre que la frontière a changé, la frontière n'a pas changé ». Remplace la règle C pour l'affichage.
+- Carte : tracé documenté → normal ; pas de preuve de changement → dernier tracé connu repris ; changement prouvé sans nouveau tracé → ancien tracé plus pâle, « à redessiner » ; ligne de front → dernière position connue, plus pâle, jusqu'à la fin du front. La fiche indique lequel. Le découpage administratif reste affiché toute l'année.
+- Ordre de la série S : frontières des pays jusqu'à 2026 d'abord, noms de villes et capitales ensuite (second passage depuis 1945), puis ajouts ponctuels (anecdotes, plaques…).
