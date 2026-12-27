@@ -12920,8 +12920,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948-01-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -12950,10 +12950,80 @@
               "locator": "Q6025 / P625 ; 2026-10-03_ether_geographie_api_3000.json",
               "usage": "repère actuel du peuplement ; identité et libellés actuels, pas preuve du Snapshot"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Oïrot-Toura → Gorno-Altaïsk. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-gor",
+                  "locator": "Moscou, date du décret",
+                  "usage": "Renommage d’Oïrot-Toura."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1948-01-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "administration"
+            ],
+            "nom": "Gorno-Altaïsk",
+            "note": "Oïrot-Toura → Gorno-Altaïsk. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-gor",
+              "locator": "Moscou, date du décret",
+              "usage": "Renommage d’Oïrot-Toura."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q6025 / P625 ; 2026-10-03_ether_geographie_api_3000.json",
+              "usage": "repère actuel du peuplement ; identité et libellés actuels, pas preuve du Snapshot"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              85.96,
+              51.96
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1948-01-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-kiakhta",

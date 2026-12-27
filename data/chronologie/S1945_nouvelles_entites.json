@@ -59,8 +59,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-04-07",
+      "precision": "exacte"
      },
      "statut": "controle_sovietique_reglement_reserve",
      "proprietes": {
@@ -83,10 +83,105 @@
      "date_decision": {
       "date": "1945-08-01",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Région de Königsberg constituée au sein de la RSFSR. Attribution administrative interne, règlement international réservé.",
+       "sources": [
+        {
+         "source_id": "src-s4649-kon",
+         "locator": "7 avril",
+         "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-04-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-07-04",
+      "precision": "exacte"
+     },
+     "statut": "administration_rsfsr",
+     "proprietes": {
+      "controle_id": "urss",
+      "reference_territoriale": "territoire-de-allemagne",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Région de Königsberg constituée au sein de la RSFSR. Attribution administrative interne, règlement international réservé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-kon",
+       "locator": "7 avril",
+       "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1946-07-04",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "administration_rsfsr",
+     "proprietes": {
+      "controle_id": "urss",
+      "reference_territoriale": "Zone soviétique de l’ancienne Prusse orientale, limite internationale réservée.",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "nom": "Région de Kaliningrad",
+      "note": "Königsberg devient Kaliningrad. Ce changement de dénomination reste distinct du titre de souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s1945-kgb",
+       "locator": "Historique de la région, 4 juillet",
+       "usage": "Renommage de Königsberg en 1946 seulement."
+      },
+      {
+       "source_id": "src-s4649-kon",
+       "locator": "7 avril",
+       "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1946-04-07",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-it-trieste",
@@ -276,8 +371,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-06-16",
+      "precision": "exacte"
      },
      "statut": "quatre_secteurs_occupes",
      "proprietes": {
@@ -301,10 +396,222 @@
      "date_decision": {
       "date": "1945-08-04",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Berlin, cessation de la coopération soviétique à la Kommandatura selon LeMO. Les secteurs restent distincts.",
+       "sources": [
+        {
+         "source_id": "src-s4649-lec",
+         "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+         "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1948-06-16",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-07-01",
+      "precision": "exacte"
+     },
+     "statut": "cooperation_quadripartite_suspendue",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france",
+       "urss"
+      ],
+      "note": "Berlin, cessation de la coopération soviétique à la Kommandatura selon LeMO. Les secteurs restent distincts."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-06",
+     "valid_from": {
+      "date": "1948-07-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "statut": "commandement_commun_interrompu",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france",
+       "urss"
+      ],
+      "note": "Berlin, retrait soviétique annoncé à la Kommandatura. Les quatre secteurs sont maintenus."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-berl",
+       "locator": "Berlin, 1er juillet 1948, 1565",
+       "usage": "Annonce formelle de la fin de la participation à la Kommandatura."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-07",
+     "valid_from": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-12-21",
+      "precision": "exacte"
+     },
+     "statut": "deux_administrations_municipales",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france",
+       "urss"
+      ],
+      "note": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-08",
+     "valid_from": {
+      "date": "1948-12-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-10-07",
+      "precision": "exacte"
+     },
+     "statut": "commandement_occidental_tripartite",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france",
+       "urss"
+      ],
+      "note": "Constitution du commandement des trois Alliés occidentaux à Berlin, sans modification établie des limites sectorielles."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-09",
+     "valid_from": {
+      "date": "1949-10-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "ville_sous_statut_allie_deux_administrations",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france",
+       "urss"
+      ],
+      "note": "Création de la République démocratique allemande, Berlin désignée dans la Constitution. Siège réel à Berlin-Est, statut allié de la ville maintenu."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-dber",
+       "locator": "7 octobre 1949, art. 2",
+       "usage": "Formule constitutionnelle, ne règle pas les droits alliés."
+      },
+      {
+       "source_id": "src-s4649-berdd",
+       "locator": "Ost-Berlin",
+       "usage": "Siège oriental, sous statut allié particulier."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1948-06-16",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-dk-bornholm",
@@ -348,8 +655,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-04-05",
+      "precision": "exacte"
      },
      "statut": "occupation_sovietique",
      "proprietes": {
@@ -368,10 +675,55 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Bornholm, fin de la présence militaire soviétique et retour au contrôle danois.",
+       "sources": [
+        {
+         "source_id": "src-s4649-bo",
+         "locator": "Fin de l’occupation",
+         "usage": "Fin locale de la présence soviétique."
+        }
+       ]
+      }
      }
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1946-04-05",
+       "precision": "exacte"
+      }
+     },
+     "fin_entite": {
+      "date": {
+       "date": "1946-04-05",
+       "precision": "exacte"
+      },
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "motif": "Bornholm, fin de la présence militaire soviétique et retour au contrôle danois.",
+      "sources": [
+       {
+        "source_id": "src-s4649-bo",
+        "locator": "Fin de l’occupation",
+        "usage": "Fin locale de la présence soviétique."
+       }
+      ]
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-zone-us",
@@ -474,8 +826,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-09-21",
+      "precision": "exacte"
      },
      "statut": "zone_occupation_controle",
      "proprietes": {
@@ -510,10 +862,93 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Entrée en vigueur du statut d’occupation à l’Ouest et installation de la Haute Commission. Borne opérationnelle retenue pour le passage de la Bizone économique au contrôle tripartite. Droits alliés maintenus.",
+       "sources": [
+        {
+         "source_id": "src-s4649-led",
+         "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+         "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+        },
+        {
+         "source_id": "src-s4649-sz",
+         "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+         "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+        },
+        {
+         "source_id": "src-s4649-tru",
+         "locator": "Négociations de Washington",
+         "usage": "Création décidée à Washington, portée occidentale."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_occidentale_sous_haute_commission",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "etats_unis",
+      "parent_id": "territoire-de-allemagne",
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "note": "Zone d’origine et responsabilités propres de la puissance occupante au sein du contrôle tripartite. Pas de gouvernement militaire indépendant."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1949-04-08",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1949-09-21",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-zone-gb",
@@ -616,8 +1051,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-04-23",
+      "precision": "exacte"
      },
      "statut": "zone_occupation_controle",
      "proprietes": {
@@ -652,10 +1087,179 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé.",
+       "sources": [
+        {
+         "source_id": "src-s4649-be",
+         "locator": "1949, III, doc. 196, note",
+         "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+        },
+        {
+         "source_id": "src-s4649-bfr",
+         "locator": "1949, III, doc. 193, clauses et commissions",
+         "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+        },
+        {
+         "source_id": "src-s4649-net",
+         "locator": "Légende historique",
+         "usage": "Prise en charge du Selfkant, hors Saeffelen."
+        },
+        {
+         "source_id": "src-s4649-net1",
+         "locator": "Légende historique",
+         "usage": "Administration néerlandaise d’Elten."
+        },
+        {
+         "source_id": "src-s4649-belg",
+         "locator": "Administration de Paul Bolle",
+         "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+        },
+        {
+         "source_id": "src-sip-lu-kammerwald-1949",
+         "locator": "PDF p. 6, Roth",
+         "usage": "Exception de Roth à la reprise du 23 avril."
+        },
+        {
+         "source_id": "src-s4649-saar",
+         "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+         "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "statut": "zone_occupation_controle",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "royaume_uni",
+      "parent_id": "territoire-de-allemagne",
+      "note": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-be",
+       "locator": "1949, III, doc. 196, note",
+       "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+      },
+      {
+       "source_id": "src-s4649-bfr",
+       "locator": "1949, III, doc. 193, clauses et commissions",
+       "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+      },
+      {
+       "source_id": "src-s4649-net",
+       "locator": "Légende historique",
+       "usage": "Prise en charge du Selfkant, hors Saeffelen."
+      },
+      {
+       "source_id": "src-s4649-net1",
+       "locator": "Légende historique",
+       "usage": "Administration néerlandaise d’Elten."
+      },
+      {
+       "source_id": "src-s4649-belg",
+       "locator": "Administration de Paul Bolle",
+       "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+      },
+      {
+       "source_id": "src-sip-lu-kammerwald-1949",
+       "locator": "PDF p. 6, Roth",
+       "usage": "Exception de Roth à la reprise du 23 avril."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-03-22",
+      "precision": "exacte"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-be",
+      "locator": "1949, III, doc. 196, note",
+      "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+     },
+     "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_occidentale_sous_haute_commission",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "royaume_uni",
+      "parent_id": "territoire-de-allemagne",
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "note": "Zone d’origine et responsabilités propres de la puissance occupante au sein du contrôle tripartite. Pas de gouvernement militaire indépendant."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1949-03-22",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1949-04-23",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-zone-fr",
@@ -758,8 +1362,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-12-22",
+      "precision": "exacte"
      },
      "statut": "zone_occupation_controle",
      "proprietes": {
@@ -799,10 +1403,230 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Cordon douanier séparant la Sarre du reste de la zone française. Aucune annexion à la France.",
+       "sources": [
+        {
+         "source_id": "src-s4649-sars",
+         "locator": "Cordon douanier",
+         "usage": "Ordonnance du 20, mise en place le 22 décembre 1946."
+        },
+        {
+         "source_id": "src-s4649-lea",
+         "locator": "18 juin",
+         "usage": "Proclamation italienne à Rome."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1946-12-22",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-06-08",
+      "precision": "exacte"
+     },
+     "statut": "zone_francaise_cordon_sarrois",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "france",
+      "parent_id": "territoire-de-allemagne",
+      "note": "Frontière douanière avec la Sarre, sans assimiler le cordon à une frontière de souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sars",
+       "locator": "Cordon douanier",
+       "usage": "Ordonnance du 20, mise en place le 22 décembre 1946."
+      },
+      {
+       "source_id": "src-s4649-lea",
+       "locator": "18 juin",
+       "usage": "Proclamation italienne à Rome."
+      }
+     ],
+     "date_decision": {
+      "date": "1946-12-20",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1947-06-08",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "statut": "zone_occupation_controle",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "france",
+      "parent_id": "territoire-de-allemagne",
+      "note": "Révision des limites sarroises, dont le retour de 62 communes à la Rhénanie-Palatinat. Détail des échanges locaux à contrôler."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarh",
+       "locator": "Modifications et notes 5–6",
+       "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-saarh",
+      "locator": "Modifications et notes 5–6",
+      "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+     },
+     "motif_trace": "Révision des limites sarroises, dont le retour de 62 communes à la Rhénanie-Palatinat. Détail des échanges locaux à contrôler."
+    },
+    {
+     "etat_id": "etat-06",
+     "valid_from": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "statut": "zone_occupation_controle",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "france",
+      "parent_id": "territoire-de-allemagne",
+      "note": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-be",
+       "locator": "1949, III, doc. 196, note",
+       "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+      },
+      {
+       "source_id": "src-s4649-bfr",
+       "locator": "1949, III, doc. 193, clauses et commissions",
+       "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+      },
+      {
+       "source_id": "src-s4649-net",
+       "locator": "Légende historique",
+       "usage": "Prise en charge du Selfkant, hors Saeffelen."
+      },
+      {
+       "source_id": "src-s4649-net1",
+       "locator": "Légende historique",
+       "usage": "Administration néerlandaise d’Elten."
+      },
+      {
+       "source_id": "src-s4649-belg",
+       "locator": "Administration de Paul Bolle",
+       "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+      },
+      {
+       "source_id": "src-sip-lu-kammerwald-1949",
+       "locator": "PDF p. 6, Roth",
+       "usage": "Exception de Roth à la reprise du 23 avril."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-03-22",
+      "precision": "exacte"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-be",
+      "locator": "1949, III, doc. 196, note",
+      "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+     },
+     "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
+    },
+    {
+     "etat_id": "etat-07",
+     "valid_from": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_occidentale_sous_haute_commission",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "france",
+      "parent_id": "territoire-de-allemagne",
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "note": "Zone d’origine et responsabilités propres de la puissance occupante au sein du contrôle tripartite. Pas de gouvernement militaire indépendant."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1946-12-20",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1946-12-22",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-zone-su",
@@ -905,8 +1729,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-10-10",
+      "precision": "exacte"
      },
      "statut": "zone_occupation_controle",
      "proprietes": {
@@ -941,10 +1765,68 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Transfert des fonctions administratives de la SMAD aux autorités de la RDA. La commission soviétique conserve le contrôle.",
+       "sources": [
+        {
+         "source_id": "src-s4649-led",
+         "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+         "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1949-10-10",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_sous_commission_sovietique",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "urss",
+      "parent_id": "territoire-de-allemagne",
+      "administration_id": "rda",
+      "note": "Transfert des fonctions administratives de la SMAD aux autorités de la RDA. La commission soviétique conserve le contrôle."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1949-10-10",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-it-julienne-a",
@@ -959,8 +1841,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1947-09-15",
+      "precision": "exacte"
      },
      "statut": "zone_militaire_provisoire",
      "proprietes": {
@@ -995,10 +1877,85 @@
      "date_decision": {
       "date": "1945-06-09",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+       "sources": [
+        {
+         "source_id": "src-onu-traite-italie-1947-art2",
+         "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+         "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+        },
+        {
+         "source_id": "src-s4649-ud",
+         "locator": "Governo Militare Alleato",
+         "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+        },
+        {
+         "source_id": "src-s4649-itpu",
+         "locator": "Fin du gouvernement allié",
+         "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+        },
+        {
+         "source_id": "src-s4649-dod",
+         "locator": "Discours, Rhodes",
+         "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+        }
+       ]
+      }
      }
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      }
+     },
+     "fin_entite": {
+      "date": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      },
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+      "sources": [
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-ud",
+        "locator": "Governo Militare Alleato",
+        "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+       },
+       {
+        "source_id": "src-s4649-itpu",
+        "locator": "Fin du gouvernement allié",
+        "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+       },
+       {
+        "source_id": "src-s4649-dod",
+        "locator": "Discours, Rhodes",
+        "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+       }
+      ]
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-it-julienne-b",
@@ -1013,8 +1970,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1947-09-15",
+      "precision": "exacte"
      },
      "statut": "zone_militaire_provisoire",
      "proprietes": {
@@ -1044,10 +2001,85 @@
      "date_decision": {
       "date": "1945-06-09",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+       "sources": [
+        {
+         "source_id": "src-onu-traite-italie-1947-art2",
+         "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+         "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+        },
+        {
+         "source_id": "src-s4649-ud",
+         "locator": "Governo Militare Alleato",
+         "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+        },
+        {
+         "source_id": "src-s4649-itpu",
+         "locator": "Fin du gouvernement allié",
+         "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+        },
+        {
+         "source_id": "src-s4649-dod",
+         "locator": "Discours, Rhodes",
+         "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+        }
+       ]
+      }
      }
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      }
+     },
+     "fin_entite": {
+      "date": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      },
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+      "sources": [
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-ud",
+        "locator": "Governo Militare Alleato",
+        "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+       },
+       {
+        "source_id": "src-s4649-itpu",
+        "locator": "Fin du gouvernement allié",
+        "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+       },
+       {
+        "source_id": "src-s4649-dod",
+        "locator": "Discours, Rhodes",
+        "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+       }
+      ]
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-sarre",
@@ -1096,8 +2128,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-08-01",
+      "precision": "exacte"
      },
      "statut": "commission_francaise",
      "proprietes": {
@@ -1117,10 +2149,351 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Élargissement du périmètre sarrois dans la zone française. 142 communes selon Back. Décision de juillet et borne administrative du 1er août.",
+       "sources": [
+        {
+         "source_id": "src-s4649-saarh",
+         "locator": "Modifications et notes 5–6",
+         "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+        },
+        {
+         "source_id": "src-s4649-saar",
+         "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+         "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-12-22",
+      "precision": "exacte"
+     },
+     "statut": "commission_francaise",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "administration_id": "france",
+      "controle_id": "france",
+      "parent_id": "territoire-de-zone-fr",
+      "note": "Élargissement du périmètre sarrois dans la zone française. 142 communes selon Back. Décision de juillet et borne administrative du 1er août."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarh",
+       "locator": "Modifications et notes 5–6",
+       "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "1946-07",
+      "precision": "mois"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-saarh",
+      "locator": "Modifications et notes 5–6",
+      "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+     },
+     "motif_trace": "Élargissement du périmètre sarrois dans la zone française. 142 communes selon Back. Décision de juillet et borne administrative du 1er août."
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1946-12-22",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-06-08",
+      "precision": "exacte"
+     },
+     "statut": "administration_separee_cordon_douanier",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "administration_id": "france",
+      "controle_id": "france",
+      "note": "Cordon douanier séparant la Sarre du reste de la zone française. Aucune annexion à la France."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sars",
+       "locator": "Cordon douanier",
+       "usage": "Ordonnance du 20, mise en place le 22 décembre 1946."
+      },
+      {
+       "source_id": "src-s4649-lea",
+       "locator": "18 juin",
+       "usage": "Proclamation italienne à Rome."
+      }
+     ],
+     "date_decision": {
+      "date": "1946-12-20",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1947-06-08",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-12-17",
+      "precision": "exacte"
+     },
+     "statut": "administration_separee_cordon_douanier",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "administration_id": "france",
+      "controle_id": "france",
+      "note": "Révision des limites sarroises, dont le retour de 62 communes à la Rhénanie-Palatinat. Détail des échanges locaux à contrôler."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarh",
+       "locator": "Modifications et notes 5–6",
+       "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-saarh",
+      "locator": "Modifications et notes 5–6",
+      "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+     },
+     "motif_trace": "Révision des limites sarroises, dont le retour de 62 communes à la Rhénanie-Palatinat. Détail des échanges locaux à contrôler."
+    },
+    {
+     "etat_id": "etat-06",
+     "valid_from": {
+      "date": "1947-12-17",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-12-31",
+      "precision": "exacte"
+     },
+     "statut": "autonomie_sarroise",
+     "proprietes": {
+      "administration_id": "sarre",
+      "controle_id": "france",
+      "note": "Promulgation de la constitution sarroise. Autonomie interne et relations extérieures sous responsabilité française, statut final réservé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarv",
+       "locator": "Formule de promulgation",
+       "usage": "Entrée en vigueur à la promulgation le 17 décembre."
+      },
+      {
+       "source_id": "src-s4649-saarprot",
+       "locator": "1949, III, doc. 217, textes de décembre 1947 et janvier 1948",
+       "usage": "Constitution, attributions puis transfert de la représentation française au haut-commissaire."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "1947-12-15",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-07",
+     "valid_from": {
+      "date": "1947-12-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-01-10",
+      "precision": "exacte"
+     },
+     "statut": "autonomie_haut_commissariat_prevu",
+     "proprietes": {
+      "administration_id": "sarre",
+      "controle_id": "france",
+      "note": "Décret français définissant les pouvoirs de contrôle et de veto du haut-commissaire en Sarre."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarprot",
+       "locator": "1949, III, doc. 217, textes de décembre 1947 et janvier 1948",
+       "usage": "Constitution, attributions puis transfert de la représentation française au haut-commissaire."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-08",
+     "valid_from": {
+      "date": "1948-01-10",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-04-01",
+      "precision": "exacte"
+     },
+     "statut": "autonomie_haut_commissariat",
+     "proprietes": {
+      "administration_id": "sarre",
+      "controle_id": "france",
+      "note": "Transfert de la représentation française en Sarre au haut-commissaire."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarprot",
+       "locator": "1949, III, doc. 217, textes de décembre 1947 et janvier 1948",
+       "usage": "Constitution, attributions puis transfert de la représentation française au haut-commissaire."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-09",
+     "valid_from": {
+      "date": "1948-04-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "statut": "autonomie_union_douaniere_france",
+     "proprietes": {
+      "administration_id": "sarre",
+      "controle_id": "france",
+      "note": "Entrée de la Sarre dans l’union douanière avec la France, au-delà du cordon instauré en 1946."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-10",
+     "valid_from": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "autonomie_union_douaniere_france",
+     "proprietes": {
+      "administration_id": "sarre",
+      "controle_id": "france",
+      "note": "Kirrberg, application locale de la nouvelle limite sarroise et levée de barrière à midi. Les sources divergent sur le rattachement de mars."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saarh",
+       "locator": "Modifications et notes 5–6",
+       "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+      },
+      {
+       "source_id": "src-s4649-saar",
+       "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+       "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "Relations, identifiants de chemins et dates dans preuves/controles_ohm.json",
+       "usage": "Reconstitution des tracés datés et contrôle des limites aux changements de statut. Aucun emprunt à une carte politique actuelle."
+      },
+      {
+       "source_id": "src-s4649-lux",
+       "locator": "Licence",
+       "usage": "Licence du segment luxembourgeois mentionné par OHM."
+      },
+      {
+       "source_id": "src-s4649-kirw",
+       "locator": "Q523198, P625",
+       "usage": "Test ponctuel de l’inclusion de Kirrberg. Coordonnée structurée CC0."
+      },
+      {
+       "source_id": "src-s1945-lic",
+       "locator": "CC0 et exceptions",
+       "usage": "Licence de base, sous réserve de chaque segment."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-22",
+      "precision": "exacte"
+     },
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-saarh",
+      "locator": "Modifications et notes 5–6",
+      "usage": "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
+     },
+     "motif_trace": "Kirrberg, application locale de la nouvelle limite sarroise et levée de barrière à midi. Les sources divergent sur le rattachement de mars.",
+     "geometrie_ref": "geom-territoire-de-sarre-1949-04-23",
+     "geometrie_valid_to": {
+      "date": "1956-12-31",
+      "precision": "exacte"
      }
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1946-07",
+       "precision": "mois"
+      },
+      "effet": {
+       "date": "1946-08-01",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-est-admin-pologne",
@@ -1442,8 +2815,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-11-30",
+      "precision": "exacte"
      },
      "statut": "secteur_berlin",
      "proprietes": {
@@ -1473,10 +2846,68 @@
      "date_decision": {
       "date": "1945-08-04",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté.",
+       "sources": [
+        {
+         "source_id": "src-s4649-lec",
+         "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+         "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "secteur_occupe",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "etats_unis",
+      "parent_id": "territoire-de-berlin",
+      "administration_id": "magistrat_berlin_ouest",
+      "note": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1948-11-30",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-berlin-gb",
@@ -1491,8 +2922,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-11-30",
+      "precision": "exacte"
      },
      "statut": "secteur_berlin",
      "proprietes": {
@@ -1522,10 +2953,68 @@
      "date_decision": {
       "date": "1945-08-04",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté.",
+       "sources": [
+        {
+         "source_id": "src-s4649-lec",
+         "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+         "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "secteur_occupe",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "royaume_uni",
+      "parent_id": "territoire-de-berlin",
+      "administration_id": "magistrat_berlin_ouest",
+      "note": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1948-11-30",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-berlin-fr",
@@ -1540,8 +3029,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-11-30",
+      "precision": "exacte"
      },
      "statut": "secteur_berlin",
      "proprietes": {
@@ -1571,10 +3060,68 @@
      "date_decision": {
       "date": "1945-08-04",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté.",
+       "sources": [
+        {
+         "source_id": "src-s4649-lec",
+         "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+         "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "secteur_occupe",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "france",
+      "parent_id": "territoire-de-berlin",
+      "administration_id": "magistrat_berlin_ouest",
+      "note": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1948-11-30",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-de-berlin-su",
@@ -1589,8 +3136,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-11-30",
+      "precision": "exacte"
      },
      "statut": "secteur_berlin",
      "proprietes": {
@@ -1620,10 +3167,68 @@
      "date_decision": {
       "date": "1945-08-04",
       "precision": "exacte"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté.",
+       "sources": [
+        {
+         "source_id": "src-s4649-lec",
+         "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+         "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-11-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "secteur_occupe",
+     "proprietes": {
+      "souverainete_id": "allemagne",
+      "controle_id": "urss",
+      "parent_id": "territoire-de-berlin",
+      "administration_id": "magistrat_berlin_est",
+      "note": "Berlin, scission du Magistrat. Administration distincte à l’Est et siège occidental à Schöneberg, sans trancher la souveraineté."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-lec",
+       "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
+       "usage": "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "effet": {
+       "date": "1948-11-30",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-su-sakhaline-sud",
@@ -1638,8 +3243,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-02-02",
+      "precision": "exacte"
      },
      "statut": "occupation_sovietique",
      "proprietes": {
@@ -1661,10 +3266,137 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Sud de Sakhaline et Kouriles. Organisation administrative soviétique et nationalisation, sans conclusion sur le titre international.",
+       "sources": [
+        {
+         "source_id": "src-s4649-saak1",
+         "locator": "Oblast du sud de Sakhaline",
+         "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+        },
+        {
+         "source_id": "src-s4649-sas1",
+         "locator": "Titre du décret du 2 février",
+         "usage": "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-01-02",
+      "precision": "exacte"
+     },
+     "statut": "administration_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Sud de Sakhaline et Kouriles. Organisation administrative soviétique et nationalisation, sans conclusion sur le titre international."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saak1",
+       "locator": "Oblast du sud de Sakhaline",
+       "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+      },
+      {
+       "source_id": "src-s4649-sas1",
+       "locator": "Titre du décret du 2 février",
+       "usage": "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
+      }
+     ],
+     "date_decision": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1947-01-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-04-01",
+      "precision": "exacte"
+     },
+     "statut": "administration_regionale_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Réunion administrative des territoires du sud à la région de Sakhaline. Le titre sur les îles reste réservé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sas",
+       "locator": "Décret de 1947",
+       "usage": "Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1947-04-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "administration_regionale_ordinaire",
+     "proprietes": {
+      "controle_id": "urss",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Suppression de la direction civile spéciale du sud de Sakhaline. Le titre international reste réservé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sas",
+       "locator": "Décret de 1947",
+       "usage": "Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1946-02-02",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1946-02-02",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-at-vienne",
@@ -1981,8 +3713,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1946-02-02",
+      "precision": "exacte"
      },
      "statut": "occupation_sovietique",
      "proprietes": {
@@ -2010,10 +3742,107 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Sud de Sakhaline et Kouriles. Organisation administrative soviétique et nationalisation, sans conclusion sur le titre international.",
+       "sources": [
+        {
+         "source_id": "src-s4649-saak1",
+         "locator": "Oblast du sud de Sakhaline",
+         "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+        },
+        {
+         "source_id": "src-s4649-sas1",
+         "locator": "Titre du décret du 2 février",
+         "usage": "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
+        }
+       ]
+      }
      }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-01-02",
+      "precision": "exacte"
+     },
+     "statut": "administration_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Sud de Sakhaline et Kouriles. Organisation administrative soviétique et nationalisation, sans conclusion sur le titre international."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-saak1",
+       "locator": "Oblast du sud de Sakhaline",
+       "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+      },
+      {
+       "source_id": "src-s4649-sas1",
+       "locator": "Titre du décret du 2 février",
+       "usage": "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
+      }
+     ],
+     "date_decision": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1947-01-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "administration_regionale_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "administration_id": "urss",
+      "parent_id": "territoire-su-urss",
+      "note": "Réunion administrative des territoires du sud à la région de Sakhaline. Le titre sur les îles reste réservé."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sas",
+       "locator": "Décret de 1947",
+       "usage": "Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1946-02-02",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1946-02-02",
+       "precision": "exacte"
+      }
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   },
   {
    "entite_id": "territoire-it-udine-amg",
@@ -2028,8 +3857,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1947-09-15",
+      "precision": "exacte"
      },
      "statut": "maintien_gouvernement_militaire_allie",
      "proprietes": {
@@ -2050,10 +3879,85 @@
      "date_decision": {
       "date": "",
       "precision": "inconnue"
+     },
+     "fermeture": {
+      "S1946-1949": {
+       "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+       "sources": [
+        {
+         "source_id": "src-onu-traite-italie-1947-art2",
+         "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+         "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+        },
+        {
+         "source_id": "src-s4649-ud",
+         "locator": "Governo Militare Alleato",
+         "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+        },
+        {
+         "source_id": "src-s4649-itpu",
+         "locator": "Fin du gouvernement allié",
+         "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+        },
+        {
+         "source_id": "src-s4649-dod",
+         "locator": "Discours, Rhodes",
+         "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+        }
+       ]
+      }
      }
     }
    ],
-   "relations": []
+   "relations": [],
+   "chronologie": {
+    "S1946-1949": {
+     "dates": {
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "effet": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      }
+     },
+     "fin_entite": {
+      "date": {
+       "date": "1947-09-15",
+       "precision": "exacte"
+      },
+      "decision": {
+       "date": "1947-02-10",
+       "precision": "exacte"
+      },
+      "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+      "sources": [
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-ud",
+        "locator": "Governo Militare Alleato",
+        "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+       },
+       {
+        "source_id": "src-s4649-itpu",
+        "locator": "Fin du gouvernement allié",
+        "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+       },
+       {
+        "source_id": "src-s4649-dod",
+        "locator": "Discours, Rhodes",
+        "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+       }
+      ]
+     },
+     "incertitudes": "Voir réserves et précision de chaque date."
+    }
+   }
   }
  ]
 }

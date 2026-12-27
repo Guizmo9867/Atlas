@@ -107,8 +107,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-04-05",
+            "precision": "exacte"
           },
           "statut": "etat_libere_sauf_bornholm",
           "proprietes": {
@@ -144,7 +144,49 @@
             "locator": "OHM r2851793 · 1944-06-17 → 1999-04-07",
             "usage": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai."
           },
-          "motif_trace": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai."
+          "motif_trace": "Capitulation régionale. Bornholm reste danoise, sous contrôle militaire distinct. La relation nationale couvre le 5 mai.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Bornholm, fin de la présence militaire soviétique et retour au contrôle danois.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-bo",
+                  "locator": "Fin de l’occupation",
+                  "usage": "Fin locale de la présence soviétique."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1946-04-05",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "royaume_libere",
+          "proprietes": {
+            "souverainete_id": "danemark",
+            "administration_id": "danemark",
+            "controle_id": "danemark",
+            "note": "Bornholm, fin de la présence militaire soviétique et retour au contrôle danois."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-bo",
+              "locator": "Fin de l’occupation",
+              "usage": "Fin locale de la présence soviétique."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -161,6 +203,19 @@
             }
           },
           "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-04-05",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -287,8 +342,8 @@
             "precision": "mois"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948-04-01",
+            "precision": "exacte"
           },
           "statut": "territoire_danois",
           "proprietes": {
@@ -330,7 +385,50 @@
             "locator": "OHM r2828341 · 1035 → 1999-04-07",
             "usage": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire."
           },
-          "motif_trace": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire."
+          "motif_trace": "Le départ des réguliers, daté au mois, est inclus dans la période du même périmètre insulaire.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Autonomie interne des Féroé dans le royaume du Danemark. Les fonctions transférées ne comprennent pas la souveraineté.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-far",
+                  "locator": "Loi 137, dispositions finales",
+                  "usage": "Autonomie interne dans le royaume danois au 1er avril 1948."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1948-04-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "territoire_autonome_danois",
+          "proprietes": {
+            "souverainete_id": "danemark",
+            "administration_id": "feroe",
+            "controle_id": "danemark",
+            "parent_id": "territoire-dk-danemark",
+            "note": "Autonomie interne des Féroé dans le royaume du Danemark. Les fonctions transférées ne comprennent pas la souveraineté."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-far",
+              "locator": "Loi 137, dispositions finales",
+              "usage": "Autonomie interne dans le royaume danois au 1er avril 1948."
+            }
+          ],
+          "date_decision": {
+            "date": "1948-03-23",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -347,6 +445,19 @@
             }
           },
           "incertitudes": "Jour non établi. etat-02 · reprise bornée du tracé du Snapshot.  etat-03 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1948-03-23",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1948-04-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -651,8 +762,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-10-07",
+            "precision": "exacte"
           },
           "statut": "republique_independante_non_belligerante",
           "proprietes": {
@@ -688,10 +799,127 @@
               "du": "1944-06-17",
               "au": "1979-06-01"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Keflavík, transfert de l’aéroport à l’Islande. Contrôles de police et douane islandais.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-islad",
+                  "locator": "7 octobre 1946 et 8 avril 1947",
+                  "usage": "Transfert du terrain, puis départ des derniers militaires."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-10-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-04-08",
+            "precision": "exacte"
+          },
+          "statut": "republique_avec_facilites_americaines",
+          "proprietes": {
+            "souverainete_id": "islande",
+            "controle_id": "islande",
+            "note": "Keflavík, transfert de l’aéroport à l’Islande. Contrôles de police et douane islandais."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-islad",
+              "locator": "7 octobre 1946 et 8 avril 1947",
+              "usage": "Transfert du terrain, puis départ des derniers militaires."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2801982",
+              "usage": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2801982",
+            "usage": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial."
+          },
+          "motif_trace": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial.",
+          "geometrie_ref": "geom-territoire-is-islande-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1979-06-01",
+            "precision": "exacte"
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-04-08",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_retrait_troupes_americaines",
+          "proprietes": {
+            "souverainete_id": "islande",
+            "controle_id": "islande",
+            "note": "Départ des derniers militaires américains. L’exploitation civile sous contrat est une question distincte."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-islad",
+              "locator": "7 octobre 1946 et 8 avril 1947",
+              "usage": "Transfert du terrain, puis départ des derniers militaires."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2801982",
+              "usage": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2801982",
+            "usage": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial."
+          },
+          "motif_trace": "OHM r2801982 (1944-06-17 à 1979-06-01). Même relation que celle ayant servi au fond initial.",
+          "geometrie_ref": "geom-territoire-is-islande-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1979-06-01",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-10-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-gb-royaume-uni",
@@ -1044,8 +1272,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-04-18",
+            "precision": "exacte"
           },
           "statut": "etat_neutre",
           "proprietes": {
@@ -1076,10 +1304,83 @@
               "du": "1937-12-29",
               "au": "2006-04-04"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Entrée en vigueur du Republic of Ireland Act. La République d’Irlande est une description de l’État. Maintien du nom Irlande.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-irx",
+                  "locator": "Commencement, Whole Act",
+                  "usage": "Effet de la loi, changement de description de l’État. Irlande reste son nom."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1949-04-18",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique",
+          "proprietes": {
+            "souverainete_id": "irlande",
+            "controle_id": "irlande",
+            "regime_id": "republique",
+            "note": "Entrée en vigueur du Republic of Ireland Act. La République d’Irlande est une description de l’État. Maintien du nom Irlande."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-irx",
+              "locator": "Commencement, Whole Act",
+              "usage": "Effet de la loi, changement de description de l’État. Irlande reste son nom."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2692985",
+              "usage": "OHM r2692985 (1937-12-29 à 2006-04-04). Même relation que celle ayant servi au fond initial."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2692985",
+            "usage": "OHM r2692985 (1937-12-29 à 2006-04-04). Même relation que celle ayant servi au fond initial."
+          },
+          "motif_trace": "OHM r2692985 (1937-12-29 à 2006-04-04). Même relation que celle ayant servi au fond initial.",
+          "geometrie_ref": "geom-territoire-ie-irlande-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "2006-04-04",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1949-04-18",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-fr-france",
@@ -1177,8 +1478,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-10-27",
+            "precision": "exacte"
           },
           "statut": "republique_liberee",
           "proprietes": {
@@ -1235,7 +1536,169 @@
             "locator": "OHM r2696301 · 1945-04-22 → 1946-03-14 · r2696299 et r2696301, 694 chemins et rôles identiques",
             "usage": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément."
           },
-          "motif_trace": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément."
+          "motif_trace": "Le contour juridique français est confirmé à partir du 22 avril par 694 chemins identiques. La disparition des poches est traitée séparément.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Promulgation de la Constitution de la IVe République. Les institutions se mettent en place progressivement.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-frx",
+                  "locator": "Promulgation",
+                  "usage": "Constitution de la IVe République, distinguer la mise en place progressive des organes."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1946-10-27",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "quatrieme_republique",
+          "proprietes": {
+            "souverainete_id": "france",
+            "administration_id": "france",
+            "controle_id": "france",
+            "regime_id": "quatrieme_republique",
+            "note": "Promulgation de la Constitution de la IVe République. Les institutions se mettent en place progressivement."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-frx",
+              "locator": "Promulgation",
+              "usage": "Constitution de la IVe République, distinguer la mise en place progressive des organes."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1949-04-23",
+            "precision": "exacte"
+          },
+          "statut": "quatrieme_republique",
+          "proprietes": {
+            "souverainete_id": "france",
+            "administration_id": "france",
+            "controle_id": "france",
+            "regime_id": "quatrieme_republique",
+            "note": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+          },
+          "sources": [
+            {
+              "source_id": "src-onu-traite-italie-1947-art2",
+              "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+              "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+            },
+            {
+              "source_id": "src-s4649-ud",
+              "locator": "Governo Militare Alleato",
+              "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+            },
+            {
+              "source_id": "src-s4649-itpu",
+              "locator": "Fin du gouvernement allié",
+              "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+            },
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-onu-traite-italie-1947-art2",
+            "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+            "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+          },
+          "motif_trace": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1949-04-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "quatrieme_republique",
+          "proprietes": {
+            "souverainete_id": "france",
+            "administration_id": "france",
+            "controle_id": "france",
+            "regime_id": "quatrieme_republique",
+            "note": "Forêt du Mundat, vallée du Buchbach. Ordonnance 212. Administration provisoire, sans préjuger du règlement définitif."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-be",
+              "locator": "1949, III, doc. 196, note",
+              "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+            },
+            {
+              "source_id": "src-s4649-bfr",
+              "locator": "1949, III, doc. 193, clauses et commissions",
+              "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+            },
+            {
+              "source_id": "src-s4649-net",
+              "locator": "Légende historique",
+              "usage": "Prise en charge du Selfkant, hors Saeffelen."
+            },
+            {
+              "source_id": "src-s4649-net1",
+              "locator": "Légende historique",
+              "usage": "Administration néerlandaise d’Elten."
+            },
+            {
+              "source_id": "src-s4649-belg",
+              "locator": "Administration de Paul Bolle",
+              "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+            },
+            {
+              "source_id": "src-sip-lu-kammerwald-1949",
+              "locator": "PDF p. 6, Roth",
+              "usage": "Exception de Roth à la reprise du 23 avril."
+            },
+            {
+              "source_id": "src-s4649-saar",
+              "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+              "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+            }
+          ],
+          "date_decision": {
+            "date": "1949-03-22",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-be",
+            "locator": "1949, III, doc. 196, note",
+            "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+          },
+          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
         }
       ],
       "relations": [],
@@ -1252,6 +1715,19 @@
             }
           },
           "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-10-27",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -1663,8 +2139,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-04-23",
+            "precision": "exacte"
           },
           "statut": "etat_libere",
           "proprietes": {
@@ -1710,7 +2186,115 @@
             "locator": "OHM r2692857 · 1945 → 1987-10-06 · r2800293 et r2692857, 190 chemins et rôles identiques",
             "usage": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945."
           },
-          "motif_trace": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945."
+          "motif_trace": "Recul du saillant des Ardennes. Le contour belge inclut déjà les cantons de l’Est et les 190 chemins concordent avec la version de 1945.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-be",
+                  "locator": "1949, III, doc. 196, note",
+                  "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+                },
+                {
+                  "source_id": "src-s4649-bfr",
+                  "locator": "1949, III, doc. 193, clauses et commissions",
+                  "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+                },
+                {
+                  "source_id": "src-s4649-net",
+                  "locator": "Légende historique",
+                  "usage": "Prise en charge du Selfkant, hors Saeffelen."
+                },
+                {
+                  "source_id": "src-s4649-net1",
+                  "locator": "Légende historique",
+                  "usage": "Administration néerlandaise d’Elten."
+                },
+                {
+                  "source_id": "src-s4649-belg",
+                  "locator": "Administration de Paul Bolle",
+                  "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+                },
+                {
+                  "source_id": "src-sip-lu-kammerwald-1949",
+                  "locator": "PDF p. 6, Roth",
+                  "usage": "Exception de Roth à la reprise du 23 avril."
+                },
+                {
+                  "source_id": "src-s4649-saar",
+                  "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+                  "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1949-04-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "belgique",
+            "administration_id": "belgique",
+            "controle_id": "belgique",
+            "note": "Bildchen, Losheim, Losheimergraben et Hemmeres, entre autres secteurs retenus après réduction du projet. Administration provisoire, sans préjuger du règlement définitif."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-be",
+              "locator": "1949, III, doc. 196, note",
+              "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+            },
+            {
+              "source_id": "src-s4649-bfr",
+              "locator": "1949, III, doc. 193, clauses et commissions",
+              "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+            },
+            {
+              "source_id": "src-s4649-net",
+              "locator": "Légende historique",
+              "usage": "Prise en charge du Selfkant, hors Saeffelen."
+            },
+            {
+              "source_id": "src-s4649-net1",
+              "locator": "Légende historique",
+              "usage": "Administration néerlandaise d’Elten."
+            },
+            {
+              "source_id": "src-s4649-belg",
+              "locator": "Administration de Paul Bolle",
+              "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+            },
+            {
+              "source_id": "src-sip-lu-kammerwald-1949",
+              "locator": "PDF p. 6, Roth",
+              "usage": "Exception de Roth à la reprise du 23 avril."
+            },
+            {
+              "source_id": "src-s4649-saar",
+              "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+              "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+            }
+          ],
+          "date_decision": {
+            "date": "1949-03-22",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-be",
+            "locator": "1949, III, doc. 196, note",
+            "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+          },
+          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
         }
       ],
       "relations": [],
@@ -1727,6 +2311,19 @@
             }
           },
           "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1949-03-22",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1949-04-23",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -1899,8 +2496,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-04-23",
+            "precision": "exacte"
           },
           "statut": "etat_libere",
           "proprietes": {
@@ -1941,7 +2538,115 @@
             "locator": "OHM r2692839 · 1945 → 2007 · r2748545 et r2692839, 56 chemins et rôles identiques",
             "usage": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants."
           },
-          "motif_trace": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants."
+          "motif_trace": "Vianden marque la fin du saillant. Le gouvernement confirme la continuité de la frontière, avec 56 chemins concordants.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-be",
+                  "locator": "1949, III, doc. 196, note",
+                  "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+                },
+                {
+                  "source_id": "src-s4649-bfr",
+                  "locator": "1949, III, doc. 193, clauses et commissions",
+                  "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+                },
+                {
+                  "source_id": "src-s4649-net",
+                  "locator": "Légende historique",
+                  "usage": "Prise en charge du Selfkant, hors Saeffelen."
+                },
+                {
+                  "source_id": "src-s4649-net1",
+                  "locator": "Légende historique",
+                  "usage": "Administration néerlandaise d’Elten."
+                },
+                {
+                  "source_id": "src-s4649-belg",
+                  "locator": "Administration de Paul Bolle",
+                  "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+                },
+                {
+                  "source_id": "src-sip-lu-kammerwald-1949",
+                  "locator": "PDF p. 6, Roth",
+                  "usage": "Exception de Roth à la reprise du 23 avril."
+                },
+                {
+                  "source_id": "src-s4649-saar",
+                  "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+                  "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1949-04-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "luxembourg",
+            "administration_id": "luxembourg",
+            "controle_id": "luxembourg",
+            "note": "Kammerwald, avec report pour Roth. Administration provisoire, sans préjuger du règlement définitif."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-be",
+              "locator": "1949, III, doc. 196, note",
+              "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+            },
+            {
+              "source_id": "src-s4649-bfr",
+              "locator": "1949, III, doc. 193, clauses et commissions",
+              "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+            },
+            {
+              "source_id": "src-s4649-net",
+              "locator": "Légende historique",
+              "usage": "Prise en charge du Selfkant, hors Saeffelen."
+            },
+            {
+              "source_id": "src-s4649-net1",
+              "locator": "Légende historique",
+              "usage": "Administration néerlandaise d’Elten."
+            },
+            {
+              "source_id": "src-s4649-belg",
+              "locator": "Administration de Paul Bolle",
+              "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+            },
+            {
+              "source_id": "src-sip-lu-kammerwald-1949",
+              "locator": "PDF p. 6, Roth",
+              "usage": "Exception de Roth à la reprise du 23 avril."
+            },
+            {
+              "source_id": "src-s4649-saar",
+              "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+              "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+            }
+          ],
+          "date_decision": {
+            "date": "1949-03-22",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-be",
+            "locator": "1949, III, doc. 196, note",
+            "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+          },
+          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
         }
       ],
       "relations": [],
@@ -1958,6 +2663,19 @@
             }
           },
           "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1949-03-22",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1949-04-23",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -2140,8 +2858,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-04-23",
+            "precision": "exacte"
           },
           "statut": "etat_libere",
           "proprietes": {
@@ -2182,7 +2900,115 @@
             "locator": "OHM r2883430 · 1848-10-14 → 1949-04-23",
             "usage": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel."
           },
-          "motif_trace": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel."
+          "motif_trace": "Capitulation de mai. La relation néerlandaise couvre les deux côtés de la date, sans généraliser la fin des combats de Texel.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-be",
+                  "locator": "1949, III, doc. 196, note",
+                  "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+                },
+                {
+                  "source_id": "src-s4649-bfr",
+                  "locator": "1949, III, doc. 193, clauses et commissions",
+                  "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+                },
+                {
+                  "source_id": "src-s4649-net",
+                  "locator": "Légende historique",
+                  "usage": "Prise en charge du Selfkant, hors Saeffelen."
+                },
+                {
+                  "source_id": "src-s4649-net1",
+                  "locator": "Légende historique",
+                  "usage": "Administration néerlandaise d’Elten."
+                },
+                {
+                  "source_id": "src-s4649-belg",
+                  "locator": "Administration de Paul Bolle",
+                  "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+                },
+                {
+                  "source_id": "src-sip-lu-kammerwald-1949",
+                  "locator": "PDF p. 6, Roth",
+                  "usage": "Exception de Roth à la reprise du 23 avril."
+                },
+                {
+                  "source_id": "src-s4649-saar",
+                  "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+                  "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1949-04-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "etat_libere",
+          "proprietes": {
+            "souverainete_id": "pays_bas",
+            "administration_id": "pays_bas",
+            "controle_id": "pays_bas",
+            "note": "Elten et Selfkant, hors Saeffelen. Administration provisoire, sans préjuger du règlement définitif."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-be",
+              "locator": "1949, III, doc. 196, note",
+              "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+            },
+            {
+              "source_id": "src-s4649-bfr",
+              "locator": "1949, III, doc. 193, clauses et commissions",
+              "usage": "Protocole concernant les frontières occidentales, sous réserve de l’exécution locale."
+            },
+            {
+              "source_id": "src-s4649-net",
+              "locator": "Légende historique",
+              "usage": "Prise en charge du Selfkant, hors Saeffelen."
+            },
+            {
+              "source_id": "src-s4649-net1",
+              "locator": "Légende historique",
+              "usage": "Administration néerlandaise d’Elten."
+            },
+            {
+              "source_id": "src-s4649-belg",
+              "locator": "Administration de Paul Bolle",
+              "usage": "Préparation de la gestion belge, à distinguer du transfert effectif."
+            },
+            {
+              "source_id": "src-sip-lu-kammerwald-1949",
+              "locator": "PDF p. 6, Roth",
+              "usage": "Exception de Roth à la reprise du 23 avril."
+            },
+            {
+              "source_id": "src-s4649-saar",
+              "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
+              "usage": "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
+            }
+          ],
+          "date_decision": {
+            "date": "1949-03-22",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-be",
+            "locator": "1949, III, doc. 196, note",
+            "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+          },
+          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
         }
       ],
       "relations": [],
@@ -2199,6 +3025,19 @@
             }
           },
           "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1949-03-22",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1949-04-23",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },

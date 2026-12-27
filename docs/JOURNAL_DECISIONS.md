@@ -583,3 +583,10 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 ## 27/12/2026 — S1946-1949 lancé
 
 - Feu vert de Guizmo pour le ratissage 1946 → 1949 (Ether). On note seulement ce qui bouge ; frontières d'abord, puis noms de villes et capitales ; intégration manuelle en conversation, boucle en pause. Note : `docs/pour_ether/2026-12-27_S1946-1949_feu_vert.md`.
+
+## 27/12/2026 — S1946-1949 intégré (cycle 1)
+
+- Lot d'Ether intégré en conversation avec Guizmo : 86 jalons, 70 états fermés, 116 ajoutés, 3 relations, 8 entités nouvelles, 4 tracés, 81 sources ajoutées et 11 complétées. Validateur : 0 erreur.
+- Importeur (QS1946-1949-01) : il cherche aussi les entités des lots S précédents (`data/chronologie/*_nouvelles_entites.json`), réécrit chaque état dans son fichier d'origine et refuse les identifiants en double.
+- Carte jusqu'au 31/12/1949. Avec la règle du squelette continu : au 31/12/1949, 9 contours documentés, 34 repris sans changement connu, 14 « à redessiner ».
+- Sources : 7 pièces prioritaires relues (4 ok, 2 limites, 1 non vérifiée : PDF trop long) dans `data/sources/verifications_claude/2026-12-27_S1946-1949.json`.

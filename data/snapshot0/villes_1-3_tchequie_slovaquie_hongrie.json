@@ -647,8 +647,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947",
+            "precision": "annee"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -694,10 +694,82 @@
               "locator": "Notice SOA.141757 ouverte dans le navigateur ; tableau Vydáno et exemplaire SOkA Děčín : Dresden, Deutsche Reichs-Postreklame, 1942 ; cote R 800 /42.",
               "usage": "nom à la date"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Tetschen-Bodenbach → Děčín. Retrait de Podmokly du nom composé. Le nom intermédiaire tchèque est attesté avant cette borne.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-decin",
+                  "locator": "Nom du doublet",
+                  "usage": "Disparition de Podmokly dans le nom composé. Date à l’année."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1947",
+            "precision": "annee"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "nom": "Děčín",
+            "importance_atlas": "B",
+            "roles": [
+              "rail",
+              "port_fluvial",
+              "industrie"
+            ],
+            "note": "Tetschen-Bodenbach → Děčín. Retrait de Podmokly du nom composé. Le nom intermédiaire tchèque est attesté avant cette borne."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-decin",
+              "locator": "Nom du doublet",
+              "usage": "Disparition de Podmokly dans le nom composé. Date à l’année."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q146307",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              14.1961,
+              50.7736
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1947",
+              "precision": "annee"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-cz-cheb",
@@ -2157,8 +2229,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948",
+            "precision": "annee"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -2196,10 +2268,80 @@
               "locator": "Historique : changement de nom le 26 juin 1948, de Parkan à Štúrovo ; formes historiques Párkány/Parkan.",
               "usage": "contexte (situation, nom ou périmètre) (lecture partielle)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Párkány → Štúrovo. Le nom local antérieur est Parkan. Párkány est la forme hongroise du fond.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-slo3",
+                  "locator": "Histoire du nom",
+                  "usage": "Changement à l’année. Le nom hongrois ne date pas la fin de Parkan."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1948",
+            "precision": "annee"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "C",
+            "roles": [
+              "rail"
+            ],
+            "nom": "Štúrovo",
+            "note": "Párkány → Štúrovo. Le nom local antérieur est Parkan. Párkány est la forme hongroise du fond."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-slo3",
+              "locator": "Histoire du nom",
+              "usage": "Changement à l’année. Le nom hongrois ne date pas la fin de Parkan."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q60038",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              18.7181,
+              47.7992
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1948",
+              "precision": "annee"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-sk-trencin",

@@ -1,0 +1,829 @@
+{
+ "metadata_lot": {
+  "lot": "S1946-1949",
+  "periode": [
+   "1946-01-01",
+   "1949-12-31"
+  ],
+  "cycle": 1,
+  "mode": "manuel",
+  "date_controle": "1950-01-01",
+  "base": "ce6b86b",
+  "integration_automatique_autorisee": false,
+  "statut": "integre_par_claude",
+  "date_integration": "2026-12-27",
+  "note": "Entités nées pendant la période du lot S1946-1949 (série S). Les changements des entités déjà présentes sont dans leurs fichiers d'origine."
+ },
+ "entites": [
+  {
+   "entite_id": "territoire-de-bizone",
+   "type_entite": "territoire",
+   "nom": "Bizone anglo-américaine",
+   "nom_court": "Bizone",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1947-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "statut": "union_economique_zones",
+     "proprietes": {
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni"
+      ],
+      "note": "Mise en commun économique des zones américaine et britannique. Chaînes militaires distinctes, Berlin hors union."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-leb",
+       "locator": "1er janvier",
+       "usage": "Union économique des zones américaine et britannique."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "statut": "union_economique_fusion_decidee",
+     "proprietes": {
+      "parent_id": "territoire-de-allemagne",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni"
+      ],
+      "note": "Washington. Décision de fusion tripartite à l’ouest. Activation différée au nouveau régime d’occupation."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      },
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": [
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-us",
+     "note": "Organisation commune au-dessus de la zone"
+    },
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-gb",
+     "note": "Organisation commune au-dessus de la zone"
+    }
+   ],
+   "chronologie": {
+    "S1946-1949": {
+     "fin_entite": {
+      "date": {
+       "date": "1949-09-21",
+       "precision": "exacte"
+      },
+      "motif": "Entrée en vigueur du statut d’occupation à l’Ouest et installation de la Haute Commission. Borne opérationnelle retenue pour le passage de la Bizone économique au contrôle tripartite. Droits alliés maintenus.",
+      "sources": [
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-s4649-tru",
+        "locator": "Négociations de Washington",
+        "usage": "Création décidée à Washington, portée occidentale."
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "entite_id": "territoire-ts-trieste",
+   "type_entite": "territoire",
+   "nom": "Territoire libre de Trieste",
+   "nom_court": "Trieste",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "territoire_libre_regime_provisoire",
+     "proprietes": {
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "yougoslavie"
+      ],
+      "note": "Territoire libre de Trieste, fin de la souveraineté italienne. Régime provisoire de deux zones militaires en l’absence du gouverneur prévu. Les anciennes zones juliennes ne sont pas reconduites."
+     },
+     "sources": [
+      {
+       "source_id": "src-onu-traite-italie-1947-art2",
+       "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+       "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+      },
+      {
+       "source_id": "src-s4649-mir1",
+       "locator": "1947, IV, doc. 90",
+       "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+      },
+      {
+       "source_id": "src-s4649-tr1",
+       "locator": "1952–1954, VIII, doc. 130",
+       "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+      },
+      {
+       "source_id": "src-s4649-ud",
+       "locator": "Governo Militare Alleato",
+       "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+      }
+     ],
+     "date_decision": {
+      "date": "1947-02-10",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": [
+    {
+     "type": "detache_de",
+     "cible_type": "entite",
+     "cible_id": "territoire-it-italie",
+     "note": "Changement de rattachement territorial."
+    }
+   ]
+  },
+  {
+   "entite_id": "territoire-ts-zone-a",
+   "type_entite": "territoire",
+   "nom": "Territoire libre de Trieste, zone A",
+   "nom_court": "Territoire libre de Trieste, zone A",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_militaire_provisoire",
+     "proprietes": {
+      "parent_id": "territoire-ts-trieste",
+      "administration_id": "allies_occidentaux",
+      "controle_id": "allies_occidentaux",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni"
+      ],
+      "note": "Territoire libre de Trieste, fin de la souveraineté italienne. Régime provisoire de deux zones militaires en l’absence du gouverneur prévu. Les anciennes zones juliennes ne sont pas reconduites."
+     },
+     "sources": [
+      {
+       "source_id": "src-onu-traite-italie-1947-art2",
+       "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+       "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+      },
+      {
+       "source_id": "src-s4649-mir1",
+       "locator": "1947, IV, doc. 90",
+       "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+      },
+      {
+       "source_id": "src-s4649-tr1",
+       "locator": "1952–1954, VIII, doc. 130",
+       "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+      },
+      {
+       "source_id": "src-s4649-ud",
+       "locator": "Governo Militare Alleato",
+       "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+      }
+     ],
+     "date_decision": {
+      "date": "1947-02-10",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-ts-zone-b",
+   "type_entite": "territoire",
+   "nom": "Territoire libre de Trieste, zone B",
+   "nom_court": "Territoire libre de Trieste, zone B",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "zone_militaire_provisoire",
+     "proprietes": {
+      "parent_id": "territoire-ts-trieste",
+      "administration_id": "yougoslavie",
+      "controle_id": "yougoslavie",
+      "note": "Territoire libre de Trieste, fin de la souveraineté italienne. Régime provisoire de deux zones militaires en l’absence du gouverneur prévu. Les anciennes zones juliennes ne sont pas reconduites."
+     },
+     "sources": [
+      {
+       "source_id": "src-onu-traite-italie-1947-art2",
+       "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+       "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+      },
+      {
+       "source_id": "src-s4649-mir1",
+       "locator": "1947, IV, doc. 90",
+       "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+      },
+      {
+       "source_id": "src-s4649-tr1",
+       "locator": "1952–1954, VIII, doc. 130",
+       "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+      },
+      {
+       "source_id": "src-s4649-ud",
+       "locator": "Governo Militare Alleato",
+       "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+      }
+     ],
+     "date_decision": {
+      "date": "1947-02-10",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-de-rfa",
+   "type_entite": "territoire",
+   "nom": "République fédérale d’Allemagne",
+   "nom_court": "RFA",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-05-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-07",
+      "precision": "exacte"
+     },
+     "statut": "etat_federal_sous_droits_allies",
+     "proprietes": {
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "siege_id": "ville-de-bonn",
+      "regime_id": "republique_federale",
+      "note": "Promulgation de la Loi fondamentale à Bonn. Naissance de la République fédérale dans les trois zones occidentales, hors Sarre, avec statut particulier de Berlin. Le 23 désigne la promulgation au terme de laquelle la loi prend effet."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-grizo",
+       "locator": "Basic Law",
+       "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+      },
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-bergen",
+       "locator": "1949, III, doc. 183",
+       "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+      },
+      {
+       "source_id": "src-s4649-brdb",
+       "locator": "Scrutins des 10 mai et 3 novembre",
+       "usage": "Choix provisoire et confirmation du siège fédéral."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-05-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "statut": "etat_federal_parlement_constitue",
+     "proprietes": {
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "siege_id": "ville-de-bonn",
+      "regime_id": "republique_federale",
+      "note": "Le Bundestag et le Bundesrat se réunissent à Bonn. Siège parlementaire effectif, encore provisoire."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-bonnseat",
+       "locator": "Réunion du 7 septembre",
+       "usage": "Première réunion du Parlement à Bonn."
+      },
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-11-03",
+      "precision": "exacte"
+     },
+     "statut": "etat_federal_statut_occupation",
+     "proprietes": {
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "siege_id": "ville-de-bonn",
+      "regime_id": "republique_federale",
+      "note": "Entrée en vigueur du statut d’occupation à l’Ouest et installation de la Haute Commission. Borne opérationnelle retenue pour le passage de la Bizone économique au contrôle tripartite. Droits alliés maintenus."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1949-11-03",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "etat_federal_statut_occupation",
+     "proprietes": {
+      "administration_id": "rfa",
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "siege_id": "ville-de-bonn",
+      "regime_id": "republique_federale",
+      "note": "Le Bundestag confirme le choix de Bonn comme siège provisoire des organes fédéraux."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-brdb",
+       "locator": "Scrutins des 10 mai et 3 novembre",
+       "usage": "Choix provisoire et confirmation du siège fédéral."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": [
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-fr",
+     "note": "L’État constitué modifie le cadre administratif de la zone, sans éteindre les droits alliés."
+    },
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-us",
+     "note": "L’État constitué modifie le cadre administratif de la zone, sans éteindre les droits alliés."
+    },
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-gb",
+     "note": "L’État constitué modifie le cadre administratif de la zone, sans éteindre les droits alliés."
+    }
+   ]
+  },
+  {
+   "entite_id": "territoire-de-trizone",
+   "type_entite": "territoire",
+   "nom": "Zones occidentales sous contrôle tripartite",
+   "nom_court": "Trizone",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-09-21",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "controle_tripartite_occidental",
+     "proprietes": {
+      "puissances": [
+       "etats_unis",
+       "royaume_uni",
+       "france"
+      ],
+      "administration_id": "rfa",
+      "note": "Échelon du contrôle allié à l’Ouest. La fédération assure l’administration allemande. Berlin en reste distinct."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-sz",
+       "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+       "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+      },
+      {
+       "source_id": "src-s4649-tru",
+       "locator": "Négociations de Washington",
+       "usage": "Création décidée à Washington, portée occidentale."
+      }
+     ],
+     "date_decision": {
+      "date": "1949-04-08",
+      "precision": "exacte"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": [
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-fr",
+     "note": "Organisation commune au-dessus de la zone"
+    },
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-us",
+     "note": "Organisation commune au-dessus de la zone"
+    },
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-gb",
+     "note": "Organisation commune au-dessus de la zone"
+    },
+    {
+     "type": "suit",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-bizone",
+     "note": "Passage du régime bizonal au contrôle tripartite."
+    }
+   ]
+  },
+  {
+   "entite_id": "territoire-de-rda",
+   "type_entite": "territoire",
+   "nom": "République démocratique allemande",
+   "nom_court": "RDA",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-10-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-10-10",
+      "precision": "exacte"
+     },
+     "statut": "etat_sous_occupation_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "siege_id": "ville-de-berlin",
+      "capitale_id": "ville-de-berlin",
+      "regime_id": "republique_democratique",
+      "note": "Création de la République démocratique allemande, Berlin désignée dans la Constitution. Siège réel à Berlin-Est, statut allié de la ville maintenu."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      },
+      {
+       "source_id": "src-s4649-dber",
+       "locator": "7 octobre 1949, art. 2",
+       "usage": "Formule constitutionnelle, ne règle pas les droits alliés."
+      },
+      {
+       "source_id": "src-s4649-berdd",
+       "locator": "Ost-Berlin",
+       "usage": "Siège oriental, sous statut allié particulier."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-10-10",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "etat_sous_controle_sovietique",
+     "proprietes": {
+      "controle_id": "urss",
+      "siege_id": "ville-de-berlin",
+      "capitale_id": "ville-de-berlin",
+      "regime_id": "republique_democratique",
+      "administration_id": "rda",
+      "note": "Transfert des fonctions administratives de la SMAD aux autorités de la RDA. La commission soviétique conserve le contrôle."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "trace_inchange": null
+    }
+   ],
+   "relations": [
+    {
+     "type": "modifie",
+     "cible_type": "entite",
+     "cible_id": "territoire-de-zone-su",
+     "note": "L’État constitué modifie le cadre administratif de la zone, sans éteindre les droits alliés."
+    }
+   ]
+  },
+  {
+   "entite_id": "ville-de-bonn",
+   "type_entite": "ville",
+   "nom": "Bonn",
+   "nom_court": "Bonn",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-05-10",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-07",
+      "precision": "exacte"
+     },
+     "statut": "siege_provisoire_designe",
+     "proprietes": {
+      "nom": "Bonn",
+      "importance_atlas": "A",
+      "roles": [
+       "administration"
+      ],
+      "note": "Choix provisoire de Bonn par le Conseil parlementaire. Le point repère le siège retenu, avant l’ouverture du Parlement fédéral."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-brdb",
+       "locator": "Scrutins des 10 mai et 3 novembre",
+       "usage": "Choix provisoire et confirmation du siège fédéral."
+      },
+      {
+       "source_id": "src-s4649-bonn",
+       "locator": "Q586, P625",
+       "usage": "Coordonnées de repérage uniquement. Donnée structurée CC0."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "geometrie": {
+      "type": "Point",
+      "coordinates": [
+       7.102222,
+       50.735278
+      ]
+     }
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-11-03",
+      "precision": "exacte"
+     },
+     "statut": "siege_parlementaire_provisoire",
+     "proprietes": {
+      "nom": "Bonn",
+      "importance_atlas": "A",
+      "roles": [
+       "capitale",
+       "administration"
+      ],
+      "capitale": "nationale",
+      "note": "Bonn, installation du Parlement fédéral. Rang fonctionnel provisoire."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-bonnseat",
+       "locator": "Réunion du 7 septembre",
+       "usage": "Première réunion du Parlement à Bonn."
+      },
+      {
+       "source_id": "src-s4649-bonn",
+       "locator": "Q586, P625",
+       "usage": "Coordonnées de repérage uniquement. Donnée structurée CC0."
+      },
+      {
+       "source_id": "src-s4649-led",
+       "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+       "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "geometrie": {
+      "type": "Point",
+      "coordinates": [
+       7.102222,
+       50.735278
+      ]
+     }
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1949-11-03",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "siege_federal_provisoire_confirme",
+     "proprietes": {
+      "nom": "Bonn",
+      "importance_atlas": "A",
+      "roles": [
+       "capitale",
+       "administration"
+      ],
+      "capitale": "nationale",
+      "note": "Bonn, confirmation du siège fédéral provisoire par le Bundestag."
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-brdb",
+       "locator": "Scrutins des 10 mai et 3 novembre",
+       "usage": "Choix provisoire et confirmation du siège fédéral."
+      },
+      {
+       "source_id": "src-s4649-bonn",
+       "locator": "Q586, P625",
+       "usage": "Coordonnées de repérage uniquement. Donnée structurée CC0."
+      }
+     ],
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "geometrie": {
+      "type": "Point",
+      "coordinates": [
+       7.102222,
+       50.735278
+      ]
+     }
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

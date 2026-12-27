@@ -67,8 +67,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-10-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -105,10 +105,105 @@
               "locator": "Section Entstehung und Funktion ; raccordement S-Bahn 1939",
               "usage": "preuve locale : rail"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Création de la République démocratique allemande, Berlin désignée dans la Constitution. Siège réel à Berlin-Est, statut allié de la ville maintenu.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-led",
+                  "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+                  "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+                },
+                {
+                  "source_id": "src-s4649-dber",
+                  "locator": "7 octobre 1949, art. 2",
+                  "usage": "Formule constitutionnelle, ne règle pas les droits alliés."
+                },
+                {
+                  "source_id": "src-s4649-berdd",
+                  "locator": "Ost-Berlin",
+                  "usage": "Siège oriental, sous statut allié particulier."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1949-10-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "capitale_designee_siege_oriental",
+          "proprietes": {
+            "importance_atlas": "A",
+            "capitale": "nationale",
+            "roles": [
+              "capitale",
+              "rail",
+              "industrie",
+              "administration"
+            ],
+            "nom": "Berlin",
+            "portee_capitale": "Désignation RDA, siège effectif limité à Berlin-Est. Aucun transfert des quatre secteurs.",
+            "note": "Création de la République démocratique allemande, Berlin désignée dans la Constitution. Siège réel à Berlin-Est, statut allié de la ville maintenu."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-led",
+              "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+              "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+            },
+            {
+              "source_id": "src-s4649-dber",
+              "locator": "7 octobre 1949, art. 2",
+              "usage": "Formule constitutionnelle, ne règle pas les droits alliés."
+            },
+            {
+              "source_id": "src-s4649-berdd",
+              "locator": "Ost-Berlin",
+              "usage": "Siège oriental, sous statut allié particulier."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q64",
+              "usage": "position (coordonnées)"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              13.3833,
+              52.5167
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1949-10-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-de-hamburg",

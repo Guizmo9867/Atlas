@@ -1656,8 +1656,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-12-19",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -1691,10 +1691,81 @@
               "locator": "Q6506 — P625 ; 2026-10-04_ether_WD_choix.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Varna → Stalin. Décret 967 du 19. Cérémonie du 20 distincte.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-pern",
+                  "locator": "Décret 967",
+                  "usage": "Décret de changement de nom et cérémonie le lendemain."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1949-12-19",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "port_maritime",
+              "rail"
+            ],
+            "nom": "Stalin",
+            "note": "Varna → Stalin. Décret 967 du 19. Cérémonie du 20 distincte."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-pern",
+              "locator": "Décret 967",
+              "usage": "Décret de changement de nom et cérémonie le lendemain."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q6506 — P625 ; 2026-10-04_ether_WD_choix.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "1949-12-17",
+            "precision": "exacte"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              27.91108,
+              43.211375
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1949-12-17",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1949-12-19",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-bg-sofia",
@@ -8056,8 +8127,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-07-13",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -8091,10 +8162,83 @@
               "locator": "Q23564 — P625 ; 2026-10-04_ether_WD_groupe_160.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Podgorica → Titograd. Siège de la république fédérée du Monténégro selon la ville.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-tit",
+                  "locator": "Titograd",
+                  "usage": "Nom et siège fédéré au Monténégro."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-07-13",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "industrie",
+              "rail",
+              "capitale"
+            ],
+            "nom": "Titograd",
+            "capitale": "federee",
+            "note": "Podgorica → Titograd. Siège de la république fédérée du Monténégro selon la ville."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-tit",
+              "locator": "Titograd",
+              "usage": "Nom et siège fédéré au Monténégro."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q23564 — P625 ; 2026-10-04_ether_WD_groupe_160.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              19.262778,
+              42.441389
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-07-13",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-me-niksic",
@@ -8254,8 +8398,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948-02-28",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -8292,10 +8436,83 @@
               "locator": "Q1647 — P625 ; 2026-10-04_ether_WD_groupe_160.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Fiume → Rijeka. Unification sous ce nom, sans dater le premier usage croate.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-rie",
+                  "locator": "Réunion de Rijeka et de Sušak",
+                  "usage": "Unification formelle sous le nom Rijeka."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1948-02-28",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "administration",
+              "industrie",
+              "port_maritime",
+              "rail"
+            ],
+            "nom": "Rijeka",
+            "note": "Fiume → Rijeka. Unification sous ce nom, sans dater le premier usage croate."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-rie",
+              "locator": "Réunion de Rijeka et de Sušak",
+              "usage": "Unification formelle sous le nom Rijeka."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1647 — P625 ; 2026-10-04_ether_WD_groupe_160.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              14.433333,
+              45.333333
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1948-02-28",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-al-tirana",
@@ -8979,8 +9196,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948-02-28",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9014,10 +9231,89 @@
               "locator": "Q1294457 — P625 ; 2026-10-04_ether_WD_choix.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Sušak perd son autonomie municipale lors de la réunion à Rijeka. Le point devient un repère de quartier.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-rie",
+                  "locator": "Réunion de Rijeka et de Sušak",
+                  "usage": "Unification formelle sous le nom Rijeka."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1948-02-28",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "quartier_rattache",
+          "proprietes": {
+            "importance_atlas": "C",
+            "roles": [
+              "industrie",
+              "rail"
+            ],
+            "nom": "Sušak",
+            "ville_rattachement_id": "ville-hr-rijeka",
+            "note": "Sušak perd son autonomie municipale lors de la réunion à Rijeka. Le point devient un repère de quartier."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-rie",
+              "locator": "Réunion de Rijeka et de Sušak",
+              "usage": "Unification formelle sous le nom Rijeka."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1294457 — P625 ; 2026-10-04_ether_WD_choix.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              14.468822,
+              45.322942
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "modifie",
+          "cible_type": "entite",
+          "cible_id": "ville-hr-rijeka",
+          "note": "Réunion de Sušak et Rijeka sous une seule municipalité."
+        }
+      ],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1948-02-28",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-hr-karlovac",
@@ -9732,8 +10028,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-10-02",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9768,10 +10064,81 @@
               "locator": "Q201125 — P625 ; 2026-10-04_ether_WD_groupe_180.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Petrovgrad → Zrenjanin. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-za",
+                  "locator": "Petrovgrad",
+                  "usage": "Changement officiel du nom de la ville à la séance municipale."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-10-02",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "industrie",
+              "rail"
+            ],
+            "nom": "Zrenjanin",
+            "note": "Petrovgrad → Zrenjanin. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-za",
+              "locator": "Petrovgrad",
+              "usage": "Changement officiel du nom de la ville à la séance municipale."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q201125 — P625 ; 2026-10-04_ether_WD_groupe_180.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              20.386111,
+              45.377778
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-10-02",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-rs-vrsac",
@@ -9985,8 +10352,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949",
+            "precision": "annee"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -10014,10 +10381,80 @@
               "locator": "Q206317 — P625 ; 2026-10-04_ether_WD_groupe_200.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Kraljevo → Rankovićevo. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-kral",
+                  "locator": "Rankovicevo",
+                  "usage": "Nom d’usage attesté à l’année."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1949",
+            "precision": "annee"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "rail"
+            ],
+            "nom": "Rankovićevo",
+            "note": "Kraljevo → Rankovićevo. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-kral",
+              "locator": "Rankovicevo",
+              "usage": "Nom d’usage attesté à l’année."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q206317 — P625 ; 2026-10-04_ether_WD_groupe_200.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              20.686975,
+              43.72342
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1949",
+              "precision": "annee"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-rs-kragujevac",
@@ -17129,8 +17566,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1949-07",
+            "precision": "mois"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -17158,10 +17595,80 @@
               "locator": "Q185289 — P625 ; 2026-10-04_ether_WD_groupe_340.json",
               "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Pernik → Dimitrovo. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-perni",
+                  "locator": "Mandat à la mairie",
+                  "usage": "Nom Dimitrovo daté au mois."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1949-07",
+            "precision": "mois"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "industrie"
+            ],
+            "nom": "Dimitrovo",
+            "note": "Pernik → Dimitrovo. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-perni",
+              "locator": "Mandat à la mairie",
+              "usage": "Nom Dimitrovo daté au mois."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q185289 — P625 ; 2026-10-04_ether_WD_groupe_340.json",
+              "usage": "position actuelle (repère), recoupée par Claude ; aucune preuve de rôle historique"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              23.030805,
+              42.599828
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1949-07",
+              "precision": "mois"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-bg-sliven",

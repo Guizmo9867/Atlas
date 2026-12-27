@@ -7006,8 +7006,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-13",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -7041,10 +7041,81 @@
               "locator": "p.269, navigation 1943",
               "usage": "industrie, port_fluvial (non vérifiée par Claude)"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Rybinsk → Chtcherbakov. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-rib1",
+                  "locator": "PDF p. 37",
+                  "usage": "Rybinsk prend le nom de Chtcherbakov."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-09-13",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "industrie",
+              "port_fluvial"
+            ],
+            "nom": "Chtcherbakov",
+            "note": "Rybinsk → Chtcherbakov. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-rib1",
+              "locator": "PDF p. 37",
+              "usage": "Rybinsk prend le nom de Chtcherbakov."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q193413 ; P625 ; q193413$DAF7D5E2-6692-424E-9A4E-BB0A9D7BAFD3",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              38.833333,
+              58.05
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-13",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-ouglitch",
@@ -8583,8 +8654,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-07-04",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -8620,10 +8691,92 @@
               "locator": "trajet 69, 16–20 octobre 1944",
               "usage": "rail"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Königsberg → Kaliningrad. ",
+              "sources": [
+                {
+                  "source_id": "src-s1945-kgb",
+                  "locator": "Historique de la région, 4 juillet",
+                  "usage": "Renommage de Königsberg en 1946 seulement."
+                },
+                {
+                  "source_id": "src-s4649-kon",
+                  "locator": "7 avril",
+                  "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-07-04",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "A",
+            "roles": [
+              "port_maritime",
+              "industrie",
+              "rail"
+            ],
+            "nom": "Kaliningrad",
+            "note": "Königsberg → Kaliningrad. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-kgb",
+              "locator": "Historique de la région, 4 juillet",
+              "usage": "Renommage de Königsberg en 1946 seulement."
+            },
+            {
+              "source_id": "src-s4649-kon",
+              "locator": "7 avril",
+              "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1829 ; P625 ; q1829$026ABFA9-7D02-4669-A16E-A2CA67FF9B3F",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              20.5,
+              54.716667
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-07-04",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-baltiisk",
@@ -8641,8 +8794,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-11-27",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -8683,10 +8836,82 @@
               "locator": "notice historique",
               "usage": "noms et contexte"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Pillau → Baltiïsk. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-nen",
+                  "locator": "Пиллау",
+                  "usage": "Renommage de Pillau en Baltiïsk."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-11-27",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [
+              "port_maritime",
+              "militaire",
+              "rail"
+            ],
+            "nom": "Baltiïsk",
+            "note": "Pillau → Baltiïsk. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-nen",
+              "locator": "Пиллау",
+              "usage": "Renommage de Pillau en Baltiïsk."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q5660 ; P625 ; q5660$C232D19E-2ABB-45F7-857D-2E025D56165A",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              19.916667,
+              54.65
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-11-27",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-sovetski-vyborg",
@@ -8704,8 +8929,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1948-01-16",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -8734,10 +8959,123 @@
               "locator": "p.316",
               "usage": "industrie"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Johannes → Ivanovskoïé. Étape locale, homologation du nom intermédiaire à vérifier.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-johan",
+                  "locator": "Premier nom de 1948",
+                  "usage": "Étape intermédiaire Ivanovskoïé."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1948-01-16",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1948-10-01",
+            "precision": "exacte"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "C",
+            "roles": [
+              "industrie"
+            ],
+            "nom": "Ivanovskoïé",
+            "note": "Johannes → Ivanovskoïé. Étape locale, homologation du nom intermédiaire à vérifier."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-johan",
+              "locator": "Premier nom de 1948",
+              "usage": "Étape intermédiaire Ivanovskoïé."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1190778 ; P625 ; q1190778$2A833674-F559-4317-B3D7-B6E60CC95CDF",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              28.668056,
+              60.531111
+            ]
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1948-10-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "C",
+            "roles": [
+              "industrie"
+            ],
+            "nom": "Sovetski",
+            "note": "Ivanovskoïé → Sovetski. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-sovts2",
+              "locator": "Histoire locale",
+              "usage": "Changement officiel de Johannes en Sovetski."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q1190778 ; P625 ; q1190778$2A833674-F559-4317-B3D7-B6E60CC95CDF",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              28.668056,
+              60.531111
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1948-01-16",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-tcherepovets",
@@ -9528,8 +9866,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9556,10 +9894,78 @@
               "locator": "Notice de la ville pendant la Seconde Guerre mondiale",
               "usage": "présence urbaine et contexte ; rôles au Snapshot en réserve"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Tilsit → Sovetsk. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-gumb",
+                  "locator": "Décret et liste des villes",
+                  "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-09-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [],
+            "nom": "Sovetsk",
+            "note": "Tilsit → Sovetsk. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-gumb",
+              "locator": "Décret et liste des villes",
+              "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q5647 ; P625 ; q5647$0D4D33F0-CC7D-4022-A7AE-75E06ACDE735",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              21.886389,
+              55.080833
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-tcherniakhovsk",
@@ -9577,8 +9983,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9605,10 +10011,78 @@
               "locator": "Notice de la ville pendant la Seconde Guerre mondiale",
               "usage": "présence urbaine et contexte ; rôles au Snapshot en réserve"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Insterburg → Tcherniakhovsk. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-gumb",
+                  "locator": "Décret et liste des villes",
+                  "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-09-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [],
+            "nom": "Tcherniakhovsk",
+            "note": "Insterburg → Tcherniakhovsk. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-gumb",
+              "locator": "Décret et liste des villes",
+              "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q5655 ; P625 ; q5655$5B8B45A6-D251-45D4-BA16-515608D036D6",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              21.816667,
+              54.633333
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-goussev",
@@ -9626,8 +10100,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-07",
+            "precision": "exacte"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9654,10 +10128,78 @@
               "locator": "Notice de la ville pendant la Seconde Guerre mondiale",
               "usage": "présence urbaine et contexte ; rôles au Snapshot en réserve"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Gumbinnen → Goussev. ",
+              "sources": [
+                {
+                  "source_id": "src-s4649-gumb",
+                  "locator": "Décret et liste des villes",
+                  "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-09-07",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [],
+            "nom": "Goussev",
+            "note": "Gumbinnen → Goussev. "
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-gumb",
+              "locator": "Décret et liste des villes",
+              "usage": "Noms de Goussev, Sovetsk et Tcherniakhovsk."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q5663 ; P625 ; Q5663$AF209C89-B1D8-4978-8F84-4AFDD7F117F9",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              22.19972,
+              54.59222
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-07",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-neman",
@@ -9675,8 +10217,8 @@
             "precision": "inconnue"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946",
+            "precision": "annee"
           },
           "statut": "ville_au_snapshot0",
           "proprietes": {
@@ -9703,10 +10245,78 @@
               "locator": "Notice de la ville pendant la Seconde Guerre mondiale",
               "usage": "présence urbaine et contexte ; rôles au Snapshot en réserve"
             }
-          ]
+          ],
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Ragnit → Neman. Année seulement, le classement urbain de 1947 est une autre opération.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-nmn1",
+                  "locator": "Ragnit",
+                  "usage": "Changement à l’année."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946",
+            "precision": "annee"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "ville_renommee",
+          "proprietes": {
+            "importance_atlas": "B",
+            "roles": [],
+            "nom": "Neman",
+            "note": "Ragnit → Neman. Année seulement, le classement urbain de 1947 est une autre opération."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-nmn1",
+              "locator": "Ragnit",
+              "usage": "Changement à l’année."
+            },
+            {
+              "source_id": "src-wikidata",
+              "locator": "Q5671 ; P625 ; q5671$F9B59C04-9FAC-4C78-8697-047E33C57279",
+              "usage": "repérage géographique actuel"
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "geometrie": {
+            "type": "Point",
+            "coordinates": [
+              22.033333,
+              55.033333
+            ]
+          }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946",
+              "precision": "annee"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "ville-ru-ivanovo",

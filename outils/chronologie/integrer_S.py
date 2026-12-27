@@ -44,9 +44,18 @@ delta = lire(LOT / f'atlas_registre_sources_{NOM}_delta.json')
 verif = {r['id']: r for r in lire(a.verif)['resultats']} if a.verif else {}
 
 # --- 1. transitions sur les entités existantes ---
-fichiers = {p: lire(p) for p in sorted((DATA / 'snapshot0').glob('*.json'))}
-ou = {e['entite_id']: (p, e) for p, d in fichiers.items() for e in d.get('entites', [])}
+# Entités cherchées dans le Snapshot 0 ET dans les créations des lots S précédents (data/chronologie/*_nouvelles_entites.json),
+# sauf celles du lot en cours (ce fichier-là est réécrit en entier à l'étape 2). Chaque état est réécrit dans le fichier qui le porte.
+FICHIER_DU_LOT = DATA / 'chronologie' / f'{NOM}_nouvelles_entites.json'
+fichiers = {p: lire(p) for p in [*sorted((DATA / 'snapshot0').glob('*.json')),
+                                 *sorted(x for x in (DATA / 'chronologie').glob('*_nouvelles_entites.json') if x != FICHIER_DU_LOT)]}
+ou = {}
+for p, d in fichiers.items():
+    for e in d.get('entites', []):
+        if e['entite_id'] in ou: erreurs.append(f"{e['entite_id']} : identifiant en double ({ou[e['entite_id']][0].name} et {p.name})")
+        ou[e['entite_id']] = (p, e)
 nouveaux_ids = {e['entite_id'] for e in ne['entites']}
+erreurs += [f'{i} : nouvelle entité déjà présente dans le corpus' for i in sorted(nouveaux_ids & set(ou))]
 modifies = set()
 ajoutes = {(t['entite_id'], x['etat_id']) for t in tr['transitions'] for x in t.get('nouveaux_etats', [])}
 for t in tr['transitions']:

@@ -92,8 +92,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-06-03",
+            "precision": "exacte"
           },
           "statut": "etat_neutre_avec_facilites_alliees_aux_acores",
           "proprietes": {
@@ -129,10 +129,83 @@
               "du": "1910",
               "au": "1951-06-11"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Aux Açores, fin de la concession britannique des Lajes. Les facilités américaines restent distinctes.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-azr",
+                  "locator": "Fin de concession",
+                  "usage": "Fin de concession britannique à Lajes."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-06-03",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_fin_concession_britannique",
+          "proprietes": {
+            "souverainete_id": "portugal",
+            "controle_id": "portugal",
+            "regime_id": "estado_novo",
+            "note": "Aux Açores, fin de la concession britannique des Lajes. Les facilités américaines restent distinctes."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-azr",
+              "locator": "Fin de concession",
+              "usage": "Fin de concession britannique à Lajes."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2807009",
+              "usage": "OHM r2807009 (1910 à 1951-06-11). Même relation que celle ayant servi au fond initial."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2807009",
+            "usage": "OHM r2807009 (1910 à 1951-06-11). Même relation que celle ayant servi au fond initial."
+          },
+          "motif_trace": "OHM r2807009 (1910 à 1951-06-11). Même relation que celle ayant servi au fond initial.",
+          "geometrie_ref": "geom-territoire-pt-portugal-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1951-06-11",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-06-03",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-ad-andorre",
@@ -499,8 +572,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-06-18",
+            "precision": "exacte"
           },
           "statut": "administration_italienne_retablie_sauf_exceptions",
           "proprietes": {
@@ -522,7 +595,100 @@
           },
           "trace_inchange": null,
           "preuve_trace": null,
-          "motif_trace": "Le retour civil comporte des exceptions. Il ne prouve pas que le dessin de 1929 complété par les îles est encore valable."
+          "motif_trace": "Le retour civil comporte des exceptions. Il ne prouve pas que le dessin de 1929 complété par les îles est encore valable.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Rome, proclamation de la République après le référendum. Les exceptions militaires de la frontière orientale subsistent.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-lea",
+                  "locator": "18 juin",
+                  "usage": "Proclamation italienne à Rome."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1946-06-18",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "republique_avec_zones_alliees",
+          "proprietes": {
+            "souverainete_id": "italie",
+            "administration_id": "italie",
+            "regime_id": "republique",
+            "note": "Rome, proclamation de la République après le référendum. Les exceptions militaires de la frontière orientale subsistent."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-lea",
+              "locator": "18 juin",
+              "usage": "Proclamation italienne à Rome."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_traite_de_paix",
+          "proprietes": {
+            "souverainete_id": "italie",
+            "administration_id": "italie",
+            "regime_id": "republique",
+            "note": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+          },
+          "sources": [
+            {
+              "source_id": "src-onu-traite-italie-1947-art2",
+              "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+              "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+            },
+            {
+              "source_id": "src-s4649-ud",
+              "locator": "Governo Militare Alleato",
+              "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+            },
+            {
+              "source_id": "src-s4649-itpu",
+              "locator": "Fin du gouvernement allié",
+              "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+            },
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-onu-traite-italie-1947-art2",
+            "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+            "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+          },
+          "motif_trace": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
         }
       ],
       "relations": [],
@@ -539,6 +705,19 @@
             }
           },
           "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · contour masqué.  etat-03 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-06-18",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -833,8 +1012,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-03-31",
+            "precision": "exacte"
           },
           "statut": "remise_aux_allies",
           "proprietes": {
@@ -876,10 +1055,106 @@
             "locator": "OHM r2920369 · 1945-05-08 → 1947-02-10 · r2920370 et r2920369, 26 chemins et rôles identiques",
             "usage": "Les relations avant et après le 8 mai ont les mêmes 26 chemins et rôles. Reprise des seules terres émergées déjà découpées du Snapshot. Aucun tampon maritime ni dessin nouveau."
           },
-          "motif_trace": "Les relations avant et après le 8 mai ont les mêmes 26 chemins et rôles. Reprise des seules terres émergées déjà découpées du Snapshot. Aucun tampon maritime ni dessin nouveau."
+          "motif_trace": "Les relations avant et après le 8 mai ont les mêmes 26 chemins et rôles. Reprise des seules terres émergées déjà découpées du Snapshot. Aucun tampon maritime ni dessin nouveau.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Remise de l’administration du Dodécanèse à la Grèce, avant la prise d’effet juridique du traité.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-dod",
+                  "locator": "Discours, Rhodes",
+                  "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-03-31",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "administration_grecque_avant_cession",
+          "proprietes": {
+            "souverainete_id": "italie",
+            "controle_id": "grece",
+            "parent_id": "territoire-it-italie",
+            "administration_id": "grece",
+            "note": "Remise de l’administration du Dodécanèse à la Grèce, avant la prise d’effet juridique du traité."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "archipel_sous_souverainete_grecque",
+          "proprietes": {
+            "souverainete_id": "grece",
+            "controle_id": "grece",
+            "parent_id": "territoire-gr-grece",
+            "administration_id": "grece",
+            "note": "Art. 14, cession à la Grèce. La cérémonie de mars 1948 n’est pas une autre cession."
+          },
+          "sources": [
+            {
+              "source_id": "src-onu-traite-italie-1947-art2",
+              "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+              "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+            },
+            {
+              "source_id": "src-s4649-ud",
+              "locator": "Governo Militare Alleato",
+              "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+            },
+            {
+              "source_id": "src-s4649-itpu",
+              "locator": "Fin du gouvernement allié",
+              "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+            },
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "detache_de",
+          "cible_type": "entite",
+          "cible_id": "territoire-it-italie",
+          "note": "Changement de rattachement territorial."
+        }
+      ],
       "chronologie": {
         "S1945": {
           "dates": {
@@ -893,6 +1168,19 @@
             }
           },
           "incertitudes": "Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement. etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1947-03-31",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -1040,8 +1328,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-01-30",
+            "precision": "exacte"
           },
           "statut": "retrait_principal_allie",
           "proprietes": {
@@ -1065,7 +1353,203 @@
           },
           "trace_inchange": null,
           "preuve_trace": null,
-          "motif_trace": "Les retraits militaires ne rétablissent pas une preuve du pourtour complet."
+          "motif_trace": "Les retraits militaires ne rétablissent pas une preuve du pourtour complet.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "À Prague, échange des ratifications. La Ruthénie subcarpatique est cédée à l’URSS, sous contrôle soviétique antérieur.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-rut2",
+                  "locator": "Art. 2 et clause finale de publication",
+                  "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1946-01-30",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1946-04-02",
+            "precision": "exacte"
+          },
+          "statut": "republique_apres_cession",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "siege_id": "ville-cz-prague",
+            "note": "À Prague, échange des ratifications. La Ruthénie subcarpatique est cédée à l’URSS, sous contrôle soviétique antérieur."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-rut2",
+              "locator": "Art. 2 et clause finale de publication",
+              "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-06-29",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s1945-rut2",
+            "locator": "Art. 2 et clause finale de publication",
+            "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+          },
+          "motif_trace": "À Prague, échange des ratifications. La Ruthénie subcarpatique est cédée à l’URSS, sous contrôle soviétique antérieur."
+        },
+        {
+          "etat_id": "etat-06",
+          "valid_from": {
+            "date": "1946-04-02",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "republique_apres_cession",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "siege_id": "ville-cz-prague",
+            "note": "Lekárovce réintègre la Tchécoslovaquie. Date locale donnée par la commune, tracé parcellaire non établi."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-lekc",
+              "locator": "Retour au pays",
+              "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-lekc",
+            "locator": "Retour au pays",
+            "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+          },
+          "motif_trace": "Lekárovce réintègre la Tchécoslovaquie. Date locale donnée par la commune, tracé parcellaire non établi."
+        },
+        {
+          "etat_id": "etat-07",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-10-15",
+            "precision": "exacte"
+          },
+          "statut": "republique_traite_de_paix",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "siege_id": "ville-cz-prague",
+            "note": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-s4649-v42",
+              "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+              "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-v41",
+            "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+            "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+          },
+          "motif_trace": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+        },
+        {
+          "etat_id": "etat-08",
+          "valid_from": {
+            "date": "1947-10-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1948-06-09",
+            "precision": "exacte"
+          },
+          "statut": "republique_apres_remise_locale",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "siege_id": "ville-cz-prague",
+            "note": "Rusovce, rattachement local attesté par Bratislava. La date d’effet du traité demeure le 15 septembre."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-bre",
+              "locator": "Notice consacrée au rattachement",
+              "usage": "Remise locale de Rusovce après l’effet du traité."
+            },
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-09",
+          "valid_from": {
+            "date": "1948-06-09",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_democratie_populaire",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "siege_id": "ville-cz-prague",
+            "regime_id": "democratie_populaire",
+            "note": "Prise d’effet de la Constitution tchécoslovaque dite du 9 mai. Maintien de l’entité tchécoslovaque."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-csbr",
+              "locator": "Loi 150/1948, entrée en vigueur",
+              "usage": "Prise d’effet de la constitution du 9 mai."
+            }
+          ],
+          "date_decision": {
+            "date": "1948-05-09",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -1082,6 +1566,19 @@
             }
           },
           "incertitudes": "Borne de constat, pas de première prise déduite. etat-02 · contour masqué.  etat-03 · contour masqué.  etat-04 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1945-06-29",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1946-01-30",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -1098,8 +1595,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-01-30",
+            "precision": "exacte"
           },
           "statut": "territoire_tchecoslovaque_sous_controle_sovietique",
           "proprietes": {
@@ -1125,10 +1622,112 @@
               }
             ],
             "nature": "Relation close en 1938. L’entrée en vigueur différée du traité ne justifie pas le maintien du dessin ancien."
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "À Prague, échange des ratifications. La Ruthénie subcarpatique est cédée à l’URSS, sous contrôle soviétique antérieur.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-rut2",
+                  "locator": "Art. 2 et clause finale de publication",
+                  "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+                }
+              ]
+            }
           }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-01-30",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1946-04-02",
+            "precision": "exacte"
+          },
+          "statut": "territoire_sovietique",
+          "proprietes": {
+            "parent_id": "territoire-su-urss",
+            "souverainete_id": "urss",
+            "controle_id": "urss",
+            "administration_id": "urss",
+            "note": "À Prague, échange des ratifications. La Ruthénie subcarpatique est cédée à l’URSS, sous contrôle soviétique antérieur."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-rut2",
+              "locator": "Art. 2 et clause finale de publication",
+              "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+            }
+          ],
+          "date_decision": {
+            "date": "1945-06-29",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1946-04-02",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "territoire_sovietique",
+          "proprietes": {
+            "parent_id": "territoire-su-urss",
+            "souverainete_id": "urss",
+            "controle_id": "urss",
+            "administration_id": "urss",
+            "note": "Lekárovce réintègre la Tchécoslovaquie. Date locale donnée par la commune, tracé parcellaire non établi."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-lekc",
+              "locator": "Retour au pays",
+              "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-lekc",
+            "locator": "Retour au pays",
+            "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+          },
+          "motif_trace": "Lekárovce réintègre la Tchécoslovaquie. Date locale donnée par la commune, tracé parcellaire non établi."
         }
       ],
-      "relations": []
+      "relations": [
+        {
+          "type": "detache_de",
+          "cible_type": "entite",
+          "cible_id": "territoire-cs-tchecoslovaquie",
+          "note": "Changement de rattachement territorial."
+        }
+      ],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1945-06-29",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1946-01-30",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-cs-zaolzie",
@@ -1533,8 +2132,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-02-01",
+            "precision": "exacte"
           },
           "statut": "gouvernement_tildy_sous_armistice",
           "proprietes": {
@@ -1577,7 +2176,133 @@
             "locator": "Armistice du 20 janvier 1945, art. 2 et 19, limites du 31 décembre 1937",
             "usage": "Le gouvernement Tildy se situe toujours dans le cadre de l’armistice. Seule l’enveloppe de 1937 est retenue."
           },
-          "motif_trace": "Le gouvernement Tildy se situe toujours dans le cadre de l’armistice. Seule l’enveloppe de 1937 est retenue."
+          "motif_trace": "Le gouvernement Tildy se situe toujours dans le cadre de l’armistice. Seule l’enveloppe de 1937 est retenue.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Proclamation républicaine en Hongrie. L’administration hongroise reste sous contrainte alliée.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-hg",
+                  "locator": "Loi I et élection",
+                  "usage": "Vote puis passage à la république."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1946-02-01",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "republique_sous_occupation",
+          "proprietes": {
+            "souverainete_id": "hongrie",
+            "administration_id": "hongrie",
+            "controle_id": "urss",
+            "siege_id": "ville-hu-budapest",
+            "regime_id": "republique",
+            "note": "Proclamation républicaine en Hongrie. L’administration hongroise reste sous contrainte alliée."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-hg",
+              "locator": "Loi I et élection",
+              "usage": "Vote puis passage à la république."
+            }
+          ],
+          "date_decision": {
+            "date": "1946-01-31",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-06",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1949-08-20",
+            "precision": "exacte"
+          },
+          "statut": "republique_traite_de_paix",
+          "proprietes": {
+            "souverainete_id": "hongrie",
+            "administration_id": "hongrie",
+            "controle_id": "hongrie",
+            "siege_id": "ville-hu-budapest",
+            "regime_id": "republique",
+            "presence_militaire": "liaisons_sovietiques_autriche",
+            "note": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-s4649-v42",
+              "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+              "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-v41",
+            "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+            "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+          },
+          "motif_trace": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+        },
+        {
+          "etat_id": "etat-07",
+          "valid_from": {
+            "date": "1949-08-20",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_populaire",
+          "proprietes": {
+            "souverainete_id": "hongrie",
+            "administration_id": "hongrie",
+            "controle_id": "hongrie",
+            "siege_id": "ville-hu-budapest",
+            "regime_id": "republique_populaire",
+            "presence_militaire": "liaisons_sovietiques_autriche",
+            "note": "Publication et prise d’effet de la Constitution de la République populaire hongroise."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-pr",
+              "locator": "Constitution",
+              "usage": "Prise d’effet de la constitution socialiste."
+            },
+            {
+              "source_id": "src-s4649-huofficial1",
+              "locator": "1949, référence au Magyar Közlöny",
+              "usage": "Publication du texte constitutionnel."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -1594,6 +2319,19 @@
             }
           },
           "incertitudes": "Jour non établi.  Borne de constat, pas de première prise déduite. etat-02 · reprise bornée du tracé du Snapshot.  etat-03 · reprise bornée du tracé du Snapshot.  etat-04 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1946-01-31",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1946-02-01",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -1879,8 +2617,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-09-15",
+            "precision": "exacte"
           },
           "statut": "administration_etendue_sous_armistice",
           "proprietes": {
@@ -1911,7 +2649,141 @@
             "locator": "AGERPRES, 9 mars 2020, première phrase, « Transilvania de Nord-Est »",
             "usage": "Transylvanie du Nord-Est selon AGERPRES. Rétablissement administratif le 9 mars et cérémonie de Cluj le 13, sans délimitation de toute la région."
           },
-          "motif_trace": "L’administration roumaine reprend un territoire exclu du dessin de septembre 1940. Ne pas élargir le dessin par simple union ni assimiler administration et souveraineté."
+          "motif_trace": "L’administration roumaine reprend un territoire exclu du dessin de septembre 1940. Ne pas élargir le dessin par simple union ni assimiler administration et souveraineté.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-v41",
+                  "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+                  "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+                },
+                {
+                  "source_id": "src-s4649-v42",
+                  "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+                  "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-12-30",
+            "precision": "exacte"
+          },
+          "statut": "royaume_traite_de_paix",
+          "proprietes": {
+            "souverainete_id": "roumanie",
+            "administration_id": "roumanie",
+            "controle_id": "roumanie",
+            "presence_militaire": "liaisons_sovietiques_autriche",
+            "note": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-s4649-v42",
+              "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+              "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-v41",
+            "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+            "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+          },
+          "motif_trace": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1947-12-30",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1948-05-23",
+            "precision": "exacte"
+          },
+          "statut": "republique_populaire",
+          "proprietes": {
+            "souverainete_id": "roumanie",
+            "administration_id": "roumanie",
+            "controle_id": "roumanie",
+            "presence_militaire": "liaisons_sovietiques_autriche",
+            "regime_id": "republique_populaire",
+            "note": "Abdication de Michel Ier et proclamation de la République populaire roumaine, loi 363."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-romr",
+              "locator": "30 décembre, loi 363",
+              "usage": "Abdication et proclamation de la république populaire le même jour."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1948-05-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_populaire",
+          "proprietes": {
+            "souverainete_id": "roumanie",
+            "administration_id": "roumanie",
+            "controle_id": "roumanie",
+            "presence_militaire": "liaisons_sovietiques_autriche",
+            "regime_id": "republique_populaire",
+            "note": "Mer Noire. Procès-verbal de remise de l’île des Serpents par la Roumanie à l’URSS. Transfert de contrôle, portée juridique discutée."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-snekb",
+              "locator": "PDF p. 8, remise",
+              "usage": "Remise de l’île à l’URSS, sans trancher la contestation de droit."
+            },
+            {
+              "source_id": "src-s4649-snek",
+              "locator": "Mémoire roumain, § 3.29–3.32 et renvoi à RM 12",
+              "usage": "Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour."
+            }
+          ],
+          "date_decision": {
+            "date": "1948-02-04",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-s4649-snekb",
+            "locator": "PDF p. 8, remise",
+            "usage": "Remise de l’île à l’URSS, sans trancher la contestation de droit."
+          },
+          "motif_trace": "Mer Noire. Procès-verbal de remise de l’île des Serpents par la Roumanie à l’URSS. Transfert de contrôle, portée juridique discutée."
         }
       ],
       "relations": [],
@@ -1928,6 +2800,19 @@
             }
           },
           "incertitudes": " etat-02 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1947-02-10",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1947-09-15",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -2011,8 +2896,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-09-15",
+            "precision": "exacte"
           },
           "statut": "administration_roumaine_retablie",
           "proprietes": {
@@ -2047,7 +2932,60 @@
           },
           "trace_inchange": null,
           "preuve_trace": null,
-          "motif_trace": "Le retour administratif ne délimite pas la différence de polygones de 1940 et de mars 1945."
+          "motif_trace": "Le retour administratif ne délimite pas la différence de polygones de 1940 et de mars 1945.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-v41",
+                  "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+                  "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+                },
+                {
+                  "source_id": "src-s4649-v42",
+                  "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+                  "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "souverainete_roumaine_confirmee",
+          "proprietes": {
+            "administration_id": "roumanie",
+            "controle_id": "roumanie",
+            "parent_id": "territoire-ro-roumanie",
+            "souverainete_id": "roumanie",
+            "note": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-s4649-v42",
+              "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+              "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -2064,6 +3002,19 @@
             }
           },
           "incertitudes": " etat-02 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1947-02-10",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1947-09-15",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -2080,8 +3031,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-15",
+            "precision": "exacte"
           },
           "statut": "etat_sous_armistice_engage_contre_allemagne",
           "proprietes": {
@@ -2112,10 +3063,131 @@
               "du": "1944-08-26",
               "au": "1946-09-15"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Proclamation de la République populaire de Bulgarie sous occupation soviétique.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-bgl",
+                  "locator": "Proclamation de la République",
+                  "usage": "République populaire de Bulgarie en septembre 1946."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "republique_populaire_sous_occupation",
+          "proprietes": {
+            "souverainete_id": "bulgarie",
+            "controle_id": "urss",
+            "administration_id": "bulgarie",
+            "regime_id": "republique_populaire",
+            "note": "Proclamation de la République populaire de Bulgarie sous occupation soviétique."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-bgl",
+              "locator": "Proclamation de la République",
+              "usage": "République populaire de Bulgarie en septembre 1946."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2848876",
+              "usage": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2848876",
+            "usage": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877."
+          },
+          "motif_trace": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877.",
+          "geometrie_ref": "geom-territoire-bg-bulgarie-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1990-11-15",
+            "precision": "exacte"
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_populaire_traite_de_paix",
+          "proprietes": {
+            "souverainete_id": "bulgarie",
+            "administration_id": "bulgarie",
+            "regime_id": "republique_populaire",
+            "presence_militaire": "retrait_allie_prescrit",
+            "note": "Paix bulgare, art. 1. Limites du 1er janvier 1941 confirmées. Retrait prescrit par l’art. 20. Ne pas déduire le jour du dernier départ."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2848876",
+              "usage": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2848876",
+            "usage": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877."
+          },
+          "motif_trace": "OHM r2848876 (1946-09-15 à 1990-11-15). Ensemble des 40 chemins identique à r2848877.",
+          "geometrie_ref": "geom-territoire-bg-bulgarie-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1990-11-15",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-15",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-yu-yougoslavie",
@@ -2255,8 +3327,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-09-15",
+            "precision": "exacte"
           },
           "statut": "republique_populaire_federative",
           "proprietes": {
@@ -2279,7 +3351,86 @@
           },
           "trace_inchange": null,
           "preuve_trace": null,
-          "motif_trace": "La proclamation fédérale ne délimite pas le littoral litigieux. La comparaison de relations reste non concluante."
+          "motif_trace": "La proclamation fédérale ne délimite pas le littoral litigieux. La comparaison de relations reste non concluante.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes.",
+              "sources": [
+                {
+                  "source_id": "src-onu-traite-italie-1947-art2",
+                  "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+                  "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+                },
+                {
+                  "source_id": "src-s4649-ud",
+                  "locator": "Governo Militare Alleato",
+                  "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+                },
+                {
+                  "source_id": "src-s4649-itpu",
+                  "locator": "Fin du gouvernement allié",
+                  "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+                },
+                {
+                  "source_id": "src-s4649-dod",
+                  "locator": "Discours, Rhodes",
+                  "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_populaire_federative",
+          "proprietes": {
+            "souverainete_id": "yougoslavie",
+            "administration_id": "yougoslavie",
+            "controle_id": "yougoslavie",
+            "regime_id": "republique_populaire",
+            "note": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+          },
+          "sources": [
+            {
+              "source_id": "src-onu-traite-italie-1947-art2",
+              "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+              "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+            },
+            {
+              "source_id": "src-s4649-ud",
+              "locator": "Governo Militare Alleato",
+              "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+            },
+            {
+              "source_id": "src-s4649-itpu",
+              "locator": "Fin du gouvernement allié",
+              "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+            },
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-onu-traite-italie-1947-art2",
+            "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+            "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+          },
+          "motif_trace": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
         }
       ],
       "relations": [],
@@ -2296,6 +3447,19 @@
             }
           },
           "incertitudes": "Au moins un passage consulté par index, contrôle sur original souhaitable. etat-02 · contour masqué.  etat-03 · contour masqué.  etat-04 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1947-02-10",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1947-09-15",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -2312,8 +3476,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-01-11",
+            "precision": "exacte"
           },
           "statut": "etat_libere_sous_gouvernement_hoxha",
           "proprietes": {
@@ -2350,10 +3514,84 @@
               "du": "1944-11-29",
               "au": "1946-01-10"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "L’Assemblée constituante abolit la monarchie en Albanie.",
+              "sources": [
+                {
+                  "source_id": "src-s1945-alb",
+                  "locator": "FRUS, Albanie, note sur l’Assemblée constituante",
+                  "usage": "Abolition de la monarchie en janvier 1946 seulement."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1946-01-11",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "republique_populaire",
+          "proprietes": {
+            "souverainete_id": "albanie",
+            "controle_id": "albanie",
+            "administration_id": "albanie",
+            "regime_id": "republique_populaire",
+            "note": "L’Assemblée constituante abolit la monarchie en Albanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s1945-alb",
+              "locator": "FRUS, Albanie, note sur l’Assemblée constituante",
+              "usage": "Abolition de la monarchie en janvier 1946 seulement."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2878107",
+              "usage": "OHM r2878107 (1946-01-10 à 1976-02-23). Ensemble des 32 chemins identique à r2878108."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2878107",
+            "usage": "OHM r2878107 (1946-01-10 à 1976-02-23). Ensemble des 32 chemins identique à r2878108."
+          },
+          "motif_trace": "OHM r2878107 (1946-01-10 à 1976-02-23). Ensemble des 32 chemins identique à r2878108.",
+          "geometrie_ref": "geom-territoire-al-albanie-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1976-02-23",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-01-11",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-gr-grece",
@@ -2431,8 +3669,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1946-09-28",
+            "precision": "exacte"
           },
           "statut": "accord_de_varkiza",
           "proprietes": {
@@ -2473,7 +3711,162 @@
             "locator": "OHM r2920399 · 1944-08-26 → 1947",
             "usage": "Accord interne de Varkiza. La relation grecque datée couvre la bascule, sans inclure le Dodécanèse."
           },
-          "motif_trace": "Accord interne de Varkiza. La relation grecque datée couvre la bascule, sans inclure le Dodécanèse."
+          "motif_trace": "Accord interne de Varkiza. La relation grecque datée couvre la bascule, sans inclure le Dodécanèse.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Retour de Georges II à Athènes selon la note des éditeurs américains. Borne de présence du roi, distincte du plébiscite.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-grk",
+                  "locator": "1946, VII, doc. 156, note 80",
+                  "usage": "Retour royal attesté à Athènes."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1946-09-28",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "statut": "monarchie_roi_revenu",
+          "proprietes": {
+            "souverainete_id": "grece",
+            "administration_id": "grece",
+            "regime_id": "monarchie",
+            "note": "Retour de Georges II à Athènes selon la note des éditeurs américains. Borne de présence du roi, distincte du plébiscite."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-grk",
+              "locator": "1946, VII, doc. 156, note 80",
+              "usage": "Retour royal attesté à Athènes."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-04",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1947-12-23",
+            "precision": "exacte"
+          },
+          "statut": "monarchie_avec_dodecanese",
+          "proprietes": {
+            "souverainete_id": "grece",
+            "administration_id": "grece",
+            "regime_id": "monarchie",
+            "note": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+          },
+          "sources": [
+            {
+              "source_id": "src-onu-traite-italie-1947-art2",
+              "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+              "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+            },
+            {
+              "source_id": "src-s4649-ud",
+              "locator": "Governo Militare Alleato",
+              "usage": "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
+            },
+            {
+              "source_id": "src-s4649-itpu",
+              "locator": "Fin du gouvernement allié",
+              "usage": "Passage aux autorités croates dans la Yougoslavie fédérale."
+            },
+            {
+              "source_id": "src-s4649-dod",
+              "locator": "Discours, Rhodes",
+              "usage": "Remise de l’administration aux Grecs avant la cession juridique."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": false,
+          "preuve_trace": {
+            "source_id": "src-onu-traite-italie-1947-art2",
+            "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+            "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+          },
+          "motif_trace": "Paix italienne. Secteurs alpins dont Tende et La Brigue à la France. Cessions adriatiques à la Yougoslavie, dont Pula. Dodécanèse à la Grèce. Fin de l’administration militaire d’Udine et des anciennes zones juliennes."
+        },
+        {
+          "etat_id": "etat-05",
+          "valid_from": {
+            "date": "1947-12-23",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "1949-10-16",
+            "precision": "exacte"
+          },
+          "statut": "monarchie_gouvernement_concurrent",
+          "proprietes": {
+            "souverainete_id": "grece",
+            "administration_id": "grece",
+            "regime_id": "monarchie",
+            "administration_concurrente": "gouvernement_democratique_provisoire",
+            "note": "Proclamation du gouvernement démocratique provisoire concurrent. Diffusion le 24. Aucune emprise locale déduite."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-gremo",
+              "locator": "1947, V, 373, télégramme du 24 décembre",
+              "usage": "Annonce de l’administration rivale. Ne délimite pas son emprise."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
+        },
+        {
+          "etat_id": "etat-06",
+          "valid_from": {
+            "date": "1949-10-16",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "monarchie_suspension_operations",
+          "proprietes": {
+            "souverainete_id": "grece",
+            "administration_id": "grece",
+            "regime_id": "monarchie",
+            "administration_concurrente": "suspension_operations_annoncee",
+            "note": "Annonce de la suspension des opérations du gouvernement provisoire. La date de dissolution reste à établir."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-grec",
+              "locator": "1949, VI, 235",
+              "usage": "Annonce radiophonique du 16 octobre. Portée militaire, sans géométrie."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -2490,6 +3883,19 @@
             }
           },
           "incertitudes": " etat-02 · reprise bornée du tracé du Snapshot."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1946-09-28",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },
@@ -2733,8 +4139,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-09-05",
+            "precision": "exacte"
           },
           "statut": "colonie_britannique_forteresse",
           "proprietes": {
@@ -2763,10 +4169,83 @@
               "du": "1814-05-30",
               "au": "1964-09-21"
             }
+          },
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Malte, lettres patentes rétablissant l’autonomie interne sous la Couronne britannique.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-maz",
+                  "locator": "Exposition, PDF p. 41",
+                  "usage": "Lettres patentes rétablissant l’autonomie interne."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-02",
+          "valid_from": {
+            "date": "1947-09-05",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "colonie_autonomie_interne",
+          "proprietes": {
+            "souverainete_id": "royaume_uni",
+            "controle_id": "royaume_uni",
+            "administration_id": "malte",
+            "note": "Malte, lettres patentes rétablissant l’autonomie interne sous la Couronne britannique."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-maz",
+              "locator": "Exposition, PDF p. 41",
+              "usage": "Lettres patentes rétablissant l’autonomie interne."
+            },
+            {
+              "source_id": "src-openhistoricalmap",
+              "locator": "https://www.openhistoricalmap.org/relation/2801185",
+              "usage": "OHM r2801185 (1814-05-30 à 1964-09-21). Même relation que celle ayant servi au fond initial."
+            }
+          ],
+          "date_decision": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "trace_inchange": true,
+          "preuve_trace": {
+            "source_id": "src-openhistoricalmap",
+            "locator": "https://www.openhistoricalmap.org/relation/2801185",
+            "usage": "OHM r2801185 (1814-05-30 à 1964-09-21). Même relation que celle ayant servi au fond initial."
+          },
+          "motif_trace": "OHM r2801185 (1814-05-30 à 1964-09-21). Même relation que celle ayant servi au fond initial.",
+          "geometrie_ref": "geom-territoire-mt-malte-1945-01-01",
+          "geometrie_valid_to": {
+            "date": "1964-09-21",
+            "precision": "exacte"
           }
         }
       ],
-      "relations": []
+      "relations": [],
+      "chronologie": {
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "",
+              "precision": "inconnue"
+            },
+            "effet": {
+              "date": "1947-09-05",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
+        }
+      }
     },
     {
       "entite_id": "territoire-cy-chypre",
@@ -3462,8 +4941,8 @@
             "precision": "exacte"
           },
           "valid_to": {
-            "date": "",
-            "precision": "inconnue"
+            "date": "1947-09-15",
+            "precision": "exacte"
           },
           "statut": "evacuation_prescrite",
           "proprietes": {
@@ -3489,7 +4968,60 @@
           },
           "trace_inchange": null,
           "preuve_trace": null,
-          "motif_trace": "L’évacuation est prescrite, sans tracé de la zone réellement tenue au 20 janvier."
+          "motif_trace": "L’évacuation est prescrite, sans tracé de la zone réellement tenue au 20 janvier.",
+          "fermeture": {
+            "S1946-1949": {
+              "motif": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie.",
+              "sources": [
+                {
+                  "source_id": "src-s4649-v41",
+                  "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+                  "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+                },
+                {
+                  "source_id": "src-s4649-v42",
+                  "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+                  "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "etat_id": "etat-03",
+          "valid_from": {
+            "date": "1947-09-15",
+            "precision": "exacte"
+          },
+          "valid_to": {
+            "date": "",
+            "precision": "inconnue"
+          },
+          "statut": "souverainete_tchecoslovaque_confirmee",
+          "proprietes": {
+            "souverainete_id": "tchecoslovaquie",
+            "parent_id": "territoire-cs-tchecoslovaquie",
+            "controle_id": "tchecoslovaquie",
+            "administration_id": "tchecoslovaquie",
+            "note": "Frontière roumano-hongroise du 1er janvier 1938 rétablie. Arbitrages de Vienne annulés. Cession de Jarovce, Rusovce et Čunovo à la Tchécoslovaquie. Les forces soviétiques disposent d’un droit de liaison vers l’Autriche en Hongrie et Roumanie."
+          },
+          "sources": [
+            {
+              "source_id": "src-s4649-v41",
+              "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
+              "usage": "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
+            },
+            {
+              "source_id": "src-s4649-v42",
+              "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
+              "usage": "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
+            }
+          ],
+          "date_decision": {
+            "date": "1947-02-10",
+            "precision": "exacte"
+          },
+          "trace_inchange": null
         }
       ],
       "relations": [],
@@ -3506,6 +5038,19 @@
             }
           },
           "incertitudes": "Portée ou date à arbitrer selon la fiche. Validation manuelle uniquement. etat-02 · contour masqué."
+        },
+        "S1946-1949": {
+          "dates": {
+            "decision": {
+              "date": "1947-02-10",
+              "precision": "exacte"
+            },
+            "effet": {
+              "date": "1947-09-15",
+              "precision": "exacte"
+            }
+          },
+          "incertitudes": "Voir réserves et précision de chaque date."
         }
       }
     },

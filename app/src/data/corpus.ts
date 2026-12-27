@@ -14,6 +14,9 @@ const LOTS_SNAPSHOT0 = import.meta.glob(['../../../data/snapshot0/*.json', '../.
 // Les géométries partagées (geometrie_ref) : un fichier .geojson par géométrie, chargé à la demande.
 const URLS_GEOMETRIES = import.meta.glob('../../../data/geometries/**/*.geojson', { query: '?url', import: 'default', eager: true }) as Record<string, string>
 
+// Dernier jour couvert par la série S intégrée (à avancer à chaque lot : S1945 → 1945-12-31, S1946-1949 → 1949-12-31…)
+export const FIN_CHRONOLOGIE = '1949-12-31'
+
 export type IdCorpus = 'snapshot0' | 'prototype'
 
 export interface Corpus {
@@ -30,7 +33,7 @@ export interface Corpus {
 }
 
 export const LISTE_CORPUS: { id: IdCorpus; nom: string; aide: string }[] = [
-  { id: 'snapshot0', nom: 'Atlas 1945 — Snapshot 0 et année 1945', aide: 'Données réelles : le 1er janvier 1945 (frontières, villes, découpage administratif), puis les changements datés de 1945 (série S). Un contour n’est montré que si sa source couvre la date. Tracés provisoires.' },
+  { id: 'snapshot0', nom: 'Atlas — de 1945 à 1949', aide: 'Données réelles : le 1er janvier 1945 (frontières, villes, découpage administratif), puis les changements datés jusqu’à fin 1949 (série S). Un contour n’est montré que si sa source couvre la date. Tracés provisoires.' },
   { id: 'prototype', nom: 'Prototype V0 (fictif)', aide: 'Ruritanie et Kovalie : pour tester le moteur.' },
 ]
 
@@ -55,7 +58,7 @@ export async function chargerCorpus(id: IdCorpus): Promise<Corpus> {
   return {
     id, nom: 'Snapshot 0', fictif: false, entites, evenements: [],
     sources: registreReel.sources as unknown as SourceRegistre[],
-    geometries, debut: '1945-01-01', fin: '1945-12-31', emprise: [5, 38, 150, 76],
+    geometries, debut: '1945-01-01', fin: FIN_CHRONOLOGIE, emprise: [5, 38, 150, 76],
   }
 }
 
