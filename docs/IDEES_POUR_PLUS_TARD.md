@@ -104,3 +104,7 @@ Premier avis extérieur (Marianne) : « c'est très pour les pros, on a du mal �
 - Des offres pour l'enseignement, en France notamment.
 - But de Guizmo : que l'Atlas rapporte un peu d'argent, à terme. Le dossier de financement d'Ether est dans `04_financement/`.
 
+**Ajouts du 28/12/2026 (questions de Guizmo)**
+- **Eau de l'époque** : la mer d'Aral du fond de carte est celle d'aujourd'hui, presque asséchée. En 1945, c'était l'un des plus grands lacs du monde, et elle ne s'assèche qu'à partir des années 1960. Il faut un contour historique libre (même chose pour le niveau de la Caspienne). Le petit morceau blanc au nord-est de la Caspienne, près de Gouriev, est un décalage entre la côte moderne et le tracé historique de l'URSS : ce n'est pas un pays.
+- **Nom des très grands pays** : écrire « URSS » près de Moscou plutôt qu'au centre de la Sibérie ? Pour le bac à sable visuel : nom près de la capitale pour les pays immenses (URSS, Chine…).
+
