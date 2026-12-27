@@ -579,3 +579,7 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Guizmo : « le squelette doit être complet ; s'il n'y a rien qui montre que la frontière a changé, la frontière n'a pas changé ». Remplace la règle C pour l'affichage.
 - Carte : tracé documenté → normal ; pas de preuve de changement → dernier tracé connu repris ; changement prouvé sans nouveau tracé → ancien tracé plus pâle, « à redessiner » ; ligne de front → dernière position connue, plus pâle, jusqu'à la fin du front. La fiche indique lequel. Le découpage administratif reste affiché toute l'année.
 - Ordre de la série S : frontières des pays jusqu'à 2026 d'abord, noms de villes et capitales ensuite (second passage depuis 1945), puis ajouts ponctuels (anecdotes, plaques…).
+
+## 27/12/2026 — S1946-1949 lancé
+
+- Feu vert de Guizmo pour le ratissage 1946 → 1949 (Ether). On note seulement ce qui bouge ; frontières d'abord, puis noms de villes et capitales ; intégration manuelle en conversation, boucle en pause. Note : `docs/pour_ether/2026-12-27_S1946-1949_feu_vert.md`.
