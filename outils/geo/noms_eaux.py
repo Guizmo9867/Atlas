@@ -67,6 +67,9 @@ for x in feats:  # un seul nom par lac ou mer (Natural Earth découpe parfois en
     if x['properties']['genre'] != 'fleuve' and k in vus: continue
     vus.add(k); uniques.append(x)
 feats = uniques
+# Mer d'Aral : en 1945 c'est encore une seule grande mer (contour historique, fond/eaux_historiques.geojson) ; pas les noms des restes actuels
+feats = [x for x in feats if 'Aral' not in x['properties']['nom']]
+feats.append({'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [59.8, 45.2]}, 'properties': {'nom': "Mer d'Aral", 'genre': 'mer', 'angle': 0, 'zoom': 3.5, 'rang': 3}})
 import collections
 print(collections.Counter(x['properties']['genre'] for x in feats))
 json.dump({'type': 'FeatureCollection', 'note': 'Noms des mers, grands lacs et grands fleuves — Natural Earth 1:10m (domaine public), noms français de Natural Earth. Généré par outils/geo/noms_eaux.py (à lancer depuis un dossier contenant les trois jeux Natural Earth décompressés).', 'features': feats},

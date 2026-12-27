@@ -22,6 +22,10 @@ export interface Calques {
   reperesModernes: boolean
 }
 
+// Point de départ du nom pour les pays immenses (sinon le nom tombe en Sibérie ou dans une république fédérée).
+// Un peu à l'est de Moscou, pour ne pas couvrir le nom de la ville.
+const POINT_NOM: Record<string, [number, number]> = { 'territoire-su-urss': [44, 57.5] }
+
 // Seuils de zoom des pastilles selon profondeur_affichage (gabarit événement)
 export const ZOOM_MIN = { atlas: 0, regional: 5, archive: 6.5 } as const
 const PROFONDEURS = ['atlas', 'regional', 'archive'] as const
@@ -61,10 +65,14 @@ interface Props {
   selection: Selection
   onSelect: (s: Selection) => void
   onZoom: (z: number) => void
+  /** Date affichée (pour l'eau d'époque : mer d'Aral d'avant l'assèchement…) */
+  date?: string
 }
 
-export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom }: Props) {
+export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date }: Props) {
   const conteneur = useRef<HTMLDivElement>(null)
+  const dateRef = useRef(date)
+  dateRef.current = date
   const carte = useRef<maplibregl.Map | null>(null)
   const prete = useRef(false)
   const etiquettes = useRef<maplibregl.Marker[]>([])
@@ -92,6 +100,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           terres: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/terres_10m.geojson', attribution: 'Natural Earth' },
           lacs: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/lacs_10m.geojson' },
           fleuves: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/fleuves_10m.geojson' },
+          // Eau d'époque (lacs disparus depuis) : affichée seulement entre ses dates du et au
+          eauxHistoriques: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/eaux_historiques.geojson' },
           osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19, attribution: '© OpenStreetMap contributors' },
           // tolerance 0 : pas de simplification des territoires par la carte. Sinon, de loin, de petits trous tout près d'une frontière
           // (enclaves allemandes du Vennbahn, Baarle) passent de l'autre côté du bord et le dessin « bave » : triangles foncés,
@@ -154,6 +164,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
             paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 10 } },
           // L'eau PAR-DESSUS les territoires : lacs et fleuves restent visibles quel que soit le calque
           { id: 'lacs', type: 'fill', source: 'lacs', paint: { 'fill-color': '#c6d6dd' } },
+          { id: 'eaux-historiques', type: 'fill', source: 'eauxHistoriques', filter: ['==', ['get', 'du'], 'jamais'], paint: { 'fill-color': '#c6d6dd' } },
+          { id: 'eaux-historiques-bord', type: 'line', source: 'eauxHistoriques', filter: ['==', ['get', 'du'], 'jamais'], paint: { 'line-color': '#9db8c4', 'line-width': 0.6 } },
           { id: 'fleuves-majeurs', type: 'line', source: 'fleuves', filter: ['<=', ['get', 'scalerank'], 6],
             layout: { 'line-cap': 'round', 'line-join': 'round' },
             paint: { 'line-color': '#8fb3c4', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 2.2] } },
@@ -265,6 +277,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     let attente = 0
     map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []) }) })
     map.on('load', majZoom)
+    map.on('load', () => eauDuJour(map, dateRef.current))
     // Noms des mers, lacs et fleuves : posés une fois (ils ne dépendent pas de la date), visibles selon le zoom
     const nomsEaux: { el: HTMLElement; zoom: number }[] = []
     const montrerEaux = () => { const z = map.getZoom(); for (const n of nomsEaux) n.el.dataset.zoomOk = z >= n.zoom ? '1' : '0' }
@@ -307,6 +320,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     carte.current?.fitBounds(emprise, { padding: { top: 30, bottom: 140, left: 30, right: 30 }, duration: 800 })
   }, [emprise[0], emprise[1], emprise[2], emprise[3]])
   useEffect(() => { if (carte.current && prete.current) surligner(carte.current, selection) }, [selection])
+  useEffect(() => { if (carte.current && prete.current) eauDuJour(carte.current, date) }, [date])
 
   return <div ref={conteneur} className="carte" />
 }
@@ -335,7 +349,9 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     // Sous-titre seulement s'il apporte une info (ex. « Cordanie (occupant) » en mode contrôle)
     const sousTitre = v && libelle !== nom ? libelle : ''
     el.innerHTML = `<strong>${nom}</strong>${sousTitre ? `<span>${sousTitre}</span>` : ''}`
-    const place = espaceLibre(f.geometry, pointRepresentatif(f.geometry as Polygon))
+    // Très grands pays : le nom près du cœur politique plutôt qu'au milieu de nulle part (Guizmo : « URSS » près de Moscou)
+    const repere = POINT_NOM[String(f.properties?.entite_id)]
+    const place = espaceLibre(f.geometry, repere ?? pointRepresentatif(f.geometry as Polygon))
     const point = place.point
     places.current.push({
       el, ...place,
@@ -380,6 +396,12 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     return new maplibregl.Marker({ element: el, anchor: 'left', offset: [7, 0] }).setLngLat(point as [number, number]).addTo(map)
   }))
   placerEtiquettes(map, places.current, villesVisibles ? obstacles.current : [])
+}
+
+/** Eau d'époque : un lac disparu depuis (ex. la grande mer d'Aral) n'est montré qu'entre ses dates « du » et « au » (fin exclusive). */
+function eauDuJour(map: maplibregl.Map, date = '1945-01-01') {
+  const f = ['all', ['<=', ['get', 'du'], date], ['>', ['get', 'au'], date]] as maplibregl.FilterSpecification
+  map.setFilter('eaux-historiques', f); map.setFilter('eaux-historiques-bord', f)
 }
 
 function visibilite(map: maplibregl.Map, calques: Calques) {

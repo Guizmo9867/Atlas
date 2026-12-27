@@ -47,7 +47,7 @@ export default function App() {
     <div className="app">
       <main className="zone-carte">
         {couches && corpus && <>
-          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise}
+          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise} date={date}
             onSelect={setSelection} onZoom={setZoom} />
           <RegleTemps date={date} debut={corpus.debut} fin={corpus.fin} marques={marques} onChange={changerDate}
             titre={!corpus.fictif ? 'Snapshot 0 · 0 h 00' : undefined} />

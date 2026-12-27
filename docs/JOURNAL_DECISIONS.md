@@ -615,3 +615,10 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 ## 28/12/2026 — Noms des mers, lacs et fleuves
 
 - Guizmo : pas besoin de recherche d'Ether pour l'eau ; au moins un nom sur les grands fleuves, mers et lacs, sans fiche cliquable. Fait par Claude avec Natural Earth (domaine public, noms français) : 141 noms de fleuves, 103 mers et golfes, 28 lacs, selon le zoom. Calque « Mers, lacs et fleuves ». Les noms sont actuels (ils ont très peu changé depuis 1945).
+
+## 28/12/2026 — Eau d'époque, nom de l'URSS (Guizmo)
+
+- Guizmo : pour l'eau, il faut l'état de l'époque, pas celui d'aujourd'hui, et il faut qu'il change quand l'eau change. Première application : la grande mer d'Aral (Natural Earth, contour historique de la fin des années 1950) s'affiche de 1900 à 1960 ; la date de fin sera précisée dans la série S. Les noms des restes actuels de l'Aral sont remplacés par « Mer d'Aral ».
+- La bande blanche au nord-est de la Caspienne (près de Gouriev) vient de l'écart entre la côte moderne et le tracé historique de l'URSS : la côte de 1945 est demandée à Ether (lot U1945-1949).
+- « URSS » est écrit près de Moscou (un peu à l'est) et plus au milieu de la Sibérie ou dans la RSS kazakhe.
+
