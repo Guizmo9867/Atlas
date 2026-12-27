@@ -1,0 +1,1948 @@
+{
+ "metadata_lot": {
+  "lot": "U1945-1949",
+  "periode": [
+   "1945-01-01",
+   "1949-12-31"
+  ],
+  "cycle": 1,
+  "mode": "manuel",
+  "date_controle": "1950-01-01",
+  "base": "385921a",
+  "integration_automatique_autorisee": false,
+  "statut": "integre_par_claude",
+  "date_integration": "2026-12-27",
+  "note": "Entités nées pendant la période du lot U1945-1949 (série S). Les changements des entités déjà présentes sont dans leurs fichiers d'origine."
+ },
+ "entites": [
+  {
+   "entite_id": "territoire-su-rsfsr",
+   "type_entite": "territoire",
+   "nom": "République socialiste fédérative soviétique de Russie",
+   "nom_court": "RSFS de Russie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-moscou",
+      "note": "Repère initial au 1er janvier 1945. Inclut Touva, la Crimée et les territoires transférés en 1944 des RSS baltes et carélo-finnoise. L’administration soviétique de Petsamo est déjà attestée. Ne pas étendre la Russie aux occupations de guerre.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 5",
+       "usage": "Liste des RSS et siège de la république à Moscou."
+      },
+      {
+       "source_id": "src-u4549-lat",
+       "locator": "Passage sur le 23 août 1944 et Abrene",
+       "usage": "Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière."
+      },
+      {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      {
+       "source_id": "src-u4549-pets",
+       "locator": "Création du district, 21 juillet 1945",
+       "usage": "Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise."
+      },
+      {
+       "source_id": "src-u4549-crimee",
+       "locator": "Passage du 30 juin 1945",
+       "usage": "La république autonome devient oblast dans la RSFSR. Il ne s’agit pas d’un transfert à l’Ukraine."
+      },
+      {
+       "source_id": "src-archives-touva-integration-1944",
+       "locator": "Premier paragraphe sur les deux décrets, Archives de Touva",
+       "usage": "Source utilisée pour dater l'admission de Touva dans l'URSS et son intégration à la RSFSR comme oblast autonome."
+      },
+      {
+       "source_id": "src-frus-1946-v10-d958",
+       "locator": "1946, X, doc. 958",
+       "usage": "Reconnaissance par la Chine de l’indépendance de la Mongolie extérieure."
+      },
+      {
+       "source_id": "src-u4549-gb",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "La version disponible pour la Russie indique OSM et ODbL. Pas de preuve d’une version utilisable pour les chemins renvoyant à ce fonds."
+      },
+      {
+       "source_id": "src-u4549-hdxrus",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "L’origine GADM ne permet pas de confirmer une chaîne de droits compatible à partir du seul label de la fiche."
+      },
+      {
+       "source_id": "src-u4549-vyb",
+       "locator": "Novembre 1944, transfert des districts",
+       "usage": "Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot."
+      },
+      {
+       "source_id": "src-u4549-pskov",
+       "locator": "Article 2, territoires estoniens et lettons",
+       "usage": "La décision concernant les communes des deux RSS est antérieure au départ du lot."
+      },
+      {
+       "source_id": "src-u4549-rusatlas",
+       "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
+       "usage": "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
+      },
+      {
+       "source_id": "src-frus-1946-v04-d5",
+       "locator": "Partie territoriale, articles 2 et 4, rappel du régime de 1944",
+       "usage": "Rappel postérieur du transfert et du bail de 1944, appliqué au découpage du Snapshot avec la relation finlandaise de 1944–1947. Aucun effet de 1946 appliqué."
+      },
+      {
+       "source_id": "src-s4649-sas",
+       "locator": "Décret de 1947",
+       "usage": "Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline."
+      },
+      {
+       "source_id": "src-s1945-pot",
+       "locator": "Protocole du 1er août, V et VIII B",
+       "usage": "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
+      },
+      {
+       "source_id": "src-s1945-russ",
+       "locator": "Ordre de dislocation du 2e front d’Extrême-Orient, notice",
+       "usage": "Ordre du 5 septembre concernant le déploiement soviétique aux Kouriles. Ne date pas chaque prise."
+      },
+      {
+       "source_id": "src-s4649-v48",
+       "locator": "PDF p. 236 et 238–241, art. 1–4",
+       "usage": "Confirmation de Petsamo et du bail de Porkkala. La cession distincte du 3 février reste applicable, voir vol. 217."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-04-07",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1946-02-02",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-moscou",
+      "note": "Création de l’oblast du sud de Sakhaline dans le kraï de Khabarovsk. Inclusion administrative dans la RSFSR après le contrôle militaire. Titre international réservé.",
+      "nature_repere": "administration"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 5",
+       "usage": "Liste des RSS et siège de la république à Moscou."
+      },
+      {
+       "source_id": "src-s4649-saak1",
+       "locator": "Oblast du sud de Sakhaline",
+       "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+      },
+      {
+       "source_id": "src-s4649-sas1",
+       "locator": "Titre du décret du 2 février",
+       "usage": "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
+      },
+      {
+       "source_id": "src-u4549-sovsak",
+       "locator": "Passage sur l’oblast du sud et le kraï de Khabarovsk",
+       "usage": "Rattachement administratif régional de la partie méridionale et des Kouriles. Recouper avec le décret et la chronologie déjà classée."
+      },
+      {
+       "source_id": "src-s1945-sakha",
+       "locator": "Campagne contre le Japon, Sakhaline",
+       "usage": "Opération du sud de Sakhaline du 11 au 25 août."
+      },
+      {
+       "source_id": "src-s1945-kuril",
+       "locator": "Northern Territories, Four Northern Islands",
+       "usage": "Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-saak1",
+      "locator": "Oblast du sud de Sakhaline",
+      "usage": "Incorporation administrative soviétique, sans fixer le titre international."
+     },
+     "motif_trace": "Création de l’oblast du sud de Sakhaline dans le kraï de Khabarovsk. Inclusion administrative dans la RSFSR après le contrôle militaire. Titre international réservé. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-04-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1946-04-07",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-moscou",
+      "note": "Création de l’oblast dans la RSFSR. La capitulation militaire du 9 avril 1945 et le renommage du 4 juillet 1946 restent distincts. Limite méridionale et titre définitif réservés.",
+      "nature_repere": "administration"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 5",
+       "usage": "Liste des RSS et siège de la république à Moscou."
+      },
+      {
+       "source_id": "src-s4649-kon",
+       "locator": "7 avril",
+       "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+      },
+      {
+       "source_id": "src-s1945-kgb",
+       "locator": "Historique de la région, 4 juillet",
+       "usage": "Renommage de Königsberg en 1946 seulement."
+      },
+      {
+       "source_id": "src-s1945-pru",
+       "locator": "Dernière offensive soviétique, Danzig et Königsberg",
+       "usage": "Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril."
+      },
+      {
+       "source_id": "src-s1945-grpl",
+       "locator": "p. 559, art. 3–4",
+       "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-kon",
+      "locator": "7 avril",
+      "usage": "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
+     },
+     "motif_trace": "Création de l’oblast dans la RSFSR. La capitulation militaire du 9 avril 1945 et le renommage du 4 juillet 1946 restent distincts. Limite méridionale et titre définitif réservés. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-04-18",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-moscou",
+      "note": "Deux actes décrivent la séparation avec les RSS d’Estonie et de Carélie-Finlande après les transferts de 1944. Les textes renvoient à une approbation. Aucun second transfert de Vyborg ni d’Ivangorod.",
+      "nature_repere": "acte_descriptif"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 5",
+       "usage": "Liste des RSS et siège de la république à Moscou."
+      },
+      {
+       "source_id": "src-u4549-narva",
+       "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+       "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+      },
+      {
+       "source_id": "src-u4549-kare",
+       "locator": "Lacs puis cap Kotkanniemi et lac Ladoga, clause finale",
+       "usage": "Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir."
+      },
+      {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      {
+       "source_id": "src-u4549-vyb",
+       "locator": "Novembre 1944, transfert des districts",
+       "usage": "Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-narva",
+      "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+      "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+     },
+     "motif_trace": "Deux actes décrivent la séparation avec les RSS d’Estonie et de Carélie-Finlande après les transferts de 1944. Les textes renvoient à une approbation. Aucun second transfert de Vyborg ni d’Ivangorod. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1947-04-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "1947-02-03",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-moscou",
+      "note": "Cession finlandaise de 176 km² à l’URSS, secteur de Petchenga dans la région de Mourmansk. L’attribution locale est moins solidement établie que la date du traité.",
+      "nature_repere": "limite"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 5",
+       "usage": "Liste des RSS et siège de la république à Moscou."
+      },
+      {
+       "source_id": "src-s4649-v216",
+       "locator": "Traité 2939, PDF p. 254 et 260, art. 1 et note 1",
+       "usage": "176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification."
+      },
+      {
+       "source_id": "src-s4649-fi",
+       "locator": "Traité 2939, titre et entrée en vigueur",
+       "usage": "Cession finlandaise à l’URSS. Échange des ratifications le 18 avril."
+      },
+      {
+       "source_id": "src-u4549-jan",
+       "locator": "Notice locale, transfert vers l’URSS et district de Petchenga",
+       "usage": "La localité est située dans le district de Petchenga. Pour les 176 km² et l’entrée en vigueur, voir le traité 2939."
+      },
+      {
+       "source_id": "src-u4549-pets",
+       "locator": "Création du district, 21 juillet 1945",
+       "usage": "Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise."
+      },
+      {
+       "source_id": "src-s4649-v217",
+       "locator": "PDF p. 166 et 168, art. 1 et note 1",
+       "usage": "Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-v216",
+      "locator": "Traité 2939, PDF p. 254 et 260, art. 1 et note 1",
+      "usage": "176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification."
+     },
+     "motif_trace": "Cession finlandaise de 176 km² à l’URSS, secteur de Petchenga dans la région de Mourmansk. L’attribution locale est moins solidement établie que la date du traité. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-ukraine",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique d’Ukraine",
+   "nom_court": "RSS d’Ukraine",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-10-24",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Repère initial au 1er janvier 1945. Inclut la Bucovine du Nord et Izmaïl. Przemyśl est administrée du côté polonais. La Crimée relève encore de la Russie.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-u4549-buc",
+       "locator": "Premières lignes, formation de l’oblast",
+       "usage": "La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940."
+      },
+      {
+       "source_id": "src-u4549-izma",
+       "locator": "PDF p. 3, passage sur l’oblast d’Izmaïl",
+       "usage": "L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure."
+      },
+      {
+       "source_id": "src-u4549-mold",
+       "locator": "4 novembre 1940, dispositions sur la délimitation et renvoi aux Vedomosti n°45",
+       "usage": "La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl."
+      },
+      {
+       "source_id": "src-u4549-przem",
+       "locator": "Chapitre 1, PDF p. 18–19, conseil local",
+       "usage": "À Przemyśl le PKWN constitue le conseil local le 14 août 1944. Ne pas transférer la ville une seconde fois en 1945."
+      },
+      {
+       "source_id": "src-u4549-gb",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "La version disponible pour la Russie indique OSM et ODbL. Pas de preuve d’une version utilisable pour les chemins renvoyant à ce fonds."
+      },
+      {
+       "source_id": "src-s4649-v42",
+       "locator": "PDF p. 44 et 46, article 1 et note de prise d’effet",
+       "usage": "Le 15 septembre 1947, confirmation du tracé soviéto-roumain par référence aux accords des 28 juin 1940 et 29 juin 1945. Aucune nouvelle cession générale à ces deux RSS."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-10-24",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-22",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1945-06-26",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Membre originaire de l’ONU à la ratification de la Charte signée le 26 juin. La république demeure fédérée dans l’URSS. Aucune ligne de départ à reconduire. Le changement de statut ne déplace aucune frontière.",
+      "nature_repere": "statut",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-uno",
+      "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+      "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+     },
+     "motif_trace": "Membre originaire de l’ONU à la ratification de la Charte signée le 26 juin. La république demeure fédérée dans l’URSS. Aucune ligne de départ à reconduire. Le changement de statut ne déplace aucune frontière. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-01-22",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-30",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1946-01-22",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Création de l’oblast au sein de la RSS d’Ukraine. Cette administration interne précède l’entrée en vigueur du traité.",
+      "nature_repere": "administration",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-u4549-zak",
+       "locator": "Historique du tribunal, création de l’oblast",
+       "usage": "L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier."
+      },
+      {
+       "source_id": "src-s1945-rut2",
+       "locator": "Art. 2 et clause finale de publication",
+       "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-zak",
+      "locator": "Historique du tribunal, création de l’oblast",
+      "usage": "L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier."
+     },
+     "motif_trace": "Création de l’oblast au sein de la RSS d’Ukraine. Cette administration interne précède l’entrée en vigueur du traité. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1946-01-30",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1945-06-29",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Échange des ratifications du traité tchécoslovaque. Cession effective de la Ruthénie subcarpatique à l’URSS et réunion à l’Ukraine.",
+      "nature_repere": "titre",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-s1945-rut2",
+       "locator": "Art. 2 et clause finale de publication",
+       "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+      },
+      {
+       "source_id": "src-u4549-zak",
+       "locator": "Historique du tribunal, création de l’oblast",
+       "usage": "L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier."
+      },
+      {
+       "source_id": "src-u4549-rusatlas",
+       "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
+       "usage": "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s1945-rut2",
+      "locator": "Art. 2 et clause finale de publication",
+      "usage": "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
+     },
+     "motif_trace": "Échange des ratifications du traité tchécoslovaque. Cession effective de la Ruthénie subcarpatique à l’URSS et réunion à l’Ukraine. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-05",
+     "valid_from": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-04-02",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1945-08-16",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Entrée en vigueur du tracé conventionnel à l’échange des ratifications. Ne pas déplacer à nouveau les villes sous administration polonaise depuis 1944.",
+      "nature_repere": "limite",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-s1945-grpl",
+       "locator": "p. 559, art. 3–4",
+       "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+      },
+      {
+       "source_id": "src-s1945-brt",
+       "locator": "p. 560, déclaration du 2 juillet 1946",
+       "usage": "Échange des ratifications le 5 février 1946 à Varsovie."
+      },
+      {
+       "source_id": "src-u4549-rusatlas",
+       "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
+       "usage": "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s1945-grpl",
+      "locator": "p. 559, art. 3–4",
+      "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+     },
+     "motif_trace": "Entrée en vigueur du tracé conventionnel à l’échange des ratifications. Ne pas déplacer à nouveau les villes sous administration polonaise depuis 1944. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-06",
+     "valid_from": {
+      "date": "1946-04-02",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-05-23",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Le village repasse à la Tchécoslovaquie. La commune ne délimite pas le parcellaire.",
+      "nature_repere": "limite",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-s4649-lekc",
+       "locator": "Retour au pays",
+       "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-lekc",
+      "locator": "Retour au pays",
+      "usage": "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
+     },
+     "motif_trace": "Le village repasse à la Tchécoslovaquie. La commune ne délimite pas le parcellaire. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-07",
+     "valid_from": {
+      "date": "1948-05-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Remise à l’URSS par la Roumanie. Rattachement administratif à l’oblast d’Izmaïl relevé dans l’étude ukrainienne. Le procès-verbal ne résout pas à lui seul la controverse sur le titre.",
+      "nature_repere": "controle",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-s4649-snekb",
+       "locator": "PDF p. 8, remise",
+       "usage": "Remise de l’île à l’URSS, sans trancher la contestation de droit."
+      },
+      {
+       "source_id": "src-s4649-snek",
+       "locator": "Mémoire roumain, § 3.29–3.32 et renvoi à RM 12",
+       "usage": "Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour."
+      },
+      {
+       "source_id": "src-u4549-ile",
+       "locator": "Page 24, PDF p. 25, première phrase",
+       "usage": "L’auteur situe la remise du 23 mai 1948 dans l’oblast ukrainien d’Izmaïl. Ce rattachement administratif est distingué de la controverse internationale."
+      },
+      {
+       "source_id": "src-u4549-izma",
+       "locator": "PDF p. 3, passage sur l’oblast d’Izmaïl",
+       "usage": "L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-snekb",
+      "locator": "PDF p. 8, remise",
+      "usage": "Remise de l’île à l’URSS, sans trancher la contestation de droit."
+     },
+     "motif_trace": "Remise à l’URSS par la Roumanie. Rattachement administratif à l’oblast d’Izmaïl relevé dans l’étude ukrainienne. Le procès-verbal ne résout pas à lui seul la controverse sur le titre. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-08",
+     "valid_from": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ua-kiev",
+      "note": "Prise en charge de la ligne du tripoint tchécoslovaque à Szytkenen. Medyka relève du tronçon ukrainien et passe à la Pologne. Ne pas étendre cette opération au secteur baltique.",
+      "nature_repere": "demarcation",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 7",
+       "usage": "Liste des RSS et siège de la république à Kiev."
+      },
+      {
+       "source_id": "src-s4649-med",
+       "locator": "Document du 9 juin 1948, PDF p. 37",
+       "usage": "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
+      },
+      {
+       "source_id": "src-s1945-grpl",
+       "locator": "p. 559, art. 3–4",
+       "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-med",
+      "locator": "Document du 9 juin 1948, PDF p. 37",
+      "usage": "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
+     },
+     "motif_trace": "Prise en charge de la ligne du tripoint tchécoslovaque à Szytkenen. Medyka relève du tronçon ukrainien et passe à la Pologne. Ne pas étendre cette opération au secteur baltique. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-bielorussie",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique de Biélorussie",
+   "nom_court": "RSS de Biélorussie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-10-24",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-by-minsk",
+      "note": "Repère initial au 1er janvier 1945. L’administration civile biélorusse a déjà quitté Białystok. La délimitation avec la Pologne reste en cours.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 9",
+       "usage": "Liste des RSS et siège de la république à Minsk."
+      },
+      {
+       "source_id": "src-u4549-bial",
+       "locator": "PDF p. 8, 10 et 12, départ des autorités et travaux de délimitation",
+       "usage": "Retrait des autorités civiles biélorusses fin juillet 1944. Signature de 1945 et travaux de 1946 distincts du retour de l’administration polonaise."
+      },
+      {
+       "source_id": "src-u4549-gb",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "La version disponible pour la Russie indique OSM et ODbL. Pas de preuve d’une version utilisable pour les chemins renvoyant à ce fonds."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-10-24",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1945-06-26",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-by-minsk",
+      "note": "Membre originaire de l’ONU à la ratification de la Charte signée le 26 juin. La république demeure fédérée dans l’URSS. Aucune ligne de départ à reconduire. Le changement de statut ne déplace aucune frontière.",
+      "nature_repere": "statut",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 9",
+       "usage": "Liste des RSS et siège de la république à Minsk."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-uno",
+      "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+      "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+     },
+     "motif_trace": "Membre originaire de l’ONU à la ratification de la Charte signée le 26 juin. La république demeure fédérée dans l’URSS. Aucune ligne de départ à reconduire. Le changement de statut ne déplace aucune frontière. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "1945-08-16",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-by-minsk",
+      "note": "Entrée en vigueur du tracé conventionnel à l’échange des ratifications. Ne pas déplacer à nouveau les villes sous administration polonaise depuis 1944.",
+      "nature_repere": "limite",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 9",
+       "usage": "Liste des RSS et siège de la république à Minsk."
+      },
+      {
+       "source_id": "src-s1945-grpl",
+       "locator": "p. 559, art. 3–4",
+       "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+      },
+      {
+       "source_id": "src-s1945-brt",
+       "locator": "p. 560, déclaration du 2 juillet 1946",
+       "usage": "Échange des ratifications le 5 février 1946 à Varsovie."
+      },
+      {
+       "source_id": "src-u4549-rusatlas",
+       "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
+       "usage": "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s1945-grpl",
+      "locator": "p. 559, art. 3–4",
+      "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+     },
+     "motif_trace": "Entrée en vigueur du tracé conventionnel à l’échange des ratifications. Ne pas déplacer à nouveau les villes sous administration polonaise depuis 1944. Aucun polygone complet réutilisable établi pour cet état."
+    },
+    {
+     "etat_id": "etat-04",
+     "valid_from": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-by-minsk",
+      "note": "Prise en charge de la ligne du tripoint tchécoslovaque à Szytkenen. Medyka relève du tronçon ukrainien et passe à la Pologne. Ne pas étendre cette opération au secteur baltique.",
+      "nature_repere": "demarcation",
+      "membre_onu_depuis": "1945-10-24"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 9",
+       "usage": "Liste des RSS et siège de la république à Minsk."
+      },
+      {
+       "source_id": "src-s4649-med",
+       "locator": "Document du 9 juin 1948, PDF p. 37",
+       "usage": "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
+      },
+      {
+       "source_id": "src-s1945-grpl",
+       "locator": "p. 559, art. 3–4",
+       "usage": "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
+      },
+      {
+       "source_id": "src-u4549-uno",
+       "locator": "Table, lignes Byelorussian et Ukrainian SSR",
+       "usage": "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-s4649-med",
+      "locator": "Document du 9 juin 1948, PDF p. 37",
+      "usage": "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
+     },
+     "motif_trace": "Prise en charge de la ligne du tripoint tchécoslovaque à Szytkenen. Medyka relève du tronçon ukrainien et passe à la Pologne. Ne pas étendre cette opération au secteur baltique. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-ouzbekistan",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique d’Ouzbékistan",
+   "nom_court": "RSS d’Ouzbékistan",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-uz-tachkent",
+      "note": "Repère initial au 1er janvier 1945. République fédérée déjà constituée.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 20",
+       "usage": "Liste des RSS et siège de la république à Tachkent."
+      },
+      {
+       "source_id": "src-u4549-kazlim",
+       "locator": "Développement sur l’année 1956",
+       "usage": "Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945."
+      },
+      {
+       "source_id": "src-u4549-hdxkaz",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "L’origine déclarée renvoie à OSM. Les chemins concernés sont exclus même si la fiche indique CC BY-IGO."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "1946-06-13",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-uz-tachkent",
+      "note": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues.",
+      "nature_repere": "limite"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 20",
+       "usage": "Liste des RSS et siège de la république à Tachkent."
+      },
+      {
+       "source_id": "src-u4549-afg",
+       "locator": "PDF p. 174–177, art. 1–4 et note 1",
+       "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+      },
+      {
+       "source_id": "src-u4549-afgib",
+       "locator": "PDF p. 4–6 et 11–13, tronçon fluvial et commissions",
+       "usage": "Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948."
+      },
+      {
+       "source_id": "src-u4549-afgdem",
+       "locator": "PDF p. 174–177, art. 1 et documents de démarcation cités",
+       "usage": "Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-afg",
+      "locator": "PDF p. 174–177, art. 1–4 et note 1",
+      "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+     },
+     "motif_trace": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-georgie",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique de Géorgie",
+   "nom_court": "RSS de Géorgie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ge-tbilissi",
+      "note": "Repère initial au 1er janvier 1945. Le périmètre inclut les secteurs de Kloukhori et d’Itoum-Kale.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 12",
+       "usage": "Liste des RSS et siège de la république à Tbilissi."
+      },
+      {
+       "source_id": "src-u4549-geonord",
+       "locator": "Liste des territoires et passage sur Klukhori",
+       "usage": "Intégration des territoires du nord du Caucase pendant la guerre. Vérifier Kloukhori et Itoum-Kale du côté géorgien."
+      },
+      {
+       "source_id": "src-u4549-geocarte",
+       "locator": "Fiche de la feuille de 1954, période 1944–1955 identifiée par le contributeur et rubrique Licensing",
+       "usage": "Les quatre chemins historiques d’OHM citent cette feuille signalée du domaine public. La datation des incorporations provient de l’étude de Tbilissi."
+      },
+      {
+       "source_id": "src-s1945-mgr",
+       "locator": "Passage sur Kars et Ardahan",
+       "usage": "Revendications soviétiques portant sur la frontière turque en 1945. La négociation ne transfère aucun district."
+      }
+     ],
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-su-georgie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-azerbaidjan",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique d’Azerbaïdjan",
+   "nom_court": "RSS d’Azerbaïdjan",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-az-bakou",
+      "note": "Repère initial au 1er janvier 1945. Le Nakhitchevan dépend de cette RSS. L’Azerbaïdjan iranien en est distinct.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 10",
+       "usage": "Liste des RSS et siège de la république à Bakou."
+      },
+      {
+       "source_id": "src-u4549-hdxrus",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "L’origine GADM ne permet pas de confirmer une chaîne de droits compatible à partir du seul label de la fiche."
+      },
+      {
+       "source_id": "src-u4549-armencl",
+       "locator": "Historique de l’enclavement dans les années 1930",
+       "usage": "Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable."
+      },
+      {
+       "source_id": "src-u4549-iran",
+       "locator": "Discussion sur l’entrée des forces iraniennes dans la province",
+       "usage": "La crise de l’Azerbaïdjan iranien ne déplace pas par elle-même la limite de la RSS d’Azerbaïdjan."
+      }
+     ],
+     "trace_inchange": null
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-moldavie",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique de Moldavie",
+   "nom_court": "RSS de Moldavie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-md-chisinau",
+      "note": "Repère initial au 1er janvier 1945. La séparation avec la RSS d’Ukraine précède la période. Izmaïl reste en Ukraine.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 30",
+       "usage": "Liste des RSS et siège de la république à Kichinev."
+      },
+      {
+       "source_id": "src-u4549-mold",
+       "locator": "4 novembre 1940, dispositions sur la délimitation et renvoi aux Vedomosti n°45",
+       "usage": "La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl."
+      },
+      {
+       "source_id": "src-u4549-buc",
+       "locator": "Premières lignes, formation de l’oblast",
+       "usage": "La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940."
+      },
+      {
+       "source_id": "src-u4549-izma",
+       "locator": "PDF p. 3, passage sur l’oblast d’Izmaïl",
+       "usage": "L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure."
+      },
+      {
+       "source_id": "src-t4549-prut",
+       "locator": "Communiqué cité, passage sur le franchissement du Prut",
+       "usage": "Identification du Prut comme cours frontalier avant 1945. Les libellés communaux postérieurs ne datent pas la limite internationale."
+      },
+      {
+       "source_id": "src-s4649-v42",
+       "locator": "PDF p. 44 et 46, article 1 et note de prise d’effet",
+       "usage": "Le 15 septembre 1947, confirmation du tracé soviéto-roumain par référence aux accords des 28 juin 1940 et 29 juin 1945. Aucune nouvelle cession générale à ces deux RSS."
+      }
+     ],
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-su-moldavie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-kirghizie",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique de Kirghizie",
+   "nom_court": "RSS de Kirghizie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-kg-bichkek",
+      "note": "Repère initial au 1er janvier 1945. République fédérée déjà constituée.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 26",
+       "usage": "Liste des RSS et siège de la république à Frounzé."
+      },
+      {
+       "source_id": "src-u4549-vor",
+       "locator": "Page 117, PDF p. 118, mention d’une carte de 1947",
+       "usage": "Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir."
+      },
+      {
+       "source_id": "src-u4549-vor2",
+       "locator": "22 avril 2021, témoignage sur le changement de continuité",
+       "usage": "Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière."
+      },
+      {
+       "source_id": "src-u4549-hdxkaz",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "L’origine déclarée renvoie à OSM. Les chemins concernés sont exclus même si la fiche indique CC BY-IGO."
+      }
+     ],
+     "trace_inchange": null
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-tadjikistan",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique du Tadjikistan",
+   "nom_court": "RSS du Tadjikistan",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-tj-douchanbe",
+      "note": "Repère initial au 1er janvier 1945. République fédérée déjà constituée.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 22",
+       "usage": "Liste des RSS et siège de la république à Stalinabad."
+      },
+      {
+       "source_id": "src-u4549-vor",
+       "locator": "Page 117, PDF p. 118, mention d’une carte de 1947",
+       "usage": "Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir."
+      },
+      {
+       "source_id": "src-u4549-vor2",
+       "locator": "22 avril 2021, témoignage sur le changement de continuité",
+       "usage": "Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "1946-06-13",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-tj-douchanbe",
+      "note": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues.",
+      "nature_repere": "limite"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 22",
+       "usage": "Liste des RSS et siège de la république à Stalinabad."
+      },
+      {
+       "source_id": "src-u4549-afg",
+       "locator": "PDF p. 174–177, art. 1–4 et note 1",
+       "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+      },
+      {
+       "source_id": "src-u4549-afgib",
+       "locator": "PDF p. 4–6 et 11–13, tronçon fluvial et commissions",
+       "usage": "Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948."
+      },
+      {
+       "source_id": "src-u4549-afgdem",
+       "locator": "PDF p. 174–177, art. 1 et documents de démarcation cités",
+       "usage": "Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-afg",
+      "locator": "PDF p. 174–177, art. 1–4 et note 1",
+      "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+     },
+     "motif_trace": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-armenie",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique d’Arménie",
+   "nom_court": "RSS d’Arménie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-am-erevan",
+      "note": "Repère initial au 1er janvier 1945. Le traité de Kars sert de repère pour le secteur turc.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 14",
+       "usage": "Liste des RSS et siège de la république à Erevan."
+      },
+      {
+       "source_id": "src-u4549-kars",
+       "locator": "PDF p. 2, art. IV et p. 6, annexe I",
+       "usage": "La frontière suit le thalweg de l’Araxe après l’Arpaçay. Appui pour une restitution fluviale généralisée avec une source physique libre."
+      },
+      {
+       "source_id": "src-s1945-mgr",
+       "locator": "Passage sur Kars et Ardahan",
+       "usage": "Revendications soviétiques portant sur la frontière turque en 1945. La négociation ne transfère aucun district."
+      },
+      {
+       "source_id": "src-u4549-armencl",
+       "locator": "Historique de l’enclavement dans les années 1930",
+       "usage": "Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable."
+      },
+      {
+       "source_id": "src-u4549-wdb",
+       "locator": "Introduction, deuxième base mentionnée",
+       "usage": "La base d’origine de la CIA est signalée dans le domaine public. Seuls les segments OHM citant cette base sont concernés."
+      }
+     ],
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-su-armenie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-turkmenistan",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique du Turkménistan",
+   "nom_court": "RSS du Turkménistan",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-tm-achgabat",
+      "note": "Repère initial au 1er janvier 1945. République fédérée déjà constituée.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 16",
+       "usage": "Liste des RSS et siège de la république à Achkhabad."
+      },
+      {
+       "source_id": "src-u4549-hdxkaz",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "L’origine déclarée renvoie à OSM. Les chemins concernés sont exclus même si la fiche indique CC BY-IGO."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1947-01-17",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "1946-06-13",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-tm-achgabat",
+      "note": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues.",
+      "nature_repere": "limite"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 16",
+       "usage": "Liste des RSS et siège de la république à Achkhabad."
+      },
+      {
+       "source_id": "src-u4549-afg",
+       "locator": "PDF p. 174–177, art. 1–4 et note 1",
+       "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+      },
+      {
+       "source_id": "src-u4549-afgib",
+       "locator": "PDF p. 4–6 et 11–13, tronçon fluvial et commissions",
+       "usage": "Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948."
+      },
+      {
+       "source_id": "src-u4549-afgdem",
+       "locator": "PDF p. 174–177, art. 1 et documents de démarcation cités",
+       "usage": "Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-afg",
+      "locator": "PDF p. 174–177, art. 1–4 et note 1",
+      "usage": "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
+     },
+     "motif_trace": "Entrée en vigueur de l’accord frontalier avec l’Afghanistan. Délimitation par le chenal ou la ligne médiane selon le tronçon. Les îles relèvent de la commission sous réserve des exceptions prévues. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "territoire-su-carelo-finnoise",
+   "type_entite": "territoire",
+   "nom": "République socialiste soviétique carélo-finnoise",
+   "nom_court": "RSS carélo-finnoise",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "date_decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-petrozavodsk",
+      "note": "Repère initial au 1er janvier 1945. République fédérée distincte de la Russie. Ni Vyborg ni Petchenga ne sont à lui attribuer.",
+      "nature_repere": "observation"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 28",
+       "usage": "Liste des RSS et siège de la république à Petrozavodsk."
+      },
+      {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      {
+       "source_id": "src-u4549-pets",
+       "locator": "Création du district, 21 juillet 1945",
+       "usage": "Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise."
+      },
+      {
+       "source_id": "src-s4649-v48",
+       "locator": "PDF p. 236 et 238–241, art. 1–4",
+       "usage": "Confirmation de Petsamo et du bail de Porkkala. La cession distincte du 3 février reste applicable, voir vol. 217."
+      },
+      {
+       "source_id": "src-u4549-gb",
+       "locator": "Champs dataset_source et license_title ou boundarySource et boundaryLicense",
+       "usage": "La version disponible pour la Russie indique OSM et ODbL. Pas de preuve d’une version utilisable pour les chemins renvoyant à ce fonds."
+      },
+      {
+       "source_id": "src-u4549-vyb",
+       "locator": "Novembre 1944, transfert des districts",
+       "usage": "Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot."
+      }
+     ],
+     "trace_inchange": null
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "date_decision": {
+      "date": "1946-08-27",
+      "precision": "exacte"
+     },
+     "statut": "republique_federee_urss",
+     "proprietes": {
+      "parent_id": "territoire-su-urss",
+      "statut_administratif": "republique_federee_urss",
+      "souverainete_id": "urss",
+      "controle_id": "urss",
+      "capitale_id": "ville-ru-petrozavodsk",
+      "note": "Le Présidium retient un projet descriptif passant par les lacs jusqu’au Ladoga après la cession des districts de 1944. Approbation finale et exécution fine à vérifier.",
+      "nature_repere": "acte_descriptif"
+     },
+     "sources": [
+      {
+       "source_id": "src-u4549-art",
+       "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+       "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+      },
+      {
+       "source_id": "src-u4549-amb",
+       "locator": "PDF p. 2–3 et 28",
+       "usage": "Liste des RSS et siège de la république à Petrozavodsk."
+      },
+      {
+       "source_id": "src-u4549-kare",
+       "locator": "Lacs puis cap Kotkanniemi et lac Ladoga, clause finale",
+       "usage": "Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir."
+      },
+      {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      {
+       "source_id": "src-u4549-vyb",
+       "locator": "Novembre 1944, transfert des districts",
+       "usage": "Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot."
+      }
+     ],
+     "trace_inchange": false,
+     "preuve_trace": {
+      "source_id": "src-u4549-kare",
+      "locator": "Lacs puis cap Kotkanniemi et lac Ladoga, clause finale",
+      "usage": "Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir."
+     },
+     "motif_trace": "Le Présidium retient un projet descriptif passant par les lacs jusqu’au Ladoga après la cession des districts de 1944. Approbation finale et exécution fine à vérifier. Aucun polygone complet réutilisable établi pour cet état."
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

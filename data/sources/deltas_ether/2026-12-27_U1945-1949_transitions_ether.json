@@ -1,0 +1,337 @@
+{
+ "note": "Copie fidèle de 01_lots/U1945-1949/atlas_U1945-1949_transitions.json (Ether), sous la clé proposition_ether pour que le validateur ne la lise pas comme un lot.",
+ "proposition_ether": {
+  "metadata_lot": {
+   "lot": "U1945-1949",
+   "periode": [
+    "1945-01-01",
+    "1949-12-31"
+   ],
+   "cycle": 1,
+   "mode": "manuel",
+   "date_controle": "1950-01-01",
+   "base": "385921a",
+   "integration_automatique_autorisee": false
+  },
+  "transitions": [
+   {
+    "entite_id": "territoire-su-lituanie",
+    "dates": {
+     "decision": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "effet": {
+      "date": "1945-06",
+      "precision": "mois"
+     }
+    },
+    "fermer_etat": {
+     "etat_id": "etat-01",
+     "valid_to": {
+      "date": "1945-06",
+      "precision": "mois"
+     },
+     "motif": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948.",
+     "sources": [
+      {
+       "source_id": "src-s1945-ltret",
+       "locator": "Klaipėdos krašto atitekimas Lietuvai",
+       "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+      },
+      {
+       "source_id": "src-s1945-liblt",
+       "locator": "Istorija, résolution 37, juin",
+       "usage": "Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué."
+      },
+      {
+       "source_id": "src-u4549-ltconst",
+       "locator": "pp. 27, 43–44 et 53–54, PDF p. 9, 25–26 et 35–36",
+       "usage": "Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948."
+      },
+      {
+       "source_id": "src-u4549-ltdist",
+       "locator": "Historique de l’unité administrative, passage 1945–1947",
+       "usage": "Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire."
+      },
+      {
+       "source_id": "src-u4549-ltact",
+       "locator": "Titre du décret du 16 décembre 1947 et disposition initiale",
+       "usage": "La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert."
+      }
+     ]
+    },
+    "nouveaux_etats": [
+     {
+      "etat_id": "etat-02",
+      "valid_from": {
+       "date": "1945-06",
+       "precision": "mois"
+      },
+      "valid_to": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "date_decision": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "statut": "rss_sovietique_incorporation_internationalement_contestee",
+      "proprietes": {
+       "parent_id": "territoire-su-urss",
+       "souverainete_revendiquee_par": [
+        "urss"
+       ],
+       "controle_id": "urss",
+       "statut_administratif": "republique_federee_urss",
+       "note": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948. L’incorporation soviétique demeure internationalement contestée.",
+       "capitale_id": "ville-lt-vilnius",
+       "nature_repere": "attestation"
+      },
+      "sources": [
+       {
+        "source_id": "src-u4549-art",
+        "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+        "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+       },
+       {
+        "source_id": "src-u4549-amb",
+        "locator": "PDF p. 2–3 et 32",
+        "usage": "Liste des RSS et siège de la république à Vilnius."
+       },
+       {
+        "source_id": "src-frus-1944-v04-d843",
+        "locator": "FRUS 1944, IV, doc. 843, mémorandum Durbrow du 20 novembre 1944, ministres baltes à Washington",
+        "usage": "Source utilisée pour la non-reconnaissance américaine de l'incorporation des États baltes dans l'URSS."
+       },
+       {
+        "source_id": "src-s1945-ltret",
+        "locator": "Klaipėdos krašto atitekimas Lietuvai",
+        "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+       },
+       {
+        "source_id": "src-s1945-liblt",
+        "locator": "Istorija, résolution 37, juin",
+        "usage": "Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué."
+       },
+       {
+        "source_id": "src-u4549-ltconst",
+        "locator": "pp. 27, 43–44 et 53–54, PDF p. 9, 25–26 et 35–36",
+        "usage": "Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948."
+       },
+       {
+        "source_id": "src-u4549-ltdist",
+        "locator": "Historique de l’unité administrative, passage 1945–1947",
+        "usage": "Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire."
+       },
+       {
+        "source_id": "src-u4549-ltact",
+        "locator": "Titre du décret du 16 décembre 1947 et disposition initiale",
+        "usage": "La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert."
+       }
+      ],
+      "trace_inchange": false,
+      "preuve_trace": {
+       "source_id": "src-s1945-ltret",
+       "locator": "Klaipėdos krašto atitekimas Lietuvai",
+       "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+      },
+      "motif_trace": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948. L’incorporation soviétique demeure internationalement contestée. Aucun polygone complet réutilisable établi pour cet état."
+     }
+    ],
+    "relations": [],
+    "incertitudes": "La fenêtre du dépôt se termine le 28 janvier 1945. Les deux candidats contiennent des segments Bing, dont le Niémen. Aucun comblement entre prise militaire et administration."
+   },
+   {
+    "entite_id": "territoire-su-estonie",
+    "dates": {
+     "decision": {
+      "date": "1945-01-18",
+      "precision": "exacte"
+     },
+     "effet": {
+      "date": "1945-01-18",
+      "precision": "exacte"
+     }
+    },
+    "fermer_etat": {
+     "etat_id": "etat-01",
+     "valid_to": {
+      "date": "1945-01-18",
+      "precision": "exacte"
+     },
+     "motif": "Formalisation côté estonien de la limite avec la région de Leningrad après le transfert soviétique du 24 novembre 1944. Aucun second transfert de la rive orientale.",
+     "sources": [
+      {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      {
+       "source_id": "src-s1945-ee",
+       "locator": "Frontière de Narva, historique",
+       "usage": "Communes au-delà de Narva vers l’oblast de Leningrad en janvier, jour à vérifier."
+      },
+      {
+       "source_id": "src-u4549-narva",
+       "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+       "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+      }
+     ]
+    },
+    "nouveaux_etats": [
+     {
+      "etat_id": "etat-02",
+      "valid_from": {
+       "date": "1945-01-18",
+       "precision": "exacte"
+      },
+      "valid_to": {
+       "date": "1946-08-27",
+       "precision": "exacte"
+      },
+      "date_decision": {
+       "date": "1945-01-18",
+       "precision": "exacte"
+      },
+      "statut": "rss_sovietique_incorporation_internationalement_contestee",
+      "proprietes": {
+       "parent_id": "territoire-su-urss",
+       "souverainete_revendiquee_par": [
+        "urss"
+       ],
+       "controle_id": "urss",
+       "statut_administratif": "republique_federee_urss",
+       "note": "Formalisation côté estonien de la limite avec la région de Leningrad après le transfert soviétique du 24 novembre 1944. Aucun second transfert de la rive orientale. L’incorporation soviétique demeure internationalement contestée.",
+       "capitale_id": "ville-ee-tallinn",
+       "nature_repere": "formalisation"
+      },
+      "sources": [
+       {
+        "source_id": "src-u4549-art",
+        "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+        "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+       },
+       {
+        "source_id": "src-u4549-amb",
+        "locator": "PDF p. 2–3 et 34",
+        "usage": "Liste des RSS et siège de la république à Tallinn."
+       },
+       {
+        "source_id": "src-frus-1944-v04-d843",
+        "locator": "FRUS 1944, IV, doc. 843, mémorandum Durbrow du 20 novembre 1944, ministres baltes à Washington",
+        "usage": "Source utilisée pour la non-reconnaissance américaine de l'incorporation des États baltes dans l'URSS."
+       },
+       {
+        "source_id": "src-trames-2025-baltic-border-policy-1944",
+        "locator": "PDF p. 3, 10–11, Pskov et Narva",
+        "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+       },
+       {
+        "source_id": "src-s1945-ee",
+        "locator": "Frontière de Narva, historique",
+        "usage": "Communes au-delà de Narva vers l’oblast de Leningrad en janvier, jour à vérifier."
+       },
+       {
+        "source_id": "src-u4549-narva",
+        "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+        "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+       }
+      ],
+      "trace_inchange": true,
+      "geometrie_ref": "geom-territoire-su-estonie-1945-01-01",
+      "affichage_trace": {
+       "lot": "U1945-1949",
+       "fenetres": [
+        {
+         "du": "1945-02-01",
+         "au": "1946-01-01"
+        }
+       ],
+       "nature": "Fenêtre existante du Snapshot. Pas d’extension au changement juridique du 18 janvier."
+      },
+      "geometrie_valid_to": {
+       "date": "1946-01-01",
+       "precision": "exacte"
+      },
+      "preuve_trace": {
+       "source_id": "src-trames-2025-baltic-border-policy-1944",
+       "locator": "PDF p. 3, 10–11, Pskov et Narva",
+       "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+      },
+      "motif_trace": "Formalisation côté estonien de la limite avec la région de Leningrad après le transfert soviétique du 24 novembre 1944. Aucun second transfert de la rive orientale. L’incorporation soviétique demeure internationalement contestée. Même transfert déjà pris en compte en 1944. Fenêtres du dépôt conservées."
+     },
+     {
+      "etat_id": "etat-03",
+      "valid_from": {
+       "date": "1946-08-27",
+       "precision": "exacte"
+      },
+      "valid_to": {
+       "date": "",
+       "precision": "inconnue"
+      },
+      "date_decision": {
+       "date": "1946-08-27",
+       "precision": "exacte"
+      },
+      "statut": "rss_sovietique_incorporation_internationalement_contestee",
+      "proprietes": {
+       "parent_id": "territoire-su-urss",
+       "souverainete_revendiquee_par": [
+        "urss"
+       ],
+       "controle_id": "urss",
+       "statut_administratif": "republique_federee_urss",
+       "note": "Délimitation décrite par acte du Présidium. Le chenal de la Narva comporte des exceptions pour les îles de Kreenholm et les prés de fauche. L’approbation finale reste à documenter. L’incorporation soviétique demeure internationalement contestée.",
+       "capitale_id": "ville-ee-tallinn",
+       "nature_repere": "acte_descriptif"
+      },
+      "sources": [
+       {
+        "source_id": "src-u4549-art",
+        "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+        "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+       },
+       {
+        "source_id": "src-u4549-amb",
+        "locator": "PDF p. 2–3 et 34",
+        "usage": "Liste des RSS et siège de la république à Tallinn."
+       },
+       {
+        "source_id": "src-frus-1944-v04-d843",
+        "locator": "FRUS 1944, IV, doc. 843, mémorandum Durbrow du 20 novembre 1944, ministres baltes à Washington",
+        "usage": "Source utilisée pour la non-reconnaissance américaine de l'incorporation des États baltes dans l'URSS."
+       },
+       {
+        "source_id": "src-u4549-narva",
+        "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+        "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+       },
+       {
+        "source_id": "src-trames-2025-baltic-border-policy-1944",
+        "locator": "PDF p. 3, 10–11, Pskov et Narva",
+        "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+       },
+       {
+        "source_id": "src-u4549-naralt",
+        "locator": "Passage sur le cours de la Narva",
+        "usage": "La presse évoque 1946. Réserve confrontée au décret de 1944 et à la formalisation estonienne. Aucune seconde mutation présumée."
+       }
+      ],
+      "trace_inchange": false,
+      "preuve_trace": {
+       "source_id": "src-u4549-narva",
+       "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
+       "usage": "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
+      },
+      "motif_trace": "Délimitation décrite par acte du Présidium. Le chenal de la Narva comporte des exceptions pour les îles de Kreenholm et les prés de fauche. L’approbation finale reste à documenter. L’incorporation soviétique demeure internationalement contestée. Aucun polygone complet réutilisable établi pour cet état."
+     }
+    ],
+    "relations": [],
+    "incertitudes": "Conserver les deux fenêtres du dépôt. Versions exactes et conditions de réemploi des chemins Maa-amet et RAPLM à retrouver. Petseri et Narva à comparer au découpage de 1944."
+   }
+  ],
+  "limites_de_publication_snapshot": []
+ }
+}

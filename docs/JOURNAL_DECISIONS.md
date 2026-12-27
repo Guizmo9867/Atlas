@@ -622,3 +622,9 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - La bande blanche au nord-est de la Caspienne (près de Gouriev) vient de l'écart entre la côte moderne et le tracé historique de l'URSS : la côte de 1945 est demandée à Ether (lot U1945-1949).
 - « URSS » est écrit près de Moscou (un peu à l'est) et plus au milieu de la Sibérie ou dans la RSS kazakhe.
 
+## 28/12/2026 — U1945-1949 intégré (URSS et ses républiques)
+
+- Lot d'Ether intégré en conversation : 12 nouvelles fiches de RSS (les 16 sont maintenant présentes), 3 contours (Moldavie, Géorgie, Arménie), transitions de l'Estonie et de la Lituanie, 49 sources ajoutées et 37 complétées (registre 1.59). Validateur : 0 erreur. Table des recouvrements recalculée.
+- Caspienne de 1945 : l'essai d'Ether (niveau −28,04 m appliqué à ETOPO1) agrandit l'écart près de Gouriev ; il reste hors carte. Il faudrait un levé hydrographique libre des années 1940.
+- Alerte de licence d'Ether sur des contours déjà publiés : la RSS kazakhe contient 4 chemins marqués OSM ou ODbL et d'autres de provenance à préciser ; un chemin Bing est commun à la Lituanie et à la Lettonie. Décision demandée à Guizmo.
+
