@@ -597,3 +597,10 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Un contour reconstitué est accepté si chacun de ses bords vient d'une ligne documentée et datée (statut `reconstitue`, opérations notées). On ne remplit jamais un vide sans ligne documentée.
 - Plus tard (vers les années 1990) : pause et retour sur les sujets notés par Guizmo (Roumanie, RDA, oblasts…), en repartant de 1945.
 
+## 27/12/2026 (soir) — T1945-1949 intégré : les frontières bougent de 1945 à 1949
+
+- 37 contours d'Ether (BKG VG-Hist CC BY 4.0, OHM CC0, et autres fonds libres) posés sur 71 états ; 48 états restent sans nouveau tracé, avec motif (réserves du lot). 33 sources ajoutées, 47 complétées. Validateur : 0 erreur.
+- Nouvel outil `integrer_T.py` : un lot de tracés ne crée ni état ni date, il pose seulement `geometrie_ref` (refuse un état qui a déjà un autre tracé).
+- Szczecin (point n° 1 d'Ether) : pour ne pas montrer un double contrôle, l'état 03 de la zone soviétique reçoit deux variantes de tracé (`variantes_trace`) aux dates des états polonais : la zone moins le ressort polonais du même jour (≈ 854 puis 943 km² retirés). Le moteur et le validateur lisent ce nouveau champ.
+- Crédit BKG ajouté au bouton ⓘ de la carte (exigé « visible et cliquable »).
+- Écarts mineurs gardés pour la revue : RFA/Sarre 3 km², RFA/Suisse 4 km², RFA/Autriche 19 km², vide de 16 km² entre les zones A et B de Trieste.

@@ -1,7 +1,7 @@
 {
  "metadata": {
   "nom": "registre_sources_atlas",
-  "version": "1.57",
+  "version": "1.58",
   "date_creation": "2026-09-26",
   "principe": "Une source = un source_id stable. Les fiches événements/entités peuvent référencer ce source_id et préciser l'usage/locator.",
   "statut": "registre_initial_a_completer"
@@ -535,7 +535,7 @@
    "locator": "préciser le numéro de relation dans chaque fiche (ex. relation 2957472)",
    "resume_passage": "Tracés de frontières datés, extraits via l’API Overpass OHM le 2026-09-26. Beaucoup de segments reprennent des tracés officiels modernes (LSIB du Département d’État américain, cadastres nationaux) là où la frontière n’a pas bougé.",
    "archive_locale": "outils/geo/deriver_snapshot0_lot01.py (refait l’extraction)",
-   "notes": "Niveau C : compilation collaborative. Selon le récap technique, OHM est une référence de COMPARAISON, jamais la base de vérité → toute géométrie qui en vient reste « provisoire » tant qu’une source A/B ne l’a pas confirmée. Relecture Claude 01/10/2026 (limite) : Page d'accueil seulement : confirme le projet et le domaine public, mais ni start_date/end_date ni la relation 2957472 ne sont vérifiables ici. Lot S1945 : requête Overpass OHM, relevé de métadonnées. Complément sans écraser les autres cibles. Lot S1946-1949 : Métadonnées géographiques et calcul local Reconstitution des tracés datés et contrôle des limites aux changements de statut. Aucun emprunt à une carte politique actuelle.",
+   "notes": "Niveau C : compilation collaborative. Selon le récap technique, OHM est une référence de COMPARAISON, jamais la base de vérité → toute géométrie qui en vient reste « provisoire » tant qu’une source A/B ne l’a pas confirmée. Relecture Claude 01/10/2026 (limite) : Page d'accueil seulement : confirme le projet et le domaine public, mais ni start_date/end_date ni la relation 2957472 ne sont vérifiables ici. Lot S1945 : requête Overpass OHM, relevé de métadonnées. Complément sans écraser les autres cibles. Lot S1946-1949 : Métadonnées géographiques et calcul local Reconstitution des tracés datés et contrôle des limites aux changements de statut. Aucun emprunt à une carte politique actuelle. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-openhistoricalmap.json. Aucun nouveau relevé du texte original revendiqué.",
    "verification_claude": "limite",
    "cibles": [
     "frontiere-pl-su-est",
@@ -613,7 +613,10 @@
     "territoire-yu-yougoslavie",
     "territoire-yu-zone-allemande",
     "territoire-yu-zone-partisane",
-    "territoire-de-sarre"
+    "territoire-de-sarre",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b"
    ]
   },
   {
@@ -636,11 +639,22 @@
    "locator": "ne_10m_land, ne_10m_minor_islands",
    "resume_passage": "Trait de côte utilisé pour retirer les eaux territoriales des tracés OHM (précision ~1 km).",
    "archive_locale": null,
-   "notes": "Géographie physique actuelle : les côtes ont peu changé depuis 1945, sauf lacs de barrage et mer d’Aral. Relecture Claude 01/10/2026 (limite) : Page d'accueil : confirme le domaine public et l'échelle 1:10m, mais ne mentionne pas explicitement les jeux ne_10m_land / ne_10m_minor_islands. Lot S1946-1949 : Métadonnées géographiques et calcul local Masque côtier de référence, conservé sans importer de nouvelle limite politique.",
+   "notes": "Géographie physique actuelle : les côtes ont peu changé depuis 1945, sauf lacs de barrage et mer d’Aral. Relecture Claude 01/10/2026 (limite) : Page d'accueil : confirme le domaine public et l'échelle 1:10m, mais ne mentionne pas explicitement les jeux ne_10m_land / ne_10m_minor_islands. Lot S1946-1949 : Métadonnées géographiques et calcul local Masque côtier de référence, conservé sans importer de nouvelle limite politique. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-natural-earth-10m.json. Aucun nouveau relevé du texte original revendiqué.",
    "verification_claude": "limite",
    "cibles": [
     "territoire-fi-finlande",
-    "territoire-su-urss"
+    "territoire-su-urss",
+    "territoire-dk-bornholm",
+    "territoire-gr-grece",
+    "territoire-it-italie",
+    "territoire-pl-pologne",
+    "territoire-ro-roumanie",
+    "territoire-su-kouriles-meridionales",
+    "territoire-su-sakhaline-sud",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
    ]
   },
   {
@@ -43517,7 +43531,7 @@
    "archive_locale": null,
    "verification_claude": "limite",
    "verification_ether": "lu_avec_limites",
-   "notes": "Proposée par Ether (lot 2.FR, 14/10/2026). Ce que la source prouve selon Ether : Le traité de1947 modifie la frontière franco-italienne par rapport à1938 dans plusieurs secteurs : Petit-Saint-Bernard, Mont-Cenis, Thabor-Chaberton, hautes vallées de Tinée, Vésubie et Roya.. Limite annoncée par Ether : Preuve de modifications postérieures au Snapshot. Les cartes du volume50 et le tracé antérieur détaillé ne sont pas géoréférencés ici. Ne pas appliquer les nouvelles limites à1945. Articles1–2, pages imprimées6–7 (PDF10–11), lus puis vus en images le 14/10/2026. Relecture Claude 15/10/2026 : Traité de paix avec l'Italie (1947), article 2 : changements de frontière postérieurs au Snapshot. Sert seulement d'alerte, rien n'est appliqué au 01/01/1945. Lot S1946-1949 : Texte du recueil contrôlé dans le PDF Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste.",
+   "notes": "Proposée par Ether (lot 2.FR, 14/10/2026). Ce que la source prouve selon Ether : Le traité de1947 modifie la frontière franco-italienne par rapport à1938 dans plusieurs secteurs : Petit-Saint-Bernard, Mont-Cenis, Thabor-Chaberton, hautes vallées de Tinée, Vésubie et Roya.. Limite annoncée par Ether : Preuve de modifications postérieures au Snapshot. Les cartes du volume50 et le tracé antérieur détaillé ne sont pas géoréférencés ici. Ne pas appliquer les nouvelles limites à1945. Articles1–2, pages imprimées6–7 (PDF10–11), lus puis vus en images le 14/10/2026. Relecture Claude 15/10/2026 : Traité de paix avec l'Italie (1947), article 2 : changements de frontière postérieurs au Snapshot. Sert seulement d'alerte, rien n'est appliqué au 01/01/1945. Lot S1946-1949 : Texte du recueil contrôlé dans le PDF Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-onu-traite-italie-1947-art2.json. Aucun nouveau relevé du texte original revendiqué. Articles 1–3, 11, 14 et 21–22 dans le dossier du lot S1946-1949.",
    "preuves_ether": [
     {
      "fichier": "preuves/ether_releves_lectures_2026-10-14.json",
@@ -43863,7 +43877,8 @@
     "subdivision-lu-district-grevenmacher",
     "subdivision-lu-canton-echternach",
     "subdivision-lu-canton-grevenmacher",
-    "subdivision-lu-canton-remich"
+    "subdivision-lu-canton-remich",
+    "territoire-lu-luxembourg"
    ],
    "locator": "Description, licence CC0, ressource1920–1977 ; attributs COMMUNE,CANTON,DISTRICT",
    "resume_passage": "WebFetch refusé par le site (robots), sans contournement ; copie HTML de la page archivée par Ether (preuves/ACT_historique_licence.html) lue par Claude : producteur « Administration du cadastre et de la topographie », « Licence Creative Commons Zero (CC0) », création 24 juillet 2017, période « 1920-1977 » incluse. Contrôle visuel des unions (12 cantons) lu par Claude : composition conforme au cours MINT 2018. Prouve la base des tracés, pas leur exactitude au jour du 01/01/1945 (R2LU-01).",
@@ -43874,7 +43889,7 @@
     "date": "2026-10-15",
     "mode": "PDF et captures vus ; données et métadonnées contrôlées pour ACT"
    },
-   "notes": "Proposée par Ether (lot 2.LU, cycle 1). Ce que la source prouve selon Ether : 126 polygones communaux historiques, composition de trois districts et douze cantons ; source de quinze unions. Limite annoncée par Ether : Reconstruction couvrant une période large, précision historique au jour près non documentée. Noms communaux non validés pour1945. Un défaut à Dalheim, documenté. Quatre unions restent non intégrables. Relecture Claude 2026-10-15 : WebFetch refusé par le site (robots), sans contournement ; copie HTML de la page archivée par Ether (preuves/ACT_historique_licence.html) lue par Claude : producteur « Administration du cadastre et de la topographie », « Licence Creative Commons Zero (CC0) », création 24 juillet 2017, période « 1920-1977 » incluse. Contrôle visuel des unions (12 cantons) lu par Claude : composition conforme au cours MINT 2018. Prouve la base des tracés, pas leur exactitude au jour du 01/01/1945 (R2LU-01).",
+   "notes": "Proposée par Ether (lot 2.LU, cycle 1). Ce que la source prouve selon Ether : 126 polygones communaux historiques, composition de trois districts et douze cantons ; source de quinze unions. Limite annoncée par Ether : Reconstruction couvrant une période large, précision historique au jour près non documentée. Noms communaux non validés pour1945. Un défaut à Dalheim, documenté. Quatre unions restent non intégrables. Relecture Claude 2026-10-15 : WebFetch refusé par le site (robots), sans contournement ; copie HTML de la page archivée par Ether (preuves/ACT_historique_licence.html) lue par Claude : producteur « Administration du cadastre et de la topographie », « Licence Creative Commons Zero (CC0) », création 24 juillet 2017, période « 1920-1977 » incluse. Contrôle visuel des unions (12 cantons) lu par Claude : composition conforme au cours MINT 2018. Prouve la base des tracés, pas leur exactitude au jour du 01/01/1945 (R2LU-01). Lot T1945-1949 : Réemploi de la lecture archivée dans Git, data/sources/atlas_registre_sources.json, src-act-lu-limites-historiques-1920-1977. Aucun nouveau relevé du texte original revendiqué.",
    "auteur": "Administration du cadastre et de la topographie du Luxembourg (ACT)",
    "archives_locales": [
     "01_lots/2.LU/preuves/ACT_historique_licence.html",
@@ -44019,7 +44034,7 @@
     "date": "2026-10-15",
     "mode": "PDF et captures vus ; données et métadonnées contrôlées pour ACT"
    },
-   "notes": "Proposée par Ether (lot 2.LU, cycle 1). Ce que la source prouve selon Ether : date de reprise administrative du Kammerwald :23/04/1949 ; alerte contre une anticipation. Limite annoncée par Ether : Ne fournit pas un polygone du secteur. L’absence d’anticipation dans la base1920–1977 n’est pas vérifiée ; Vianden et Diekirch non intégrables. Relecture Claude 2026-10-15 : Sous-agent, p. 148 : « La reprise du « Kammerwald » par le Gouvernement luxembourgeois a été, par contre, effectuée comme prévu le 23 avril 1949. » Changement postérieur au Snapshot 0 : prouve l'alerte (R2LU-03), sans dire si la base ACT 1920–1977 l'inclut. Lot S1946-1949 : Passage recoupé dans la pièce téléchargée, page PDF 6. Exception de Roth à la reprise du 23 avril.",
+   "notes": "Proposée par Ether (lot 2.LU, cycle 1). Ce que la source prouve selon Ether : date de reprise administrative du Kammerwald :23/04/1949 ; alerte contre une anticipation. Limite annoncée par Ether : Ne fournit pas un polygone du secteur. L’absence d’anticipation dans la base1920–1977 n’est pas vérifiée ; Vianden et Diekirch non intégrables. Relecture Claude 2026-10-15 : Sous-agent, p. 148 : « La reprise du « Kammerwald » par le Gouvernement luxembourgeois a été, par contre, effectuée comme prévu le 23 avril 1949. » Changement postérieur au Snapshot 0 : prouve l'alerte (R2LU-03), sans dire si la base ACT 1920–1977 l'inclut. Lot S1946-1949 : Passage recoupé dans la pièce téléchargée, page PDF 6. Exception de Roth à la reprise du 23 avril. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-sip-lu-kammerwald-1949.json. Aucun nouveau relevé du texte original revendiqué.",
    "auteur": "Ministère d’État, Service Information et Presse du Luxembourg",
    "archives_locales": [
     "01_lots/2.LU/preuves/SIP_BID_1949_4.pdf",
@@ -50978,7 +50993,8 @@
     "subdivision-it-nuoro",
     "subdivision-it-cagliari",
     "subdivision-hr-istrie",
-    "subdivision-hr-zadar"
+    "subdivision-hr-zadar",
+    "territoire-it-italie"
    ],
    "locator": "Licenza CC-by Creative Commons4.0 ; exceptions aux contenus de tiers",
    "resume_passage": "Lu par le sous-agent : « Creative Commons – Attribuzione – versione 4.0 », « Salvo diversa indicazione », contenus de tiers exclus. Réserve mineure : un lien de la page pointe vers by/3.0/it ; dans les deux cas CC BY sans NC/SA/ND, compatible.",
@@ -50989,7 +51005,7 @@
     "date": "2026-10-18",
     "mode": "Passages localisés en texte et/ou capture ; aucune lecture intégrale revendiquée."
    },
-   "notes": "Proposée par Ether (lot 2.IT, cycle 1). Ce que la source prouve selon Ether : preuve de licence du jeu publié par son auteurIstat. Limite annoncée par Ether : CC BY4.0 sauf mention contraire ; aucune exception spécifique trouvée dans la notice ou leZIPProvince1936. Attribution,Istat et transformations,Ether,inscrites par tracé. Sans transfert de licence à un jeu tiers. Relecture Claude 2026-10-18 : Lu par le sous-agent : « Creative Commons – Attribuzione – versione 4.0 », « Salvo diversa indicazione », contenus de tiers exclus. Réserve mineure : un lien de la page pointe vers by/3.0/it ; dans les deux cas CC BY sans NC/SA/ND, compatible.",
+   "notes": "Proposée par Ether (lot 2.IT, cycle 1). Ce que la source prouve selon Ether : preuve de licence du jeu publié par son auteurIstat. Limite annoncée par Ether : CC BY4.0 sauf mention contraire ; aucune exception spécifique trouvée dans la notice ou leZIPProvince1936. Attribution,Istat et transformations,Ether,inscrites par tracé. Sans transfert de licence à un jeu tiers. Relecture Claude 2026-10-18 : Lu par le sous-agent : « Creative Commons – Attribuzione – versione 4.0 », « Salvo diversa indicazione », contenus de tiers exclus. Réserve mineure : un lien de la page pointe vers by/3.0/it ; dans les deux cas CC BY sans NC/SA/ND, compatible. Lot T1945-1949 : Réemploi de la lecture archivée dans Git, data/sources/atlas_registre_sources.json, src-istat-it-licence-site. Aucun nouveau relevé du texte original revendiqué.",
    "auteur": "Istat",
    "archives_locales": [
     "01_lots/2.IT/preuves/istat_licence.html",
@@ -56637,7 +56653,7 @@
     "Échange des ratifications le 5 février 1946 à Varsovie."
    ],
    "locator": "p. 560, déclaration du 2 juillet 1946",
-   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Échange des ratifications le 5 février 1946 à Varsovie.",
+   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Échange des ratifications le 5 février 1946 à Varsovie. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-brt.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AM",
     "AZ",
@@ -57211,7 +57227,7 @@
     "Libération danoise le 5 mai sauf Bornholm, reddition aux Soviétiques le 9."
    ],
    "locator": "Befrielsen, capitulation et exception de Bornholm",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-dn.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DK"
    ],
@@ -57786,7 +57802,7 @@
     "Arrivées occidentales dès le 1er juillet, Kommandantur le 11. Dernier secteur pris le 12 août."
    ],
    "locator": "Berlin als Viersektorenstadt, §1–2",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Berlin.de : premières troupes occidentales le 1er juillet, Kommandantur le 11 juillet, secteur français pris le 12 août.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Berlin.de : premières troupes occidentales le 1er juillet, Kommandantur le 11 juillet, secteur français pris le 12 août. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-geb.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AT",
     "CZ",
@@ -57895,7 +57911,7 @@
     "Le texte modifie la répartition des zones et secteurs. Il ne date pas les relèves militaires locales."
    ],
    "locator": "CVCE, accord du 26 juillet, PDF p. 2, §2–3 et p. 3, zone française",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Correction Ether au cycle 2. Relecture de Claude conservée séparément. Relecture Claude 2026-12-26 : Accord du 26 juillet 1945 (CVCE, §2-3 et zone française) : quatre zones, Berlin à quatre. Ether a retiré l'allusion à un accord distinct sur les mouvements de troupes (cycle 2).",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Correction Ether au cycle 2. Relecture de Claude conservée séparément. Relecture Claude 2026-12-26 : Accord du 26 juillet 1945 (CVCE, §2-3 et zone française) : quatre zones, Berlin à quatre. Ether a retiré l'allusion à un accord distinct sur les mouvements de troupes (cycle 2). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-gezo.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -58074,7 +58090,7 @@
     "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
    ],
    "locator": "p. 559, art. 3–4",
-   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire.",
+   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-grpl.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AM",
     "AZ",
@@ -58642,7 +58658,7 @@
     "Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté."
    ],
    "locator": "Northern Territories, Four Northern Islands",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-kuril.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AM",
     "AZ",
@@ -58846,13 +58862,23 @@
     "frontiere-pl-su-est",
     "territoire-de-sarre",
     "territoire-fi-finlande",
-    "territoire-su-urss"
+    "territoire-su-urss",
+    "territoire-cs-ruthenie-subcarpatique",
+    "territoire-gr-grece",
+    "territoire-hu-hongrie",
+    "territoire-it-italie",
+    "territoire-lu-luxembourg",
+    "territoire-pl-pologne",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
    ],
    "usages_atlas": [
     "CC0 par défaut, vérifier les exceptions et l’attribution par élément."
    ],
    "locator": "Copyright and Acknowledgements, licences par objet",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Passage recoupé dans la pièce téléchargée. Licence de base, sous réserve de chaque segment.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Passage recoupé dans la pièce téléchargée. Licence de base, sous réserve de chaque segment. Lot T1945-1949 : Lecture directe, repère de recherche dans le document.",
    "zones": [
     "AT",
     "DE",
@@ -59580,7 +59606,7 @@
     "Candidat de contour uniquement. Chronologie et portée contrôlées séparément."
    ],
    "locator": "Relation 2877966, tags et 163 chemins, journal QS-03",
-   "notes": "Proposée par Ether (lot S1945). requête Overpass OHM, contrôle de la relation et des chemins. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1945). requête Overpass OHM, contrôle de la relation et des chemins. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur.",
    "zones": [
     "RO"
    ],
@@ -59841,7 +59867,7 @@
     "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
    ],
    "locator": "Protocole du 1er août, V et VIII B",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Protocole de Potsdam du 1er août 1945 : section V (Königsberg à l'URSS, sous réserve), section VIII B (administration polonaise à l'est de l'Oder-Neisse, Dantzig inclus).",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Protocole de Potsdam du 1er août 1945 : section V (Königsberg à l'URSS, sous réserve), section VIII B (administration polonaise à l'est de l'Oder-Neisse, Dantzig inclus). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-pot.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AT",
     "CZ",
@@ -60100,7 +60126,7 @@
     "Transylvanie du Nord-Est selon AGERPRES. Rétablissement administratif le 9 mars et cérémonie de Cluj le 13, sans délimitation de toute la région."
    ],
    "locator": "AGERPRES, 9 mars 2020, première phrase, « Transilvania de Nord-Est »",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Correction Ether au cycle 2. Relecture de Claude conservée séparément. Relecture Claude 2026-12-26 : Agerpres : administration roumaine rétablie le 9 mars 1945 en « Transylvanie du Nord-Est » (libellé corrigé par Ether ; portée spatiale limitée).",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Correction Ether au cycle 2. Relecture de Claude conservée séparément. Relecture Claude 2026-12-26 : Agerpres : administration roumaine rétablie le 9 mars 1945 en « Transylvanie du Nord-Est » (libellé corrigé par Ether ; portée spatiale limitée). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-roa.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RO"
    ],
@@ -60130,7 +60156,7 @@
     "Accord de Moscou au retour administratif roumain."
    ],
    "locator": "FRUS V, doc. 370, note sur Groza et Staline",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : FRUS V doc. 370 : accord soviétique (8-9 mars 1945) à l'administration roumaine en Transylvanie.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : FRUS V doc. 370 : accord soviétique (8-9 mars 1945) à l'administration roumaine en Transylvanie. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-rom.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RO"
    ],
@@ -60289,7 +60315,7 @@
     "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
    ],
    "locator": "Art. 2 et clause finale de publication",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, texte consulté. Dossier 01_lots/S1945/preuves/. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, texte consulté. Dossier 01_lots/S1945/preuves/. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-rut2.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "AM",
     "AZ",
@@ -60360,7 +60386,7 @@
     "Opération du sud de Sakhaline du 11 au 25 août."
    ],
    "locator": "Campagne contre le Japon, Sakhaline",
-   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-sakha.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RU"
    ],
@@ -62133,7 +62159,7 @@
     "Créations des deux États allemands et changement des modalités d’occupation."
    ],
    "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Créations des deux États allemands et changement des modalités d’occupation. Relecture Claude 2026-12-27 : Chronique LeMO 1949 : 8 avril (Trizone), 23 mai (Loi fondamentale), 21 septembre (Hauts-Commissaires), 7 octobre (RDA).",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Créations des deux États allemands et changement des modalités d’occupation. Relecture Claude 2026-12-27 : Chronique LeMO 1949 : 8 avril (Trizone), 23 mai (Loi fondamentale), 21 septembre (Hauts-Commissaires), 7 octobre (RDA). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-led.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -62169,7 +62195,7 @@
     "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
    ],
    "locator": "Document du 9 juin 1948, PDF p. 37",
-   "notes": "Proposée par Ether (lot S1946-1949). Rapport contrôlé dans le PDF, p. 37 (imprimée 43), annexe II, n° 330. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts. Relecture Claude 2026-12-27 : Rapport du 9 juin 1948 (annexe II) : prise en charge de la nouvelle ligne le 26 mai 1948 ; Medyka (gare et ville) parmi les sites repris.",
+   "notes": "Proposée par Ether (lot S1946-1949). Rapport contrôlé dans le PDF, p. 37 (imprimée 43), annexe II, n° 330. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts. Relecture Claude 2026-12-27 : Rapport du 9 juin 1948 (annexe II) : prise en charge de la nouvelle ligne le 26 mai 1948 ; Medyka (gare et ville) parmi les sites repris. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-med.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "PL",
     "RU",
@@ -62206,13 +62232,15 @@
     "territoire-de-zone-gb",
     "territoire-fr-france",
     "territoire-lu-luxembourg",
-    "territoire-nl-pays-bas"
+    "territoire-nl-pays-bas",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us"
    ],
    "usages_atlas": [
     "Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212."
    ],
    "locator": "PDF p. 127–133, notamment 128, 129–130, 132–133",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212. Relecture Claude 2026-12-27 : PDF trop long pour l'outil : le passage sur Kirrberg et 1949 n'a pas pu être lu.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Évolution de la Sarre et de l’union douanière. Kammerwald, secteurs belges et forêt du Mundat, ordonnance 212. Relecture Claude 2026-12-27 : PDF trop long pour l'outil : le passage sur Kirrberg et 1949 n'a pas pu être lu. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-saar.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "BE",
     "DE",
@@ -62293,7 +62321,7 @@
     "Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche."
    ],
    "locator": "PDF p. 56, 58, 68, 174, 176, 190–192, art. 1, 20 (BG) et 1, 22 (HU)",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche. Relecture Claude 2026-12-27 : Bulgarie confirmée (frontières du 1er janvier 1941). Le texte hongrois et les trois villages cédés à la Tchécoslovaquie ne sont pas dans la partie lisible par l'outil.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Bulgarie, référence 1941 et évacuation prescrite. Hongrie, trois villages cédés et exception soviétique pour les liaisons avec l’Autriche. Relecture Claude 2026-12-27 : Bulgarie confirmée (frontières du 1er janvier 1941). Le texte hongrois et les trois villages cédés à la Tchécoslovaquie ne sont pas dans la partie lisible par l'outil. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-v41.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "BG",
     "CZ",
@@ -62365,13 +62393,15 @@
     "territoire-de-zone-gb",
     "territoire-fr-france",
     "territoire-lu-luxembourg",
-    "territoire-nl-pays-bas"
+    "territoire-nl-pays-bas",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us"
    ],
    "usages_atlas": [
     "Prise en charge effective des secteurs par les trois voisins du Benelux."
    ],
    "locator": "1949, III, doc. 196, note",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Prise en charge effective des secteurs par les trois voisins du Benelux. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Prise en charge effective des secteurs par les trois voisins du Benelux. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-be.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "BE",
     "DE",
@@ -62485,13 +62515,15 @@
    "date_consultation": "2026-12-27",
    "cibles": [
     "territoire-de-allemagne",
-    "territoire-de-rfa"
+    "territoire-de-rfa",
+    "territoire-de-rda",
+    "territoire-de-trizone"
    ],
    "usages_atlas": [
     "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
    ],
    "locator": "1949, III, doc. 183",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Réserves alliées sur l’inclusion de Berlin dans l’État fédéral. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Réserves alliées sur l’inclusion de Berlin dans l’État fédéral. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-bergen.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -62771,13 +62803,14 @@
    "url": "https://muop.bratislava.sk/assets/File.ashx?id_dokumenty=2028&id_org=600176#page=1",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-cs-tchecoslovaquie"
+    "territoire-cs-tchecoslovaquie",
+    "territoire-hu-hongrie"
    ],
    "usages_atlas": [
     "Remise locale de Rusovce après l’effet du traité."
    ],
    "locator": "Notice consacrée au rattachement",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Remise locale de Rusovce après l’effet du traité. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Remise locale de Rusovce après l’effet du traité. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-bre.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "HU",
     "SK"
@@ -63140,7 +63173,7 @@
     "Annonce radiophonique du 16 octobre. Portée militaire, sans géométrie."
    ],
    "locator": "1949, VI, 235",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Annonce radiophonique du 16 octobre. Portée militaire, sans géométrie. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Annonce radiophonique du 16 octobre. Portée militaire, sans géométrie. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-grec.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "GR"
    ],
@@ -63174,7 +63207,7 @@
     "Annonce de l’administration rivale. Ne délimite pas son emprise."
    ],
    "locator": "1947, V, 373, télégramme du 24 décembre",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Annonce de l’administration rivale. Ne délimite pas son emprise. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Annonce de l’administration rivale. Ne délimite pas son emprise. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-gremo.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "GR"
    ],
@@ -63203,13 +63236,15 @@
    "date_consultation": "2026-12-27",
    "cibles": [
     "territoire-de-allemagne",
-    "territoire-de-rfa"
+    "territoire-de-rfa",
+    "territoire-de-rda",
+    "territoire-de-trizone"
    ],
    "usages_atlas": [
     "Promulgation constitutionnelle. Statut de Berlin distinct."
    ],
    "locator": "Basic Law",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Promulgation constitutionnelle. Statut de Berlin distinct. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Promulgation constitutionnelle. Statut de Berlin distinct. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-grizo.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -63307,13 +63342,15 @@
    "url": "https://data.humdata.org/dataset/cod-ab-ukr",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "frontiere-pl-su-est"
+    "frontiere-pl-su-est",
+    "territoire-pl-pologne",
+    "territoire-ro-roumanie"
    ],
    "usages_atlas": [
     "Crédit original des cinq chemins ukrainiens. La datation historique provient des relations OHM."
    ],
    "locator": "Métadonnées, dataset_source et license_title",
-   "notes": "Proposée par Ether (lot S1946-1949). Métadonnées publiques, https://data.humdata.org/api/3/action/package_show?id=cod-ab-ukr Crédit original des cinq chemins ukrainiens. La datation historique provient des relations OHM. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Métadonnées publiques, https://data.humdata.org/api/3/action/package_show?id=cod-ab-ukr Crédit original des cinq chemins ukrainiens. La datation historique provient des relations OHM. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-hdx.json. Aucun nouveau relevé du texte original revendiqué. Contrôle direct de ukr_admin0.shp dans ukr_admin_boundaries.shp.zip. SHA-256 dans les provenances du tracé roumain.",
    "zones": [
     "BY",
     "PL",
@@ -63493,7 +63530,7 @@
     "Passage aux autorités croates dans la Yougoslavie fédérale."
    ],
    "locator": "Fin du gouvernement allié",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Passage aux autorités croates dans la Yougoslavie fédérale. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Passage aux autorités croates dans la Yougoslavie fédérale. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-itpu.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "FR",
     "GR",
@@ -63707,7 +63744,7 @@
     "Union économique des zones américaine et britannique."
    ],
    "locator": "1er janvier",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Union économique des zones américaine et britannique. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Union économique des zones américaine et britannique. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-leb.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -63746,7 +63783,7 @@
     "Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin."
    ],
    "locator": "20 mars, 16 juin, 30 novembre et 21 décembre",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Sortie soviétique du Conseil, puis scission municipale et commandement tripartite à Berlin. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-lec.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -63782,7 +63819,7 @@
     "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
    ],
    "locator": "Retour au pays",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-lekc.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RU",
     "SK",
@@ -63812,13 +63849,14 @@
    "url": "https://data.public.lu/fr/datasets/limites-administratives-du-grand-duche-de-luxembourg/",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-de-sarre"
+    "territoire-de-sarre",
+    "territoire-lu-luxembourg"
    ],
    "usages_atlas": [
     "Licence du segment luxembourgeois mentionné par OHM."
    ],
    "locator": "Licence",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Licence du segment luxembourgeois mentionné par OHM. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Licence du segment luxembourgeois mentionné par OHM. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Lecture directe, repère de recherche dans le document.",
    "zones": [
     "DE"
    ],
@@ -63883,13 +63921,14 @@
    "cibles": [
     "territoire-ts-trieste",
     "territoire-ts-zone-a",
-    "territoire-ts-zone-b"
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
    ],
    "usages_atlas": [
     "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
    ],
    "locator": "1947, IV, doc. 90",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-mir1.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "HR",
     "IT",
@@ -64186,7 +64225,7 @@
     "Prise d’effet de la constitution socialiste."
    ],
    "locator": "Constitution",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Prise d’effet de la constitution socialiste. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Prise d’effet de la constitution socialiste. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-pr.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "HU"
    ],
@@ -64324,7 +64363,7 @@
     "Incorporation administrative soviétique, sans fixer le titre international."
    ],
    "locator": "Oblast du sud de Sakhaline",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Incorporation administrative soviétique, sans fixer le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Incorporation administrative soviétique, sans fixer le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-saak1.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RU"
    ],
@@ -64359,7 +64398,7 @@
     "Distinguer rattachements, retour des communes et levée de barrière à Kirrberg."
    ],
    "locator": "Modifications et notes 5–6",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Distinguer rattachements, retour des communes et levée de barrière à Kirrberg. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Distinguer rattachements, retour des communes et levée de barrière à Kirrberg. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-saarh.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -64464,7 +64503,7 @@
     "Ordonnance du 20, mise en place le 22 décembre 1946."
    ],
    "locator": "Cordon douanier",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Ordonnance du 20, mise en place le 22 décembre 1946. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Ordonnance du 20, mise en place le 22 décembre 1946. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-sars.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE",
     "FR"
@@ -64500,7 +64539,7 @@
     "Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline."
    ],
    "locator": "Décret de 1947",
-   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Réorganisation régionale puis suppression du service civil spécial au sud de Sakhaline. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-sas.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RU"
    ],
@@ -64604,7 +64643,7 @@
     "Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour."
    ],
    "locator": "Mémoire roumain, § 3.29–3.32 et renvoi à RM 12",
-   "notes": "Proposée par Ether (lot S1946-1949). Extrait indexé, à recouper Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Extrait indexé, à recouper Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snek.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RO",
     "RU",
@@ -64641,7 +64680,7 @@
     "Remise de l’île à l’URSS, sans trancher la contestation de droit."
    ],
    "locator": "PDF p. 8, remise",
-   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée, page PDF 8. Remise de l’île à l’URSS, sans trancher la contestation de droit. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée, page PDF 8. Remise de l’île à l’URSS, sans trancher la contestation de droit. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snekb.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "RO",
     "RU",
@@ -64710,13 +64749,14 @@
     "territoire-de-trizone",
     "territoire-de-zone-fr",
     "territoire-de-zone-gb",
-    "territoire-de-zone-us"
+    "territoire-de-zone-us",
+    "territoire-de-rda"
    ],
    "usages_atlas": [
     "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
    ],
    "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-sz.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "DE"
    ],
@@ -64820,7 +64860,7 @@
     "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
    ],
    "locator": "1952–1954, VIII, doc. 130",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-tr1.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "HR",
     "IT",
@@ -64905,7 +64945,7 @@
     "Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia."
    ],
    "locator": "Governo Militare Alleato",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Levée du gouvernement militaire allié à Udine et dans la partie italienne de Gorizia. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-ud.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "FR",
     "GR",
@@ -64984,7 +65024,7 @@
     "Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison."
    ],
    "locator": "PDF p. 44, 46, 58, art. 1–2, 21",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Rétablissement de la frontière roumano-hongroise du 1er janvier 1938. Droit soviétique de maintenir des forces de liaison. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-v42.json. Aucun nouveau relevé du texte original revendiqué.",
    "zones": [
     "CZ",
     "HU",
@@ -65074,6 +65114,1216 @@
    "motif_priorite": null,
    "usage": [
     "Changement officiel du nom de la ville à la séance municipale."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-berlinus",
+   "titre": "Berlin, 1er septembre 1945",
+   "institution": "German Historical Institute, German History in Documents and Images",
+   "url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/berlin-september-1-1945",
+   "niveau": "B",
+   "locator": "Notice de la carte, résumé sur la continuité des limites sectorielles",
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-berlin-su"
+   ],
+   "usages_atlas": [
+    "Concordance historique du secteur soviétique. Aucune numérisation de la carte publiée."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1948"
+   ],
+   "resume_passage": "Concordance historique du secteur soviétique. Aucune numérisation de la carte publiée.",
+   "archive_locale": "preuves/src-t4549-berlinus.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Concordance historique du secteur soviétique. Aucune numérisation de la carte publiée.",
+   "usage": [
+    "Concordance historique du secteur soviétique. Aucune numérisation de la carte publiée."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-bkg",
+   "titre": "Verwaltungsgebiete historisch (VG-Hist)",
+   "institution": "Bundesamt für Kartographie und Geodäsie",
+   "url": "https://gdz.bkg.bund.de/index.php/default/open-data/verwaltungsgebiete-historisch-vg-hist.html",
+   "niveau": "A",
+   "locator": "Description du produit et téléchargement, VG_HIST",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-berlin",
+    "territoire-de-berlin-su",
+    "territoire-de-bizone",
+    "territoire-de-rda",
+    "territoire-de-rfa",
+    "territoire-de-sarre",
+    "territoire-de-trizone",
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us",
+    "territoire-lu-luxembourg",
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Archive https://daten.gdz.bkg.bund.de/produkte/vg/vg-hist/aktuell/vg-hist.lamge.shape.gesamt.zip, voir BKG_selection.json. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE",
+    "LU",
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Série historique de districts à partir de 1945, filtre de validité par date et administration.",
+   "archive_locale": "preuves/src-t4549-bkg.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Série historique de districts à partir de 1945, filtre de validité par date et administration.",
+   "usage": [
+    "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-bremus",
+   "titre": "FRUS 1945, III, document 723",
+   "institution": "Département d’État américain",
+   "url": "https://history.state.gov/historicaldocuments/frus1945v03/d723",
+   "niveau": "A",
+   "locator": "Note sur l’enclave de Brême, passage sur les Landkreise",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us"
+   ],
+   "usages_atlas": [
+    "Vérification des trois districts ruraux d’Osterholz, Wesermünde et Wesermarsch dans l’enclave initiale."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE"
+   ],
+   "periode_couverte": [
+    "1945"
+   ],
+   "resume_passage": "Vérification des trois districts ruraux d’Osterholz, Wesermünde et Wesermarsch dans l’enclave initiale.",
+   "archive_locale": "preuves/src-t4549-bremus.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Vérification des trois districts ruraux d’Osterholz, Wesermünde et Wesermarsch dans l’enclave initiale.",
+   "usage": [
+    "Vérification des trois districts ruraux d’Osterholz, Wesermünde et Wesermarsch dans l’enclave initiale."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-cupol",
+   "titre": "Réutilisation des données ouvertes de la cartographie tchèque",
+   "institution": "ČÚZK",
+   "url": "https://www.cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-prostorovych-dat-CUZK.aspx",
+   "niveau": "A",
+   "locator": "Podmínky, licence des données ouvertes",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Attribution des tronçons du cadastre et du registre territorial tchèques."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1948"
+   ],
+   "resume_passage": "Attribution des tronçons du cadastre et du registre territorial tchèques.",
+   "archive_locale": "preuves/src-t4549-cupol.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Attribution des tronçons du cadastre et du registre territorial tchèques."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-czsk",
+   "titre": "Na flankach Podhala. Trudny powrót Spiszu i Orawy do Polski",
+   "institution": "Instytut Pamięci Narodowej",
+   "url": "https://przystanekhistoria.pl/pa2/teksty/29329%2CNa-flankach-Podhala-Trudny-powrot-Spiszu-i-Orawy-do-Polski-po-II-wojnie-swiatowe.html",
+   "niveau": "B",
+   "locator": "Réinstallation des forces en juillet, passage sur le Spisz",
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Contrôle régional du Spisz et de l’Orawa dès l’été 1945."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1948"
+   ],
+   "resume_passage": "Contrôle régional du Spisz et de l’Orawa dès l’été 1945.",
+   "archive_locale": "preuves/src-t4549-czsk.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Contrôle régional du Spisz et de l’Orawa dès l’été 1945."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-gurs",
+   "titre": "General terms for the use of geodetic data",
+   "institution": "Geodetska uprava Republike Slovenije",
+   "url": "https://www.e-prostor.gov.si/fileadmin/struktura/EGP/General_terms.pdf#page=1",
+   "niveau": "A",
+   "locator": "p. 1, conditions et attribution",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-hu-hongrie",
+    "territoire-it-italie",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Attribution des segments slovènes indiqués CC BY 4.0."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "HU",
+    "IT",
+    "TS",
+    "YU"
+   ],
+   "periode_couverte": [
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Attribution des segments slovènes indiqués CC BY 4.0.",
+   "archive_locale": "preuves/src-t4549-gurs.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Attribution des segments slovènes indiqués CC BY 4.0."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-kurgr",
+   "titre": "Northern Territories, overview",
+   "institution": "Ministère japonais des Affaires étrangères",
+   "url": "https://www.mofa.go.jp/region/europe/russia/territory/overview.html",
+   "niveau": "A",
+   "locator": "Liste géographique, premier paragraphe",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-su-kouriles-meridionales"
+   ],
+   "usages_atlas": [
+    "Nomenclature des quatre îles ou groupes méridionaux, sans reprendre la position territoriale du ministère."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947"
+   ],
+   "resume_passage": "Nomenclature des quatre îles ou groupes méridionaux, sans reprendre la position territoriale du ministère.",
+   "archive_locale": "preuves/src-t4549-kurgr.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Nomenclature des quatre îles ou groupes méridionaux, sans reprendre la position territoriale du ministère."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-landne",
+   "titre": "Land, 1:10m",
+   "institution": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/",
+   "niveau": "A",
+   "locator": "Téléchargement de ne_10m_land, série physique",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-dk-bornholm",
+    "territoire-gr-grece",
+    "territoire-it-italie",
+    "territoire-pl-pologne",
+    "territoire-ro-roumanie",
+    "territoire-su-kouriles-meridionales",
+    "territoire-su-sakhaline-sud",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Rivages généralisés. Aucun emprunt de frontière politique au fond physique."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DK",
+    "GR",
+    "IT",
+    "PL",
+    "RO",
+    "SU",
+    "TS",
+    "YU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Rivages généralisés. Aucun emprunt de frontière politique au fond physique.",
+   "archive_locale": "preuves/src-t4549-landne.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Rivages généralisés. Aucun emprunt de frontière politique au fond physique."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-lindau",
+   "titre": "Lindau, 1945–1955/56",
+   "institution": "Historisches Lexikon Bayerns",
+   "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Lindau%2C_1945-1955/56",
+   "niveau": "B",
+   "locator": "Notice de Julian Lubini, introduction",
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us"
+   ],
+   "usages_atlas": [
+    "Lindau appartient au ressort français pendant la période malgré son rattachement bavarois."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Lindau appartient au ressort français pendant la période malgré son rattachement bavarois.",
+   "archive_locale": "preuves/src-t4549-lindau.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Lindau appartient au ressort français pendant la période malgré son rattachement bavarois."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-lsib",
+   "titre": "Large Scale International Boundaries",
+   "institution": "Département d’État américain",
+   "url": "https://catalog.data.gov/dataset/large-scale-international-boundaries",
+   "niveau": "A",
+   "locator": "Catalogue Data.gov, métadonnées, champ license",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-cs-ruthenie-subcarpatique",
+    "territoire-gr-grece",
+    "territoire-hu-hongrie",
+    "territoire-it-italie",
+    "territoire-pl-pologne",
+    "territoire-ro-roumanie",
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Identification et droits des segments LSIB repris dans les relations, sans usage de la ligne contemporaine pour fixer les dates."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "CS",
+    "GR",
+    "HU",
+    "IT",
+    "PL",
+    "RO",
+    "YU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Identification et droits des segments LSIB repris dans les relations, sans usage de la ligne contemporaine pour fixer les dates.",
+   "archive_locale": "preuves/src-t4549-lsib.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Identification et droits des segments LSIB repris dans les relations, sans usage de la ligne contemporaine pour fixer les dates."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-mugg",
+   "titre": "Memorandum d’intesa",
+   "institution": "Istituto regionale per la storia della Resistenza e dell’Età contemporanea nel Friuli Venezia Giulia",
+   "url": "https://www.regionestoriafvg.eu/tematiche/tema/253/Memorandum-dintesa",
+   "niveau": "B",
+   "locator": "Passage sur les fractions de Muggia et renvoi à la carte annexée, fig. 1",
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b"
+   ],
+   "usages_atlas": [
+    "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "TS"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit.",
+   "archive_locale": "preuves/src-t4549-mugg.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit.",
+   "usage": [
+    "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-nrglic",
+   "titre": "Terms of Use",
+   "institution": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "niveau": "A",
+   "locator": "Premier paragraphe",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-dk-bornholm",
+    "territoire-gr-grece",
+    "territoire-it-italie",
+    "territoire-pl-pologne",
+    "territoire-ro-roumanie",
+    "territoire-su-kouriles-meridionales",
+    "territoire-su-sakhaline-sud",
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Fonds physiques du domaine public."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DK",
+    "GR",
+    "IT",
+    "PL",
+    "RO",
+    "SU",
+    "TS",
+    "YU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Fonds physiques du domaine public.",
+   "archive_locale": "preuves/src-t4549-nrglic.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Fonds physiques du domaine public."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-prg",
+   "titre": "Państwowy Rejestr Granic",
+   "institution": "Główny Urząd Geodezji i Kartografii",
+   "url": "https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-granic-prg/",
+   "niveau": "A",
+   "locator": "Pobieranie danych PRG",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Réutilisation libre des données PRG. Les chemins retenus proviennent de la relation historique OHM."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1948"
+   ],
+   "resume_passage": "Réutilisation libre des données PRG. Les chemins retenus proviennent de la relation historique OHM.",
+   "archive_locale": "preuves/src-t4549-prg.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Réutilisation libre des données PRG. Les chemins retenus proviennent de la relation historique OHM."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-prut",
+   "titre": "FRUS 1944, IV, document 173",
+   "institution": "Département d’État américain",
+   "url": "https://history.state.gov/historicaldocuments/frus1944v04/d173",
+   "niveau": "A",
+   "locator": "Communiqué cité, passage sur le franchissement du Prut",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-ro-roumanie"
+   ],
+   "usages_atlas": [
+    "Identification du Prut comme cours frontalier avant 1945. Les libellés communaux postérieurs ne datent pas la limite internationale."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "RO"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1947",
+    "1948"
+   ],
+   "resume_passage": "Identification du Prut comme cours frontalier avant 1945. Les libellés communaux postérieurs ne datent pas la limite internationale.",
+   "archive_locale": "preuves/src-t4549-prut.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Identification du Prut comme cours frontalier avant 1945. Les libellés communaux postérieurs ne datent pas la limite internationale.",
+   "usage": [
+    "Identification du Prut comme cours frontalier avant 1945. Les libellés communaux postérieurs ne datent pas la limite internationale."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2692206",
+   "titre": "OpenHistoricalMap · Poland · r2692206",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2692206",
+   "niveau": "C",
+   "locator": "r2692206, version 137, start_date=1945-08, end_date=1948",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946"
+   ],
+   "resume_passage": "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka.",
+   "archive_locale": "preuves/src-t4549-r2692206.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2692207",
+   "titre": "OpenHistoricalMap · Poland · r2692207",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2692207",
+   "niveau": "C",
+   "locator": "r2692207, version 136, start_date=1948, end_date=1951-06-10",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1948"
+   ],
+   "resume_passage": "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka.",
+   "archive_locale": "preuves/src-t4549-r2692207.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Limite polonaise avec datation au mois ou à l’année. Le document de démarcation situe le déplacement de Medyka."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2692839",
+   "titre": "OpenHistoricalMap · Luxembourg · r2692839",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2692839",
+   "niveau": "C",
+   "locator": "r2692839, version 43, start_date=1945, end_date=2007",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-lu-luxembourg"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "LU"
+   ],
+   "periode_couverte": [
+    "1949"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2692839.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2692866",
+   "titre": "OpenHistoricalMap · Greece · r2692866",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2692866",
+   "niveau": "C",
+   "locator": "r2692866, version 49, start_date=1947-02-10, end_date=2021-01-20",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-gr-grece"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "GR"
+   ],
+   "periode_couverte": [
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2692866.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2692916",
+   "titre": "OpenHistoricalMap · Italy · r2692916",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2692916",
+   "niveau": "C",
+   "locator": "r2692916, version 131, start_date=1946-06-02, end_date=1954",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-it-italie"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "IT"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2692916.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2742910",
+   "titre": "OpenHistoricalMap · Free Territory of Trieste · r2742910",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2742910",
+   "niveau": "C",
+   "locator": "r2742910, version 15, start_date=1947-01-10, end_date=1954-10-05",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b",
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "TS",
+    "YU"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2742910.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2800539",
+   "titre": "OpenHistoricalMap · Zona B · r2800539",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2800539",
+   "niveau": "C",
+   "locator": "r2800539, version 9, start_date=1947, end_date=1954-10-26",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-ts-trieste",
+    "territoire-ts-zone-a",
+    "territoire-ts-zone-b"
+   ],
+   "usages_atlas": [
+    "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "TS"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A.",
+   "archive_locale": "preuves/src-t4549-r2800539.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2859183",
+   "titre": "OpenHistoricalMap · Zakarpattia Oblast · r2859183",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2859183",
+   "niveau": "C",
+   "locator": "r2859183, version 10, start_date=1946-01-22, end_date=1991-08-24",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-cs-ruthenie-subcarpatique"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "CS"
+   ],
+   "periode_couverte": [
+    "1946"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2859183.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2877964",
+   "titre": "OpenHistoricalMap · Romanian People's Republic · r2877964",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2877964",
+   "niveau": "C",
+   "locator": "r2877964, version 8, start_date=1947-12-30, end_date=1958",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-ro-roumanie"
+   ],
+   "usages_atlas": [
+    "Contour roumain hors mer. Les 27 noms communaux datés de 1991 longent le Prut. Le rattachement du cours comme limite est vérifié indépendamment."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "RO"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1947",
+    "1948"
+   ],
+   "resume_passage": "Contour roumain hors mer. Les 27 noms communaux datés de 1991 longent le Prut. Le rattachement du cours comme limite est vérifié indépendamment.",
+   "archive_locale": "preuves/src-t4549-r2877964.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Contour roumain hors mer. Les 27 noms communaux datés de 1991 longent le Prut. Le rattachement du cours comme limite est vérifié indépendamment."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2878067",
+   "titre": "OpenHistoricalMap · Hungarian Republic · r2878067",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2878067",
+   "niveau": "C",
+   "locator": "r2878067, version 5, start_date=1945-02-01, end_date=1949-08-20",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-hu-hongrie"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "HU"
+   ],
+   "periode_couverte": [
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2878067.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2878068",
+   "titre": "OpenHistoricalMap · Hungarian People's Republic · r2878068",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2878068",
+   "niveau": "C",
+   "locator": "r2878068, version 7, start_date=1949-08-20, end_date=1989-10-23",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-hu-hongrie"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "HU"
+   ],
+   "periode_couverte": [
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2878068.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-r2923085",
+   "titre": "OpenHistoricalMap · FPR of Yugoslavia · r2923085",
+   "institution": "Contributeurs OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org/relation/2923085",
+   "niveau": "C",
+   "locator": "r2923085, version 6, start_date=1946-01-31, end_date=1963-04-07",
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-yu-yougoslavie"
+   ],
+   "usages_atlas": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Relation et membres contrôlés dans preuves/segments.json. Les dates de la relation sont conservées à la précision du fournisseur. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "YU"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés.",
+   "archive_locale": "preuves/src-t4549-r2923085.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-salakh",
+   "titre": "FRUS 1944, V, document 1193",
+   "institution": "Département d’État américain",
+   "url": "https://history.state.gov/historicaldocuments/frus1944v05/d1193",
+   "niveau": "A",
+   "locator": "Passage sur le traité de Portsmouth et Sakhaline",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-su-sakhaline-sud"
+   ],
+   "usages_atlas": [
+    "Limite du territoire méridional selon le 50e parallèle. La chronologie du contrôle vient des pièces de 1945."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947"
+   ],
+   "resume_passage": "Limite du territoire méridional selon le 50e parallèle. La chronologie du contrôle vient des pièces de 1945.",
+   "archive_locale": "preuves/src-t4549-salakh.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Limite du territoire méridional selon le 50e parallèle. La chronologie du contrôle vient des pièces de 1945."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-stet",
+   "titre": "Biuletyn, n° 3 (35), 2006",
+   "institution": "Centrum Szkolenia Straży Granicznej",
+   "url": "https://www.cs.strazgraniczna.pl/download/4/202705/Biuletynnr352006.pdf#page=11",
+   "niveau": "A",
+   "locator": "Article sur la frontière de Szczecin, passage du 21 IX au 4 X 1945 et mentions du 10 VII 1945 et du 30 IX 1946 pour Police.",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Les remises de l’automne excluent une anticipation à l’ouverture du 1er août."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1948"
+   ],
+   "resume_passage": "Les remises de l’automne excluent une anticipation à l’ouverture du 1er août.",
+   "archive_locale": "preuves/src-t4549-stet.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Les remises de l’automne excluent une anticipation à l’ouverture du 1er août.",
+   "usage": [
+    "Les remises de l’automne excluent une anticipation à l’ouverture du 1er août."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-tirop",
+   "titre": "Nutzungsbedingungen, Open Government Data",
+   "institution": "Land Tirol",
+   "url": "https://www.tirol.gv.at/data/nutzungsbedingungen/",
+   "niveau": "A",
+   "locator": "Erweiterungen zur Lizenz",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-it-italie"
+   ],
+   "usages_atlas": [
+    "Conditions d’attribution pour le tronçon de la Drave signalé par le contributeur."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "IT"
+   ],
+   "periode_couverte": [
+    "1947"
+   ],
+   "resume_passage": "Conditions d’attribution pour le tronçon de la Drave signalé par le contributeur.",
+   "archive_locale": "preuves/src-t4549-tirop.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Conditions d’attribution pour le tronçon de la Drave signalé par le contributeur."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-vgdoc",
+   "titre": "VG-Hist, documentation du 15 décembre 2025",
+   "institution": "Bundesamt für Kartographie und Geodäsie",
+   "url": "https://sgx.geodatenzentrum.de/web_public/gdz/dokumentation/deu/VG-Hist.pdf#page=4",
+   "niveau": "A",
+   "locator": "Présentation et description des attributs de la couche des districts",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-berlin",
+    "territoire-de-berlin-su",
+    "territoire-de-bizone",
+    "territoire-de-rda",
+    "territoire-de-rfa",
+    "territoire-de-sarre",
+    "territoire-de-trizone",
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us",
+    "territoire-lu-luxembourg",
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Codes historiques des districts, validités et agrégations régionales."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE",
+    "LU",
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Codes historiques des districts, validités et agrégations régionales.",
+   "archive_locale": "preuves/src-t4549-vgdoc.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Codes historiques des districts, validités et agrégations régionales."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-vglic",
+   "titre": "VG-Hist, conditions de réutilisation",
+   "institution": "Bundesamt für Kartographie und Geodäsie",
+   "url": "https://sgx.geodatenzentrum.de/web_public/gdz/lizenz/deu/nutzungsbedingungen_vg-hist.pdf#page=1",
+   "niveau": "A",
+   "locator": "p. 1, § 2, Quellenvermerk",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-berlin",
+    "territoire-de-berlin-su",
+    "territoire-de-bizone",
+    "territoire-de-rda",
+    "territoire-de-rfa",
+    "territoire-de-sarre",
+    "territoire-de-trizone",
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us",
+    "territoire-lu-luxembourg",
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE",
+    "LU",
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations.",
+   "archive_locale": "preuves/src-t4549-vglic.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations.",
+   "usage": [
+    "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-vgsrc",
+   "titre": "VG-Hist, liste des producteurs",
+   "institution": "Bundesamt für Kartographie und Geodäsie",
+   "url": "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg-hist.pdf#page=1",
+   "niveau": "A",
+   "locator": "p. 1, 27 février 2026",
+   "type_source": "document_officiel",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-berlin",
+    "territoire-de-berlin-su",
+    "territoire-de-bizone",
+    "territoire-de-rda",
+    "territoire-de-rfa",
+    "territoire-de-sarre",
+    "territoire-de-trizone",
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us",
+    "territoire-lu-luxembourg",
+    "territoire-pl-pologne"
+   ],
+   "usages_atlas": [
+    "Liste des producteurs du jeu de données à maintenir avec le crédit."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE",
+    "LU",
+    "PL"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949"
+   ],
+   "resume_passage": "Liste des producteurs du jeu de données à maintenir avec le crédit.",
+   "archive_locale": "preuves/src-t4549-vgsrc.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Liste des producteurs du jeu de données à maintenir avec le crédit."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-t4549-zoneeast",
+   "titre": "Länder in den Besatzungszonen",
+   "institution": "Haus der Geschichte, LeMO",
+   "url": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/neuanfaenge/laender.html",
+   "niveau": "B",
+   "locator": "Chapitre Länder, paragraphes par puissance occupante",
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-27",
+   "cibles": [
+    "territoire-de-bizone",
+    "territoire-de-rda",
+    "territoire-de-rfa",
+    "territoire-de-trizone",
+    "territoire-de-zone-fr",
+    "territoire-de-zone-gb",
+    "territoire-de-zone-su",
+    "territoire-de-zone-us"
+   ],
+   "usages_atlas": [
+    "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+   ],
+   "notes": "Proposée par Ether (lot T1945-1949). Lecture directe, repère de recherche dans le document. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "zones": [
+    "DE"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1946",
+    "1947",
+    "1949"
+   ],
+   "resume_passage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts.",
+   "archive_locale": "preuves/src-t4549-zoneeast.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": null,
+   "usage": [
+    "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
    ],
    "verification_claude": "non_verifiee"
   }

@@ -122,6 +122,11 @@ for (const [id, { e, f }] of entites) {
       else if (String(g.statut).startsWith('provisoire')) provisoires.push(s.geometrie_ref)
     }
     else avert(f.nom, `${ou} : aucune géométrie`)
+    // Variantes de tracé datées (série T) : chaque fichier doit exister, fenêtres dans l'état
+    for (const v of s.variantes_trace ?? []) {
+      if (!geometries.get(v.geometrie_ref)) err(f.nom, `${ou} : variante de tracé « ${v.geometrie_ref} » introuvable`)
+      if (!v.du || !v.au || !(v.du < v.au)) err(f.nom, `${ou} : variante de tracé mal datée (${v.du} → ${v.au})`)
+    }
     if (e.type_entite === 'ville') {
       if (!['A', 'B', 'C', 'D'].includes(s.proprietes?.importance_atlas)) err(f.nom, `${ou} : importance_atlas doit valoir A, B, C ou D`)
       if (s.geometrie && s.geometrie.type !== 'Point') err(f.nom, `${ou} : une ville est un point`)

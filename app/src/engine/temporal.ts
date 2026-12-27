@@ -64,7 +64,10 @@ export function traceDuJour(entite: Entite, date: string): { etat: Etat; statut:
   const actif = etatActif(entite, date)
   if (!actif) return null
   const aTrace = (s: Etat) => !!(s.geometrie || s.geometrie_ref)
-  if (aTrace(actif) && traceVisible(actif, date)) return { etat: actif, statut: 'documente', depuis: null }
+  if (aTrace(actif) && traceVisible(actif, date)) {
+    const v = actif.variantes_trace?.find((x) => x.du <= date && date < x.au)
+    return { etat: v ? { ...actif, geometrie: undefined, geometrie_ref: v.geometrie_ref } : actif, statut: 'documente', depuis: null }
+  }
   const debut = (s: Etat) => borne(s.valid_from) ?? ''
   const avant = entite.etats.filter((s) => debut(s) <= debut(actif)).sort((a, b) => debut(a).localeCompare(debut(b)))
   const source = aTrace(actif) ? actif : [...avant].reverse().find((s) => s !== actif && aTrace(s))

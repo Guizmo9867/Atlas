@@ -51,7 +51,49 @@
       "date": "",
       "precision": "inconnue"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-bizone-1947-01-01",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-leb",
+        "locator": "1er janvier",
+        "usage": "Union économique des zones américaine et britannique."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Bizone économique. La décision d’avril 1949 ne dissout pas encore le régime bizonal."
+     }
     },
     {
      "etat_id": "etat-02",
@@ -93,7 +135,49 @@
       "date": "1949-04-08",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-bizone-1947-01-01",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-leb",
+        "locator": "1er janvier",
+        "usage": "Union économique des zones américaine et britannique."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Bizone économique. La décision d’avril 1949 ne dissout pas encore le régime bizonal."
+     }
     }
    ],
    "relations": [
@@ -190,7 +274,74 @@
       "date": "1947-02-10",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-ts-trieste-1947-09-15",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-openhistoricalmap",
+        "locator": "Relations individualisées dans preuves/segments.json",
+        "usage": "Licence OHM et relations identifiées séparément par numéro, extraction du 27 décembre 2026. Vérifier les exceptions par chemin et par nœud."
+       },
+       {
+        "source_id": "src-natural-earth-10m",
+        "locator": "ne_10m_land, découpe du Snapshot 0 finlandais",
+        "usage": "Trait de côte physique et composantes terrestres, sans ligne de souveraineté."
+       },
+       {
+        "source_id": "src-t4549-landne",
+        "locator": "Téléchargement de ne_10m_land, série physique",
+        "usage": "Rivages généralisés. Aucun emprunt de frontière politique au fond physique."
+       },
+       {
+        "source_id": "src-t4549-gurs",
+        "locator": "p. 1, conditions et attribution",
+        "usage": "Attribution des segments slovènes indiqués CC BY 4.0."
+       },
+       {
+        "source_id": "src-t4549-r2742910",
+        "locator": "r2742910, version 15, start_date=1947-01-10, end_date=1954-10-05",
+        "usage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+       },
+       {
+        "source_id": "src-t4549-r2800539",
+        "locator": "r2800539, version 9, start_date=1947, end_date=1954-10-26",
+        "usage": "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A."
+       },
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-tr1",
+        "locator": "1952–1954, VIII, doc. 130",
+        "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+       },
+       {
+        "source_id": "src-s4649-mir1",
+        "locator": "1947, IV, doc. 90",
+        "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+       },
+       {
+        "source_id": "src-t4549-mugg",
+        "locator": "Passage sur les fractions de Muggia et renvoi à la carte annexée, fig. 1",
+        "usage": "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit."
+       },
+       {
+        "source_id": "src-s1945-lic",
+        "locator": "Licence générale et exceptions par objet",
+        "usage": "CC0 par défaut, examen des mentions de chaque objet et retrait des provenances incompatibles."
+       },
+       {
+        "source_id": "src-t4549-nrglic",
+        "locator": "Premier paragraphe",
+        "usage": "Fonds physiques du domaine public."
+       }
+      ],
+      "motif": "Territoire libre au 15 septembre 1947. Le régime militaire est représenté indépendamment du titre."
+     }
     }
    ],
    "relations": [
@@ -255,7 +406,74 @@
       "date": "1947-02-10",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-ts-zone-a-1947-09-15",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-openhistoricalmap",
+        "locator": "Relations individualisées dans preuves/segments.json",
+        "usage": "Licence OHM et relations identifiées séparément par numéro, extraction du 27 décembre 2026. Vérifier les exceptions par chemin et par nœud."
+       },
+       {
+        "source_id": "src-natural-earth-10m",
+        "locator": "ne_10m_land, découpe du Snapshot 0 finlandais",
+        "usage": "Trait de côte physique et composantes terrestres, sans ligne de souveraineté."
+       },
+       {
+        "source_id": "src-t4549-landne",
+        "locator": "Téléchargement de ne_10m_land, série physique",
+        "usage": "Rivages généralisés. Aucun emprunt de frontière politique au fond physique."
+       },
+       {
+        "source_id": "src-t4549-gurs",
+        "locator": "p. 1, conditions et attribution",
+        "usage": "Attribution des segments slovènes indiqués CC BY 4.0."
+       },
+       {
+        "source_id": "src-t4549-r2742910",
+        "locator": "r2742910, version 15, start_date=1947-01-10, end_date=1954-10-05",
+        "usage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+       },
+       {
+        "source_id": "src-t4549-r2800539",
+        "locator": "r2800539, version 9, start_date=1947, end_date=1954-10-26",
+        "usage": "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A."
+       },
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-tr1",
+        "locator": "1952–1954, VIII, doc. 130",
+        "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+       },
+       {
+        "source_id": "src-s4649-mir1",
+        "locator": "1947, IV, doc. 90",
+        "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+       },
+       {
+        "source_id": "src-t4549-mugg",
+        "locator": "Passage sur les fractions de Muggia et renvoi à la carte annexée, fig. 1",
+        "usage": "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit."
+       },
+       {
+        "source_id": "src-s1945-lic",
+        "locator": "Licence générale et exceptions par objet",
+        "usage": "CC0 par défaut, examen des mentions de chaque objet et retrait des provenances incompatibles."
+       },
+       {
+        "source_id": "src-t4549-nrglic",
+        "locator": "Premier paragraphe",
+        "usage": "Fonds physiques du domaine public."
+       }
+      ],
+      "motif": "Commandement anglo-américain de Trieste, avec le secteur de Crevatini au 15 septembre 1947. Le régime militaire est représenté indépendamment du titre."
+     }
     }
    ],
    "relations": []
@@ -309,7 +527,74 @@
       "date": "1947-02-10",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-ts-zone-b-1947-09-15",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-openhistoricalmap",
+        "locator": "Relations individualisées dans preuves/segments.json",
+        "usage": "Licence OHM et relations identifiées séparément par numéro, extraction du 27 décembre 2026. Vérifier les exceptions par chemin et par nœud."
+       },
+       {
+        "source_id": "src-natural-earth-10m",
+        "locator": "ne_10m_land, découpe du Snapshot 0 finlandais",
+        "usage": "Trait de côte physique et composantes terrestres, sans ligne de souveraineté."
+       },
+       {
+        "source_id": "src-t4549-landne",
+        "locator": "Téléchargement de ne_10m_land, série physique",
+        "usage": "Rivages généralisés. Aucun emprunt de frontière politique au fond physique."
+       },
+       {
+        "source_id": "src-t4549-gurs",
+        "locator": "p. 1, conditions et attribution",
+        "usage": "Attribution des segments slovènes indiqués CC BY 4.0."
+       },
+       {
+        "source_id": "src-t4549-r2742910",
+        "locator": "r2742910, version 15, start_date=1947-01-10, end_date=1954-10-05",
+        "usage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+       },
+       {
+        "source_id": "src-t4549-r2800539",
+        "locator": "r2800539, version 9, start_date=1947, end_date=1954-10-26",
+        "usage": "Côté intérieur de la zone B, utilisé aussi pour déduire la zone A."
+       },
+       {
+        "source_id": "src-onu-traite-italie-1947-art2",
+        "locator": "PDF p. 130, 132–138, 141–142, art. 1–3, 11, 14 et 21–22",
+        "usage": "Effet des rectifications françaises, cessions à la Yougoslavie et à la Grèce, constitution du Territoire libre de Trieste."
+       },
+       {
+        "source_id": "src-s4649-tr1",
+        "locator": "1952–1954, VIII, doc. 130",
+        "usage": "Constat rétrospectif des autorités américaine et britannique en A et yougoslave en B."
+       },
+       {
+        "source_id": "src-s4649-mir1",
+        "locator": "1947, IV, doc. 90",
+        "usage": "Date de la prise de responsabilité du commandement provisoire, annexe VII art. 1."
+       },
+       {
+        "source_id": "src-t4549-mugg",
+        "locator": "Passage sur les fractions de Muggia et renvoi à la carte annexée, fig. 1",
+        "usage": "Contrôle rétrospectif de la zone A antérieure à la rectification de Muggia. Aucun bord postérieur reproduit."
+       },
+       {
+        "source_id": "src-s1945-lic",
+        "locator": "Licence générale et exceptions par objet",
+        "usage": "CC0 par défaut, examen des mentions de chaque objet et retrait des provenances incompatibles."
+       },
+       {
+        "source_id": "src-t4549-nrglic",
+        "locator": "Premier paragraphe",
+        "usage": "Fonds physiques du domaine public."
+       }
+      ],
+      "motif": "Commandement yougoslave autour de Koper et du nord-ouest de l’Istrie au 15 septembre 1947. Le régime militaire est représenté indépendamment du titre."
+     }
     }
    ],
    "relations": []
@@ -368,7 +653,59 @@
       "date": "1949-05-08",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rfa-1949-05-23",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Ensemble des trois zones occidentales, sans la Sarre ni Berlin. Même support pour deux fonctions distinctes, État et régime de contrôle."
+     }
     },
     {
      "etat_id": "etat-02",
@@ -408,7 +745,59 @@
       "date": "",
       "precision": "inconnue"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rfa-1949-05-23",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Ensemble des trois zones occidentales, sans la Sarre ni Berlin. Même support pour deux fonctions distinctes, État et régime de contrôle."
+     }
     },
     {
      "etat_id": "etat-03",
@@ -453,7 +842,59 @@
       "date": "1949-04-08",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rfa-1949-05-23",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Ensemble des trois zones occidentales, sans la Sarre ni Berlin. Même support pour deux fonctions distinctes, État et régime de contrôle."
+     }
     },
     {
      "etat_id": "etat-04",
@@ -488,7 +929,59 @@
       "date": "",
       "precision": "inconnue"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rfa-1949-05-23",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Ensemble des trois zones occidentales, sans la Sarre ni Berlin. Même support pour deux fonctions distinctes, État et régime de contrôle."
+     }
     }
    ],
    "relations": [
@@ -559,7 +1052,59 @@
       "date": "1949-04-08",
       "precision": "exacte"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-trizone-1949-09-21",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Ensemble des trois zones occidentales, sans la Sarre ni Berlin. Même support pour deux fonctions distinctes, État et régime de contrôle."
+     }
     }
    ],
    "relations": [
@@ -634,7 +1179,59 @@
       "date": "",
       "precision": "inconnue"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rda-1949-10-07",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Emprise terrestre de la RDA, Berlin-Est tenu distinct au titre du régime allié."
+     }
     },
     {
      "etat_id": "etat-02",
@@ -666,7 +1263,59 @@
       "date": "",
       "precision": "inconnue"
      },
-     "trace_inchange": null
+     "trace_inchange": null,
+     "geometrie_ref": "geom-territoire-de-rda-1949-10-07",
+     "trace_lot": {
+      "lot": "T1945-1949",
+      "sources": [
+       {
+        "source_id": "src-t4549-bkg",
+        "locator": "Description du produit et téléchargement, VG_HIST",
+        "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+       },
+       {
+        "source_id": "src-t4549-vglic",
+        "locator": "p. 1, § 2, Quellenvermerk",
+        "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+       },
+       {
+        "source_id": "src-t4549-vgsrc",
+        "locator": "p. 1, 27 février 2026",
+        "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+       },
+       {
+        "source_id": "src-t4549-zoneeast",
+        "locator": "Chapitre Länder, paragraphes par puissance occupante",
+        "usage": "Constitution des Länder dans les quatre zones. Contrôle croisé des regroupements de districts."
+       },
+       {
+        "source_id": "src-s4649-led",
+        "locator": "8 avril, 10 et 23 mai, 21 septembre, 7 et 10 octobre",
+        "usage": "Créations des deux États allemands et changement des modalités d’occupation."
+       },
+       {
+        "source_id": "src-s4649-bergen",
+        "locator": "1949, III, doc. 183",
+        "usage": "Réserves alliées sur l’inclusion de Berlin dans l’État fédéral."
+       },
+       {
+        "source_id": "src-s4649-grizo",
+        "locator": "Basic Law",
+        "usage": "Promulgation constitutionnelle. Statut de Berlin distinct."
+       },
+       {
+        "source_id": "src-s4649-sz",
+        "locator": "1949, III, doc. 66, accord sur les trois zones, § 1",
+        "usage": "Accord du 8 avril, activation du mécanisme à l’établissement du gouvernement provisoire."
+       },
+       {
+        "source_id": "src-t4549-vgdoc",
+        "locator": "Présentation et description des attributs de la couche des districts",
+        "usage": "Codes historiques des districts, validités et agrégations régionales."
+       }
+      ],
+      "motif": "Emprise terrestre de la RDA, Berlin-Est tenu distinct au titre du régime allié."
+     }
     }
    ],
    "relations": [

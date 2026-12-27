@@ -22,6 +22,8 @@ export interface Etat {
   geometrie_valid_to?: DateFloue
   /** Série S : true = frontière prouvée inchangée à ce changement d'état, false = elle a changé, null = pas su */
   trace_inchange?: boolean | null
+  /** Série T : tracés de remplacement à l'intérieur de l'état (fin exclusive), sans créer d'état. Ex. zone soviétique moins Szczecin. */
+  variantes_trace?: { du: string; au: string; geometrie_ref: string; motif?: string }[]
 }
 
 export interface Relation { type: string; cible_type: 'entite' | 'evenement'; cible_id: string; note?: string }

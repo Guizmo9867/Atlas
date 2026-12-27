@@ -48,7 +48,7 @@ export async function chargerCorpus(id: IdCorpus): Promise<Corpus> {
     }
   }
   const entites = Object.keys(LOTS_SNAPSHOT0).sort().flatMap((k) => LOTS_SNAPSHOT0[k].entites ?? [])
-  const refs = new Set(entites.flatMap((e) => e.etats.map((s) => s.geometrie_ref).filter(Boolean)))
+  const refs = new Set(entites.flatMap((e) => e.etats.flatMap((s) => [s.geometrie_ref, ...(s.variantes_trace ?? []).map((v) => v.geometrie_ref)]).filter(Boolean)))
   const geometries: Record<string, Feature> = {}
   await Promise.all(Object.entries(URLS_GEOMETRIES).map(async ([chemin, url]) => {
     const ref = chemin.split('/').pop()!.replace('.geojson', '')

@@ -2646,7 +2646,69 @@
             "locator": "1949, III, doc. 196, note",
             "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
           },
-          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé."
+          "motif_trace": "Rectifications occidentales sous administration provisoire. Elten et Selfkant aux Pays-Bas, secteurs de Bildchen et Losheim à la Belgique, Kammerwald au Luxembourg, Mundat à la France. Roth différé.",
+          "geometrie_ref": "geom-territoire-lu-luxembourg-1949-04-23",
+          "trace_lot": {
+            "lot": "T1945-1949",
+            "sources": [
+              {
+                "source_id": "src-openhistoricalmap",
+                "locator": "Relations individualisées dans preuves/segments.json",
+                "usage": "Licence OHM et relations identifiées séparément par numéro, extraction du 27 décembre 2026. Vérifier les exceptions par chemin et par nœud."
+              },
+              {
+                "source_id": "src-t4549-r2692839",
+                "locator": "r2692839, version 43, start_date=1945, end_date=2007",
+                "usage": "Géométrie candidate, sélection des arcs selon les opérations. Calage historique par les documents associés."
+              },
+              {
+                "source_id": "src-t4549-bkg",
+                "locator": "Description du produit et téléchargement, VG_HIST",
+                "usage": "Série historique de districts à partir de 1945, filtre de validité par date et administration."
+              },
+              {
+                "source_id": "src-t4549-vglic",
+                "locator": "p. 1, § 2, Quellenvermerk",
+                "usage": "Crédit BKG daté, liens, licence CC BY 4.0 et mention des transformations."
+              },
+              {
+                "source_id": "src-t4549-vgsrc",
+                "locator": "p. 1, 27 février 2026",
+                "usage": "Liste des producteurs du jeu de données à maintenir avec le crédit."
+              },
+              {
+                "source_id": "src-sip-lu-kammerwald-1949",
+                "locator": "PDF p. 6, Roth",
+                "usage": "Vérification de la reprise du Kammerwald le 23 avril avec exception de Roth."
+              },
+              {
+                "source_id": "src-act-lu-limites-historiques-1920-1977",
+                "locator": "Description, licence CC0, ressource1920–1977 ; attributs COMMUNE,CANTON,DISTRICT",
+                "usage": "Origine des deux chemins historiques CC0 de la relation luxembourgeoise. Le Kammerwald est contrôlé séparément."
+              },
+              {
+                "source_id": "src-s4649-lux",
+                "locator": "Encadré Licence",
+                "usage": "Crédit du fond ACT sous CC0, utilisé par les chemins de la relation datée."
+              },
+              {
+                "source_id": "src-s4649-be",
+                "locator": "1949, III, doc. 196, note",
+                "usage": "Prise en charge effective des secteurs par les trois voisins du Benelux."
+              },
+              {
+                "source_id": "src-s1945-lic",
+                "locator": "Licence générale et exceptions par objet",
+                "usage": "CC0 par défaut, examen des mentions de chaque objet et retrait des provenances incompatibles."
+              },
+              {
+                "source_id": "src-t4549-vgdoc",
+                "locator": "Présentation et description des attributs de la couche des districts",
+                "usage": "Codes historiques des districts, validités et agrégations régionales."
+              }
+            ],
+            "motif": "Transfert administratif du Kammerwald seul. Roth demeure en dehors de cette reprise."
+          }
         }
       ],
       "relations": [],
