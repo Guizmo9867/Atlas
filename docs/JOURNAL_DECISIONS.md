@@ -590,3 +590,10 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Importeur (QS1946-1949-01) : il cherche aussi les entités des lots S précédents (`data/chronologie/*_nouvelles_entites.json`), réécrit chaque état dans son fichier d'origine et refuse les identifiants en double.
 - Carte jusqu'au 31/12/1949. Avec la règle du squelette continu : au 31/12/1949, 9 contours documentés, 34 repris sans changement connu, 14 « à redessiner ».
 - Sources : 7 pièces prioritaires relues (4 ok, 2 limites, 1 non vérifiée : PDF trop long) dans `data/sources/verifications_claude/2026-12-27_S1946-1949.json`.
+
+## 27/12/2026 — Redessiner 1945-1949 avant d'avancer (Guizmo)
+
+- Guizmo veut un squelette aussi visuel que chronologique : les tracés doivent bouger sur la carte. Avant S1950-1959, lot de tracés **T1945-1949** pour Ether : 119 états (43 à redessiner, 76 jamais dessinés), priorité Allemagne, Pologne, URSS.
+- Un contour reconstitué est accepté si chacun de ses bords vient d'une ligne documentée et datée (statut `reconstitue`, opérations notées). On ne remplit jamais un vide sans ligne documentée.
+- Plus tard (vers les années 1990) : pause et retour sur les sujets notés par Guizmo (Roumanie, RDA, oblasts…), en repartant de 1945.
+
