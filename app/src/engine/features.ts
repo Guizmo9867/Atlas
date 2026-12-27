@@ -7,6 +7,10 @@ import { etatActif, phaseEvenement, traceDuJour } from './temporal'
 
 import { CAMP_HORS_CORPUS, couleurPour, HACHURE_CLAIRE, HACHURE_NEUTRE, HACHURE_NON_TRANCHE, LISERES } from '../theme/palettes'
 
+// 2 septembre 1945 : capitulation du Japon, fin de la Seconde Guerre mondiale
+export const FIN_WW2 = '1945-09-02'
+const CAMPS_WW2 = new Set(['allies_ww2', 'axis_ww2', 'axis_associe_ww2', 'neutral_ww2', 'anti_axis_non_allied', 'occupe_hors_coalitions', 'pro_allied_armed_neutral', 'pro_sovietique_non_belligerant'])
+
 const vide = (): FeatureCollection => ({ type: 'FeatureCollection', features: [] })
 
 export interface CouchesDuJour {
@@ -19,6 +23,8 @@ export interface CouchesDuJour {
   /** Découpage administratif (régions, départements…) : échelon 1 = premier niveau sous l'État, 2 = le niveau en dessous */
   subdivisions: FeatureCollection
   sansGeometrie: string[]
+  /** Territoires dont l'ancien tracé est masqué : un tracé documenté du jour le recouvre (frontière qui n'existe plus) */
+  masques: string[]
 }
 
 export function construireCouches(
@@ -27,8 +33,9 @@ export function construireCouches(
   date: string,
   mode: ModeLecture,
   geometries: Record<string, Geometry> = {},
+  recouvrements: Record<string, Record<string, number>> = {},
 ): CouchesDuJour {
-  const c: CouchesDuJour = { territoires: vide(), frontieres: vide(), ponts: vide(), pastilles: vide(), parcours: vide(), villes: vide(), subdivisions: vide(), sansGeometrie: [] }
+  const c: CouchesDuJour = { territoires: vide(), frontieres: vide(), ponts: vide(), pastilles: vide(), parcours: vide(), villes: vide(), subdivisions: vide(), sansGeometrie: [], masques: [] }
 
   // Les territoires « parents » d'abord, les « enfants » (parent_id) par-dessus
   const actifs = new Map(entites.map((e) => [e.entite_id, etatActif(e, date)]))
@@ -44,6 +51,23 @@ export function construireCouches(
   // de près, leur étiquette s'efface au profit de celles des zones (Italie → Italie du Nord / Italie libérée)
   // Tracé du jour de chaque entité (le dernier connu si la source s'arrête avant : le squelette ne perd jamais une frontière)
   const traces = new Map(entites.map((e) => [e.entite_id, traceDuJour(e, date)]))
+  // Une frontière qui n'existe plus ne reste pas affichée (Guizmo, 27/12/2026) : un territoire au tracé non documenté
+  // ce jour-là (repris ou « à redessiner ») est masqué quand d'autres territoires documentés du jour le remplacent :
+  // au moins 5 % de son tracé passé à un territoire qui n'est pas l'une de ses zones, et au moins 90 % recouvert en tout
+  // (ex. l'Allemagne de 1937 = Pologne + zones d'occupation ; la Ville libre de Dantzig sous la Pologne).
+  // Un pays qui a seulement perdu un morceau (Tchécoslovaquie sans la Ruthénie) reste affiché.
+  const typeDe = new Map(entites.map((e) => [e.entite_id, e.type_entite]))
+  const refDe = (id: string) => traces.get(id)?.etat.geometrie_ref
+  const descend = (x: string, anc: string) => { let p = actifs.get(x)?.proprietes?.parent_id, n = 0; while (p && n++ < 10) { if (p === anc) return true; p = actifs.get(p)?.proprietes?.parent_id } return false }
+  const documentes = [...traces].filter(([id, t]) => t?.statut === 'documente' && typeDe.get(id) === 'territoire').map(([id]) => [id, refDe(id) ?? ''] as const)
+  for (const [id, t] of traces) {
+    if (!t || t.statut === 'documente' || typeDe.get(id) !== 'territoire') continue
+    const r = recouvrements[refDe(id) ?? '']
+    if (!r) continue
+    let dehors = 0, total = 0
+    for (const [j, g] of documentes) { if (j === id) continue; const x = r[g] ?? 0; total += x; if (!descend(j, id)) dehors += x }
+    if (dehors >= 0.05 && total >= 0.9) { traces.set(id, null); c.masques.push(id) }
+  }
   const geomDe = (id: string) => { const t = traces.get(id)?.etat; return t ? t.geometrie ?? (t.geometrie_ref ? geometries[t.geometrie_ref] : undefined) : undefined }
   const couvert = new Map<string, number>()
   for (const e of entites) {
@@ -88,7 +112,9 @@ export function construireCouches(
       const pp = actifs.get(id)?.proprietes
       return pp?.alignement_id ?? heriter(pp?.parent_id, n + 1)
     }
-    const valeurMode = p[`${mode}_id`] ?? (mode === 'alignement' ? heriter(p.parent_id) : '')
+    const brut = p[`${mode}_id`] ?? (mode === 'alignement' ? heriter(p.parent_id) : '')
+    // Les camps de la Seconde Guerre mondiale (Alliés, Axe, neutres…) ne s'appliquent plus après la capitulation du Japon
+    const valeurMode = mode === 'alignement' && date >= FIN_WW2 && CAMPS_WW2.has(brut) ? '' : brut
     // Contrôle concurrent : le contrôleur diffère du souverain (ou, sans souverain déclaré, du contrôleur du parent)
     const reference = p.souverainete_id ?? parent?.controle_id
     const concurrent = !!(p.controle_id && reference && p.controle_id !== reference)

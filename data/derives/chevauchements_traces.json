@@ -1,0 +1,467 @@
+{
+ "note": "Part de chaque tracé (clé) couverte par un autre tracé (sous-clé). Calculé par outils/chronologie/chevauchements.py. Sert à masquer un tracé non documenté à la date quand un tracé documenté le recouvre (≥ 5 %).",
+ "seuil_masquage": 0.05,
+ "recouvrements": {
+  "geom-territoire-at-autriche-1945-01-01": {
+   "geom-territoire-at-zone-gb-1945-08-08": 0.327,
+   "geom-territoire-at-zone-us-1945-08-08": 0.197,
+   "geom-territoire-at-zone-fr-1945-08-08": 0.158
+  },
+  "geom-territoire-at-autriche-1945-04-27": {
+   "geom-territoire-at-zone-gb-1945-08-08": 0.327,
+   "geom-territoire-at-zone-us-1945-08-08": 0.197,
+   "geom-territoire-at-zone-fr-1945-08-08": 0.158
+  },
+  "geom-territoire-at-autriche-1945-08-08": {
+   "geom-territoire-at-zone-gb-1945-08-08": 0.327,
+   "geom-territoire-at-zone-us-1945-08-08": 0.197,
+   "geom-territoire-at-zone-fr-1945-08-08": 0.158
+  },
+  "geom-territoire-at-autriche-1945-10-20": {
+   "geom-territoire-at-zone-gb-1945-08-08": 0.327,
+   "geom-territoire-at-zone-us-1945-08-08": 0.197,
+   "geom-territoire-at-zone-fr-1945-08-08": 0.158
+  },
+  "geom-territoire-at-autriche-1945-12-20": {
+   "geom-territoire-at-zone-gb-1945-08-08": 0.327,
+   "geom-territoire-at-zone-us-1945-08-08": 0.197,
+   "geom-territoire-at-zone-fr-1945-08-08": 0.158
+  },
+  "geom-territoire-at-zone-fr-1945-08-08": {
+   "geom-territoire-at-autriche-1945-10-20": 1.0,
+   "geom-territoire-at-autriche-1945-08-08": 1.0,
+   "geom-territoire-at-autriche-1945-04-27": 1.0,
+   "geom-territoire-at-autriche-1945-12-20": 1.0,
+   "geom-territoire-at-autriche-1945-01-01": 1.0
+  },
+  "geom-territoire-at-zone-gb-1945-08-08": {
+   "geom-territoire-at-autriche-1945-10-20": 1.0,
+   "geom-territoire-at-autriche-1945-08-08": 1.0,
+   "geom-territoire-at-autriche-1945-04-27": 1.0,
+   "geom-territoire-at-autriche-1945-12-20": 1.0,
+   "geom-territoire-at-autriche-1945-01-01": 1.0
+  },
+  "geom-territoire-at-zone-us-1945-08-08": {
+   "geom-territoire-at-autriche-1945-10-20": 1.0,
+   "geom-territoire-at-autriche-1945-08-08": 1.0,
+   "geom-territoire-at-autriche-1945-04-27": 1.0,
+   "geom-territoire-at-autriche-1945-12-20": 1.0,
+   "geom-territoire-at-autriche-1945-01-01": 1.0
+  },
+  "geom-territoire-be-belgique-1945-01-01": {
+   "geom-territoire-be-zone-allemande-ardennes-1945-01-01": 0.075
+  },
+  "geom-territoire-be-zone-allemande-ardennes-1945-01-01": {
+   "geom-territoire-be-belgique-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-ruthenie-subcarpatique-1945-01-01": {
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-ruthenie-subcarpatique-1946-04-02": {
+   "geom-territoire-cs-zone-sovietique-est-1945-01-01": 0.013,
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-slovaquie-1945-01-01": {
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-sud-annexe-hongrie-1945-01-01": {
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-tchecoslovaquie-1945-01-01": {
+   "geom-territoire-cs-sud-annexe-hongrie-1945-01-01": 0.038,
+   "geom-territoire-cs-zone-sovietique-est-1945-01-01": 0.089,
+   "geom-territoire-cs-slovaquie-1945-01-01": 0.22,
+   "geom-territoire-cs-ruthenie-subcarpatique-1945-01-01": 0.09,
+   "geom-territoire-cs-ruthenie-subcarpatique-1946-04-02": 0.091
+  },
+  "geom-territoire-cs-zaolzie-1945-01-01": {
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0
+  },
+  "geom-territoire-cs-zone-sovietique-est-1945-01-01": {
+   "geom-territoire-cs-tchecoslovaquie-1945-01-01": 1.0,
+   "geom-territoire-cs-ruthenie-subcarpatique-1946-04-02": 0.013
+  },
+  "geom-territoire-de-allemagne-1945-01-01": {
+   "geom-territoire-pl-pologne-1948-05-26": 0.214,
+   "geom-territoire-pl-pologne-1946-02-05": 0.214,
+   "geom-territoire-pl-pologne-1945-08-01": 0.212,
+   "geom-territoire-de-zone-fr-1945-07-26": 0.09,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.084,
+   "geom-territoire-de-zone-fr-1947-06-08": 0.085,
+   "geom-territoire-de-zone-fr-1949-04-23": 0.085,
+   "geom-territoire-de-zone-us-1949-09-21": 0.227,
+   "geom-territoire-de-zone-us-1945-07-26": 0.233,
+   "geom-territoire-de-trizone-1949-09-21": 0.518,
+   "geom-territoire-de-rfa-1949-05-23": 0.518,
+   "geom-territoire-de-bizone-1947-01-01": 0.433,
+   "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1948-05-26": 0.228,
+   "geom-territoire-de-zone-su-1945-07-26": 0.23,
+   "geom-territoire-de-zone-su-1949-10-10": 0.228,
+   "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1946-02-05": 0.228,
+   "geom-territoire-de-rda-1949-10-07": 0.228,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.206,
+   "geom-territoire-de-zone-gb-1945-07-26": 0.2
+  },
+  "geom-territoire-de-berlin-1945-05-02": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-berlin-su-1945-08-12": 0.462
+  },
+  "geom-territoire-de-berlin-1948-06-16": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-berlin-su-1945-08-12": 0.46
+  },
+  "geom-territoire-de-berlin-1948-11-30": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-berlin-su-1945-08-12": 0.46
+  },
+  "geom-territoire-de-berlin-su-1945-08-12": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-berlin-1945-05-02": 1.0,
+   "geom-territoire-de-berlin-1948-06-16": 1.0,
+   "geom-territoire-de-berlin-1948-11-30": 1.0
+  },
+  "geom-territoire-de-bizone-1947-01-01": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.997,
+   "geom-territoire-de-zone-us-1949-09-21": 0.523,
+   "geom-territoire-de-zone-us-1945-07-26": 0.536,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-rfa-1949-05-23": 1.0,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.476,
+   "geom-territoire-de-zone-gb-1945-07-26": 0.464
+  },
+  "geom-territoire-de-dantzig-1945-01-01": {
+   "geom-territoire-pl-pologne-1948-05-26": 1.0,
+   "geom-territoire-pl-pologne-1946-02-05": 1.0,
+   "geom-territoire-pl-pologne-1945-08-01": 1.0
+  },
+  "geom-territoire-de-rda-1949-10-07": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.998,
+   "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1948-05-26": 0.999,
+   "geom-territoire-de-zone-su-1945-07-26": 0.999,
+   "geom-territoire-de-zone-su-1949-10-10": 1.0,
+   "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1946-02-05": 0.999
+  },
+  "geom-territoire-de-rfa-1949-05-23": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.997,
+   "geom-territoire-de-zone-fr-1945-07-26": 0.164,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.162,
+   "geom-territoire-de-zone-fr-1947-06-08": 0.164,
+   "geom-territoire-de-zone-fr-1949-04-23": 0.164,
+   "geom-territoire-de-zone-us-1949-09-21": 0.437,
+   "geom-territoire-de-zone-us-1945-07-26": 0.448,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-bizone-1947-01-01": 0.836,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.399,
+   "geom-territoire-de-zone-gb-1945-07-26": 0.388
+  },
+  "geom-territoire-de-sarre-1946-08-01": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.999,
+   "geom-territoire-de-zone-fr-1945-07-26": 1.0,
+   "geom-territoire-de-zone-fr-1947-06-08": 0.138,
+   "geom-territoire-de-zone-fr-1949-04-23": 0.138,
+   "geom-territoire-de-trizone-1949-09-21": 0.138,
+   "geom-territoire-de-rfa-1949-05-23": 0.138,
+   "geom-territoire-de-zone-alliee-ouest-1945-01-01": 0.139
+  },
+  "geom-territoire-de-sarre-1947-06-08": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.999,
+   "geom-territoire-de-zone-fr-1945-07-26": 1.0,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.037,
+   "geom-territoire-de-zone-alliee-ouest-1945-01-01": 0.155
+  },
+  "geom-territoire-de-sarre-1949-04-23": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-zone-fr-1945-07-26": 0.999,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.041,
+   "geom-territoire-de-zone-alliee-ouest-1945-01-01": 0.155
+  },
+  "geom-territoire-de-trizone-1949-09-21": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.997,
+   "geom-territoire-de-zone-fr-1945-07-26": 0.164,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.162,
+   "geom-territoire-de-zone-fr-1947-06-08": 0.164,
+   "geom-territoire-de-zone-fr-1949-04-23": 0.164,
+   "geom-territoire-de-zone-us-1949-09-21": 0.437,
+   "geom-territoire-de-zone-us-1945-07-26": 0.448,
+   "geom-territoire-de-rfa-1949-05-23": 1.0,
+   "geom-territoire-de-bizone-1947-01-01": 0.836,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.399,
+   "geom-territoire-de-zone-gb-1945-07-26": 0.388
+  },
+  "geom-territoire-de-zone-alliee-ouest-1945-01-01": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-zone-fr-1945-07-26": 0.355,
+   "geom-territoire-de-zone-fr-1946-12-22": 0.085,
+   "geom-territoire-de-zone-fr-1947-06-08": 0.085,
+   "geom-territoire-de-zone-fr-1949-04-23": 0.085,
+   "geom-territoire-de-sarre-1947-06-08": 0.27,
+   "geom-territoire-de-sarre-1949-04-23": 0.27,
+   "geom-territoire-de-sarre-1946-08-01": 0.27,
+   "geom-territoire-de-trizone-1949-09-21": 0.728,
+   "geom-territoire-de-rfa-1949-05-23": 0.728,
+   "geom-territoire-de-bizone-1947-01-01": 0.645,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.643,
+   "geom-territoire-de-zone-gb-1945-07-26": 0.645
+  },
+  "geom-territoire-de-zone-fr-1945-07-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-sarre-1947-06-08": 0.06,
+   "geom-territoire-de-sarre-1949-04-23": 0.06,
+   "geom-territoire-de-sarre-1946-08-01": 0.067,
+   "geom-territoire-de-trizone-1949-09-21": 0.94,
+   "geom-territoire-de-rfa-1949-05-23": 0.94,
+   "geom-territoire-de-zone-alliee-ouest-1945-01-01": 0.012
+  },
+  "geom-territoire-de-zone-fr-1946-12-22": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-trizone-1949-09-21": 0.997,
+   "geom-territoire-de-rfa-1949-05-23": 0.997
+  },
+  "geom-territoire-de-zone-fr-1947-06-08": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-rfa-1949-05-23": 1.0
+  },
+  "geom-territoire-de-zone-fr-1949-04-23": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-rfa-1949-05-23": 1.0
+  },
+  "geom-territoire-de-zone-gb-1945-07-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.994,
+   "geom-territoire-de-trizone-1949-09-21": 0.999,
+   "geom-territoire-de-rfa-1949-05-23": 0.999,
+   "geom-territoire-de-bizone-1947-01-01": 0.999
+  },
+  "geom-territoire-de-zone-gb-1949-04-23": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.994,
+   "geom-territoire-de-zone-us-1945-07-26": 0.027,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-rfa-1949-05-23": 1.0,
+   "geom-territoire-de-bizone-1947-01-01": 1.0
+  },
+  "geom-territoire-de-zone-su-1945-07-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.998,
+   "geom-territoire-de-rda-1949-10-07": 0.991
+  },
+  "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1946-02-05": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.998,
+   "geom-territoire-de-rda-1949-10-07": 0.998
+  },
+  "geom-territoire-de-zone-su-1945-07-26-sans-pologne-1948-05-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.998,
+   "geom-territoire-de-rda-1949-10-07": 0.999
+  },
+  "geom-territoire-de-zone-su-1949-10-10": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.998,
+   "geom-territoire-de-rda-1949-10-07": 1.0
+  },
+  "geom-territoire-de-zone-us-1945-07-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.999,
+   "geom-territoire-de-trizone-1949-09-21": 0.999,
+   "geom-territoire-de-rfa-1949-05-23": 0.999,
+   "geom-territoire-de-bizone-1947-01-01": 0.999,
+   "geom-territoire-de-zone-gb-1949-04-23": 0.024
+  },
+  "geom-territoire-de-zone-us-1949-09-21": {
+   "geom-territoire-de-allemagne-1945-01-01": 1.0,
+   "geom-territoire-de-trizone-1949-09-21": 1.0,
+   "geom-territoire-de-rfa-1949-05-23": 1.0,
+   "geom-territoire-de-bizone-1947-01-01": 1.0
+  },
+  "geom-territoire-dk-bornholm-1945-05-05": {
+   "geom-territoire-dk-danemark-1945-01-01": 1.0
+  },
+  "geom-territoire-dk-danemark-1945-01-01": {
+   "geom-territoire-dk-bornholm-1945-05-05": 0.014
+  },
+  "geom-territoire-fi-laponie-nord-ouest-1945-01-01": {
+   "geom-territoire-fi-finlande-1947-04-18": 1.0,
+   "geom-territoire-fi-finlande-1945-01-01": 1.0
+  },
+  "geom-territoire-fi-porkkala-1945-01-01": {
+   "geom-territoire-fi-finlande-1947-04-18": 1.0,
+   "geom-territoire-fi-finlande-1945-01-01": 1.0
+  },
+  "geom-territoire-fr-poche-colmar-1945-01-01": {
+   "geom-territoire-fr-france-1945-01-01": 1.0
+  },
+  "geom-territoire-fr-poches-atlantiques-1945-01-01": {
+   "geom-territoire-fr-france-1945-01-01": 1.0
+  },
+  "geom-territoire-fr-zone-allemande-nord-est-1945-01-01": {
+   "geom-territoire-fr-france-1945-01-01": 1.0
+  },
+  "geom-territoire-gr-grece-1947-09-15": {
+   "geom-territoire-it-italie-1945-01-01": 0.02,
+   "geom-territoire-it-dodecanese-1945-01-01": 0.02
+  },
+  "geom-territoire-gr-milos-1945-01-01": {
+   "geom-territoire-gr-grece-1947-09-15": 1.0,
+   "geom-territoire-gr-grece-1945-01-01": 1.0
+  },
+  "geom-territoire-hu-budapest-encerclee-1945-01-01": {
+   "geom-territoire-hu-hongrie-1945-01-01": 1.0,
+   "geom-territoire-hu-hongrie-1947-09-15": 1.0
+  },
+  "geom-territoire-hu-hongrie-1945-01-01": {
+   "geom-territoire-hu-zone-sovietique-1945-01-01": 0.764,
+   "geom-territoire-hu-budapest-encerclee-1945-01-01": 0.016
+  },
+  "geom-territoire-hu-hongrie-1947-09-15": {
+   "geom-territoire-hu-zone-sovietique-1945-01-01": 0.765,
+   "geom-territoire-hu-budapest-encerclee-1945-01-01": 0.016
+  },
+  "geom-territoire-hu-zone-sovietique-1945-01-01": {
+   "geom-territoire-hu-hongrie-1945-01-01": 1.0,
+   "geom-territoire-hu-hongrie-1947-09-15": 1.0
+  },
+  "geom-territoire-it-dodecanese-1945-01-01": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-gr-grece-1947-09-15": 1.0
+  },
+  "geom-territoire-it-italie-1945-01-01": {
+   "geom-territoire-yu-yougoslavie-1947-09-15": 0.024,
+   "geom-territoire-it-zone-alliee-sud-1945-01-01": 0.587,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.4,
+   "geom-territoire-it-ozak-1945-01-01": 0.049,
+   "geom-territoire-it-ozav-1945-01-01": 0.055
+  },
+  "geom-territoire-it-italie-1947-09-15": {
+   "geom-territoire-it-zone-alliee-sud-1945-01-01": 0.61,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.387,
+   "geom-territoire-it-ozak-1945-01-01": 0.025,
+   "geom-territoire-it-ozav-1945-01-01": 0.057
+  },
+  "geom-territoire-it-ozak-1945-01-01": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-yu-yougoslavie-1947-09-15": 0.476,
+   "geom-territoire-ts-zone-b-1947-09-15": 0.033,
+   "geom-territoire-ts-trieste-1947-09-15": 0.047,
+   "geom-territoire-ts-zone-a-1947-09-15": 0.014,
+   "geom-territoire-it-italie-1947-09-15": 0.477,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 1.0
+  },
+  "geom-territoire-it-ozav-1945-01-01": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-it-italie-1947-09-15": 1.0,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 1.0
+  },
+  "geom-territoire-it-zone-allemande-nord-1945-01-01": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-yu-yougoslavie-1947-09-15": 0.059,
+   "geom-territoire-it-italie-1947-09-15": 0.93,
+   "geom-territoire-it-ozak-1945-01-01": 0.124,
+   "geom-territoire-it-ozav-1945-01-01": 0.137
+  },
+  "geom-territoire-it-zone-alliee-sud-1945-01-01": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-it-italie-1947-09-15": 1.0
+  },
+  "geom-territoire-lu-luxembourg-1945-01-01": {
+   "geom-territoire-lu-zone-allemande-ardennes-1945-01-01": 0.226
+  },
+  "geom-territoire-lu-luxembourg-1949-04-23": {
+   "geom-territoire-lu-zone-allemande-ardennes-1945-01-01": 0.226
+  },
+  "geom-territoire-lu-zone-allemande-ardennes-1945-01-01": {
+   "geom-territoire-lu-luxembourg-1949-04-23": 1.0,
+   "geom-territoire-lu-luxembourg-1945-01-01": 1.0
+  },
+  "geom-territoire-nl-pays-bas-1945-01-01": {
+   "geom-territoire-nl-zone-liberee-sud-1945-01-01": 0.225
+  },
+  "geom-territoire-nl-zone-liberee-sud-1945-01-01": {
+   "geom-territoire-nl-pays-bas-1945-01-01": 1.0
+  },
+  "geom-territoire-no-est-finnmark-1945-01-01": {
+   "geom-territoire-no-norvege-1945-01-01": 1.0
+  },
+  "geom-territoire-no-norvege-1945-01-01": {
+   "geom-territoire-no-est-finnmark-1945-01-01": 0.035
+  },
+  "geom-territoire-pl-pologne-1945-08-01": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.323
+  },
+  "geom-territoire-pl-pologne-1946-02-05": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.325
+  },
+  "geom-territoire-pl-pologne-1948-05-26": {
+   "geom-territoire-de-allemagne-1945-01-01": 0.325
+  },
+  "geom-territoire-ro-roumanie-1945-03-09": {
+   "geom-territoire-ro-transylvanie-nord-1945-01-01": 0.178
+  },
+  "geom-territoire-ro-roumanie-1948-05-23": {
+   "geom-territoire-ro-transylvanie-nord-1945-01-01": 0.178
+  },
+  "geom-territoire-ro-transylvanie-nord-1945-01-01": {
+   "geom-territoire-ro-roumanie-1948-05-23": 1.0,
+   "geom-territoire-ro-roumanie-1945-03-09": 1.0
+  },
+  "geom-territoire-su-courlande-1945-01-01": {
+   "geom-territoire-su-lettonie-1945-01-01": 1.0,
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-estonie-1945-01-01": {
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-kazakhstan-1945-01-01": {
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-lettonie-1945-01-01": {
+   "geom-territoire-su-courlande-1945-01-01": 0.234,
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-lituanie-1945-01-01": {
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-petsamo-1945-01-01": {
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-touva-1945-01-01": {
+   "geom-territoire-su-urss-1945-01-01": 1.0
+  },
+  "geom-territoire-su-urss-1945-01-01": {
+   "geom-territoire-su-kazakhstan-1945-01-01": 0.122
+  },
+  "geom-territoire-ts-trieste-1947-09-15": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-ts-zone-b-1947-09-15": 0.696,
+   "geom-territoire-ts-zone-a-1947-09-15": 0.304,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.986,
+   "geom-territoire-it-ozak-1945-01-01": 0.986
+  },
+  "geom-territoire-ts-zone-a-1947-09-15": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-ts-trieste-1947-09-15": 1.0,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.992,
+   "geom-territoire-it-ozak-1945-01-01": 0.992
+  },
+  "geom-territoire-ts-zone-b-1947-09-15": {
+   "geom-territoire-it-italie-1945-01-01": 1.0,
+   "geom-territoire-ts-trieste-1947-09-15": 1.0,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.984,
+   "geom-territoire-it-ozak-1945-01-01": 0.984
+  },
+  "geom-territoire-yu-yougoslavie-1945-01-01": {
+   "geom-territoire-yu-zone-partisane-1945-01-01": 0.506,
+   "geom-territoire-yu-zone-allemande-1945-01-01": 0.488
+  },
+  "geom-territoire-yu-yougoslavie-1947-09-15": {
+   "geom-territoire-it-italie-1945-01-01": 0.03,
+   "geom-territoire-yu-zone-partisane-1945-01-01": 0.491,
+   "geom-territoire-yu-zone-allemande-1945-01-01": 0.473,
+   "geom-territoire-it-zone-allemande-nord-1945-01-01": 0.029,
+   "geom-territoire-it-ozak-1945-01-01": 0.029
+  },
+  "geom-territoire-yu-zone-allemande-1945-01-01": {
+   "geom-territoire-yu-yougoslavie-1945-01-01": 1.0,
+   "geom-territoire-yu-yougoslavie-1947-09-15": 1.0
+  },
+  "geom-territoire-yu-zone-partisane-1945-01-01": {
+   "geom-territoire-yu-yougoslavie-1945-01-01": 1.0,
+   "geom-territoire-yu-yougoslavie-1947-09-15": 1.0
+  }
+ }
+}

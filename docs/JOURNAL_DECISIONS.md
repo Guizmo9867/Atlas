@@ -604,3 +604,11 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Szczecin (point n° 1 d'Ether) : pour ne pas montrer un double contrôle, l'état 03 de la zone soviétique reçoit deux variantes de tracé (`variantes_trace`) aux dates des états polonais : la zone moins le ressort polonais du même jour (≈ 854 puis 943 km² retirés). Le moteur et le validateur lisent ce nouveau champ.
 - Crédit BKG ajouté au bouton ⓘ de la carte (exigé « visible et cliquable »).
 - Écarts mineurs gardés pour la revue : RFA/Sarre 3 km², RFA/Suisse 4 km², RFA/Autriche 19 km², vide de 16 km² entre les zones A et B de Trieste.
+
+## 28/12/2026 — Frontières plus lisibles avant d'aller au-delà de 1949 (retours de Guizmo)
+
+- Guizmo : « quand la frontière n'existe plus, il ne faut pas qu'elle continue d'être affichée » ; il voyait deux frontières dans la Pologne (l'Allemagne de 1937 restée dessinée), des traits impossibles à cliquer, et des couleurs incohérentes (RSS kazakhe bleue « Alliés », reste de l'URSS gris).
+- Carte : un territoire au tracé non documenté à la date est masqué quand des territoires documentés le remplacent (≥ 5 % de son tracé passé à un territoire qui n'est pas l'une de ses zones, et ≥ 90 % recouvert en tout). Sa fiche le dit. Table pré-calculée `data/derives/chevauchements_traces.json` (`outils/chronologie/chevauchements.py`), à relancer après chaque lot de tracés.
+- Toute limite est cliquable : un bord sans voisin dessiné s'affiche « Limite de X (voisin pas encore dessiné) ».
+- Mode Alignements : les camps de la Seconde Guerre mondiale (Alliés, Axe, neutres…) s'arrêtent le 2 septembre 1945 (capitulation du Japon). Les blocs de la guerre froide restent à documenter (série S).
+

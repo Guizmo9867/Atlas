@@ -71,14 +71,15 @@ function Trace({ meta, corpus }: { meta?: MetaGeometrie; corpus: Corpus }) {
 }
 
 /** Ce que montre le contour à cette date (documenté, repris faute de changement connu, ou ancien à redessiner). */
-function TraceDuJour({ ent, date }: { ent: Entite; date: string }) {
+function TraceDuJour({ ent, date, masque }: { ent: Entite; date: string; masque?: boolean }) {
+  if (masque) return <p className="trace-statut trace-a_redessiner">Contour : pas affiché à cette date. Son ancien tracé est recouvert par des territoires mieux documentés (la frontière n'existe plus telle quelle).</p>
   const t = traceDuJour(ent, date)
   if (!t || t.statut === 'documente') return null
   return <p className={`trace-statut trace-${t.statut}`}>Contour : {libelleTrace(t.statut)}{t.depuis ? ` (dernière source au ${dateCourte(t.depuis)})` : ''}.</p>
 }
 
-export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
-  selection: Selection; date: string; corpus: Corpus; onClose: () => void; onSelect: (s: Selection) => void
+export default function Fiche({ selection, date, corpus, masques = [], onClose, onSelect }: {
+  selection: Selection; date: string; corpus: Corpus; masques?: string[]; onClose: () => void; onSelect: (s: Selection) => void
 }) {
   if (!selection) return null
   const entiteParId = (id: string) => corpus.entites.find((e) => e.entite_id === id)
@@ -128,15 +129,17 @@ export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
     return (
       <aside className="fiche">
         <button className="fermer" onClick={onClose} aria-label="Fermer">✕</button>
-        <div className="surtitre">Frontière d’État</div>
+        <div className="surtitre">{cotes.length > 1 ? 'Frontière d’État' : 'Limite de territoire'}</div>
         <h2>{cotes.map((c) => c.nom).join(' / ')}</h2>
-        <p className="muet">Ce trait est le bord commun des territoires ci-dessous, à la date affichée. Il vient de leurs tracés : voici d’où vient chacun.</p>
+        <p className="muet">{cotes.length > 1
+          ? 'Ce trait est le bord commun des territoires ci-dessous, à la date affichée. Il vient de leurs tracés : voici d’où vient chacun.'
+          : 'Ce trait est le bord de ce territoire. De l’autre côté, le territoire voisin n’est pas encore dessiné dans l’Atlas à cette date (pas encore de tracé sourcé).'}</p>
         {cotes.map((c) => (
           <div key={c.id}>
             <h3><button className="lien" onClick={() => onSelect({ kind: 'entite', id: c.id })}>{c.nom}</button></h3>
             {c.etat?.proprietes?.souverainete_id && <div className="meta">Souveraineté : {LIBELLES[c.etat.proprietes.souverainete_id] ?? c.etat.proprietes.souverainete_id}
               {c.etat.proprietes.controle_id && c.etat.proprietes.controle_id !== c.etat.proprietes.souverainete_id ? ` · contrôle : ${LIBELLES[c.etat.proprietes.controle_id] ?? c.etat.proprietes.controle_id}` : ''}</div>}
-            {c.e && <TraceDuJour ent={c.e} date={date} />}
+            {c.e && <TraceDuJour ent={c.e} date={date} masque={masques.includes(c.id)} />}
             {c.etat?.geometrie_ref
               ? <Trace meta={corpus.geometries[c.etat.geometrie_ref]?.properties as MetaGeometrie | undefined} corpus={corpus} />
               : <p className="muet">Pas de tracé enregistré.</p>}
@@ -157,7 +160,7 @@ export default function Fiche({ selection, date, corpus, onClose, onSelect }: {
       {actif?.proprietes?.nom && actif.proprietes.nom !== ent.nom ? <div className="meta">aujourd’hui : {ent.nom}</div> : null}
       {ent.aliases?.length ? <div className="meta">aussi : {ent.aliases.join(' · ')}</div> : null}
       <div className="meta"><code>{ent.entite_id}</code></div>
-      <TraceDuJour ent={ent} date={date} />
+      <TraceDuJour ent={ent} date={date} masque={masques.includes(ent.entite_id)} />
       <h3>Historique des états</h3>
       <ol className="etats">
         {ent.etats.map((e) => (

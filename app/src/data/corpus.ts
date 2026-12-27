@@ -6,6 +6,7 @@ import entitesProto from '../../../data/prototype_v0/entites.json'
 import evenementsProto from '../../../data/prototype_v0/evenements.json'
 import registreProto from '../../../data/prototype_v0/registre_sources_fictif.json'
 import registreReel from '../../../data/sources/atlas_registre_sources.json'
+import chevauchements from '../../../data/derives/chevauchements_traces.json'
 
 // Tous les lots du Snapshot 0 (data/snapshot0/*.json), chargés ensemble
 // Snapshot 0 + chronologie (série S : entités nées après le 1er janvier 1945 ; les changements datés sont dans les états)
@@ -27,6 +28,8 @@ export interface Corpus {
   evenements: Evenement[]
   sources: SourceRegistre[]
   geometries: Record<string, Feature>
+  /** Part d'un tracé couverte par un autre (outils/chronologie/chevauchements.py) : masque les frontières qui n'existent plus */
+  recouvrements: Record<string, Record<string, number>>
   debut: string
   fin: string
   emprise: [number, number, number, number] // [ouest, sud, est, nord] pour cadrer la carte
@@ -44,7 +47,7 @@ export async function chargerCorpus(id: IdCorpus): Promise<Corpus> {
       entites: entitesProto.entites as unknown as Entite[],
       evenements: evenementsProto.evenements as unknown as Evenement[],
       sources: registreProto.sources as unknown as SourceRegistre[],
-      geometries: {}, debut: '1945-01-01', fin: '1945-01-31', emprise: [15.5, 45.3, 26.5, 50.9],
+      geometries: {}, recouvrements: {}, debut: '1945-01-01', fin: '1945-01-31', emprise: [15.5, 45.3, 26.5, 50.9],
     }
   }
   const entites = Object.keys(LOTS_SNAPSHOT0).sort().flatMap((k) => LOTS_SNAPSHOT0[k].entites ?? [])
@@ -58,7 +61,7 @@ export async function chargerCorpus(id: IdCorpus): Promise<Corpus> {
   return {
     id, nom: 'Snapshot 0', fictif: false, entites, evenements: [],
     sources: registreReel.sources as unknown as SourceRegistre[],
-    geometries, debut: '1945-01-01', fin: FIN_CHRONOLOGIE, emprise: [5, 38, 150, 76],
+    geometries, recouvrements: chevauchements.recouvrements as Record<string, Record<string, number>>, debut: '1945-01-01', fin: FIN_CHRONOLOGIE, emprise: [5, 38, 150, 76],
   }
 }
 

@@ -225,6 +225,10 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       for (const f of trouves) {
         if (f.layer.id === 'etats-clic') {
           if (voisins.length >= 2) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Frontière : ${voisins.map((v) => noms.get(v)).join(' / ')}` }
+          // un seul territoire : c'est une côte (on passe), sinon une limite dont le voisin n'est pas encore dessiné
+          const p = map.project(map.unproject(point))
+          const cote = map.queryRenderedFeatures([[p.x - 5, p.y - 5], [p.x + 5, p.y + 5]], { layers: ['cote-trait'] }).length > 0
+          if (!cote) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Limite de ${noms.get(voisins[0])} (voisin pas encore dessiné)` }
           continue
         }
         if (f.properties.id) return { selection: { kind: 'evenement', id: String(f.properties.id) } as Selection, titre: String(f.properties.titre ?? '') }

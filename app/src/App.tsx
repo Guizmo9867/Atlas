@@ -34,7 +34,7 @@ export default function App() {
   }, [idCorpus])
 
   const couches = useMemo(() => corpus
-    ? construireCouches(corpus.entites, corpus.evenements, date, mode, geometriesSeules(corpus))
+    ? construireCouches(corpus.entites, corpus.evenements, date, mode, geometriesSeules(corpus), corpus.recouvrements)
     : null, [corpus, date, mode])
   const valeursPresentes = useMemo(() => [...new Set((couches?.territoires.features ?? [])
     .map((f) => String(f.properties?.valeur_mode ?? '')))].sort((a, b) => (a === '' ? 1 : b === '' ? -1 : a.localeCompare(b))), [couches])
@@ -51,7 +51,7 @@ export default function App() {
             onSelect={setSelection} onZoom={setZoom} />
           <RegleTemps date={date} debut={corpus.debut} fin={corpus.fin} marques={marques} onChange={changerDate}
             titre={!corpus.fictif ? 'Snapshot 0 · 0 h 00' : undefined} />
-          <Fiche selection={selection} date={date} corpus={corpus} onClose={() => setSelection(null)} onSelect={setSelection} />
+          <Fiche selection={selection} date={date} corpus={corpus} masques={couches?.masques ?? []} onClose={() => setSelection(null)} onSelect={setSelection} />
         </>}
         <Entete fictif={corpus?.fictif ?? false} corpus={idCorpus} setCorpus={setIdCorpus} zoom={zoom} sansGeometrie={couches?.sansGeometrie ?? []} />
         <Barre mode={mode} setMode={setMode} calques={calques} setCalques={setCalques} valeursPresentes={valeursPresentes} />
