@@ -612,3 +612,6 @@ Voir `docs/recap_technique.md` (stack, périmètre, Snapshot 0, gabarits, vocabu
 - Toute limite est cliquable : un bord sans voisin dessiné s'affiche « Limite de X (voisin pas encore dessiné) ».
 - Mode Alignements : les camps de la Seconde Guerre mondiale (Alliés, Axe, neutres…) s'arrêtent le 2 septembre 1945 (capitulation du Japon). Les blocs de la guerre froide restent à documenter (série S).
 
+## 28/12/2026 — Noms des mers, lacs et fleuves
+
+- Guizmo : pas besoin de recherche d'Ether pour l'eau ; au moins un nom sur les grands fleuves, mers et lacs, sans fiche cliquable. Fait par Claude avec Natural Earth (domaine public, noms français) : 141 noms de fleuves, 103 mers et golfes, 28 lacs, selon le zoom. Calque « Mers, lacs et fleuves ». Les noms sont actuels (ils ont très peu changé depuis 1945).

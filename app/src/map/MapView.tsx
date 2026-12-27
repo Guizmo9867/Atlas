@@ -17,6 +17,8 @@ export interface Calques {
   parcours: boolean
   villes: boolean
   decoupage: boolean
+  /** Noms des mers, grands lacs et grands fleuves (Natural Earth) */
+  eaux: boolean
   reperesModernes: boolean
 }
 
@@ -47,6 +49,7 @@ const GROUPES: Record<keyof Calques, string[]> = {
   villes: IMPORTANCES.map((i) => `villes-${i}`),
   decoupage: ECHELONS.flatMap((n) => [`subdivisions-zone-${n}`, `subdivisions-${n}`]),
   reperesModernes: ['osm'],
+  eaux: [], // noms en HTML (voir nomsEaux)
 }
 // Ordre = priorité au clic. Les traits (fronts, frontières, bords de zones) passent avant les aplats (demande de Guizmo, 25/12/2026).
 const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
@@ -262,6 +265,23 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     let attente = 0
     map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []) }) })
     map.on('load', majZoom)
+    // Noms des mers, lacs et fleuves : posés une fois (ils ne dépendent pas de la date), visibles selon le zoom
+    const nomsEaux: { el: HTMLElement; zoom: number }[] = []
+    const montrerEaux = () => { const z = map.getZoom(); for (const n of nomsEaux) n.el.dataset.zoomOk = z >= n.zoom ? '1' : '0' }
+    map.on('load', async () => {
+      const d = await (await fetch(import.meta.env.BASE_URL + 'fond/noms_eaux.geojson')).json() as { features: { geometry: { coordinates: [number, number] }; properties: { nom: string; genre: string; angle: number; zoom: number } }[] }
+      for (const f of d.features) {
+        const el = document.createElement('div')
+        el.className = `nom-eau nom-${f.properties.genre}`
+        const t = document.createElement('span'); t.textContent = f.properties.nom
+        if (f.properties.angle) t.style.transform = `rotate(${f.properties.angle}deg)`
+        el.append(t)
+        nomsEaux.push({ el, zoom: f.properties.zoom })
+        new maplibregl.Marker({ element: el }).setLngLat(f.geometry.coordinates).addTo(map)
+      }
+      montrerEaux()
+    })
+    map.on('zoomend', montrerEaux)
     map.on('load', () => {
       prete.current = true
       appliquer(map, derniers.current.couches, etiquettes, places, obstacles, derniers.current.calques.villes)
@@ -369,6 +389,7 @@ function visibilite(map: maplibregl.Map, calques: Calques) {
   document.querySelectorAll<HTMLElement>('.etiquette:not(.etiquette-subdiv)').forEach((el) => { el.style.display = calques.territoires ? '' : 'none' })
   document.querySelectorAll<HTMLElement>('.etiquette-subdiv').forEach((el) => { el.style.display = calques.decoupage ? '' : 'none' })
   document.querySelectorAll<HTMLElement>('.ville-nom').forEach((el) => { el.style.display = calques.villes ? '' : 'none' })
+  map.getContainer().classList.toggle('sans-eaux', !calques.eaux)
 }
 
 function surligner(map: maplibregl.Map, s: Selection) {
