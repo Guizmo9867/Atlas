@@ -2,6 +2,16 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-29 (soir : drapeaux sur le site, nouveau ratissage)
+
+- **Petit drapeau devant le nom des pays** : 55 % de transparence, hauteur de la première lettre, nom dans un cadre léger qui se clique. Chaque drapeau a ses dates et ses sources (`data/drapeaux/drapeaux.json`), visibles dans la fiche du pays. S'il n'y a pas la place, le nom rétrécit un peu, puis le drapeau s'efface : il ne fait jamais disparaître un nom. *(Guizmo, fait par Claude)*
+- **Case grise, la même pour tous** : Allemagne du 1er janvier au 8 mai 1945 (« image non affichée », choix de l'Atlas), et drapeaux dont l'emblème reste à vérifier (Hongrie, Espagne, Andorre, Vatican, Saint-Marin, Mongolie ; Roumanie et Bulgarie après l'ajout de leur emblème ; Albanie avant mars 1946). *(Guizmo ; liste par Claude)*
+- **Même règle pour tous** : le drapeau officiel de la date, que le régime plaise ou non. Pas de drapeau quand il n'y en a pas (Allemagne entre mai 1945 et 1949, zones d'occupation). Colonies et républiques soviétiques : à chercher plus tard. *(Guizmo)*
+- **Frontières aux couleurs des drapeaux** : idée jetée, même au clic. *(Guizmo)*
+- **Nouveau ratissage : une fiche par pays et par année**, avec les 38 points du tableau de suivi, au lieu d'un sujet à la fois pour toute l'Eurasie. Premier essai : France 1945, demandée en entier à Ether. Mode d'emploi : `docs/NOUVEAU_RATISSAGE.md`. *(Guizmo)*
+- **Codes de plaques sur la carte** : décidé, à faire après la boucle, France d'abord. Le code change avec la date (Bas-Rhin : NV en 1945, 67 à partir de 1950). Il s'affiche sous le nom du département, et à côté de sa préfecture ; sans contour, à côté de la ville principale ; rien quand la plaque ne dit pas, ou ne dit plus, la région. *(Guizmo + Claude)*
+- **Boucle automatique** : mode d'emploi mis à jour, boucle toujours arrêtée. *(Guizmo)*
+
 ## 2026-12-29 (après-midi : contours redessinés intégrés, lot R1945-1949)
 
 - **R1945-1949 intégré** (cycle 1) : 16 contours redessinés par l'Atlas (CC BY 4.0) pour 12 républiques soviétiques et 21 états. Les 9 RSS qui n'avaient aucun dessin en ont un. Trois anciens contours remplacés (Kazakhstan, Lettonie, Lituanie) : plus de tracé kazakh venu d'OSM, plus de segment Bing. Anciens fichiers gardés, référence dans `trace_lot.remplace`. *(Ether, intégré par Claude)*

@@ -1,5 +1,18 @@
 # Boucle automatique Ether ↔ Claude — mode d'emploi de Claude
 
+> ## À lire en premier (version 6, 29/12/2026)
+>
+> **La boucle est arrêtée depuis le 27/10/2026. Elle ne repart que sur décision écrite de Guizmo.** Si un réveil se déclenche alors que cette ligne est encore là : s'arrêter tout de suite, sans rien écrire.
+>
+> Ce qui a changé depuis octobre :
+> 1. **Nouveau ratissage** : une fiche par pays et par année (`docs/NOUVEAU_RATISSAGE.md`). Il remplace le parcours sujet par sujet. Les sections 0 et 3 ter ci-dessous restent valables seulement pour finir un ancien lot 1.x ou 2.x.
+> 2. **Fiches pays et année : jamais intégrées par la boucle pour l'instant.** Leur dossier est traité comme un lot manuel (section 2), même sans `STATUT.json`. Cela vaut pour `TEST_FICHE_FRANCE_1945`.
+> 3. **Frontières de 1945 à 1949 (lots S, T, U, R)** : intégrées à la main, terminées le 29/12/2026. Pour un lot du même genre, dans cet ordre : `integrer_S.py` (états et territoires), `integrer_T.py` (tracés), le script de raccord du lot s'il existe (exemple : `raccord_R1945-1949.py`), `chevauchements.py`, puis avancer `FIN_CHRONOLOGIE` dans `app/src/data/corpus.ts` si la période s'allonge. Rejouer `integrer_T.py` sur R1945-1949 oblige à relancer son raccord.
+> 4. **Drapeaux** : dans `data/drapeaux/drapeaux.json`, contrôlés par le validateur.
+> 5. **Carte** : hiérarchie des traits, légende, eau, drapeaux et cadres sont en place. La boucle ne modifie pas `app/src`.
+>
+> **Avant de relancer la boucle** : au moins une fiche intégrée à la main de bout en bout ; le rangement des données des fiches décidé ; un outil d'intégration des fiches essayé ; la consigne de la tâche programmée réécrite pour renvoyer ici ; les garde-fous acceptés par Guizmo (proposition : paquets de 5 fiches puis arrêt, arrêt après deux livraisons à problème, une seule intégration à la fois).
+
 *Version 5.1, 03/10/2026 : Guizmo peut joindre d'autres liens, des captures et des PDF à une source (§3.5 bis). Version 5, 03/10/2026 : on n'attend jamais Guizmo ; un réveil interrompu est repris dès le réveil suivant (verrou rafraîchi à chaque étape) ; un réveil traite aussi les décisions de Guizmo sur les sources, même sans lot. Version 4, 02/10/2026 (après-midi) : alternance des livraisons d'Ether (`coordination/BOUCLE_LIVRAISON_RATISSAGE.md`) et verrou anti-chevauchement des réveils. Version 3, 02/10/2026 : feu vert global de Guizmo pour toute la série 1.x et réserves différées à la revue finale. Version 2, 01/10/2026 (soir). V1 validée par Guizmo avec les ajouts d'Ether (`STATUT.json`, au plus 3 allers-retours) ; V2 intègre l'organisation en conversations Codex d'Ether (`AGENTS.md`, `coordination/`).*
 
 Ce document est lu **au début de chaque réveil** de la tâche programmée de Claude. Chaque réveil est une session neuve, sans souvenir des conversations : tout ce qu'il faut savoir est ici, dans le journal (`docs/JOURNAL_DECISIONS.md`) et dans le protocole des sources (`docs/protocole_sources_ether_claude.md`).

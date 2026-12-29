@@ -169,6 +169,26 @@ for (const [id, { ev, f }] of evenements) {
   for (const src of ev.sources ?? []) if (!registrePour(f.nom).has(src.source_id)) err(f.nom, `${id} : source_id « ${src.source_id} » absent du registre`)
 }
 
+// --- 3 bis. Drapeaux datés (data/drapeaux/drapeaux.json) ---
+for (const f of fichiers) {
+  if (!Array.isArray(f.json.drapeaux)) continue
+  const vus = new Set()
+  for (const d of f.json.drapeaux) {
+    const id = d.entite_id
+    if (!entites.has(id)) err(f.nom, `drapeau : entité « ${id} » introuvable`)
+    if (vus.has(id)) err(f.nom, `drapeau : ${id} en double`)
+    vus.add(id)
+    d.periodes.forEach((p, i) => {
+      const suivante = d.periodes[i + 1]
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(p.du) || (p.au && !/^\d{4}-\d{2}-\d{2}$/.test(p.au))) err(f.nom, `drapeau ${id} : date mal formée`)
+      if (p.au && p.au <= p.du) err(f.nom, `drapeau ${id} : fin avant le début`)
+      if (suivante && (!p.au || suivante.du < p.au)) err(f.nom, `drapeau ${id} : périodes qui se chevauchent`)
+      if (p.montre === 'drapeau' && (!p.dessin || !p.sources?.length)) err(f.nom, `drapeau ${id} (${p.du}) : dessin ou source manquant`)
+      if (p.montre === 'case_grise' && !p.motif) err(f.nom, `drapeau ${id} (${p.du}) : case grise sans motif`)
+    })
+  }
+}
+
 // --- 4. Bilan ---
 console.log(`\nAtlas — validation du corpus : ${entites.size} entités, ${evenements.size} événements, ${geometries.size} géométries, ${fichiers.length} fichiers\n`)
 if (provisoires.length) console.log(`ℹ  ${provisoires.length} géométrie(s) PROVISOIRE(S), à confirmer par une source A/B (voir points_a_verifier dans chaque fichier)\n`)

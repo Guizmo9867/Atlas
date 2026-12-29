@@ -2,6 +2,7 @@ import type { Entite, RefSource, Selection } from '../types'
 import type { Corpus } from '../data/corpus'
 import { dateCourte, etatEstActif, libelleTrace, traceDuJour } from '../engine/temporal'
 import { LIBELLES } from '../theme/palettes'
+import { drapeauDuJour, svgDrapeau } from '../engine/drapeaux'
 
 const NOMS_PROPRIETES: Record<string, string> = {
   souverainete_id: 'Souveraineté', souverainete_revendiquee_par: 'Souveraineté revendiquée par', controle_id: 'Contrôle effectif', administration_id: 'Administration civile', alignement_id: 'Alignement',
@@ -76,6 +77,24 @@ function TraceDuJour({ ent, date, masque }: { ent: Entite; date: string; masque?
   const t = traceDuJour(ent, date)
   if (!t || t.statut === 'documente') return null
   return <p className={`trace-statut trace-${t.statut}`}>Contour : {libelleTrace(t.statut)}{t.depuis ? ` (dernière source au ${dateCourte(t.depuis)})` : ''}.</p>
+}
+
+/** Le drapeau à cette date, ses dates et ses sources (ou la case grise et sa raison). */
+function Drapeau({ id, date }: { id: string; date: string }) {
+  const d = drapeauDuJour(id, date)
+  if (!d) return null
+  return (
+    <div className="drapeau-fiche">
+      <i dangerouslySetInnerHTML={{ __html: svgDrapeau(d) }} />
+      <div>
+        <p>{d.montre === 'case_grise' && d.motif === 'a_dessiner' ? <strong>Drapeau pas encore dessiné. </strong> : null}{d.description}</p>
+        {d.note && <p className="muet">{d.note}</p>}
+        {d.sources.length > 0 && <details><summary>Sources du drapeau</summary>
+          <ul className="sources">{d.sources.map((s) => <li key={s.url}><span className={`niveau niveau-${s.niveau}`}>{NIVEAUX[s.niveau]}</span> <a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a></li>)}</ul>
+        </details>}
+      </div>
+    </div>
+  )
 }
 
 export default function Fiche({ selection, date, corpus, masques = [], onClose, onSelect }: {
@@ -160,6 +179,7 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
       {actif?.proprietes?.nom && actif.proprietes.nom !== ent.nom ? <div className="meta">aujourd’hui : {ent.nom}</div> : null}
       {ent.aliases?.length ? <div className="meta">aussi : {ent.aliases.join(' · ')}</div> : null}
       <div className="meta"><code>{ent.entite_id}</code></div>
+      <Drapeau id={ent.entite_id} date={date} />
       <TraceDuJour ent={ent} date={date} masque={masques.includes(ent.entite_id)} />
       <h3>Historique des états</h3>
       <ol className="etats">

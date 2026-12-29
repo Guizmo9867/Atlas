@@ -22,7 +22,7 @@ for lot in sorted(x for x in d.iterdir() if x.is_dir()):
     try: st = json.load(open(lot / 'STATUT.json', encoding='utf-8'))
     except Exception: st = None
     auto = (st or {}).get('integration_automatique_autorisee')
-    manuel = bool(st and (st.get('mode') == 'manuel' or auto is False)) or (lot.name.startswith('S') and auto is not True)
+    manuel = bool(st and (st.get('mode') == 'manuel' or auto is False)) or (lot.name.startswith(('S', 'TEST_FICHE', 'FICHE')) and auto is not True)  # S : squelette ; FICHE : un pays et une année
     if not manuel:
         action = 'integrer'
     else:

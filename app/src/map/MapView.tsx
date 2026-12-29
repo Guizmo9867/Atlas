@@ -6,6 +6,7 @@ import type { CouchesDuJour } from '../engine/features'
 import { pointRepresentatif } from '../engine/features'
 import type { Selection } from '../types'
 import { LIBELLES } from '../theme/palettes'
+import { allure, drapeauDuJour, svgDrapeau } from '../engine/drapeaux'
 import { espaceLibre, largeurNom, largeurSousTitre, largeurVille, placerEtiquettes, type Obstacle, type Place } from './etiquettes'
 
 export interface Calques {
@@ -297,7 +298,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     map.on('zoomend', montrerEaux)
     map.on('load', () => {
       prete.current = true
-      appliquer(map, derniers.current.couches, etiquettes, places, obstacles, derniers.current.calques.villes)
+      appliquer(map, derniers.current.couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s))
       visibilite(map, derniers.current.calques)
       placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : [])
       surligner(map, derniers.current.selection)
@@ -309,7 +310,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   }, [])
 
   useEffect(() => {
-    if (carte.current && prete.current) { appliquer(carte.current, couches, etiquettes, places, obstacles, derniers.current.calques.villes); visibilite(carte.current, derniers.current.calques)
+    if (carte.current && prete.current) { appliquer(carte.current, couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s)); visibilite(carte.current, derniers.current.calques)
       placerEtiquettes(carte.current, places.current, derniers.current.calques.villes ? obstacles.current : []) }
   }, [couches])
   useEffect(() => {
@@ -326,7 +327,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
 }
 
 function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.MutableRefObject<maplibregl.Marker[]>, places: React.MutableRefObject<Place[]>,
-  obstacles: React.MutableRefObject<Obstacle[]>, villesVisibles: boolean) {
+  obstacles: React.MutableRefObject<Obstacle[]>, villesVisibles: boolean, date: string, choisir: (s: Selection) => void) {
   const src = (id: string) => map.getSource(id) as maplibregl.GeoJSONSource
   src('territoires').setData(c.territoires)
   src('territoiresLignes').setData(c.territoires)
@@ -348,7 +349,14 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const libelle = LIBELLES[v] ?? v
     // Sous-titre seulement s'il apporte une info (ex. « Cordanie (occupant) » en mode contrôle)
     const sousTitre = v && libelle !== nom ? libelle : ''
-    el.innerHTML = `<strong>${nom}</strong>${sousTitre ? `<span>${sousTitre}</span>` : ''}`
+    // Pays (premier niveau) : le nom dans un cadre cliquable, avec un petit drapeau devant (Guizmo, 29/12/2026)
+    const pays = Number(f.properties?.profondeur ?? 0) === 0
+    const drapeau = pays ? drapeauDuJour(String(f.properties?.entite_id), date) : null
+    el.innerHTML = `<strong>${drapeau ? `<i class="drapeau" style="--allure:${allure(drapeau).toFixed(3)}">${svgDrapeau(drapeau)}</i>` : ''}${nom}</strong>${sousTitre ? `<span>${sousTitre}</span>` : ''}`
+    if (pays) {
+      el.classList.add('etiquette-pays')
+      rendreCliquable(el, () => choisir({ kind: 'entite', id: String(f.properties?.entite_id) }))
+    }
     // Très grands pays : le nom près du cœur politique plutôt qu'au milieu de nulle part (Guizmo : « URSS » près de Moscou)
     const repere = POINT_NOM[String(f.properties?.entite_id)]
     const place = espaceLibre(f.geometry, repere ?? pointRepresentatif(f.geometry as Polygon))
@@ -356,6 +364,7 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     places.current.push({
       el, ...place,
       largeur16: largeurNom(nom), largeurSous11: largeurSousTitre(sousTitre),
+      largeurDrapeau16: drapeau ? 16 * (0.71 * allure(drapeau) + 0.4) : 0, cadre: pays,
       profondeur: Number(f.properties?.profondeur ?? 0),
       parent: Boolean(f.properties?.a_enfants), // de près, on lit les zones plutôt que l'enveloppe
     })
@@ -396,6 +405,16 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     return new maplibregl.Marker({ element: el, anchor: 'left', offset: [7, 0] }).setLngLat(point as [number, number]).addTo(map)
   }))
   placerEtiquettes(map, places.current, villesVisibles ? obstacles.current : [])
+}
+
+/** Clic sur le cadre d'un nom de pays : ouvre sa fiche. Un glissé de la carte commencé sur le nom ne compte pas comme un clic. */
+function rendreCliquable(el: HTMLElement, action: () => void) {
+  let x = 0, y = 0
+  el.addEventListener('pointerdown', (e) => { x = e.clientX; y = e.clientY })
+  el.addEventListener('click', (e) => {
+    e.stopPropagation() // sinon la carte ouvrirait aussi ce qu'il y a dessous
+    if (Math.hypot(e.clientX - x, e.clientY - y) < 6) action()
+  })
 }
 
 /** Eau d'époque : un lac disparu depuis (ex. la grande mer d'Aral) n'est montré qu'entre ses dates « du » et « au » (fin exclusive). */
