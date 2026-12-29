@@ -2,8 +2,27 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-29 (contours redessinés : le travail démarre)
 
+- **Pas de mention « licence à vérifier »** sur le contour de la RSS kazakhe pour l'instant : la carte reste comme elle est. Le contour sera remplacé quand Ether aura livré le sien. *(Guizmo)*
+- **Lot R1945-1949 ouvert par Ether** le 29/12 à 11 h (cycle 1, manuel) : inventaire de douze fiches, recherche de cartes libres et de textes. *(Ether)*
 
+## 2026-12-28 (contours douteux, URSS, eau, lisibilité)
+
+- **« On le fait nous-mêmes »** : les contours douteux (OSM, Bing, provenance inconnue) ou manquants sont redessinés par l'Atlas à partir de sources autorisées, avec un relevé segment par segment et le statut `reconstitue`. Premiers cas : RSS kazakhe, segment Bing Lituanie/Lettonie, 9 RSS sans contour. Note : `docs/pour_ether/2026-12-28_R_reconstitution.md`. *(Guizmo)*
+- **U1945-1949 intégré** (commit `dc3154b`) : les 16 RSS ont une fiche (12 nouvelles), contours de la Moldavie, de la Géorgie et de l'Arménie, 9 RSS sans contour. Côte de la Caspienne de 1945 : essai non publiable, laissé hors carte. *(Ether, intégré par Claude)*
+- **Eau et nom de l'URSS** (commits `4240aa4`, `385921a`) : noms des mers, lacs et fleuves, sans fiche ; grande mer d'Aral affichée jusqu'en 1960 ; « URSS » écrit près de Moscou. *(Guizmo, fait par Claude)*
+- **Frontières plus lisibles** (commit `009830f`) : une frontière qui n'existe plus n'est plus affichée ; toutes les limites sont cliquables ; les camps de la Seconde Guerre mondiale s'arrêtent au 02/09/1945. *(Guizmo, fait par Claude)*
+
+## 2026-12-27 (la carte va jusqu'à fin 1949)
+
+- **T1945-1949 intégré** (commit `a5b7f31`) : avant d'aller au-delà de 1949, les frontières de 1945 à 1949 sont redessinées (demande de Guizmo). 37 contours sur 71 états, 48 réserves ; Szczecin corrigé par `variantes_trace` ; crédit BKG CC BY 4.0. *(Ether, intégré par Claude)*
+- **S1946-1949 intégré** (commit `a22f8de`), après feu vert de Guizmo : 8 entités nouvelles (Bizone, Trizone, RFA, RDA, Trieste et zones A/B, Bonn), 4 tracés. *(Ether, intégré par Claude)*
+
+## 2026-12-26 (S1945 et squelette continu)
+
+- **Règle du squelette continu** (commit `39c3a17`) : on ne perd jamais une frontière. Sans preuve de changement, le dernier tracé connu reste affiché ; un changement prouvé sans nouveau tracé garde l'ancien, plus pâle, « à redessiner » ; un front garde sa dernière position jusqu'à sa fin. Remplace la règle C pour l'affichage. Ordre : frontières des pays jusqu'à 2026, puis villes. *(Guizmo)*
+- **S1945 intégré** (commit `a14f363`, cycle 2) : la barre du temps couvre l'année 1945. Règle C, remplacée le soir même : un contour n'était montré que si sa source couvrait la date. *(Guizmo ; Ether, intégré par Claude)*
 
 ## 2026-12-25 (carte : traits cliquables, hiérarchie des traits, légende)
 
