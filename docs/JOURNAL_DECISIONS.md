@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-29 (après-midi : contours redessinés intégrés, lot R1945-1949)
+
+- **R1945-1949 intégré** (cycle 1) : 16 contours redessinés par l'Atlas (CC BY 4.0) pour 12 républiques soviétiques et 21 états. Les 9 RSS qui n'avaient aucun dessin en ont un. Trois anciens contours remplacés (Kazakhstan, Lettonie, Lituanie) : plus de tracé kazakh venu d'OSM, plus de segment Bing. Anciens fichiers gardés, référence dans `trace_lot.remplace`. *(Ether, intégré par Claude)*
+- **Contour kazakh corrigé sur le fond** : l'ancien tracé suivait par endroits une limite plus tardive. Le nouveau suit la carte américaine du 1er juillet 1946 et garde Bostandyk côté kazakh (cédé en 1956). *(Ether, contrôlé par Claude)*
+- **Raccords** (`outils/chronologie/raccord_R1945-1949.py`) : côtes océaniques recalées sur le trait de côte commun de l'Atlas (Natural Earth), traits doublés supprimés le long de l'Estonie, de la Moldavie, de la Géorgie et de l'Arménie. Caspienne et Aral : rivages de 1946 gardés. *(Claude)*
+- **Touva et Petsamo rattachés à la RSFS de Russie** (`parent_id`), comme prévu dans leur note ; un territoire parent ne masque plus sa propre zone (`chevauchements.py`). *(Claude)*
+- **Restent sans contour propre** : Ukraine avant le 02/04/1946 et Biélorussie avant le 05/02/1946 (preuves insuffisantes à la frontière polonaise). Ensuite, « tracé repris » ou « à redessiner » à partir de mai 1948. *(Ether)*
+
 ## 2026-12-29 (contours redessinés : le travail démarre)
 
 - **Pas de mention « licence à vérifier »** sur le contour de la RSS kazakhe pour l'instant : la carte reste comme elle est. Le contour sera remplacé quand Ether aura livré le sien. *(Guizmo)*

@@ -13,8 +13,13 @@ Ce que fait l'outil (idempotent) :
   3. sources → registre (ajout, ou complément des cibles) ;
   4. copie de la livraison dans data/sources/deltas_ether/ et rapport dans outils/chronologie/rapports/.
 Il s'arrête sans rien écrire sur une erreur bloquante.
+
+Lots R (contours redessinés par l'Atlas, 29/12/2026) : si la livraison contient atlas_<lot>_remplacements.json, l'ancien
+tracé listé est détaché de l'état après contrôle de son empreinte (sha256), puis remplacé. Le fichier de l'ancien tracé
+reste dans data/geometries ; l'ancienne référence et ses fenêtres sont gardées dans trace_lot.remplace.
+Si une affectation porte fenetre_proposee et que l'état n'a pas de fin connue (ou remplace un tracé), elle devient affichage_trace.
 """
-import argparse, datetime, json, pathlib, shutil, sys
+import argparse, datetime, hashlib, json, pathlib, shutil, sys
 
 R = pathlib.Path(__file__).resolve().parents[2]
 ap = argparse.ArgumentParser(); ap.add_argument('lot'); ap.add_argument('--verif'); ap.add_argument('--essai')
@@ -38,6 +43,8 @@ aff = lire(LOT / f'atlas_{NOM}_affectations.json')['affectations']
 geo = lire(LOT / 'geometries' / f'atlas_{NOM}_geometries_proposees.geojson')
 delta = lire(LOT / f'atlas_registre_sources_{NOM}_delta.json')
 verif = {r['id']: r for r in lire(a.verif)['resultats']} if a.verif else {}
+P_REMP = LOT / f'atlas_{NOM}_remplacements.json'
+remp = {(x['entite_id'], x['etat_id']): x for x in lire(P_REMP)['remplacements']} if P_REMP.exists() else {}
 ids_geo = {f['properties']['geometry_id'] for f in geo['features']}
 
 # --- 1. affectations : entités du Snapshot 0 et des lots S (data/chronologie) ---
@@ -56,9 +63,21 @@ for x in aff:
         st = next((s for s in e['etats'] if s['etat_id'] == eid), None)
         if not st: erreurs.append(f"{x['entite_id']}/{eid} : état introuvable"); continue
         if st.get('geometrie_ref') == x['geometry_id']: bilan['deja_poses'] += 1; continue
+        ancien = None; rp = remp.get((x['entite_id'], eid))
+        if rp and st.get('geometrie_ref') == rp['ancien'] and rp['nouveau'] == x['geometry_id']:
+            if hashlib.sha256((DATA / rp['fichier']).read_bytes()).hexdigest() != rp['sha256']: erreurs.append(f"{rp['ancien']} : empreinte différente, remplacement refusé"); continue
+            if st.get('variantes_trace'): erreurs.append(f"{x['entite_id']}/{eid} : a des variantes_trace, remplacement refusé"); continue
+            ancien = {'geometrie_ref': st.pop('geometrie_ref'), 'affichage_trace': st.pop('affichage_trace', None)}
+            bilan['remplaces'] = bilan.get('remplaces', 0) + 1
         if st.get('geometrie_ref') or st.get('geometrie'): erreurs.append(f"{x['entite_id']}/{eid} : a déjà le tracé {st.get('geometrie_ref')}"); continue
         st['geometrie_ref'] = x['geometry_id']
         st['trace_lot'] = {'lot': NOM, 'sources': x.get('sources', []), 'motif': x.get('motif') or x.get('justification', '')}
+        if ancien: st['trace_lot']['remplace'] = ancien
+        fp = x.get('fenetre_proposee')
+        if fp and (ancien or not (st.get('valid_to') or {}).get('date')):
+            jour = lambda d: d + '-01' if len(d) == 7 else d
+            debut = max(jour(fp['du']), jour((st.get('valid_from') or {}).get('date') or fp['du']))
+            st['affichage_trace'] = {'lot': NOM, 'fenetres': [{'du': debut, 'au': jour(fp['au_exclu'])}], 'nature': 'Période couverte par le contour redessiné ; ensuite, tracé repris.'}
         bilan['etats_traces'] += 1; modifies.add(p)
 if erreurs:
     print('✗ Erreurs bloquantes, rien n’est écrit :'); [print('  -', m) for m in erreurs]; sys.exit(1)

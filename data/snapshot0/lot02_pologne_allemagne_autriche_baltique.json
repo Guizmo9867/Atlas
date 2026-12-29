@@ -1900,7 +1900,6 @@
             "statut_administratif": "republique_federee_urss",
             "note": "Dans le système administratif soviétique, la Lettonie est une RSS de l'URSS; les États-Unis ne reconnaissent pas juridiquement cette incorporation. Pour le Snapshot 0, la géométrie administrative soviétique doit prendre en compte le transfert d'Abrene/Pytalovo vers la RSFSR en 1944. La partie occidentale de la Courlande reste toutefois sous contrôle militaire allemand et doit être superposée comme sous-zone de contrôle. [Intégration Claude 28/09/2026 : souverainete_id retiré, comme l'annonce la note de lot d'Ether (« volontairement omis »), le JSON reçu le contenant encore — souveraineté contestée, voir note.] [28/09/2026 : champ souverainete_revendiquee_par ajouté avec la revendication soviétique ; à compléter par Ether si elle source une revendication de continuité des États baltes (légations, gouvernements en exil).] [28/09/2026, Ether : TRANSFERT SOVIÉTIQUE EFFECTIF, FORMALISATION INCOMPLÈTE — Abrene transférée vers la RSFSR dès août 1944 ; formalisation à dater lors du ratissage.]"
           },
-          "geometrie_ref": "geom-territoire-su-lettonie-1945-01-01",
           "sources": [
             {
               "source_id": "src-frus-1944-v04-d843",
@@ -1918,23 +1917,108 @@
               "usage": "contrôle militaire soviétique/allemand et poche de Courlande"
             }
           ],
+          "geometrie_ref": "geom-territoire-su-lettonie-1945-01-01-r",
+          "trace_lot": {
+            "lot": "R1945-1949",
+            "sources": [
+              {
+                "source_id": "src-r4549-eu",
+                "locator": "1:5 000 000, état du 1er juillet 1946, cartouche et feuilles balte, arctique et ukrainienne",
+                "usage": "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom."
+              },
+              {
+                "source_id": "src-r4549-ams",
+                "locator": "1:250 000, cadre UTM 35, entre les lignes 450 et 460 km, sud-ouest de Daugavpils",
+                "usage": "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1."
+              },
+              {
+                "source_id": "src-r4549-army",
+                "locator": "Résumé de série et rubrique Licensing",
+                "usage": "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas."
+              },
+              {
+                "source_id": "src-r4549-lal",
+                "locator": "Introduction historique, convention de 1921 et travaux de 1994",
+                "usage": "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée."
+              },
+              {
+                "source_id": "src-r4549-lau",
+                "locator": "PDF p. 120, préambule et article premier",
+                "usage": "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit."
+              },
+              {
+                "source_id": "src-r4549-lak",
+                "locator": "Premières phrases de la notice hydrographique",
+                "usage": "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens."
+              },
+              {
+                "source_id": "src-u4549-lat",
+                "locator": "Passage sur le 23 août 1944 et Abrene",
+                "usage": "Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière."
+              },
+              {
+                "source_id": "src-u4549-pskov",
+                "locator": "Article 2, territoires estoniens et lettons",
+                "usage": "La décision concernant les communes des deux RSS est antérieure au départ du lot."
+              },
+              {
+                "source_id": "src-trames-2025-baltic-border-policy-1944",
+                "locator": "PDF p. 3, 10–11, Pskov et Narva",
+                "usage": "Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte."
+              },
+              {
+                "source_id": "src-u4549-art",
+                "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+                "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+              },
+              {
+                "source_id": "src-u4549-amb",
+                "locator": "PDF p. 2–3, notices et encadrés de capitales p. 5 à 34",
+                "usage": "Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international."
+              },
+              {
+                "source_id": "src-r4549-us",
+                "locator": "§105(a) et définition de work of the United States Government au §101",
+                "usage": "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
+              },
+              {
+                "source_id": "src-r4549-cc",
+                "locator": "Conditions d’attribution et d’indication des modifications",
+                "usage": "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+              }
+            ],
+            "motif": "Limite administrative après Abrene en 1944. Le tronçon de la Lauce est tiré de la feuille militaire et partagé avec les deux états lituaniens. Régime administratif soviétique. Rive à Liepāja et îles à vérifier. Le trait ne préjuge pas du titre des États baltes.",
+            "remplace": {
+              "geometrie_ref": "geom-territoire-su-lettonie-1945-01-01",
+              "affichage_trace": {
+                "lot": "S1945",
+                "fenetres": [
+                  {
+                    "du": "1945-01-01",
+                    "au": "1945-01-02"
+                  },
+                  {
+                    "du": "1945-01-16",
+                    "au": "1946-01-01"
+                  }
+                ],
+                "nature": "Relation postérieure au point initial. Aucun raccord supposé. Reprise au 16 janvier pour le contour letton, sans en déduire la date juridique du transfert d’Abrene.",
+                "couverture_source": {
+                  "du": "1945-01-16",
+                  "au": "1991-08-20"
+                }
+              }
+            }
+          },
           "affichage_trace": {
-            "lot": "S1945",
+            "lot": "R1945-1949",
             "fenetres": [
               {
                 "du": "1945-01-01",
-                "au": "1945-01-02"
-              },
-              {
-                "du": "1945-01-16",
-                "au": "1946-01-01"
+                "au": "1950-01-01"
               }
             ],
-            "nature": "Relation postérieure au point initial. Aucun raccord supposé. Reprise au 16 janvier pour le contour letton, sans en déduire la date juridique du transfert d’Abrene.",
-            "couverture_source": {
-              "du": "1945-01-16",
-              "au": "1991-08-20"
-            }
+            "nature": "Période couverte par le contour redessiné ; ensuite, tracé repris."
           }
         }
       ],
@@ -2087,7 +2171,6 @@
             "statut_administratif": "republique_federee_urss",
             "note": "Dans le système soviétique, la Lituanie est une RSS de l'URSS; les États-Unis ne reconnaissent pas juridiquement l'incorporation de 1940. La géométrie du Snapshot 0 ne doit pas englober automatiquement Memel/Klaipėda : ce territoire a été cédé à l'Allemagne sous ultimatum en mars 1939 et reste sous contrôle allemand au 01/01/1945. [Intégration Claude 28/09/2026 : souverainete_id retiré, comme l'annonce la note de lot d'Ether (« volontairement omis »), le JSON reçu le contenant encore — souveraineté contestée, voir note.] [28/09/2026 : champ souverainete_revendiquee_par ajouté avec la revendication soviétique ; à compléter par Ether si elle source une revendication de continuité des États baltes (légations, gouvernements en exil).]"
           },
-          "geometrie_ref": "geom-territoire-su-lituanie-1945-01-01",
           "sources": [
             {
               "source_id": "src-frus-1944-v04-d843",
@@ -2100,20 +2183,6 @@
               "usage": "cession et occupation de Memel par l'Allemagne en mars 1939"
             }
           ],
-          "affichage_trace": {
-            "lot": "S1945",
-            "fenetres": [
-              {
-                "du": "1945-01-01",
-                "au": "1945-01-28"
-              }
-            ],
-            "nature": "Limite lituanienne sans Klaipėda. Arrêt le 28 janvier, faute de tracé successeur validé.",
-            "couverture_source": {
-              "du": "1940-08-05",
-              "au": "1945-01-28"
-            }
-          },
           "fermeture": {
             "U1945-1949": {
               "motif": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948.",
@@ -2145,6 +2214,125 @@
                 }
               ]
             }
+          },
+          "geometrie_ref": "geom-territoire-su-lituanie-1945-01-01-r",
+          "trace_lot": {
+            "lot": "R1945-1949",
+            "sources": [
+              {
+                "source_id": "src-r4549-eu",
+                "locator": "1:5 000 000, état du 1er juillet 1946, cartouche et feuilles balte, arctique et ukrainienne",
+                "usage": "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom."
+              },
+              {
+                "source_id": "src-r4549-ams",
+                "locator": "1:250 000, cadre UTM 35, entre les lignes 450 et 460 km, sud-ouest de Daugavpils",
+                "usage": "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1."
+              },
+              {
+                "source_id": "src-r4549-army",
+                "locator": "Résumé de série et rubrique Licensing",
+                "usage": "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas."
+              },
+              {
+                "source_id": "src-r4549-lal",
+                "locator": "Introduction historique, convention de 1921 et travaux de 1994",
+                "usage": "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée."
+              },
+              {
+                "source_id": "src-r4549-lau",
+                "locator": "PDF p. 120, préambule et article premier",
+                "usage": "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit."
+              },
+              {
+                "source_id": "src-r4549-lak",
+                "locator": "Premières phrases de la notice hydrographique",
+                "usage": "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens."
+              },
+              {
+                "source_id": "src-r4549-prussia",
+                "locator": "Zone de Nimmersatt à Schmalleningken et abords de Memel. Teinte frontalière et littoral",
+                "usage": "La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée."
+              },
+              {
+                "source_id": "src-r4549-ost",
+                "locator": "Summary et Licensing, date, auteur et autres versions",
+                "usage": "Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches."
+              },
+              {
+                "source_id": "src-r4549-mem",
+                "locator": "Article 99 et note sur la convention du 8 mai 1924 et la cession du 22 mars 1939",
+                "usage": "Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien."
+              },
+              {
+                "source_id": "src-frus-1939-v01-d88",
+                "locator": "document 88",
+                "usage": "Le télégramme de Kaunas du 23 mars 1939 signale l’occupation de Memel par les troupes allemandes."
+              },
+              {
+                "source_id": "src-u4549-ltconst",
+                "locator": "pp. 27, 43–44 et 53–54, PDF p. 9, 25–26 et 35–36",
+                "usage": "Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948."
+              },
+              {
+                "source_id": "src-s1945-ltret",
+                "locator": "Klaipėdos krašto atitekimas Lietuvai",
+                "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
+              },
+              {
+                "source_id": "src-s1945-liblt",
+                "locator": "Istorija, résolution 37, juin",
+                "usage": "Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué."
+              },
+              {
+                "source_id": "src-u4549-art",
+                "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+                "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+              },
+              {
+                "source_id": "src-u4549-amb",
+                "locator": "PDF p. 2–3, notices et encadrés de capitales p. 5 à 34",
+                "usage": "Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international."
+              },
+              {
+                "source_id": "src-r4549-us",
+                "locator": "§105(a) et définition de work of the United States Government au §101",
+                "usage": "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
+              },
+              {
+                "source_id": "src-r4549-cc",
+                "locator": "Conditions d’attribution et d’indication des modifications",
+                "usage": "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+              }
+            ],
+            "motif": "Memel exclu au départ. L’ancienne limite germanique suit le repère historique de l’article 99. Arrêt prudent le 28 janvier 1945. Le contrôle militaire ne permet pas de choisir le jour du rattachement à la RSS. Respecter la lacune avant juin.",
+            "remplace": {
+              "geometrie_ref": "geom-territoire-su-lituanie-1945-01-01",
+              "affichage_trace": {
+                "lot": "S1945",
+                "fenetres": [
+                  {
+                    "du": "1945-01-01",
+                    "au": "1945-01-28"
+                  }
+                ],
+                "nature": "Limite lituanienne sans Klaipėda. Arrêt le 28 janvier, faute de tracé successeur validé.",
+                "couverture_source": {
+                  "du": "1940-08-05",
+                  "au": "1945-01-28"
+                }
+              }
+            }
+          },
+          "affichage_trace": {
+            "lot": "R1945-1949",
+            "fenetres": [
+              {
+                "du": "1945-01-01",
+                "au": "1945-01-28"
+              }
+            ],
+            "nature": "Période couverte par le contour redessiné ; ensuite, tracé repris."
           }
         },
         {
@@ -2221,7 +2409,114 @@
             "locator": "Klaipėdos krašto atitekimas Lietuvai",
             "usage": "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
           },
-          "motif_trace": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948. L’incorporation soviétique demeure internationalement contestée. Aucun polygone complet réutilisable établi pour cet état."
+          "motif_trace": "Administration civile attestée en juin par le comité exécutif de la ville. Rattachement administratif du district documenté en 1945. Ni le jour ni le début précis de la prise en charge de tout le territoire ne sont établis. La phase constitutionnelle aboutit en avril 1948. L’incorporation soviétique demeure internationalement contestée. Aucun polygone complet réutilisable établi pour cet état.",
+          "geometrie_ref": "geom-territoire-su-lituanie-1945-06-r",
+          "trace_lot": {
+            "lot": "R1945-1949",
+            "sources": [
+              {
+                "source_id": "src-r4549-eu",
+                "locator": "1:5 000 000, état du 1er juillet 1946, cartouche et feuilles balte, arctique et ukrainienne",
+                "usage": "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom."
+              },
+              {
+                "source_id": "src-r4549-ams",
+                "locator": "1:250 000, cadre UTM 35, entre les lignes 450 et 460 km, sud-ouest de Daugavpils",
+                "usage": "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1."
+              },
+              {
+                "source_id": "src-r4549-army",
+                "locator": "Résumé de série et rubrique Licensing",
+                "usage": "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas."
+              },
+              {
+                "source_id": "src-r4549-lal",
+                "locator": "Introduction historique, convention de 1921 et travaux de 1994",
+                "usage": "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée."
+              },
+              {
+                "source_id": "src-r4549-lau",
+                "locator": "PDF p. 120, préambule et article premier",
+                "usage": "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit."
+              },
+              {
+                "source_id": "src-r4549-lak",
+                "locator": "Premières phrases de la notice hydrographique",
+                "usage": "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens."
+              },
+              {
+                "source_id": "src-r4549-prussia",
+                "locator": "Zone de Nimmersatt à Schmalleningken et abords de Memel. Teinte frontalière et littoral",
+                "usage": "La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée."
+              },
+              {
+                "source_id": "src-r4549-ost",
+                "locator": "Summary et Licensing, date, auteur et autres versions",
+                "usage": "Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches."
+              },
+              {
+                "source_id": "src-r4549-mem",
+                "locator": "Article 99 et note sur la convention du 8 mai 1924 et la cession du 22 mars 1939",
+                "usage": "Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien."
+              },
+              {
+                "source_id": "src-frus-1939-v01-d88",
+                "locator": "document 88",
+                "usage": "Le télégramme de Kaunas du 23 mars 1939 signale l’occupation de Memel par les troupes allemandes."
+              },
+              {
+                "source_id": "src-u4549-ltdist",
+                "locator": "Historique de l’unité administrative, passage 1945–1947",
+                "usage": "Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire."
+              },
+              {
+                "source_id": "src-u4549-ltact",
+                "locator": "Titre du décret du 16 décembre 1947 et disposition initiale",
+                "usage": "La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert."
+              },
+              {
+                "source_id": "src-u4549-ltconst",
+                "locator": "pp. 27, 43–44 et 53–54, PDF p. 9, 25–26 et 35–36",
+                "usage": "Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948."
+              },
+              {
+                "source_id": "src-s1945-liblt",
+                "locator": "Istorija, résolution 37, juin",
+                "usage": "Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué."
+              },
+              {
+                "source_id": "src-u4549-art",
+                "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+                "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+              },
+              {
+                "source_id": "src-u4549-amb",
+                "locator": "PDF p. 2–3, notices et encadrés de capitales p. 5 à 34",
+                "usage": "Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international."
+              },
+              {
+                "source_id": "src-r4549-us",
+                "locator": "§105(a) et définition de work of the United States Government au §101",
+                "usage": "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
+              },
+              {
+                "source_id": "src-r4549-cc",
+                "locator": "Conditions d’attribution et d’indication des modifications",
+                "usage": "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+              }
+            ],
+            "motif": "Klaipėda incluse à partir du constat administratif de juin 1945, au mois. Confirmation ultérieure par le décret de 1947. Titre international réservé. Delta du Niémen et flèche de Courlande simplifiés."
+          },
+          "affichage_trace": {
+            "lot": "R1945-1949",
+            "fenetres": [
+              {
+                "du": "1945-06-01",
+                "au": "1950-01-01"
+              }
+            ],
+            "nature": "Période couverte par le contour redessiné ; ensuite, tracé repris."
+          }
         }
       ],
       "relations": [],

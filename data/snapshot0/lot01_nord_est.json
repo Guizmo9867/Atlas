@@ -357,7 +357,6 @@
             "parent_id": "territoire-su-urss",
             "note": "La Constitution soviétique de 1936 énumère la RSS kazakhe parmi les républiques fédérées. Géométrie 1945 à vérifier."
           },
-          "geometrie_ref": "geom-territoire-su-kazakhstan-1945-01-01",
           "sources": [
             {
               "source_id": "src-constitution-urss-1936",
@@ -365,19 +364,104 @@
               "usage": "structure fédérale de l'URSS et liste des républiques fédérées"
             }
           ],
+          "geometrie_ref": "geom-territoire-su-kazakhstan-1945-01-01-r",
+          "trace_lot": {
+            "lot": "R1945-1949",
+            "sources": [
+              {
+                "source_id": "src-r4549-su2",
+                "locator": "1:10 000 000, légende inférieure, distinction tiret-point des Union Republics, marge de janvier 1947",
+                "usage": "État au 1er juillet 1946. Base principale Asie et RSFSR. Le tirage porte une mention d’arrêt de diffusion. La réimpression 10489.1 confirme la date et la hiérarchie. Une carte générale ne tranche pas les petites enclaves."
+              },
+              {
+                "source_id": "src-r4549-su",
+                "locator": "1:12 000 000, marge inférieure gauche et légende centrale",
+                "usage": "Réimpression de la 10489, octobre 1947. Contrôle du millésime et du sud kazakh, y compris le secteur de Tachkent. Même famille de dessin."
+              },
+              {
+                "source_id": "src-r4549-kz",
+                "locator": "Tazylkent, 15 mars 1956, premier point, district de Bostandyk",
+                "usage": "District de l’oblast du Kazakhstan méridional transmis en 1956 avec des terres de la steppe de la Faim. Ne pas reporter ce transfert dans les années 1940."
+              },
+              {
+                "source_id": "src-r4549-kzo",
+                "locator": "PDF p. 156, pièce 76, Gazalkent, 18 mai 1939",
+                "usage": "L’en-tête du bureau de district à Gazalkent situe Bostandyk dans la région du Kazakhstan méridional avant 1945. Croisement avec la carte de 1946 et la remise de 1956."
+              },
+              {
+                "source_id": "src-r4549-gaz",
+                "locator": "Gazalkent · latitude et longitude",
+                "usage": "District de Bostandyk. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+              },
+              {
+                "source_id": "src-u4549-kazlim",
+                "locator": "Développement sur l’année 1956",
+                "usage": "Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945."
+              },
+              {
+                "source_id": "src-u4549-aral",
+                "locator": "Tableau du bilan hydrique, séries 1911–1960 et 1961–1980",
+                "usage": "La série déficitaire commence en 1961. Pas de jour d’assèchement déductible."
+              },
+              {
+                "source_id": "src-u4549-cas",
+                "locator": "Tableau 2, année 1945, données du centre hydrométéorologique russe",
+                "usage": "Niveau publié de −28,04 m pour 1945. Le chiffre de 212 correspond au débit annuel exprimé en km³. Référence verticale non harmonisée avec ETOPO1."
+              },
+              {
+                "source_id": "src-u4549-rusatlas",
+                "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
+                "usage": "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
+              },
+              {
+                "source_id": "src-u4549-art",
+                "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
+                "usage": "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
+              },
+              {
+                "source_id": "src-u4549-amb",
+                "locator": "PDF p. 2–3, notices et encadrés de capitales p. 5 à 34",
+                "usage": "Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international."
+              },
+              {
+                "source_id": "src-r4549-us",
+                "locator": "§105(a) et définition de work of the United States Government au §101",
+                "usage": "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
+              },
+              {
+                "source_id": "src-r4549-cc",
+                "locator": "Conditions d’attribution et d’indication des modifications",
+                "usage": "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+              }
+            ],
+            "motif": "Observation au 1er janvier 1945 de l’état créé en 1936. Bostandyk reste du côté kazakh. Pièce de 1939 à Gazalkent, limites de 1946 et remise du 15 mars 1956 concordent. Aucun changement de contour interrépublicain établi dans ce lot jusqu’au 31 décembre 1949. Vérifier en priorité la steppe de la Faim, Taraz, les côtes d’Aral et la Caspienne. Aucune rétroactivité à 1936.",
+            "remplace": {
+              "geometrie_ref": "geom-territoire-su-kazakhstan-1945-01-01",
+              "affichage_trace": {
+                "lot": "S1945",
+                "fenetres": [
+                  {
+                    "du": "1945-01-01",
+                    "au": "1946-01-01"
+                  }
+                ],
+                "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
+                "couverture_source": {
+                  "du": "1936-12-05",
+                  "au": "1991-12-26"
+                }
+              }
+            }
+          },
           "affichage_trace": {
-            "lot": "S1945",
+            "lot": "R1945-1949",
             "fenetres": [
               {
                 "du": "1945-01-01",
-                "au": "1946-01-01"
+                "au": "1950-01-01"
               }
             ],
-            "nature": "Relation utilisée dans le Snapshot, datée au-delà du 1er janvier. Même périmètre de référence, sous réserve de la durée de l’état.",
-            "couverture_source": {
-              "du": "1936-12-05",
-              "au": "1991-12-26"
-            }
+            "nature": "Période couverte par le contour redessiné ; ensuite, tracé repris."
           }
         }
       ],
@@ -405,7 +489,7 @@
             "controle_id": "urss",
             "alignement_id": "allies_ww2",
             "statut_administratif": "oblast_autonome_rsfsr",
-            "parent_id": "territoire-su-urss",
+            "parent_id": "territoire-su-rsfsr",
             "note": "La République populaire de Touva est admise dans l'URSS le 11/10/1944 puis intégrée à la RSFSR comme oblast autonome le 13/10/1944. Rattachement direct à la RSFSR : parent_id pointe provisoirement vers l'URSS tant que l'entité RSFSR n'existe pas dans le corpus."
           },
           "geometrie_ref": "geom-territoire-su-touva-1945-01-01",
@@ -809,7 +893,7 @@
             "controle_id": "urss",
             "alignement_id": "allies_ww2",
             "statut_administratif": "territoire_cede_par_armistice",
-            "parent_id": "territoire-su-urss",
+            "parent_id": "territoire-su-rsfsr",
             "note": "Petsamo/Pechenga est transféré à l'URSS selon l'armistice du 19/09/1944. Le Traité de paix de Paris avec la Finlande (signé le 10/02/1947, en vigueur le 15/09/1947), art. 2, CONFIRME ce retour : le transfert date bien de 1944, 1947 en est la consécration juridique définitive. Quand le ratissage atteindra le 15/09/1947 : fermer cet état et en ouvrir un nouveau (statut_administratif : territoire_cede_par_traite_de_paix)."
           },
           "geometrie_ref": "geom-territoire-su-petsamo-1945-01-01",
@@ -881,7 +965,7 @@
           "proprietes": {
             "souverainete_id": "urss",
             "controle_id": "urss",
-            "parent_id": "territoire-su-urss",
+            "parent_id": "territoire-su-rsfsr",
             "note": "Paix finlandaise. Petsamo confirmé soviétique et bail de Porkkala maintenu. La cession distincte d’avril reste prise en compte dans le régime frontalier de 1949."
           },
           "sources": [

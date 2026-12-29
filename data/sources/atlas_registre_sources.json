@@ -1,7 +1,7 @@
 {
  "metadata": {
   "nom": "registre_sources_atlas",
-  "version": "1.59",
+  "version": "1.60",
   "date_creation": "2026-09-26",
   "principe": "Une source = un source_id stable. Les fiches événements/entités peuvent référencer ce source_id et préciser l'usage/locator.",
   "statut": "registre_initial_a_completer"
@@ -123,7 +123,7 @@
    "locator": "page web",
    "resume_passage": "Source utilisée pour dater l'admission de Touva dans l'URSS et son intégration à la RSFSR comme oblast autonome.",
    "archive_locale": null,
-   "notes": "Relecture Claude 01/10/2026 (ok) : Page states admission to the USSR on 11 Oct 1944 and to the RSFSR as autonomous oblast on 13 Oct 1944 ; soutient pleinement l'usage. Lot U1945-1949 : Notice du dépôt et passage revérifié en ligne. Source utilisée pour dater l'admission de Touva dans l'URSS et son intégration à la RSFSR comme oblast autonome.",
+   "notes": "Relecture Claude 01/10/2026 (ok) : Page states admission to the USSR on 11 Oct 1944 and to the RSFSR as autonomous oblast on 13 Oct 1944 ; soutient pleinement l'usage. Lot U1945-1949 : Notice du dépôt et passage revérifié en ligne. Source utilisée pour dater l'admission de Touva dans l'URSS et son intégration à la RSFSR comme oblast autonome. Lot R1945-1949 : Source utilisée pour dater l'admission de Touva dans l'URSS et son intégration à la RSFSR comme oblast autonome.",
    "verification_claude": "ok",
    "cibles": [
     "territoire-su-rsfsr"
@@ -1089,8 +1089,11 @@
    "locator": "document 88",
    "resume_passage": "« The occupation of Memel territory effected today. German troops entered at 5 this morning and Hitler arrived at 2 p.m. »",
    "archive_locale": null,
-   "notes": "Citée par Ether dans le lot 02 sous l'ID « src-frus-1939-v01-d88-memel » mais absente du delta : retrouvée et vérifiée par Claude le 28/09/2026. Relecture Claude 01/10/2026 (ok) : Télégramme de Norem (23 mars 1939) contenant exactement le passage attendu.",
-   "verification_claude": "ok"
+   "notes": "Citée par Ether dans le lot 02 sous l'ID « src-frus-1939-v01-d88-memel » mais absente du delta : retrouvée et vérifiée par Claude le 28/09/2026. Relecture Claude 01/10/2026 (ok) : Télégramme de Norem (23 mars 1939) contenant exactement le passage attendu. Lot R1945-1949 : Le télégramme de Kaunas du 23 mars 1939 signale l’occupation de Memel par les troupes allemandes.",
+   "verification_claude": "ok",
+   "cibles": [
+    "territoire-su-lituanie"
+   ]
   },
   {
    "source_id": "src-trames-2025-baltic-border-policy-1944",
@@ -1117,12 +1120,13 @@
    "locator": "passages Petserimaa / Narva / Abrene",
    "resume_passage": "D'après la lecture d'Ether (28/09/2026) : Petserimaa transféré vers la RSFSR dès août 1944, Abrene également ; rive orientale de la Narva incorporée au district de Leningrad le 24/11/1944 ; formalisation de ce dernier transfert côté RSS d'Estonie le 18/01/1945.",
    "archive_locale": null,
-   "notes": "Citée par Ether dans le lot 02 mais absente du delta : référence retrouvée par Claude (résumé seulement). Wikipédia (niveau C, non enregistré) donne : rive est de la Narva transférée par décret du Présidium du Soviet suprême de l'URSS en novembre 1944 ; acceptation par le Présidium de la RSS d'Estonie le 18/01/1945 ; Abrene rattachée en 1944, formalisée en 1946. OHM date le changement au 16/01/1945 : écart à trancher. Relecture Claude 01/10/2026 (limite) : Le DOI mène bien à l'article d'Alatalu (TRAMES 29(2), pp. 107-131) mais seul le résumé est accessible ; Petserimaa, Narva et Abrene n'y sont pas nommés et les dates ne sont pas confirmées. Lot U1945-1949 : PDF téléchargé et passage contrôlé. Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte.",
+   "notes": "Citée par Ether dans le lot 02 mais absente du delta : référence retrouvée par Claude (résumé seulement). Wikipédia (niveau C, non enregistré) donne : rive est de la Narva transférée par décret du Présidium du Soviet suprême de l'URSS en novembre 1944 ; acceptation par le Présidium de la RSS d'Estonie le 18/01/1945 ; Abrene rattachée en 1944, formalisée en 1946. OHM date le changement au 16/01/1945 : écart à trancher. Relecture Claude 01/10/2026 (limite) : Le DOI mène bien à l'article d'Alatalu (TRAMES 29(2), pp. 107-131) mais seul le résumé est accessible ; Petserimaa, Narva et Abrene n'y sont pas nommés et les dates ne sont pas confirmées. Lot U1945-1949 : PDF téléchargé et passage contrôlé. Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte. Lot R1945-1949 : Petseri en août 1944, rive orientale de la Narva le 24 novembre. La formalisation estonienne du 18 janvier 1945 est distincte.",
    "verification_claude": "limite",
    "cibles": [
     "territoire-su-carelo-finnoise",
     "territoire-su-estonie",
-    "territoire-su-rsfsr"
+    "territoire-su-rsfsr",
+    "territoire-su-lettonie"
    ]
   },
   {
@@ -56673,7 +56677,7 @@
     "Échange des ratifications le 5 février 1946 à Varsovie."
    ],
    "locator": "p. 560, déclaration du 2 juillet 1946",
-   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Échange des ratifications le 5 février 1946 à Varsovie. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-brt.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Échange des ratifications le 5 février 1946 à Varsovie.",
+   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Échange des ratifications le 5 février 1946 à Varsovie. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-brt.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Échange des ratifications le 5 février 1946 à Varsovie. Lot R1945-1949 : Échange des ratifications le 5 février 1946 à Varsovie.",
    "zones": [
     "AM",
     "AZ",
@@ -58113,7 +58117,7 @@
     "Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire."
    ],
    "locator": "p. 559, art. 3–4",
-   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-grpl.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire.",
+   "notes": "Proposée par Ether (lot S1945). fac-similé lu, lignes réunies. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, fac-similé lu, lignes réunies. Dossier 01_lots/S1945/preuves/. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-grpl.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire. Lot R1945-1949 : Traité du 16 août. Prise d’effet à l’échange des ratifications, secteur baltique provisoire.",
    "zones": [
     "AM",
     "AZ",
@@ -58481,7 +58485,7 @@
     "Renommage de Königsberg en 1946 seulement."
    ],
    "locator": "Historique de la région, 4 juillet",
-   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, passage indexé consulté, document intégral à recouper. Dossier 01_lots/S1945/preuves/. Renommage de Königsberg en 1946 seulement. Lot U1945-1949 : Réemploi de la preuve archivée. Renommage de Königsberg en 1946 seulement.",
+   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, passage indexé consulté, document intégral à recouper. Dossier 01_lots/S1945/preuves/. Renommage de Königsberg en 1946 seulement. Lot U1945-1949 : Réemploi de la preuve archivée. Renommage de Königsberg en 1946 seulement. Lot R1945-1949 : Renommage de Königsberg en 1946 seulement.",
    "zones": [
     "DE",
     "RU"
@@ -58683,7 +58687,7 @@
     "Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté."
    ],
    "locator": "Northern Territories, Four Northern Islands",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-kuril.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-kuril.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté. Lot R1945-1949 : Occupation soviétique des quatre îles du 28 août au 5 septembre selon Tokyo. Aucune conclusion de souveraineté.",
    "zones": [
     "AM",
     "AZ",
@@ -58853,7 +58857,7 @@
     "Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué."
    ],
    "locator": "Istorija, résolution 37, juin",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué. Lot R1945-1949 : Dénomination du comité exécutif de Klaipėda en juin. Le jour n’est pas indiqué.",
    "zones": [
     "LT"
    ],
@@ -59063,7 +59067,7 @@
     "Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi."
    ],
    "locator": "Klaipėdos krašto atitekimas Lietuvai",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : VLE : prise de Klaipėda le 28 janvier 1945 et de la flèche de Courlande le 4 février ; rattachement à la RSS lituanienne. Lot U1945-1949 : Réemploi de la preuve archivée. Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : VLE : prise de Klaipėda le 28 janvier 1945 et de la flèche de Courlande le 4 février ; rattachement à la RSS lituanienne. Lot U1945-1949 : Réemploi de la preuve archivée. Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi. Lot R1945-1949 : Prise de la ville le 28 janvier, de la flèche de Courlande le 4 février, rattachement à la RSS lituanienne sans jour établi.",
    "zones": [
     "LT"
    ],
@@ -59900,7 +59904,7 @@
     "Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé."
    ],
    "locator": "Protocole du 1er août, V et VIII B",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Protocole de Potsdam du 1er août 1945 : section V (Königsberg à l'URSS, sous réserve), section VIII B (administration polonaise à l'est de l'Oder-Neisse, Dantzig inclus). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-pot.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : Protocole de Potsdam du 1er août 1945 : section V (Königsberg à l'URSS, sous réserve), section VIII B (administration polonaise à l'est de l'Oder-Neisse, Dantzig inclus). Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-pot.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé. Lot R1945-1949 : Administration polonaise provisoire à l’est de l’Oder et de la Neisse occidentale, Dantzig inclus. Königsberg réservé.",
    "zones": [
     "AT",
     "CZ",
@@ -60027,7 +60031,7 @@
     "Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril."
    ],
    "locator": "Dernière offensive soviétique, Danzig et Königsberg",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : LeMO : capitulation de Dantzig le 30 mars et de Königsberg le 9 avril 1945. Lot U1945-1949 : Réemploi de la preuve archivée. Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : LeMO : capitulation de Dantzig le 30 mars et de Königsberg le 9 avril 1945. Lot U1945-1949 : Réemploi de la preuve archivée. Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril. Lot R1945-1949 : Capitulations de Dantzig le 30 mars et de Königsberg le 9 avril.",
    "zones": [
     "DE",
     "PL",
@@ -60351,7 +60355,7 @@
     "Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945."
    ],
    "locator": "Art. 2 et clause finale de publication",
-   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, texte consulté. Dossier 01_lots/S1945/preuves/. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-rut2.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945.",
+   "notes": "Proposée par Ether (lot S1945). texte consulté. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot S1946-1949 : Relecture de la pièce du pilote, texte consulté. Dossier 01_lots/S1945/preuves/. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s1945-rut2.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945. Lot R1945-1949 : Échange à Prague et entrée en vigueur le 30 janvier 1946. Pas de cession juridique en 1945.",
    "zones": [
     "AM",
     "AZ",
@@ -60423,7 +60427,7 @@
     "Opération du sud de Sakhaline du 11 au 25 août."
    ],
    "locator": "Campagne contre le Japon, Sakhaline",
-   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-sakha.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Opération du sud de Sakhaline du 11 au 25 août.",
+   "notes": "Proposée par Ether (lot S1945). passage indexé consulté, document intégral à recouper. Lecture Ether, revue de Claude en attente. Relecture Claude 2026-12-26 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1945/preuves/src-s1945-sakha.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Opération du sud de Sakhaline du 11 au 25 août. Lot R1945-1949 : Opération du sud de Sakhaline du 11 au 25 août.",
    "zones": [
     "RU"
    ],
@@ -62234,7 +62238,7 @@
     "Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts."
    ],
    "locator": "Document du 9 juin 1948, PDF p. 37",
-   "notes": "Proposée par Ether (lot S1946-1949). Rapport contrôlé dans le PDF, p. 37 (imprimée 43), annexe II, n° 330. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts. Relecture Claude 2026-12-27 : Rapport du 9 juin 1948 (annexe II) : prise en charge de la nouvelle ligne le 26 mai 1948 ; Medyka (gare et ville) parmi les sites repris. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-med.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts.",
+   "notes": "Proposée par Ether (lot S1946-1949). Rapport contrôlé dans le PDF, p. 37 (imprimée 43), annexe II, n° 330. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts. Relecture Claude 2026-12-27 : Rapport du 9 juin 1948 (annexe II) : prise en charge de la nouvelle ligne le 26 mai 1948 ; Medyka (gare et ville) parmi les sites repris. Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-med.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts. Lot R1945-1949 : Prise en charge du tripoint tchécoslovaque à Szytkenen. Medyka figure parmi les transferts.",
    "zones": [
     "PL",
     "RU",
@@ -62321,7 +62325,7 @@
     "176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification."
    ],
    "locator": "Traité 2939, PDF p. 254 et 260, art. 1 et note 1",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF 176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification. Relecture Claude 2026-12-27 : Traité URSS–Finlande n° 2939 (3 février 1947) de transfert d'une partie du territoire finlandais, vu dans la table des matières seulement ; les 176 km² et le Paatsjoki ne sont pas dans la partie lisible. Lot U1945-1949 : Réemploi de la preuve archivée. 176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF 176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification. Relecture Claude 2026-12-27 : Traité URSS–Finlande n° 2939 (3 février 1947) de transfert d'une partie du territoire finlandais, vu dans la table des matières seulement ; les 176 km² et le Paatsjoki ne sont pas dans la partie lisible. Lot U1945-1949 : Réemploi de la preuve archivée. 176 km² cédés sur le Paatsjoki, effet à l’échange des instruments de ratification. Lot R1945-1949 : Prise d’effet le 18 avril 1947. Cession de 176 km². Latitudes N et longitudes E en degrés et minutes décimales. Le dernier segment rejoint le tripoint.",
    "zones": [
     "FI",
     "RU"
@@ -63111,7 +63115,7 @@
     "Cession finlandaise à l’URSS. Échange des ratifications le 18 avril."
    ],
    "locator": "Traité 2939, titre et entrée en vigueur",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Cession finlandaise à l’URSS. Échange des ratifications le 18 avril. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Cession finlandaise à l’URSS. Échange des ratifications le 18 avril.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Cession finlandaise à l’URSS. Échange des ratifications le 18 avril. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Cession finlandaise à l’URSS. Échange des ratifications le 18 avril. Lot R1945-1949 : Cession finlandaise à l’URSS. Échange des ratifications le 18 avril.",
    "zones": [
     "FI",
     "RU"
@@ -63679,7 +63683,7 @@
     "Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international."
    ],
    "locator": "7 avril",
-   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international.",
+   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international. Lot R1945-1949 : Acte du 7 avril et rappel du renommage du 4 juillet. L’acte interne ne tranche pas le titre international.",
    "zones": [
     "DE",
     "RU"
@@ -63862,7 +63866,7 @@
     "Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment."
    ],
    "locator": "Retour au pays",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-lekc.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-lekc.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment. Lot R1945-1949 : Retour effectif du village à la Tchécoslovaquie. La commune ne délimite pas le nouveau segment.",
    "zones": [
     "RU",
     "SK",
@@ -64407,7 +64411,7 @@
     "Incorporation administrative soviétique, sans fixer le titre international."
    ],
    "locator": "Oblast du sud de Sakhaline",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Incorporation administrative soviétique, sans fixer le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-saak1.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Incorporation administrative soviétique, sans fixer le titre international.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte consulté en ligne Incorporation administrative soviétique, sans fixer le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-saak1.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Incorporation administrative soviétique, sans fixer le titre international. Lot R1945-1949 : Incorporation administrative soviétique, sans fixer le titre international.",
    "zones": [
     "RU"
    ],
@@ -64620,7 +64624,7 @@
     "Exercice par l’URSS de pouvoirs économiques dans les territoires occupés."
    ],
    "locator": "Titre du décret du 2 février",
-   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Exercice par l’URSS de pouvoirs économiques dans les territoires occupés. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Exercice par l’URSS de pouvoirs économiques dans les territoires occupés.",
+   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée. Exercice par l’URSS de pouvoirs économiques dans les territoires occupés. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Exercice par l’URSS de pouvoirs économiques dans les territoires occupés. Lot R1945-1949 : Exercice par l’URSS de pouvoirs économiques dans les territoires occupés.",
    "zones": [
     "RU"
    ],
@@ -64690,7 +64694,7 @@
     "Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour."
    ],
    "locator": "Mémoire roumain, § 3.29–3.32 et renvoi à RM 12",
-   "notes": "Proposée par Ether (lot S1946-1949). Extrait indexé, à recouper Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snek.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour.",
+   "notes": "Proposée par Ether (lot S1946-1949). Extrait indexé, à recouper Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snek.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour. Lot R1945-1949 : Procès-verbal de remise de l’île des Serpents. Distinguer les arguments des parties et les conclusions de la Cour.",
    "zones": [
     "RO",
     "RU",
@@ -64728,7 +64732,7 @@
     "Remise de l’île à l’URSS, sans trancher la contestation de droit."
    ],
    "locator": "PDF p. 8, remise",
-   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée, page PDF 8. Remise de l’île à l’URSS, sans trancher la contestation de droit. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snekb.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Remise de l’île à l’URSS, sans trancher la contestation de droit.",
+   "notes": "Proposée par Ether (lot S1946-1949). Passage recoupé dans la pièce téléchargée, page PDF 8. Remise de l’île à l’URSS, sans trancher la contestation de droit. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot T1945-1949 : Réemploi de la lecture archivée dans 01_lots/S1946-1949/preuves/src-s4649-snekb.json. Aucun nouveau relevé du texte original revendiqué. Lot U1945-1949 : Réemploi de la preuve archivée. Remise de l’île à l’URSS, sans trancher la contestation de droit. Lot R1945-1949 : Remise de l’île à l’URSS, sans trancher la contestation de droit.",
    "zones": [
     "RO",
     "RU",
@@ -65034,7 +65038,7 @@
     "Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession."
    ],
    "locator": "PDF p. 166 et 168, art. 1 et note 1",
-   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession.",
+   "notes": "Proposée par Ether (lot S1946-1949). Texte du recueil contrôlé dans le PDF Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot U1945-1949 : Réemploi de la preuve archivée. Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession. Lot R1945-1949 : Accord du 9 décembre 1948. Les instruments de février sont pris en compte conjointement en 1949. Pas de nouvelle cession.",
    "zones": [
     "FI",
     "RU"
@@ -66406,7 +66410,7 @@
     "Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées."
    ],
    "locator": "PDF p. 174–177, art. 1–4 et note 1",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Signé à Moscou le 13 juin 1946, entré en vigueur à Kaboul le 17 janvier 1947. Ligne fluviale de l’Amou-Daria et du Piandj, îles à répartir, deux attributions confirmées.",
    "zones": [
     "SU"
    ],
@@ -66443,7 +66447,7 @@
     "Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification."
    ],
    "locator": "PDF p. 174–177, art. 1 et documents de démarcation cités",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Preuve rétrospective des documents de démarcation du 29 septembre 1948. Ne pas anticiper l’effet du traité de 1958 et ne pas assimiler dépôt et ratification.",
    "zones": [
     "SU"
    ],
@@ -66480,7 +66484,7 @@
     "Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948."
    ],
    "locator": "PDF p. 4–6 et 11–13, tronçon fluvial et commissions",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Le Pamir et le Wakhan forment le Piandj. La commission traite de la répartition des îles en 1947–1948.",
    "zones": [
     "SU"
    ],
@@ -66530,7 +66534,7 @@
     "Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international."
    ],
    "locator": "PDF p. 2–3, notices et encadrés de capitales p. 5 à 34",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Répertoire contemporain des seize RSS et de leurs sièges. Les revendications et chiffres de cette publication soviétique ne servent pas à trancher le titre international.",
    "zones": [
     "SU"
    ],
@@ -66566,7 +66570,7 @@
     "La série déficitaire commence en 1961. Pas de jour d’assèchement déductible."
    ],
    "locator": "Tableau du bilan hydrique, séries 1911–1960 et 1961–1980",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La série déficitaire commence en 1961. Pas de jour d’assèchement déductible. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La série déficitaire commence en 1961. Pas de jour d’assèchement déductible. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La série déficitaire commence en 1961. Pas de jour d’assèchement déductible.",
    "zones": [
     "SU"
    ],
@@ -66638,7 +66642,7 @@
     "Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable."
    ],
    "locator": "Historique de l’enclavement dans les années 1930",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Les petites enclaves historiques nécessitent un contrôle distinct. Cette étude ne donne pas une limite directement réutilisable.",
    "zones": [
     "SU"
    ],
@@ -66688,7 +66692,7 @@
     "Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945."
    ],
    "locator": "Chapitre II, article 13, rédaction du 7 août 1940",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Énumère les seize républiques fédérées. Cadre constitutionnel interne du début de 1945.",
    "zones": [
     "SU"
    ],
@@ -66717,13 +66721,14 @@
    "url": "https://bazhum.muzhp.pl/media/texts/studia-podlaskie/20072008-tom-17/studia_podlaskie-r2007_2008-t17-s145-162.pdf#page=8",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-bielorussie"
+    "territoire-su-bielorussie",
+    "territoire-su-ukraine"
    ],
    "usages_atlas": [
     "Retrait des autorités civiles biélorusses fin juillet 1944. Signature de 1945 et travaux de 1946 distincts du retour de l’administration polonaise."
    ],
    "locator": "PDF p. 8, 10 et 12, départ des autorités et travaux de délimitation",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Retrait des autorités civiles biélorusses fin juillet 1944. Signature de 1945 et travaux de 1946 distincts du retour de l’administration polonaise. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Retrait des autorités civiles biélorusses fin juillet 1944. Signature de 1945 et travaux de 1946 distincts du retour de l’administration polonaise. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Retrait des autorités civiles biélorusses fin juillet 1944. Signature de 1945 et travaux de 1946 distincts du retour de l’administration polonaise.",
    "zones": [
     "SU"
    ],
@@ -66759,7 +66764,7 @@
     "La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940."
    ],
    "locator": "Premières lignes, formation de l’oblast",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La Bucovine du Nord et le district de Hotin sont inclus dans la région de Tchernivtsi dès 1940.",
    "zones": [
     "SU"
    ],
@@ -66788,13 +66793,14 @@
    "url": "https://vestnik.astu.org/ru/nauka/article/32195/view",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-kazakhstan"
+    "territoire-su-kazakhstan",
+    "territoire-su-azerbaidjan"
    ],
    "usages_atlas": [
     "Niveau publié de −28,04 m pour 1945. Le chiffre de 212 correspond au débit annuel exprimé en km³. Référence verticale non harmonisée avec ETOPO1."
    ],
    "locator": "Tableau 2, année 1945, données du centre hydrométéorologique russe",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Niveau publié de −28,04 m pour 1945. Le chiffre de 212 correspond au débit annuel exprimé en km³. Référence verticale non harmonisée avec ETOPO1. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Niveau publié de −28,04 m pour 1945. Le chiffre de 212 correspond au débit annuel exprimé en km³. Référence verticale non harmonisée avec ETOPO1. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Niveau publié de −28,04 m pour 1945. Le chiffre de 212 correspond au débit annuel exprimé en km³. Référence verticale non harmonisée avec ETOPO1.",
    "zones": [
     "SU"
    ],
@@ -66823,13 +66829,14 @@
    "url": "https://ppu.gov.ua/press-center/vid-korenizatsii-do-deportatsii-istoriia-krymskoi-asrr/",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-rsfsr"
+    "territoire-su-rsfsr",
+    "territoire-su-ukraine"
    ],
    "usages_atlas": [
     "La république autonome devient oblast dans la RSFSR. Il ne s’agit pas d’un transfert à l’Ukraine."
    ],
    "locator": "Passage du 30 juin 1945",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La république autonome devient oblast dans la RSFSR. Il ne s’agit pas d’un transfert à l’Ukraine. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La république autonome devient oblast dans la RSFSR. Il ne s’agit pas d’un transfert à l’Ukraine. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La république autonome devient oblast dans la RSFSR. Il ne s’agit pas d’un transfert à l’Ukraine.",
    "zones": [
     "SU"
    ],
@@ -67152,7 +67159,7 @@
     "L’auteur situe la remise du 23 mai 1948 dans l’oblast ukrainien d’Izmaïl. Ce rattachement administratif est distingué de la controverse internationale."
    ],
    "locator": "Page 24, PDF p. 25, première phrase",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. L’auteur situe la remise du 23 mai 1948 dans l’oblast ukrainien d’Izmaïl. Ce rattachement administratif est distingué de la controverse internationale. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. L’auteur situe la remise du 23 mai 1948 dans l’oblast ukrainien d’Izmaïl. Ce rattachement administratif est distingué de la controverse internationale. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : L’auteur situe la remise du 23 mai 1948 dans l’oblast ukrainien d’Izmaïl. Ce rattachement administratif est distingué de la controverse internationale.",
    "zones": [
     "SU"
    ],
@@ -67181,13 +67188,14 @@
    "url": "https://history.state.gov/historicaldocuments/frus1946v07/d421",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-azerbaidjan"
+    "territoire-su-azerbaidjan",
+    "territoire-su-rsfsr"
    ],
    "usages_atlas": [
     "La crise de l’Azerbaïdjan iranien ne déplace pas par elle-même la limite de la RSS d’Azerbaïdjan."
    ],
    "locator": "Discussion sur l’entrée des forces iraniennes dans la province",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La crise de l’Azerbaïdjan iranien ne déplace pas par elle-même la limite de la RSS d’Azerbaïdjan. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La crise de l’Azerbaïdjan iranien ne déplace pas par elle-même la limite de la RSS d’Azerbaïdjan. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La crise de l’Azerbaïdjan iranien ne déplace pas par elle-même la limite de la RSS d’Azerbaïdjan.",
    "zones": [
     "SU"
    ],
@@ -67223,7 +67231,7 @@
     "L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure."
    ],
    "locator": "PDF p. 3, passage sur l’oblast d’Izmaïl",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : L’oblast d’Izmaïl créé en 1940 subsiste durant toute la période. Son absorption par Odessa est postérieure.",
    "zones": [
     "SU"
    ],
@@ -67258,7 +67266,7 @@
     "La localité est située dans le district de Petchenga. Pour les 176 km² et l’entrée en vigueur, voir le traité 2939."
    ],
    "locator": "Notice locale, transfert vers l’URSS et district de Petchenga",
-   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. La localité est située dans le district de Petchenga. Pour les 176 km² et l’entrée en vigueur, voir le traité 2939. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. La localité est située dans le district de Petchenga. Pour les 176 km² et l’entrée en vigueur, voir le traité 2939. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La localité est située dans le district de Petchenga. Pour les 176 km² et l’entrée en vigueur, voir le traité 2939.",
    "zones": [
     "SU"
    ],
@@ -67294,7 +67302,7 @@
     "Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir."
    ],
    "locator": "Lacs puis cap Kotkanniemi et lac Ladoga, clause finale",
-   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Projet descriptif présenté pour approbation. La décision sur les districts de 1944 est déjà acquise. Date de mise en œuvre fine à établir.",
    "zones": [
     "SU"
    ],
@@ -67323,13 +67331,15 @@
    "url": "https://www.deutscharmenischegesellschaft.de/wp-content/uploads/2011/01/Vertrag-von-Kars-23.-Oktober-1921.pdf#page=2",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-armenie"
+    "territoire-su-armenie",
+    "territoire-su-azerbaidjan",
+    "territoire-su-rsfsr"
    ],
    "usages_atlas": [
     "La frontière suit le thalweg de l’Araxe après l’Arpaçay. Appui pour une restitution fluviale généralisée avec une source physique libre."
    ],
    "locator": "PDF p. 2, art. IV et p. 6, annexe I",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. La frontière suit le thalweg de l’Araxe après l’Arpaçay. Appui pour une restitution fluviale généralisée avec une source physique libre. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. La frontière suit le thalweg de l’Araxe après l’Arpaçay. Appui pour une restitution fluviale généralisée avec une source physique libre. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La frontière suit le thalweg de l’Araxe après l’Arpaçay. Appui pour une restitution fluviale généralisée avec une source physique libre.",
    "zones": [
     "SU"
    ],
@@ -67365,7 +67375,7 @@
     "Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945."
    ],
    "locator": "Développement sur l’année 1956",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Des transferts territoriaux sont documentés après 1949. Une relation couvrant 1936–1991 exige un contrôle de ses contours pour 1945.",
    "zones": [
     "SU"
    ],
@@ -67401,7 +67411,7 @@
     "Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière."
    ],
    "locator": "Passage sur le 23 août 1944 et Abrene",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Abrene et six communes sont transférées dans le cadre soviétique en 1944. Le 16 janvier de la relation cartographique ne suffit pas à déplacer une seconde fois la frontière.",
    "zones": [
     "SU"
    ],
@@ -67436,7 +67446,7 @@
     "La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert."
    ],
    "locator": "Titre du décret du 16 décembre 1947 et disposition initiale",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La ville et les trois districts sont explicitement nommés comme relevant de la RSS lituanienne. Ce texte de citoyenneté ne fixe pas le début du transfert.",
    "zones": [
     "SU"
    ],
@@ -67471,7 +67481,7 @@
     "Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948."
    ],
    "locator": "pp. 27, 43–44 et 53–54, PDF p. 9, 25–26 et 35–36",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Le 28 janvier est une prise militaire. L’amendement du 31 mai 1945 ne comprenait pas encore le territoire. Le processus constitutionnel interne se termine en 1948.",
    "zones": [
     "SU"
    ],
@@ -67506,7 +67516,7 @@
     "Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire."
    ],
    "locator": "Historique de l’unité administrative, passage 1945–1947",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Le district de Klaipėda relève administrativement de la RSS de Lituanie en 1945, sans jour d’effet établi pour tout le territoire.",
    "zones": [
     "SU"
    ],
@@ -67542,7 +67552,7 @@
     "La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl."
    ],
    "locator": "4 novembre 1940, dispositions sur la délimitation et renvoi aux Vedomosti n°45",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La délimitation entre les deux RSS précède 1945. Le décret sert à vérifier l’assise territoriale de la Moldavie et la distinction avec Izmaïl.",
    "zones": [
     "SU"
    ],
@@ -67613,7 +67623,7 @@
     "Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement."
    ],
    "locator": "Golfe de Finlande, lac de Pskov et protocole insulaire",
-   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Chenal navigable de la Narva et régime particulier des îles de Kreenholm et des prés de fauche. Soumission au Soviet suprême. Date de l’acte descriptif uniquement.",
    "zones": [
     "SU"
    ],
@@ -67649,7 +67659,7 @@
     "Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise."
    ],
    "locator": "Création du district, 21 juillet 1945",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Création du district de Petchenga dans l’oblast de Mourmansk. L’administration relève de la RSFSR, hors RSS carélo-finnoise.",
    "zones": [
     "SU"
    ],
@@ -67678,13 +67688,14 @@
    "url": "https://ptg.edu.pl/wp-content/uploads/Andrzej_Zapalowski_Granica_w_ogniu.pdf#page=72",
    "date_consultation": "2026-12-27",
    "cibles": [
-    "territoire-su-ukraine"
+    "territoire-su-ukraine",
+    "territoire-su-bielorussie"
    ],
    "usages_atlas": [
     "À Przemyśl le PKWN constitue le conseil local le 14 août 1944. Ne pas transférer la ville une seconde fois en 1945."
    ],
    "locator": "Chapitre 1, PDF p. 18–19, conseil local",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. À Przemyśl le PKWN constitue le conseil local le 14 août 1944. Ne pas transférer la ville une seconde fois en 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. À Przemyśl le PKWN constitue le conseil local le 14 août 1944. Ne pas transférer la ville une seconde fois en 1945. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : À Przemyśl le PKWN constitue le conseil local le 14 août 1944. Ne pas transférer la ville une seconde fois en 1945.",
    "zones": [
     "SU"
    ],
@@ -67721,7 +67732,7 @@
     "La décision concernant les communes des deux RSS est antérieure au départ du lot."
    ],
    "locator": "Article 2, territoires estoniens et lettons",
-   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. La décision concernant les communes des deux RSS est antérieure au départ du lot. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Transcription consultée. Vérifier la publication officielle avant dessin fin.. La décision concernant les communes des deux RSS est antérieure au départ du lot. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : La décision concernant les communes des deux RSS est antérieure au départ du lot.",
    "zones": [
     "SU"
    ],
@@ -67892,13 +67903,14 @@
    "cibles": [
     "territoire-su-bielorussie",
     "territoire-su-rsfsr",
-    "territoire-su-ukraine"
+    "territoire-su-ukraine",
+    "territoire-su-kazakhstan"
    ],
    "usages_atlas": [
     "Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes."
    ],
    "locator": "Tome 1, p. 38–43, territoires à la fin de la guerre",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Recoupement pour les républiques concernées et la situation d’après-guerre. Les dates d’effet sont recherchées dans les actes.",
    "zones": [
     "SU"
    ],
@@ -67933,7 +67945,7 @@
     "Rattachement administratif régional de la partie méridionale et des Kouriles. Recouper avec le décret et la chronologie déjà classée."
    ],
    "locator": "Passage sur l’oblast du sud et le kraï de Khabarovsk",
-   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. Rattachement administratif régional de la partie méridionale et des Kouriles. Recouper avec le décret et la chronologie déjà classée. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. Rattachement administratif régional de la partie méridionale et des Kouriles. Recouper avec le décret et la chronologie déjà classée. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Rattachement administratif régional de la partie méridionale et des Kouriles. Recouper avec le décret et la chronologie déjà classée.",
    "zones": [
     "SU"
    ],
@@ -67969,7 +67981,7 @@
     "Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale."
    ],
    "locator": "Table, lignes Byelorussian et Ukrainian SSR",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Les RSS d’Ukraine et de Biélorussie signent le 26 juin et ratifient le 24 octobre 1945. Le siège à l’ONU ne change ni leur périmètre ni leur appartenance fédérale.",
    "zones": [
     "SU"
    ],
@@ -67999,13 +68011,15 @@
    "date_consultation": "2026-12-27",
    "cibles": [
     "territoire-su-kirghizie",
-    "territoire-su-tadjikistan"
+    "territoire-su-tadjikistan",
+    "territoire-su-ouzbekistan",
+    "territoire-su-turkmenistan"
    ],
    "usages_atlas": [
     "Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir."
    ],
    "locator": "Page 117, PDF p. 118, mention d’une carte de 1947",
-   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). PDF téléchargé et passage contrôlé. Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Le texte revendique l’appartenance de Voroukh au Tadjikistan et invoque une carte de 1947. La continuité précise du couloir demeure à établir.",
    "zones": [
     "SU"
    ],
@@ -68041,7 +68055,7 @@
     "Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière."
    ],
    "locator": "22 avril 2021, témoignage sur le changement de continuité",
-   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupement nécessaire. Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Version contestant l’enclavement dès la période soviétique initiale. Sert à placer le candidat en réserve et non à tracer une frontière.",
    "zones": [
     "SU"
    ],
@@ -68077,7 +68091,7 @@
     "Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot."
    ],
    "locator": "Novembre 1944, transfert des districts",
-   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupé avec l’étude de T. Alatalu. Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Extrait indexé, recoupé avec l’étude de T. Alatalu. Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : Vyborg, Kexholm et Jääski sont transférés à la région de Leningrad avant le départ du lot.",
    "zones": [
     "SU"
    ],
@@ -68147,7 +68161,7 @@
     "L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier."
    ],
    "locator": "Historique du tribunal, création de l’oblast",
-   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier. Relecture Claude 2026-12-27 : pas encore relue par Claude",
+   "notes": "Proposée par Ether (lot U1945-1949). Texte consulté en ligne. L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier. Relecture Claude 2026-12-27 : pas encore relue par Claude Lot R1945-1949 : L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier.",
    "zones": [
     "SU"
    ],
@@ -68164,6 +68178,920 @@
    "motif_priorite": "Transcarpathie, deux dates",
    "usage": [
     "L’oblast est créé au sein de la RSS d’Ukraine le 22 janvier 1946. Distinct de la prise d’effet du traité le 30 janvier."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-afg",
+   "titre": "Afghanistan, Terrain and Transportation · 10944",
+   "institution": "CIA, Map Branch, NARA / DPLA",
+   "url": "https://commons.wikimedia.org/wiki/File%3AAfghanistan_Terrain%2C_Transportation_-_DPLA_-_7c466627809d16bd1eb2d52a89337a17.jpg",
+   "niveau": "A",
+   "locator": "Marge, nord du pays de Khamyab au Pamir, Kelif, Termez et confluents",
+   "cibles": [
+    "territoire-su-ouzbekistan",
+    "territoire-su-tadjikistan",
+    "territoire-su-turkmenistan"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Carte de juillet 1948, documentation de 1945 à 1948. Contrôle hydrographique du couloir déjà figuré sur 10489. Les limites provisoires ne constituent pas les procès-verbaux de démarcation."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Carte de juillet 1948, documentation de 1945 à 1948. Contrôle hydrographique du couloir déjà figuré sur 10489. Les limites provisoires ne constituent pas les procès-verbaux de démarcation. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Carte de juillet 1948, documentation de 1945 à 1948. Contrôle hydrographique du couloir déjà figuré sur 10489. Les limites provisoires ne constituent pas les procès-verbaux de démarcation.",
+   "archive_locale": "preuves/src-r4549-afg.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Marge, nord du pays de Khamyab au Pamir, Kelif, Termez et confluents",
+   "usage": [
+    "Carte de juillet 1948, documentation de 1945 à 1948. Contrôle hydrographique du couloir déjà figuré sur 10489. Les limites provisoires ne constituent pas les procès-verbaux de démarcation."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-ams",
+   "titre": "Daugavpils NN 35-2, N501, édition 4-AMS",
+   "institution": "U.S. Army Map Service, University of Texas Libraries",
+   "url": "https://maps.lib.utexas.edu/maps/ams/eastern_europe/txu-oclc-6519747-nn35-2.jpg",
+   "niveau": "A",
+   "locator": "1:250 000, cadre UTM 35, entre les lignes 450 et 460 km, sud-ouest de Daugavpils",
+   "cibles": [
+    "territoire-su-lettonie",
+    "territoire-su-lituanie"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1.",
+   "archive_locale": "preuves/src-r4549-ams.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "1:250 000, cadre UTM 35, entre les lignes 450 et 460 km, sud-ouest de Daugavpils",
+   "usage": [
+    "Décembre 1958. Compilation en 1954 sur des documents de 1938 à 1944. Lecture locale du débouché du lac et de la rivière vers l’est. La fonction de limite vient aussi des documents baltes et de la 10414.1."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-army",
+   "titre": "Daugavpils, index Eastern Europe, AMS N501",
+   "institution": "Wikimedia Commons, U.S. Army Map Service",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUSSR_map_NN_35-2_Daugavpils.jpg",
+   "niveau": "B",
+   "locator": "Résumé de série et rubrique Licensing",
+   "cibles": [
+    "territoire-su-lettonie",
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas.",
+   "archive_locale": "preuves/src-r4549-army.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Résumé de série et rubrique Licensing",
+   "usage": [
+    "Identification et statut de la série. La date de tirage retenue est celle du cartouche du fichier Texas."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-atlas",
+   "titre": "Western Europe 1:250,000, série M501",
+   "institution": "University of Texas Libraries",
+   "url": "https://maps.lib.utexas.edu/maps/ams/western_europe/",
+   "niveau": "A",
+   "locator": "Entrée NM 34-12 Mukachevo",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Identification de l’édition de l’Armée américaine utilisée à proximité de la Tchécoslovaquie."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Identification de l’édition de l’Armée américaine utilisée à proximité de la Tchécoslovaquie. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Identification de l’édition de l’Armée américaine utilisée à proximité de la Tchécoslovaquie.",
+   "archive_locale": "preuves/src-r4549-atlas.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Entrée NM 34-12 Mukachevo",
+   "usage": [
+    "Identification de l’édition de l’Armée américaine utilisée à proximité de la Tchécoslovaquie."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-cau",
+   "titre": "U.S.S.R. Caucasus Area · 10977",
+   "institution": "CIA, Map Branch, NARA / DPLA",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUnion_of_Soviet_Socialist_Republics_%28USSR%29_-_Caucasus_Area_Administrative_Divisions_-_DPLA_-_caa9f67f23903dd8f48f9804a81932fc.jpg",
+   "niveau": "A",
+   "locator": "1:3 500 000, légende, Daghestan, Araxe, Nakhichevan, Caucase occidental",
+   "cibles": [
+    "territoire-su-azerbaidjan",
+    "territoire-su-rsfsr"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Limites représentées au 6 octobre 1947. Séparation du Nakhitchevan. À cette résolution les micro-enclaves ne sont pas arbitrées."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Limites représentées au 6 octobre 1947. Séparation du Nakhitchevan. À cette résolution les micro-enclaves ne sont pas arbitrées. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Limites représentées au 6 octobre 1947. Séparation du Nakhitchevan. À cette résolution les micro-enclaves ne sont pas arbitrées.",
+   "archive_locale": "preuves/src-r4549-cau.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "1:3 500 000, légende, Daghestan, Araxe, Nakhichevan, Caucase occidental",
+   "usage": [
+    "Limites représentées au 6 octobre 1947. Séparation du Nakhitchevan. À cette résolution les micro-enclaves ne sont pas arbitrées."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-cc",
+   "titre": "Attribution 4.0 International",
+   "institution": "Creative Commons",
+   "url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+   "niveau": "A",
+   "locator": "Conditions d’attribution et d’indication des modifications",
+   "cibles": [
+    "territoire-su-azerbaidjan",
+    "territoire-su-bielorussie",
+    "territoire-su-carelo-finnoise",
+    "territoire-su-kazakhstan",
+    "territoire-su-kirghizie",
+    "territoire-su-lettonie",
+    "territoire-su-lituanie",
+    "territoire-su-ouzbekistan",
+    "territoire-su-rsfsr",
+    "territoire-su-tadjikistan",
+    "territoire-su-turkmenistan",
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour.",
+   "archive_locale": "preuves/src-r4549-cc.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Conditions d’attribution et d’indication des modifications",
+   "usage": [
+    "Licence retenue pour le travail original de l’Atlas. Le crédit accompagne chaque contour."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-eu",
+   "titre": "European U.S.S.R. Administrative Divisions · 10414.1",
+   "institution": "Département d’État américain, NARA / DPLA",
+   "url": "https://commons.wikimedia.org/wiki/File%3AEuropean_Union_of_Soviet_Socialist_Republics_%28USSR%29_Administrative_Divisions_-_DPLA_-_d9816a9214e6fc77edab07c90fa19451.jpg",
+   "niveau": "A",
+   "locator": "1:5 000 000, état du 1er juillet 1946, cartouche et feuilles balte, arctique et ukrainienne",
+   "cibles": [
+    "territoire-su-bielorussie",
+    "territoire-su-carelo-finnoise",
+    "territoire-su-lettonie",
+    "territoire-su-lituanie",
+    "territoire-su-rsfsr",
+    "territoire-su-ukraine"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom.",
+   "archive_locale": "preuves/src-r4549-eu.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "1:5 000 000, état du 1er juillet 1946, cartouche et feuilles balte, arctique et ukrainienne",
+   "usage": [
+    "Limites des RSS, lignes administratives et côtes. Ne pas confondre les anciennes limites grisées, les traits des oblasts et les traits rouges entre RSS. Kaliningrad est représenté après son changement de nom."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-gaz",
+   "titre": "Gazalkent · repère ponctuel",
+   "institution": "GeoNames",
+   "url": "https://www.geonames.org/1538265/g-azalkent-shahri.html",
+   "niveau": "B",
+   "locator": "Gazalkent · latitude et longitude",
+   "cibles": [
+    "territoire-su-kazakhstan",
+    "territoire-su-ouzbekistan"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "District de Bostandyk. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). District de Bostandyk. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "District de Bostandyk. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond.",
+   "archive_locale": "preuves/src-r4549-gaz.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Gazalkent · latitude et longitude",
+   "usage": [
+    "District de Bostandyk. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-kz",
+   "titre": "Acte des commissions des RSS kazakhe et ouzbèke",
+   "institution": "Commissions de remise et de réception, transcription PRG",
+   "url": "https://prg.kz/Document/?doc_id=1029842",
+   "niveau": "B",
+   "locator": "Tazylkent, 15 mars 1956, premier point, district de Bostandyk",
+   "cibles": [
+    "territoire-su-kazakhstan",
+    "territoire-su-ouzbekistan"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "District de l’oblast du Kazakhstan méridional transmis en 1956 avec des terres de la steppe de la Faim. Ne pas reporter ce transfert dans les années 1940."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). District de l’oblast du Kazakhstan méridional transmis en 1956 avec des terres de la steppe de la Faim. Ne pas reporter ce transfert dans les années 1940. Relecture Claude 2026-12-29 : Page relue le 29/12/2026 (version de démonstration, texte partiel) : procès-verbal du 15 mars 1956 à Tazylkent, transfert du district de Bostandyk (4 180 km²) et d'une partie de la steppe de la Faim à la RSS d'Ouzbékistan.",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "District de l’oblast du Kazakhstan méridional transmis en 1956 avec des terres de la steppe de la Faim. Ne pas reporter ce transfert dans les années 1940.",
+   "archive_locale": "preuves/src-r4549-kz.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Tazylkent, 15 mars 1956, premier point, district de Bostandyk",
+   "usage": [
+    "District de l’oblast du Kazakhstan méridional transmis en 1956 avec des terres de la steppe de la Faim. Ne pas reporter ce transfert dans les années 1940."
+   ],
+   "verification_claude": "ok"
+  },
+  {
+   "source_id": "src-r4549-kzo",
+   "titre": "Histoire des déportations au Kazakhstan, tome 2",
+   "institution": "Archives du président de la République du Kazakhstan",
+   "url": "https://archive.president.kz/upload/iblock/60b/%D0%98%D0%B7%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%B4%D0%B5%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D1%86%D0%B8%D0%B9.%202.pdf#page=156",
+   "niveau": "A",
+   "locator": "PDF p. 156, pièce 76, Gazalkent, 18 mai 1939",
+   "cibles": [
+    "territoire-su-kazakhstan",
+    "territoire-su-ouzbekistan"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "L’en-tête du bureau de district à Gazalkent situe Bostandyk dans la région du Kazakhstan méridional avant 1945. Croisement avec la carte de 1946 et la remise de 1956."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). L’en-tête du bureau de district à Gazalkent situe Bostandyk dans la région du Kazakhstan méridional avant 1945. Croisement avec la carte de 1946 et la remise de 1956. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "L’en-tête du bureau de district à Gazalkent situe Bostandyk dans la région du Kazakhstan méridional avant 1945. Croisement avec la carte de 1946 et la remise de 1956.",
+   "archive_locale": "preuves/src-r4549-kzo.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "PDF p. 156, pièce 76, Gazalkent, 18 mai 1939",
+   "usage": [
+    "L’en-tête du bureau de district à Gazalkent situe Bostandyk dans la région du Kazakhstan méridional avant 1945. Croisement avec la carte de 1946 et la remise de 1956."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-lak",
+   "titre": "Laukesa",
+   "institution": "Visuotinė lietuvių enciklopedija",
+   "url": "https://www.vle.lt/straipsnis/laukesa/",
+   "niveau": "B",
+   "locator": "Premières phrases de la notice hydrographique",
+   "cibles": [
+    "territoire-su-lettonie",
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens.",
+   "archive_locale": "preuves/src-r4549-lak.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Premières phrases de la notice hydrographique",
+   "usage": [
+    "À la sortie du lac, la rivière coule deux kilomètres vers l’est sur la frontière puis entre en Lettonie. Contrôle de longueur et de sens."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-lal",
+   "titre": "Documents de redémarcation Lettonie–Lituanie",
+   "institution": "Likumi.lv, République de Lettonie",
+   "url": "https://likumi.lv/ta/id/61255-par-latvijas-republikas-un-lietuvas-republikas-valsts-robezas-redemarkacijas-dokumentu-apstiprinasanu",
+   "niveau": "A",
+   "locator": "Introduction historique, convention de 1921 et travaux de 1994",
+   "cibles": [
+    "territoire-su-lettonie",
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée.",
+   "archive_locale": "preuves/src-r4549-lal.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Introduction historique, convention de 1921 et travaux de 1994",
+   "usage": [
+    "La documentation rappelle le bornage de 1921 à 1927 puis le rétablissement convenu en 1993. Aucune géométrie contemporaine importée."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-lau",
+   "titre": "Traité de Biržai, rétablissement de la frontière lituano-lettone",
+   "institution": "Nations unies, Recueil des traités, volume 2462",
+   "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202462/v2462.pdf#page=120",
+   "niveau": "A",
+   "locator": "PDF p. 120, préambule et article premier",
+   "cibles": [
+    "territoire-su-lettonie",
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit.",
+   "archive_locale": "preuves/src-r4549-lau.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "PDF p. 120, préambule et article premier",
+   "usage": [
+    "Le rétablissement vise la ligne d’avant le 15 juin 1940 fondée sur la convention de 1921. Contrôle rétrospectif seulement. La feuille de 1946 prouve le contact des RSS à cet endroit."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-lek",
+   "titre": "Lekárovce · repère ponctuel",
+   "institution": "GeoNames",
+   "url": "https://www.geonames.org/724306",
+   "niveau": "B",
+   "locator": "Lekárovce · latitude et longitude",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Rive tchécoslovaque. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Rive tchécoslovaque. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Rive tchécoslovaque. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond.",
+   "archive_locale": "preuves/src-r4549-lek.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Lekárovce · latitude et longitude",
+   "usage": [
+    "Rive tchécoslovaque. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-ltc",
+   "titre": "International Boundary Study 77, Czechoslovakia–U.S.S.R. Boundary",
+   "institution": "U.S. Department of State, Office of the Geographer",
+   "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs077.pdf#page=6",
+   "niveau": "A",
+   "locator": "Étude du 15 juin 1967, sections III–V, Lekart, Chop, clôture de la commission",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Approbation du 25 novembre 1945 avec exception pour Lekart. Résolution du 2 avril 1946 en faveur de la Tchécoslovaquie. La description confirme le secteur de la ligne AMS au nord-ouest de Tchop."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Approbation du 25 novembre 1945 avec exception pour Lekart. Résolution du 2 avril 1946 en faveur de la Tchécoslovaquie. La description confirme le secteur de la ligne AMS au nord-ouest de Tchop. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Approbation du 25 novembre 1945 avec exception pour Lekart. Résolution du 2 avril 1946 en faveur de la Tchécoslovaquie. La description confirme le secteur de la ligne AMS au nord-ouest de Tchop.",
+   "archive_locale": "preuves/src-r4549-ltc.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Étude du 15 juin 1967, sections III–V, Lekart, Chop, clôture de la commission",
+   "usage": [
+    "Approbation du 25 novembre 1945 avec exception pour Lekart. Résolution du 2 avril 1946 en faveur de la Tchécoslovaquie. La description confirme le secteur de la ligne AMS au nord-ouest de Tchop."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-med",
+   "titre": "Medyka · repère ponctuel",
+   "institution": "GeoNames",
+   "url": "https://www.geonames.org/765028",
+   "niveau": "B",
+   "locator": "Medyka · latitude et longitude",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Avant mai 1948. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Avant mai 1948. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Avant mai 1948. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond.",
+   "archive_locale": "preuves/src-r4549-med.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Medyka · latitude et longitude",
+   "usage": [
+    "Avant mai 1948. Contrôle ponctuel de côté seulement, sans emploi de lignes ni de fond."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-mem",
+   "titre": "Versailles, Part III, section X, Memel, article 99 et commentaire",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch10",
+   "niveau": "A",
+   "locator": "Article 99 et note sur la convention du 8 mai 1924 et la cession du 22 mars 1939",
+   "cibles": [
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien.",
+   "archive_locale": "preuves/src-r4549-mem.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Article 99 et note sur la convention du 8 mai 1924 et la cession du 22 mars 1939",
+   "usage": [
+    "Le territoire se définit notamment par l’ancienne frontière germano-russe. La cession de 1939 exclut le territoire de Memel de l’état initial lituanien."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-mk",
+   "titre": "Mukachevo NM 34-12, M501, édition 1-AMS",
+   "institution": "U.S. Army Map Service, University of Texas Libraries",
+   "url": "https://maps.lib.utexas.edu/maps/ams/western_europe/txu-oclc-6472044-nm34-12.jpg",
+   "niveau": "A",
+   "locator": "1:250 000, bord ouest, Čop, Lekárovce, Uzhgorod, méridiens 22° à 22°45′",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Tirage de décembre 1959. Documents de compilation de 1944. Utiliser uniquement le secteur concordant avec la commission de 1945–46, IBS 77 et la commune. Le village est à l’ouest de la ligne."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Tirage de décembre 1959. Documents de compilation de 1944. Utiliser uniquement le secteur concordant avec la commission de 1945–46, IBS 77 et la commune. Le village est à l’ouest de la ligne. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Tirage de décembre 1959. Documents de compilation de 1944. Utiliser uniquement le secteur concordant avec la commission de 1945–46, IBS 77 et la commune. Le village est à l’ouest de la ligne.",
+   "archive_locale": "preuves/src-r4549-mk.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "1:250 000, bord ouest, Čop, Lekárovce, Uzhgorod, méridiens 22° à 22°45′",
+   "usage": [
+    "Tirage de décembre 1959. Documents de compilation de 1944. Utiliser uniquement le secteur concordant avec la commission de 1945–46, IBS 77 et la commune. Le village est à l’ouest de la ligne."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-ost",
+   "titre": "Ost- und Westpreussen",
+   "institution": "Wikimedia Commons, notice du fond de Richard Andree",
+   "url": "https://commons.wikimedia.org/wiki/File%3AOst-_und_Westpreussen.jpg",
+   "niveau": "B",
+   "locator": "Summary et Licensing, date, auteur et autres versions",
+   "cibles": [
+    "territoire-su-lituanie"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches.",
+   "archive_locale": "preuves/src-r4549-ost.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Summary et Licensing, date, auteur et autres versions",
+   "usage": [
+    "Original du Handatlas de 1890 et découpe désignée. Domaine public indiqué sur les deux fiches."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-pol",
+   "titre": "Diecezja przemyska obrządku łacińskiego, 1938 et 1952",
+   "institution": "Wydawnictwo Naukowe UPJPII",
+   "url": "https://monografie.upjp2.edu.pl/wn/catalog/download/64/61/1519?inline=1#page=3",
+   "niveau": "B",
+   "locator": "PDF p. 3, Medyka, Niżankowice et note 6",
+   "cibles": [
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Corroboration de la modification autour de Medyka. Le rapport du 9 juin 1948 prime sur les dates générales."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Corroboration de la modification autour de Medyka. Le rapport du 9 juin 1948 prime sur les dates générales. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Corroboration de la modification autour de Medyka. Le rapport du 9 juin 1948 prime sur les dates générales.",
+   "archive_locale": "preuves/src-r4549-pol.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "PDF p. 3, Medyka, Niżankowice et note 6",
+   "usage": [
+    "Corroboration de la modification autour de Medyka. Le rapport du 9 juin 1948 prime sur les dates générales."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-pos",
+   "titre": "Traité de Portsmouth",
+   "institution": "World and Japan Database, GRIPS",
+   "url": "https://worldjpn.net/documents/texts/pw/19050905.T1E.html",
+   "niveau": "A",
+   "locator": "Article IX et article additionnel II",
+   "cibles": [
+    "territoire-su-rsfsr"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Frontière au parallèle 50° N sur Sakhaline jusqu’au changement administratif pris en compte en 1946. Le trait ne date aucune opération militaire."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Frontière au parallèle 50° N sur Sakhaline jusqu’au changement administratif pris en compte en 1946. Le trait ne date aucune opération militaire. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Frontière au parallèle 50° N sur Sakhaline jusqu’au changement administratif pris en compte en 1946. Le trait ne date aucune opération militaire.",
+   "archive_locale": "preuves/src-r4549-pos.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "Article IX et article additionnel II",
+   "usage": [
+    "Frontière au parallèle 50° N sur Sakhaline jusqu’au changement administratif pris en compte en 1946. Le trait ne date aucune opération militaire."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-prussia",
+   "titre": "Ostpreussen 1890, extrait de Ost- und Westpreussen",
+   "institution": "Richard Andree (1835–1912), Allgemeiner Handatlas, découpe Definitiv",
+   "url": "https://commons.wikimedia.org/wiki/File%3AOstpreussen_1890.jpg",
+   "niveau": "B",
+   "locator": "Zone de Nimmersatt à Schmalleningken et abords de Memel. Teinte frontalière et littoral",
+   "cibles": [
+    "territoire-su-lituanie"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée.",
+   "archive_locale": "preuves/src-r4549-prussia.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "Zone de Nimmersatt à Schmalleningken et abords de Memel. Teinte frontalière et littoral",
+   "usage": [
+    "La limite impériale est utilisée seulement entre la côte et le Niémen, en application du repère antérieur de Versailles. La position du port et de la rive est très généralisée."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-su",
+   "titre": "U.S.S.R. Administrative Divisions 1946 · 10489.1",
+   "institution": "CIA, Map Branch, NARA / DPLA",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUnion_of_Soviet_Socialist_Republics_%28USSR%29_Administrative_Divisions_1946_-_DPLA_-_64bddb6b155e7464d0ee8382fdf14c6e.jpg",
+   "niveau": "A",
+   "locator": "1:12 000 000, marge inférieure gauche et légende centrale",
+   "cibles": [
+    "territoire-su-azerbaidjan",
+    "territoire-su-kazakhstan",
+    "territoire-su-kirghizie",
+    "territoire-su-ouzbekistan",
+    "territoire-su-rsfsr",
+    "territoire-su-tadjikistan",
+    "territoire-su-turkmenistan"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Réimpression de la 10489, octobre 1947. Contrôle du millésime et du sud kazakh, y compris le secteur de Tachkent. Même famille de dessin."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Réimpression de la 10489, octobre 1947. Contrôle du millésime et du sud kazakh, y compris le secteur de Tachkent. Même famille de dessin. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Réimpression de la 10489, octobre 1947. Contrôle du millésime et du sud kazakh, y compris le secteur de Tachkent. Même famille de dessin.",
+   "archive_locale": "preuves/src-r4549-su.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "1:12 000 000, marge inférieure gauche et légende centrale",
+   "usage": [
+    "Réimpression de la 10489, octobre 1947. Contrôle du millésime et du sud kazakh, y compris le secteur de Tachkent. Même famille de dessin."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-su2",
+   "titre": "U.S.S.R. Administrative Divisions 1946 · 10489",
+   "institution": "Département d’État américain, collection NARA / DPLA",
+   "url": "https://commons.wikimedia.org/wiki/File%3AUnion_of_Soviet_Socialist_Republics_%28USSR%29_Administrative_Divisions_1946_-_DPLA_-_8c82af77b7446ccf578f7fe9a0e127dc.jpg",
+   "niveau": "A",
+   "locator": "1:10 000 000, légende inférieure, distinction tiret-point des Union Republics, marge de janvier 1947",
+   "cibles": [
+    "territoire-su-azerbaidjan",
+    "territoire-su-kazakhstan",
+    "territoire-su-kirghizie",
+    "territoire-su-ouzbekistan",
+    "territoire-su-rsfsr",
+    "territoire-su-tadjikistan",
+    "territoire-su-turkmenistan"
+   ],
+   "type_source": "donnees_geographiques",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "État au 1er juillet 1946. Base principale Asie et RSFSR. Le tirage porte une mention d’arrêt de diffusion. La réimpression 10489.1 confirme la date et la hiérarchie. Une carte générale ne tranche pas les petites enclaves."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). État au 1er juillet 1946. Base principale Asie et RSFSR. Le tirage porte une mention d’arrêt de diffusion. La réimpression 10489.1 confirme la date et la hiérarchie. Une carte générale ne tranche pas les petites enclaves. Relecture Claude 2026-12-29 : Relue par Claude le 29/12/2026 sur l'image du scan : cartouche « 10489 January 1947 », Department of State, Division of Map Intelligence and Cartography, mention de déclassification. Tracé d'Ether superposé à la carte dans le secteur kazakh et centre-asiatique : il suit la ligne imprimée. Page Commons non relue par WebFetch (introuvable par cet outil).",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "État au 1er juillet 1946. Base principale Asie et RSFSR. Le tirage porte une mention d’arrêt de diffusion. La réimpression 10489.1 confirme la date et la hiérarchie. Une carte générale ne tranche pas les petites enclaves.",
+   "archive_locale": "preuves/src-r4549-su2.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "1:10 000 000, légende inférieure, distinction tiret-point des Union Republics, marge de janvier 1947",
+   "usage": [
+    "État au 1er juillet 1946. Base principale Asie et RSFSR. Le tirage porte une mention d’arrêt de diffusion. La réimpression 10489.1 confirme la date et la hiérarchie. Une carte générale ne tranche pas les petites enclaves."
+   ],
+   "verification_claude": "ok"
+  },
+  {
+   "source_id": "src-r4549-tri",
+   "titre": "Muotkavaara (Krokfjellet), procès-verbal de la borne",
+   "institution": "Maanmittauslaitos, Finlande",
+   "url": "https://www.maanmittauslaitos.fi/sites/maanmittauslaitos.fi/files/Suomen_valtakunnanrajat/FIN-NOR_Valtakunnanraja_Riksgrensen_2000/FIN-NOR_Raja_Asiakirjat_.pdf#page=34",
+   "niveau": "A",
+   "locator": "PDF p. 34, section 1.4, coordonnées du centre de la borne, procès-verbal du 5 septembre 1947",
+   "cibles": [
+    "territoire-su-rsfsr"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "69°03′11,12″ N et 28°55′50,32″ E de Greenwich. Borne commune, extrémité de l’annexe au traité du 3 février. Coordonnées historiques prises comme géographiques, sans transformation fine de datum."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). 69°03′11,12″ N et 28°55′50,32″ E de Greenwich. Borne commune, extrémité de l’annexe au traité du 3 février. Coordonnées historiques prises comme géographiques, sans transformation fine de datum. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "69°03′11,12″ N et 28°55′50,32″ E de Greenwich. Borne commune, extrémité de l’annexe au traité du 3 février. Coordonnées historiques prises comme géographiques, sans transformation fine de datum.",
+   "archive_locale": "preuves/src-r4549-tri.json",
+   "priorite_relecture": "haute",
+   "motif_priorite": "PDF p. 34, section 1.4, coordonnées du centre de la borne, procès-verbal du 5 septembre 1947",
+   "usage": [
+    "69°03′11,12″ N et 28°55′50,32″ E de Greenwich. Borne commune, extrémité de l’annexe au traité du 3 février. Coordonnées historiques prises comme géographiques, sans transformation fine de datum."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-trino",
+   "titre": "Krokfjellet, protocole de borne, version norvégienne",
+   "institution": "Maanmittauslaitos, collection Finlande–Norvège",
+   "url": "https://www.maanmittauslaitos.fi/sites/maanmittauslaitos.fi/files/Suomen_valtakunnanrajat/FIN-NOR_Valtakunnanraja_Riksgrensen_2000/FIN-NOR_Grense_Dokumentene.pdf#page=34",
+   "niveau": "A",
+   "locator": "PDF p. 34, procès-verbal et mention de la pyramide du 15 août 1945",
+   "cibles": [
+    "territoire-su-rsfsr"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Établit que la borne décrite en 1947 est déjà matérialisée en 1945. Pas de nouvelle cession en septembre."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Établit que la borne décrite en 1947 est déjà matérialisée en 1945. Pas de nouvelle cession en septembre. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Établit que la borne décrite en 1947 est déjà matérialisée en 1945. Pas de nouvelle cession en septembre.",
+   "archive_locale": "preuves/src-r4549-trino.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "PDF p. 34, procès-verbal et mention de la pyramide du 15 août 1945",
+   "usage": [
+    "Établit que la borne décrite en 1947 est déjà matérialisée en 1945. Pas de nouvelle cession en septembre."
+   ],
+   "verification_claude": "non_verifiee"
+  },
+  {
+   "source_id": "src-r4549-us",
+   "titre": "Copyright Law, Title 17, Chapter 1",
+   "institution": "U.S. Copyright Office",
+   "url": "https://www.copyright.gov/title17/92chap1.html",
+   "niveau": "A",
+   "locator": "§105(a) et définition de work of the United States Government au §101",
+   "cibles": [
+    "territoire-su-azerbaidjan",
+    "territoire-su-bielorussie",
+    "territoire-su-carelo-finnoise",
+    "territoire-su-kazakhstan",
+    "territoire-su-kirghizie",
+    "territoire-su-lettonie",
+    "territoire-su-lituanie",
+    "territoire-su-ouzbekistan",
+    "territoire-su-rsfsr",
+    "territoire-su-tadjikistan",
+    "territoire-su-turkmenistan",
+    "territoire-su-ukraine"
+   ],
+   "type_source": "source_historique",
+   "date_consultation": "2026-12-29",
+   "usages_atlas": [
+    "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
+   ],
+   "notes": "Proposée par Ether (lot R1945-1949). Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction. Relecture Claude 2026-12-29 : pas encore relue par Claude",
+   "zones": [
+    "SU"
+   ],
+   "periode_couverte": [
+    "1945",
+    "1949"
+   ],
+   "resume_passage": "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction.",
+   "archive_locale": "preuves/src-r4549-us.json",
+   "priorite_relecture": "normale",
+   "motif_priorite": "§105(a) et définition de work of the United States Government au §101",
+   "usage": [
+    "Base de contrôle des productions fédérales américaines et de leurs mentions de provenance. Aucun droit attribué aux éléments de tiers par déduction."
    ],
    "verification_claude": "non_verifiee"
   }
