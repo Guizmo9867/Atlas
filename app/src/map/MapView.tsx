@@ -62,14 +62,14 @@ const GROUPES: Record<keyof Calques, string[]> = {
   evenements: PROFONDEURS.map((p) => `pastilles-${p}`),
   parcours: PROFONDEURS.map((p) => `parcours-${p}`),
   villes: IMPORTANCES.map((i) => `villes-${i}`),
-  decoupage: ECHELONS.flatMap((n) => [`subdivisions-zone-${n}`, `subdivisions-${n}`]),
+  decoupage: ECHELONS.flatMap((n) => [`subdivisions-zone-${n}`, `subdivisions-${n}`, `subdivisions-clic-${n}`]),
   faits: [], // éléments HTML (voir placerFaits)
   rail: ['rail-trait', 'rail-traverses', 'rail-clic', 'gares'],
   reperesModernes: ['osm'],
   eaux: [], // noms en HTML (voir nomsEaux)
 }
 // Ordre = priorité au clic. Les traits (fronts, frontières, bords de zones) passent avant les aplats (demande de Guizmo, 25/12/2026).
-const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'gares', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'rail-clic', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
+const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'gares', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'rail-clic', 'subdivisions-clic-1', 'subdivisions-clic-2', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
 
 interface Props {
   emprise: [number, number, number, number]
@@ -166,15 +166,18 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // échelon 2 : trait fin en pointillé ; échelon 1 : trait gris moyen continu
           { id: 'subdivisions-2', type: 'line', source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[2], filter: ['==', ['get', 'echelon'], 2],
             layout: { 'line-cap': 'round', 'line-join': 'round' },
-            paint: { 'line-color': '#9c968a', 'line-width': ['interpolate', ['linear'], ['zoom'], 6.5, 0.9, 9, 1.4] as unknown as number, 'line-dasharray': [0.1, 2.6] } },
+            paint: { 'line-color': '#7f786b', 'line-width': ['interpolate', ['linear'], ['zoom'], 6.5, 1.2, 9, 1.9] as unknown as number, 'line-dasharray': [0.1, 2.6] } },
           { id: 'subdivisions-1', type: 'line', source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[1], filter: ['==', ['get', 'echelon'], 1],
             layout: { 'line-join': 'round' },
-            paint: { 'line-color': '#8a8377', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 9, 1.2] as unknown as number } },
+            paint: { 'line-color': '#6b5f4e', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 1.3, 9, 2.6] as unknown as number } },
           // Voies ferrées (France) : trait fin et traverses, sous les frontières
           { id: 'rail-trait', type: 'line', source: 'rail', minzoom: ZOOM_RAIL, layout: { 'line-join': 'round' },
             paint: { 'line-color': '#4b4f5a', 'line-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.45, 8, 0.85] as unknown as number, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 9, 1.4, 12, 2] as unknown as number } },
           { id: 'rail-traverses', type: 'line', source: 'rail', minzoom: 8, paint: { 'line-color': '#4b4f5a', 'line-opacity': 0.8, 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 3.5, 12, 7] as unknown as number, 'line-dasharray': [0.25, 1.6] } },
           { id: 'rail-clic', type: 'line', source: 'rail', minzoom: 8, paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 9 } },
+          // Limites des régions et des départements : zones invisibles et larges, seulement pour cliquer sur le trait (Guizmo, 30/12/2026)
+          ...ECHELONS.map((n) => ({ id: `subdivisions-clic-${n}`, type: 'line' as const, source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[n],
+            filter: ['==', ['get', 'echelon'], n] as maplibregl.FilterSpecification, paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 10 } })),
           { id: 'gares', type: 'circle', source: 'gares', minzoom: ZOOM_GARES, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2, 12, 4.5] as unknown as number, 'circle-color': '#fffdf8', 'circle-stroke-color': '#4b4f5a', 'circle-stroke-width': 1.4 } },
           // Frontière d'État = gros trait foncé + liseré blanc, au-dessus du découpage ; puis on « gomme » les côtes
           // (le même trait sur tout le littoral serait trop lourd) et on redessine un trait de côte fin
@@ -230,6 +233,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // Récit : route éclairée
           { id: 'recit-bord', type: 'line', source: 'recit', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#1a202b', 'line-width': 8 } },
           { id: 'recit-trait', type: 'line', source: 'recit', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffc65c', 'line-width': 4.5 } },
+          { id: 'selection-subdivision', type: 'line', source: 'subdivisions', filter: ['==', ['get', 'entite_id'], ''], layout: { 'line-join': 'round' },
+            paint: { 'line-color': '#111', 'line-width': 2.4 } },
           { id: 'selection-ligne', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'entite_id'], ''],
             paint: { 'line-color': '#111', 'line-width': 3 } },
           { id: 'ponts', type: 'circle', source: 'ponts',
@@ -275,6 +280,12 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           const cote = map.queryRenderedFeatures([[p.x - 5, p.y - 5], [p.x + 5, p.y + 5]], { layers: ['cote-trait'] }).length > 0
           if (!cote) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Limite de ${noms.get(voisins[0])} (voisin pas encore dessiné)` }
           continue
+        }
+        // limite entre deux régions, ou entre deux départements ; un seul côté dessiné (côte, voisin sans contour) : on passe à la suite
+        if (f.layer.id.startsWith('subdivisions-clic')) {
+          const cotes = [...new Set(trouves.filter((x) => x.layer.id === f.layer.id).map((x) => String(x.properties.entite_id)))]
+          if (cotes.length < 2) continue
+          return { selection: { kind: 'limite', ids: cotes } as Selection, titre: `Limite : ${cotes.map((v) => noms.get(v)).join(' / ')}` }
         }
         if (f.layer.id === 'gares' || f.layer.id === 'rail-clic') { const quoi = f.layer.id === 'gares' ? 'gare' : 'voie'; return { selection: { kind: 'rail', quoi, du: Number(f.properties.du), au: Number(f.properties.au) } as Selection, titre: quoi === 'gare' ? 'Gare' : 'Voie ferrée' } }
         if (f.properties.id) return { selection: { kind: 'evenement', id: String(f.properties.id) } as Selection, titre: String(f.properties.titre ?? '') }
@@ -391,7 +402,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       if (f) points = pointsDe(f.geometry)
     } else if (s?.kind === 'limite') {
       // bord commun : les sommets du premier territoire qui touchent la zone du second
-      const g = s.ids.map((id) => derniers.current.couches.territoires.features.find((x) => x.properties?.entite_id === id)).map((f) => (f ? pointsDe(f.geometry) : []))
+      const g = s.ids.map((id) => [...derniers.current.couches.territoires.features, ...derniers.current.couches.subdivisions.features].find((x) => x.properties?.entite_id === id)).map((f) => (f ? pointsDe(f.geometry) : []))
       const cle = (p: number[]) => `${p[0].toFixed(2)},${p[1].toFixed(2)}`, autres = new Set((g[1] ?? []).map(cle))
       points = (g[0] ?? []).filter((p) => autres.has(cle(p)))
     }
@@ -472,11 +483,13 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const fort = document.createElement('strong')
     fort.textContent = nom
     el.append(fort)
+    // Région (échelon 1) : un petit cadre, et un clic sur le nom ouvre sa fiche, même de près quand le clic à côté donne le département (Guizmo, 30/12/2026)
+    if (n === 1) { el.classList.add('etiquette-region'); rendreCliquable(el, () => choisir({ kind: 'entite', id: String(f.properties?.entite_id) })) }
     // Lettres de la plaque à cette date, sous le nom du département (Guizmo, 29/12/2026)
     const lettres = lettresPlaque(String(f.properties?.entite_id), date)[0] ?? ''
     if (lettres) { const c = document.createElement('span'); c.className = 'code-plaque'; c.textContent = lettres; el.append(c) }
     const place = espaceLibre(f.geometry, pointRepresentatif(f.geometry as Polygon))
-    places.current.push({ el, ...place, largeur16: largeurNom(nom), largeurSous11: lettres ? largeurSousTitre(lettres) + 8 : 0, profondeur: 0, parent: false,
+    places.current.push({ el, ...place, largeur16: largeurNom(nom), largeurSous11: lettres ? largeurSousTitre(lettres) + 8 : 0, profondeur: 0, parent: false, cadre: n === 1,
       seuil: ZOOM_SUBDIVISIONS[n], tailleMaxi: TAILLE_MAX_SUBDIVISIONS[n] })
     return new maplibregl.Marker({ element: el }).setLngLat(place.point as [number, number]).addTo(map)
   }))
@@ -555,6 +568,7 @@ function visibilite(map: maplibregl.Map, calques: Calques) {
 
 function surligner(map: maplibregl.Map, s: Selection) {
   map.setFilter('selection-ligne', s?.kind === 'limite' ? ['in', ['get', 'entite_id'], ['literal', s.ids]] : ['==', ['get', 'entite_id'], s?.kind === 'entite' ? s.id : ''])
+  map.setFilter('selection-subdivision', s?.kind === 'limite' ? ['in', ['get', 'entite_id'], ['literal', s.ids]] : ['==', ['get', 'entite_id'], s?.kind === 'entite' ? s.id : ''])
   map.setFilter('selection-pastille', ['==', ['get', 'id'], s?.kind === 'evenement' ? s.id : ''])
 }
 

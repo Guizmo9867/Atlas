@@ -39,9 +39,14 @@ export function FicheSimple({ trouvee, date, dateTexte, drapeau, technique, onCl
 }) {
   const { id, fiche: f, lot } = trouvee
   const [compare, setCompare] = useState(false)
-  const infos = f.infos.map(([a, v]) => [a, texteDuJour(v, date)] as [string, ReactNode]).filter(([, t]) => t)
-  if (f.plaque) infos.unshift(['Plaque', <Plaque {...f.plaque} />])
   const bouton = (k: string) => lot.fiches[k] && <button key={k} onClick={() => onSelect(selectionDe({ id: k, fiche: lot.fiches[k] }), k)}>{lot.fiches[k].nom}</button>
+  // Une info peut ouvrir d'autres fiches (ville principale, région, départements) ; le texte n'est pas répété s'il est déjà le nom du lien
+  const infos = f.infos.map(([a, v]) => {
+    const t = texteDuJour(v, date), ids = f.liens?.[a] ?? []
+    if (!t || !ids.length) return [a, t] as [string, ReactNode]
+    return [a, <>{lot.fiches[ids[0]]?.nom !== t && <span>{t}</span>}<span className="fs-liens">{ids.map(bouton)}</span></>] as [string, ReactNode]
+  }).filter(([, t]) => t)
+  if (f.plaque) infos.unshift(['Plaque', <Plaque {...f.plaque} />])
   return (
     <Cadre type={f.type} titre={f.nom} date={f.date_texte ?? dateTexte} phrase={texteDuJour(f.phrase, date)} infos={infos} drapeau={drapeau} onClose={onClose}>
       {(f.recit || f.comparer) && <div className="fs-actions">

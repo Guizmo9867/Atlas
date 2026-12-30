@@ -47,7 +47,7 @@ La première demande parlait de routes, de lignes et de gares, mais **pas de leu
 
 **Règles** : jamais de données OpenStreetMap ; licence qui permet une réutilisation commerciale (CC BY, CC0, Licence ouverte ; pas de « NC ») ; un dessin moderne n'est jamais présenté comme celui de 1945. Si aucun jeu n'existe, donner la meilleure carte à redessiner.
 
-**Déjà trouvé pour la France** : rail et gares en place. Routes : *Michelin Roads 1910-1930* (Zenodo, accès réservé, demander aux auteurs).
+**Déjà trouvé pour la France** : rail et gares en place. Routes : faites par l'Atlas dans un essai à part (décision de Guizmo, 30/12/2026), ne contacter personne.
 
 ## 4. Comment on procède
 

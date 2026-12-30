@@ -11,6 +11,7 @@ export interface FicheAnnee {
   type: string; nom: string; entite_id?: string; paire?: string[]; point?: number[]
   date?: string; date_texte?: string; decalage?: number[]
   phrase: Date1; infos: [string, Date1][]
+  liens?: Record<string, string[]> // fiches à ouvrir depuis une info : { Départements: ['dep-ain', …] }
   plaque?: { avant: string; lettres: string; apres: string; note: string }
   comparer?: { bouton: string; type: 'barres' | 'plaques'; titre: string; unite?: string; lignes: unknown[] }
   themes?: string[]; voir: string[]; inconnu: string[]; sources: string[]; recit?: Etape[]

@@ -41,6 +41,8 @@ button { font: inherit; cursor: pointer; }
 .etiquette-subdiv strong { font-weight: 400; font-variant: small-caps; text-transform: none; letter-spacing: .06em; }
 .etiquette-subdiv[data-echelon="2"] { color: #5e584e; }
 .etiquette-subdiv[data-echelon="2"] strong { letter-spacing: .03em; }
+.etiquette-region { box-sizing: border-box; padding: 2px 6px; border: 1px dashed rgba(98,90,79,.5); border-radius: 6px; background: rgba(255,253,248,.5); pointer-events: auto; cursor: pointer; white-space: nowrap; }
+.etiquette-region:hover { background: rgba(255,253,248,.92); border-color: #625a4f; }
 .maplibregl-popup.survol .maplibregl-popup-content { padding: 5px 9px; font-size: 13px; border-radius: 6px; }
 
 /* Règle du temps (en haut de la carte, verre fumé transparent) */
@@ -282,6 +284,8 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .fs-infos div { grid-template-columns: 108px minmax(0, 1fr); gap: 10px; padding: 0; }
 .fs-infos dt { font-size: 14.5px; }
 .fs-infos dd { font-weight: 600; }
+.fs-liens { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.fs-liens button { min-height: 32px; border: 0; background: none; padding: 0; font: inherit; color: #34508a; text-decoration: underline; text-align: left; cursor: pointer; }
 .fs-infos dd .lien { font-weight: 600; }
 .plaque { display: inline-block; font: 700 20px/1 'Courier New', monospace; color: #fff; background: #111; padding: 7px 10px 6px; border-radius: 4px; white-space: nowrap; }
 .plaque-noir b { color: #ffd36e; }

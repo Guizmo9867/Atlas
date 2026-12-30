@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-30 (après-midi : régions et limites cliquables)
+
+- **Une fiche pour chacune des 18 régions de 1945** (commissariats régionaux de la République) : ville principale, départements à ouvrir d'un clic, durée. Nom de la région dans un cadre pointillé, cliquable même de près. La fiche d'un département ouvre celle de sa région. *(Guizmo, fait par Claude)*
+- **Limites des régions et des départements** : traits plus visibles, et cliquables (de part et d'autre, lettres des plaques, région). Cinq régions restent sans contour, liste de départements incomplète (R2FR-03). *(Guizmo, fait par Claude)*
+- **Plantage réparé** : un clic sur les régions de Lyon et de Marseille, les Hautes-Alpes, les Alpes-Maritimes ou la Savoie vidait la page. *(Claude)*
+- **À trancher** : les commissariats régionaux sont supprimés par la loi du 26 mars 1946, mais la carte les affiche encore après (date de fin inconnue dans le lot 2.FR). Aude : Montpellier selon la réponse ministérielle de 1981, absente de la liste de FranceArchives. *(Claude)*
+- **Licence des fiches confirmée** : lecture libre, réutilisation sur demande. *(Guizmo)*
+- **Routes de France** : faites par nous-mêmes, sans demander l'accès au jeu des chercheurs. Essai privé dans une conversation à part. *(Guizmo)*
+
 ## 2026-12-30 (nouvelles fiches sur le site, France 1945, voies ferrées)
 
 - **Nouvelle forme de fiche sur le site** : une chose cliquée = sa propre fiche, qui ne parle que d'elle (type, nom, date, une phrase, trois infos, boutons, « Voir aussi », « Ce qu'on ne sait pas encore », « D'où ça vient »). L'ancienne fiche technique est repliée dans « D'où ça vient ». Les lieux pas encore écrits gardent la même forme, avec ce que l'Atlas sait déjà. *(Guizmo, fait par Claude)*

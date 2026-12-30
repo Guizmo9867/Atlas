@@ -49,7 +49,7 @@ function Sources({ refs, corpus }: { refs: RefSource[]; corpus: Corpus }) {
 
 interface MetaGeometrie {
   statut: string; operations: string[]; precision: string; surface_km2: number
-  sources: RefSource[]; points_a_verifier?: string[]; script?: string; zone_incertitude_km?: number
+  sources: RefSource[]; points_a_verifier?: string[] | string; script?: string; zone_incertitude_km?: number
   reference_temporelle?: { snapshot: string; observation_source: string; ecart: string; etat_suivant?: string; note?: string }
 }
 
@@ -68,7 +68,7 @@ function Trace({ meta, corpus }: { meta?: MetaGeometrie; corpus: Corpus }) {
       <Sources refs={meta.sources} corpus={corpus} />
       {meta.points_a_verifier?.length ? <>
         <h4>À vérifier</h4>
-        <ul className="a-verifier">{meta.points_a_verifier.map((p, i) => <li key={i}>{p}</li>)}</ul>
+        <ul className="a-verifier">{[meta.points_a_verifier].flat().map((p, i) => <li key={i}>{p}</li>)}</ul>
       </> : null}
     </div>
   )
@@ -186,6 +186,22 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
         ))}
     </>
     if (trouvee) return simple(technique)
+    // Limite entre deux régions ou deux départements : pas une frontière de pays ; on dit ce qui change de chaque côté
+    if (cotes.every((c) => c.e?.type_entite === 'subdivision')) {
+      const cote = (id: string, nom: string) => <button key={id} className="lien" onClick={() => onSelect({ kind: 'entite', id })}>{nom}</button>
+      const plaques = cotes.map((c) => lettresPlaque(c.id, date)[0])
+      const departements = plaques.every(Boolean)
+      const regions = [...new Set(cotes.map((c) => c.etat?.proprietes?.parent_id ?? ''))].map((id) => entiteParId(id)).filter((e) => e?.type_entite === 'subdivision')
+      const echelon1 = cotes.every((c) => Number((c.etat?.proprietes as Record<string, unknown> | undefined)?.niveau) === 1)
+      const infos = cotes.map((c, i): [string, ReactNode] => [i ? 'Et' : 'Entre', <>{cote(c.id, c.e?.nom_court ?? c.nom)}{departements && <> · plaque <b>{plaques[i]}</b></>}</>])
+      if (departements && regions.length) infos.push([regions.length > 1 ? 'Régions' : 'Région', <span className="fs-liens">{regions.map((e) => cote(e!.entite_id, e!.nom_court ?? e!.nom))}</span>])
+      return (
+        <Cadre type={departements ? 'Limite de départements' : echelon1 ? 'Limite de régions' : 'Limite locale'} titre={cotes.map((c) => c.e?.nom_court ?? c.nom).join(' – ')} date={jour} onClose={onClose} infos={infos}
+          phrase={departements ? (regions.length > 1 ? 'Ici, on change de département et de région. Les lettres des plaques changent aussi.' : 'Ici, on change de département. Les lettres des plaques changent aussi.') : undefined}>
+          <details><summary>D’où ça vient</summary>{technique}</details>
+        </Cadre>
+      )
+    }
     return (
       <Cadre type={cotes.length > 1 ? 'Frontière' : 'Limite'} titre={cotes.map((c) => c.nom).join(' – ')} date={jour} onClose={onClose}
         infos={cotes.map((c, i): [string, ReactNode] => [i ? 'Et' : 'Entre', <button className="lien" onClick={() => onSelect({ kind: 'entite', id: c.id })}>{c.nom}</button>])}>

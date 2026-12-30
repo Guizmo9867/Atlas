@@ -198,7 +198,7 @@ for (const f of fichiers) {
     for (const [id, x] of Object.entries(fiches)) {
       for (const e of [x.entite_id, ...(x.paire ?? [])]) if (e && !entites.has(e)) err(f.nom, `fiche ${id} : entité « ${e} » introuvable`)
       dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v)
-      for (const k of [...x.voir, ...(x.themes ?? [])]) if (!fiches[k]) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
+      for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!fiches[k]) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
       for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
       if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)
       for (const r of x.recit ?? []) if (!RE_JOUR.test(r.date) || !r.sources.length) err(f.nom, `fiche ${id} : étape « ${r.titre} » sans date ou sans source`)
