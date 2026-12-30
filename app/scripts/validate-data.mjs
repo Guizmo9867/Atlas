@@ -189,6 +189,24 @@ for (const f of fichiers) {
   }
 }
 
+// --- 3 ter. Fiches par pays et par année (data/fiches/*.json) et lettres de plaques (data/plaques/*.json) ---
+const RE_JOUR = /^\d{4}-\d{2}-\d{2}$/
+for (const f of fichiers) {
+  if (f.json.format === 'fiches-annee-1') {
+    const { fiches, sources, du, au } = f.json
+    const dater = (id, v) => { if (!v?.length) err(f.nom, `fiche ${id} : texte vide`); v?.forEach(([d, t], i) => { if (!RE_JOUR.test(d) || d < du || d > au || !t) err(f.nom, `fiche ${id} : date ou texte invalide (${d})`); if (i && d <= v[i - 1][0]) err(f.nom, `fiche ${id} : dates dans le désordre (${d})`) }) }
+    for (const [id, x] of Object.entries(fiches)) {
+      for (const e of [x.entite_id, ...(x.paire ?? [])]) if (e && !entites.has(e)) err(f.nom, `fiche ${id} : entité « ${e} » introuvable`)
+      dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v)
+      for (const k of [...x.voir, ...(x.themes ?? [])]) if (!fiches[k]) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
+      for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
+      if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)
+      for (const r of x.recit ?? []) if (!RE_JOUR.test(r.date) || !r.sources.length) err(f.nom, `fiche ${id} : étape « ${r.titre} » sans date ou sans source`)
+    }
+  }
+  if (f.json.codes && f.json.source) for (const e of Object.keys(f.json.codes)) if (!entites.has(e)) err(f.nom, `plaque : entité « ${e} » introuvable`)
+}
+
 // --- 4. Bilan ---
 console.log(`\nAtlas — validation du corpus : ${entites.size} entités, ${evenements.size} événements, ${geometries.size} géométries, ${fichiers.length} fichiers\n`)
 if (provisoires.length) console.log(`ℹ  ${provisoires.length} géométrie(s) PROVISOIRE(S), à confirmer par une source A/B (voir points_a_verifier dans chaque fichier)\n`)

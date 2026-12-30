@@ -16,7 +16,7 @@
 
 - **38 points**, rangés dans 7 sujets : pays, chemins, passages, flux, règles, sécurité, vie sur la route.
 - La liste exacte est dans le **tableau de suivi** : https://claude.ai/artifact/Cy6tV92U334xTvQCTqFpEm (privé, compte de Guizmo). Un clic sur une case ouvre la fiche ; un bouton copie la demande pour Ether.
-- Le fluvial et l'aérien sont prévus pour plus tard : ni comptés, ni demandés.
+- **Fleuves navigables et aéroports** : à placer sur la carte (ce qui existe, où, depuis quand). Les flux fluviaux et aériens détaillés viendront plus tard.
 - **3 582 fiches** en tout, de 1945 à 2026, en comptant seulement les années où chaque pays existe.
 
 ## 3. Les règles
@@ -32,6 +32,22 @@
 9. Les observations de route de Guizmo restent privées : jamais dans le dépôt.
 
 **Statuts** : à faire, commencé, fait avec réserves, fait (année entière), introuvable, n'existait pas.
+
+## 3 bis. Les tracés (ajouté le 30/12/2026, demande de Guizmo)
+
+La première demande parlait de routes, de lignes et de gares, mais **pas de leur tracé sur la carte**. C'est corrigé. La première fiche d'un pays doit aussi dire **d'où viennent les dessins** :
+
+| Élément | Ce qu'on veut | Ce qu'Ether cherche |
+|---|---|---|
+| Routes | au moins les grands axes, toutes si possible | un jeu de données ou une carte de l'époque, avec sa licence et sa date |
+| Voies ferrées et gares | tout ce qui était en service | pareil, avec dates d'ouverture et de fermeture |
+| Fleuves et canaux navigables, ports fluviaux | ce qui était navigable | pareil |
+| Aéroports | les principaux, civils et militaires connus | nom, lieu, dates, source |
+| Lettres de plaque de chaque région | la liste complète, avec ses dates | une source qui donne toute la liste |
+
+**Règles** : jamais de données OpenStreetMap ; licence qui permet une réutilisation commerciale (CC BY, CC0, Licence ouverte ; pas de « NC ») ; un dessin moderne n'est jamais présenté comme celui de 1945. Si aucun jeu n'existe, donner la meilleure carte à redessiner.
+
+**Déjà trouvé pour la France** : rail et gares en place. Routes : *Michelin Roads 1910-1930* (Zenodo, accès réservé, demander aux auteurs).
 
 ## 4. Comment on procède
 
@@ -50,14 +66,16 @@
 |---|---|
 | Une frontière, un territoire, une ville qui change | Dans les fichiers déjà en place, comme avant (état daté). Outils de `outils/chronologie/`. |
 | Un drapeau | `data/drapeaux/drapeaux.json` (en place depuis le 29/12/2026). |
-| Plaques, règles, ports, accidents, flux, prix… | Nouveau rangement, **à décider avec France 1945**. Proposition de Claude : `data/fiches/<pays>/<année>.json`. |
+| Textes, plaques, règles, ports, flux, faits à raconter… | `data/fiches/<pays>_<année>.json` (en place depuis le 30/12/2026, modèle : `france_1945.json`). |
+| Lettres de plaque par région | `data/plaques/`. |
+| Voies ferrées, gares, routes, canaux | `data/reseaux/`. |
 
-Le nouveau rangement sera fixé sur un seul exemple, France 1945, avant d'être utilisé ailleurs. **Ne pas inventer un autre format de son côté.**
+**Ne pas inventer un autre format de son côté.** Le validateur contrôle les fiches.
 
-## 6. Où on en est (29/12/2026)
+## 6. Où on en est (30/12/2026)
 
-- **France 1945** : Ether a livré trois points d'essai (ports, plaques, prix du fret), dans `01_lots/TEST_FICHE_FRANCE_1945/`. Guizmo lui a demandé les 38 points : **travail en cours, ne pas y toucher** avant `PRET_ether.md` ou le signal de Guizmo.
-- L'intégration de France 1945 est prévue dans la conversation **« bac à sable visuel »**.
+- **France 1945** : deux passages d'Ether, en ligne le 30/12/2026.
+- **Suite** : Espagne 1945, les deux passages en une seule fois, quand Guizmo la lance.
 - **La boucle automatique reste arrêtée.** On ne la relance que sur décision de Guizmo, après les premières fiches faites à la main.
 - Le site s'arrête au 31/12/1949. La suite des frontières (lot S1950-1959) attend une décision de Guizmo : lot à part, ou fiche par fiche.
 

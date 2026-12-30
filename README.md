@@ -38,7 +38,7 @@ Dans `app/` : `npm install` (la première fois), puis `npm run dev`. Contrôle d
 
 ## Licence et citation
 
-- **Données et textes** (`data/`, `docs/`, `gabarits/`) : **CC BY 4.0**, réutilisables librement, y compris en classe, **à condition de citer** « Atlas Eurasie — Guizmo et contributeurs ». Détails : `LICENCE_DONNEES.md`.
+- **Données et textes** (`data/`, `docs/`, `gabarits/`) : **CC BY 4.0**, réutilisables librement, y compris en classe, **à condition de citer** « Atlas Eurasie — Guizmo et contributeurs ». Détails : `LICENCE_DONNEES.md`. Exception : les textes rédigés des fiches (`data/fiches/`), réutilisables sur demande.
 - **Code** (`app/`, `outils/`) : **MIT**, voir `LICENSE`.
 - Les **données de tiers** gardent leur licence et leurs crédits : `docs/LICENCES_ET_ATTRIBUTIONS.md`.
 

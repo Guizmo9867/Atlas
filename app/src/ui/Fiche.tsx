@@ -3,6 +3,9 @@ import type { Corpus } from '../data/corpus'
 import { dateCourte, etatEstActif, libelleTrace, traceDuJour } from '../engine/temporal'
 import { LIBELLES } from '../theme/palettes'
 import { drapeauDuJour, svgDrapeau } from '../engine/drapeaux'
+import { ficheDe, lettresPlaque } from '../engine/fiches'
+import { Cadre, FicheSimple, Plaque } from './FicheSimple'
+import type { ReactNode } from 'react'
 
 const NOMS_PROPRIETES: Record<string, string> = {
   souverainete_id: 'Souveraineté', souverainete_revendiquee_par: 'Souveraineté revendiquée par', controle_id: 'Contrôle effectif', administration_id: 'Administration civile', alignement_id: 'Alignement',
@@ -97,10 +100,31 @@ function Drapeau({ id, date }: { id: string; date: string }) {
   )
 }
 
-export default function Fiche({ selection, date, corpus, masques = [], onClose, onSelect }: {
-  selection: Selection; date: string; corpus: Corpus; masques?: string[]; onClose: () => void; onSelect: (s: Selection) => void
+const ROLES: Record<string, string> = {
+  rail: 'trains', industrie: 'industrie', administration: 'administration', port_maritime: 'port de mer', port_fluvial: 'port sur le fleuve', capitale: 'capitale', frontalier: 'ville frontière',
+  militaire: 'armée', aviation: 'aviation', charbon: 'charbon', base_navale: 'base navale', ferry: 'ferry', siderurgie: 'acier', construction_navale: 'chantiers navals', minerai: 'minerai',
+  navigation_cotiere: 'navigation côtière', detroit: 'détroit', peche: 'pêche', transatlantique: 'lignes vers l’Amérique', base_sous_marine: 'base sous-marine', quartier_general: 'quartier général',
+}
+const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
+const nomme = (v?: string) => (v ? LIBELLES[v] ?? majuscule(v.replace(/_/g, ' ')) : '')
+
+export default function Fiche({ selection, date, corpus, masques = [], onClose, onSelect, onRecit }: {
+  selection: Selection; date: string; corpus: Corpus; masques?: string[]; onClose: () => void; onSelect: (s: Selection, fiche?: string) => void; onRecit: (id: string) => void
 }) {
   if (!selection) return null
+  const jour = new Date(`${date}T00:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/^1 /, '1er ')
+  const trouvee = ficheDe(selection, date)
+  const petitDrapeau = (id: string) => { const d = drapeauDuJour(id, date); return d ? <i className="fs-drapeau" dangerouslySetInnerHTML={{ __html: svgDrapeau(d) }} /> : null }
+  const simple = (technique?: ReactNode, drapeau?: ReactNode) => trouvee && <FicheSimple key={trouvee.id} trouvee={trouvee} date={date} dateTexte={jour} drapeau={drapeau} technique={technique && <details className="fs-technique"><summary>Détails techniques</summary>{technique}</details>} onClose={onClose} onSelect={onSelect} onRecit={onRecit} />
+
+  if (selection.kind === 'fiche') return simple() ?? null
+  if (selection.kind === 'rail') return (
+    <Cadre type={selection.quoi === 'gare' ? 'Gare' : 'Voie ferrée'} titre={selection.quoi === 'gare' ? 'Une gare en service' : 'Une voie ferrée en service'} date={jour} onClose={onClose}
+      infos={[['Ouverte', `Vers ${selection.du}`], ['Fermée', selection.au > 2100 ? 'Pas de fermeture connue' : `Vers ${selection.au}`]]}>
+      <details><summary>Ce qu’on ne sait pas encore</summary><ul><li>{selection.quoi === 'gare' ? 'Le nom de cette gare.' : 'Le nom de la ligne.'}</li><li>Si elle était coupée ou abîmée par la guerre à cette date.</li></ul></details>
+      <details><summary>D’où ça vient</summary><p><a href="https://doi.org/10.5281/zenodo.19572031" target="_blank" rel="noreferrer">French Historical GIS, 1700-2020</a> : A. Litvine, I. Séguy, T. Thévenin et leur équipe (2026), CC BY 4.0. Les dates sont données à l’année près.</p></details>
+    </Cadre>
+  )
   const entiteParId = (id: string) => corpus.entites.find((e) => e.entite_id === id)
   const evenementParId = (id: string) => corpus.evenements.find((e) => e.id === id)
 
@@ -145,11 +169,7 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
       const etat = e?.etats.find((x) => etatEstActif(x, date))
       return { id, e, etat, nom: etat?.proprietes?.nom ?? e?.nom_court ?? e?.nom ?? id }
     })
-    return (
-      <aside className="fiche">
-        <button className="fermer" onClick={onClose} aria-label="Fermer">✕</button>
-        <div className="surtitre">{cotes.length > 1 ? 'Frontière d’État' : 'Limite de territoire'}</div>
-        <h2>{cotes.map((c) => c.nom).join(' / ')}</h2>
+    const technique = <>
         <p className="muet">{cotes.length > 1
           ? 'Ce trait est le bord commun des territoires ci-dessous, à la date affichée. Il vient de leurs tracés : voici d’où vient chacun.'
           : 'Ce trait est le bord de ce territoire. De l’autre côté, le territoire voisin n’est pas encore dessiné dans l’Atlas à cette date (pas encore de tracé sourcé).'}</p>
@@ -164,18 +184,20 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
               : <p className="muet">Pas de tracé enregistré.</p>}
           </div>
         ))}
-      </aside>
+    </>
+    if (trouvee) return simple(technique)
+    return (
+      <Cadre type={cotes.length > 1 ? 'Frontière' : 'Limite'} titre={cotes.map((c) => c.nom).join(' – ')} date={jour} onClose={onClose}
+        infos={cotes.map((c, i): [string, ReactNode] => [i ? 'Et' : 'Entre', <button className="lien" onClick={() => onSelect({ kind: 'entite', id: c.id })}>{c.nom}</button>])}>
+        <details><summary>D’où ça vient</summary>{technique}</details>
+      </Cadre>
     )
   }
 
   const ent = entiteParId(selection.id)
   if (!ent) return null
   const actif = ent.etats.find((e) => etatEstActif(e, date))
-  return (
-    <aside className="fiche">
-      <button className="fermer" onClick={onClose} aria-label="Fermer">✕</button>
-      <div className="surtitre">Entité · {ent.type_entite}</div>
-      <h2>{actif?.proprietes?.nom ?? ent.nom}</h2>
+  const technique = <>
       {actif?.proprietes?.nom && actif.proprietes.nom !== ent.nom ? <div className="meta">aujourd’hui : {ent.nom}</div> : null}
       {ent.aliases?.length ? <div className="meta">aussi : {ent.aliases.join(' · ')}</div> : null}
       <div className="meta"><code>{ent.entite_id}</code></div>
@@ -200,6 +222,41 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
           </li>
         ))}
       </ol>
-    </aside>
+  </>
+  const drapeau = petitDrapeau(ent.entite_id)
+  if (trouvee) return simple(technique, drapeau)
+  // Pas encore de fiche écrite : la même forme, remplie avec ce que l'Atlas sait déjà
+  const p = (actif?.proprietes ?? {}) as Record<string, unknown>
+  const texte = (k: string) => (typeof p[k] === 'string' ? (p[k] as string) : '')
+  const parent = texte('parent_id') ? entiteParId(texte('parent_id')) : undefined
+  const infos: [string, ReactNode][] = []
+  let type = 'Lieu'
+  if (ent.type_entite === 'ville') {
+    type = 'Ville'
+    const pays = corpus.entites.find((e) => e.type_entite === 'territoire' && !e.etats.some((x) => x.proprietes?.parent_id) && e.etats.some((x) => etatEstActif(x, date) && x.proprietes?.souverainete_id === texte('souverainete_id')))
+    if (texte('souverainete_id')) infos.push(['Pays', pays ? <button className="lien" onClick={() => onSelect({ kind: 'entite', id: pays.entite_id })}>{pays.nom_court ?? pays.nom}</button> : nomme(texte('souverainete_id'))])
+    if (texte('controle_id') && texte('controle_id') !== texte('souverainete_id')) infos.push(['Tenue par', nomme(texte('controle_id'))])
+    const roles = Array.isArray(p.roles) ? (p.roles as string[]) : []
+    if (roles.length) infos.push(['Rôle', majuscule(roles.map((r) => ROLES[r] ?? r.replace(/_/g, ' ')).join(', '))])
+  } else if (ent.type_entite === 'subdivision') {
+    type = Number(p.niveau) === 2 ? 'Découpage local' : 'Région'
+    const l = lettresPlaque(ent.entite_id, date)
+    if (l.length) { type = 'Département'; infos.push(['Plaque', <Plaque avant="2748" lettres={l[0]} apres="2" note={`${l[0]} veut dire ${ent.nom}. 2748 est un numéro inventé.`} />]) }
+    if (parent) infos.push(['Fait partie de', <button className="lien" onClick={() => onSelect({ kind: 'entite', id: parent.entite_id })}>{parent.nom_court ?? parent.nom}</button>])
+    const chef = p.chef_lieu_propose as { nom?: string } | undefined
+    if (chef?.nom || texte('chef_lieu_nom')) infos.push(['Ville principale', texte('chef_lieu_nom') || chef?.nom])
+  } else if (ent.type_entite === 'territoire') {
+    type = parent ? 'Zone' : 'Pays'
+    if (parent) infos.push(['Fait partie de', <button className="lien" onClick={() => onSelect({ kind: 'entite', id: parent.entite_id })}>{parent.nom_court ?? parent.nom}</button>])
+    const capitale = !parent && corpus.entites.find((e) => e.entite_id.startsWith(`ville-${ent.entite_id.split('-')[1]}-`) && e.etats.some((x) => etatEstActif(x, date) && x.proprietes?.capitale === 'nationale'))
+    if (capitale) infos.push(['Capitale', <button className="lien" onClick={() => onSelect({ kind: 'entite', id: capitale.entite_id })}>{capitale.nom}</button>])
+    if (texte('controle_id') && texte('controle_id') !== texte('souverainete_id')) infos.push(['Qui commande', nomme(texte('controle_id'))])
+    if (texte('alignement_id') && date < '1945-09-02') infos.push(['Dans la guerre', nomme(texte('alignement_id'))])
+  } else if (ent.type_entite === 'ligne_front') type = 'Ligne de front'
+  return (
+    <Cadre type={type} titre={actif?.proprietes?.nom ?? ent.nom} date={jour} infos={infos.slice(0, 3)} drapeau={drapeau} onClose={onClose}>
+      <p className="fs-petit">L’histoire de ce lieu n’est pas encore écrite dans l’Atlas.</p>
+      <details><summary>D’où ça vient</summary>{technique}</details>
+    </Cadre>
   )
 }

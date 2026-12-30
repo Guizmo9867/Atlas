@@ -80,4 +80,8 @@ export type Selection =
   | { kind: 'evenement'; id: string }
   /** Une frontière entre deux territoires (ou plus) : le bord commun de leurs tracés */
   | { kind: 'limite'; ids: string[] }
+  /** Une chose qui n'existe que dans les fiches : un fait, un thème, un poste de passage… (data/fiches/) */
+  | { kind: 'fiche'; id: string }
+  /** Une voie ferrée ou une gare : années de début et de fin */
+  | { kind: 'rail'; quoi: 'voie' | 'gare'; du: number; au: number }
   | null

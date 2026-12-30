@@ -2,6 +2,17 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-30 (nouvelles fiches sur le site, France 1945, voies ferrées)
+
+- **Nouvelle forme de fiche sur le site** : une chose cliquée = sa propre fiche, qui ne parle que d'elle (type, nom, date, une phrase, trois infos, boutons, « Voir aussi », « Ce qu'on ne sait pas encore », « D'où ça vient »). L'ancienne fiche technique est repliée dans « D'où ça vient ». Les lieux pas encore écrits gardent la même forme, avec ce que l'Atlas sait déjà. *(Guizmo, fait par Claude)*
+- **France 1945 en place** (`data/fiches/france_1945.json`) d'après les deux passages d'Ether : la France, 9 thèmes, 90 départements, villes, ports, passages, 6 frontières, 6 faits. Pas de troisième passage. Rien de ce qu'Ether marque « bloque » n'est affiché comme un fait. *(Guizmo + Claude)*
+- **Format retenu pour les fiches** : `data/fiches/<pays>_<année>.json`, textes datés au jour (`[à partir de cette date, texte]`), contrôlés par le validateur. *(Claude)*
+- **Clics** : nom de ville dans un cadre léger = la ville ; point rouge = le fait du mois, un peu décalé pour ne pas cacher la ville ; ailleurs, le pays de loin, la région puis le département de près. *(Guizmo)*
+- **« Raconte-moi »** : la carte se déplace, la route s'éclaire, une source à chaque étape. Un trajet non connu dans le détail est annoncé comme une direction. *(Guizmo)*
+- **Lettres de plaque sous le nom des départements**, jusqu'à la réforme du 1er avril 1950. *(Guizmo)*
+- **Voies ferrées et gares de France, 1945-1949** : données de chercheurs (CC BY 4.0), datées à l'année. Les coupures de la guerre n'y figurent pas. *(demande de Guizmo, trouvées et intégrées par Claude)*
+- **Licence** : les textes des fiches ne sont pas en CC BY pour l'instant (réutilisation sur demande), en attendant la règle de Guizmo sur la vitrine et la partie payante. *(choix prudent de Claude, à confirmer par Guizmo)*
+
 ## 2026-12-29 (soir : drapeaux sur le site, nouveau ratissage)
 
 - **Petit drapeau devant le nom des pays** : 55 % de transparence, hauteur de la première lettre, nom dans un cadre léger qui se clique. Chaque drapeau a ses dates et ses sources (`data/drapeaux/drapeaux.json`), visibles dans la fiche du pays. S'il n'y a pas la place, le nom rétrécit un peu, puis le drapeau s'efface : il ne fait jamais disparaître un nom. *(Guizmo, fait par Claude)*

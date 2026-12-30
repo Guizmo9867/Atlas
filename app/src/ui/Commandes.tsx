@@ -29,6 +29,8 @@ const CALQUES: { cle: keyof Calques | null; nom: string; aide?: string }[] = [
   { cle: 'villes', nom: 'Villes', aide: 'capitales, puis grandes villes en zoomant' },
   { cle: 'decoupage', nom: 'Découpage administratif', aide: 'régions, puis départements en zoomant' },
   { cle: 'eaux', nom: 'Mers, lacs et fleuves', aide: 'leurs noms (Natural Earth)' },
+  { cle: 'faits', nom: 'Faits et lieux des fiches', aide: 'points rouges : un fait du mois' },
+  { cle: 'rail', nom: 'Voies ferrées et gares', aide: 'France, en zoomant' },
   { cle: 'ponts', nom: 'Ponts' },
   { cle: 'evenements', nom: 'Pastilles d’événements' },
   { cle: 'parcours', nom: 'Parcours', aide: 'routes suivies' },
@@ -203,6 +205,7 @@ const TRAITS: { nom: string; aide?: string; svg: string }[] = [
     svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#3d372f" stroke-width="1.3" stroke-dasharray="7 4"/>' },
   { nom: 'Région', aide: 'échelon 1, dès le zoom régional', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#8a8377" stroke-width="1.1"/>' },
   { nom: 'Département', aide: 'échelon 2, de plus près', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#9c968a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4"/>' },
+  { nom: 'Voie ferrée', aide: 'France, en zoomant ; les gares de plus près', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#4b4f5a" stroke-width="1.6"/><path d="M8 4v8M16 4v8M24 4v8M32 4v8M40 4v8" stroke="#4b4f5a" stroke-width="1.2"/>' },
   { nom: 'Côte', svg: '<line x1="2" y1="8" x2="42" y2="8" stroke="#5b5448" stroke-width="0.8"/>' },
 ]
 export function Legende() {

@@ -7,6 +7,9 @@ import { pointRepresentatif } from '../engine/features'
 import type { Selection } from '../types'
 import { LIBELLES } from '../theme/palettes'
 import { allure, drapeauDuJour, svgDrapeau } from '../engine/drapeaux'
+import { lettresPlaque, pointsDuJour, type Etape } from '../engine/fiches'
+import urlRail from '../../../data/reseaux/rail_fr.geojson?url'
+import urlGares from '../../../data/reseaux/gares_fr.geojson?url'
 import { espaceLibre, largeurNom, largeurSousTitre, largeurVille, placerEtiquettes, type Obstacle, type Place } from './etiquettes'
 
 export interface Calques {
@@ -20,8 +23,15 @@ export interface Calques {
   decoupage: boolean
   /** Noms des mers, grands lacs et grands fleuves (Natural Earth) */
   eaux: boolean
+  /** Faits du mois (points rouges) et lieux qui n'existent que dans les fiches */
+  faits: boolean
+  /** Voies ferrées et gares (France, 1945-1949) */
+  rail: boolean
   reperesModernes: boolean
 }
+/** Où emmener la carte : un cadre [longitude, latitude, largeur en degrés], ou ce qui est sélectionné */
+export interface Vue { cadre?: number[]; selection?: Selection; point?: number[] }
+const ZOOM_RAIL = 6, ZOOM_GARES = 9
 
 // Point de départ du nom pour les pays immenses (sinon le nom tombe en Sibérie ou dans une république fédérée).
 // Un peu à l'est de Moscou, pour ne pas couvrir le nom de la ville.
@@ -53,11 +63,13 @@ const GROUPES: Record<keyof Calques, string[]> = {
   parcours: PROFONDEURS.map((p) => `parcours-${p}`),
   villes: IMPORTANCES.map((i) => `villes-${i}`),
   decoupage: ECHELONS.flatMap((n) => [`subdivisions-zone-${n}`, `subdivisions-${n}`]),
+  faits: [], // éléments HTML (voir placerFaits)
+  rail: ['rail-trait', 'rail-traverses', 'rail-clic', 'gares'],
   reperesModernes: ['osm'],
   eaux: [], // noms en HTML (voir nomsEaux)
 }
 // Ordre = priorité au clic. Les traits (fronts, frontières, bords de zones) passent avant les aplats (demande de Guizmo, 25/12/2026).
-const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
+const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'gares', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'rail-clic', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
 
 interface Props {
   emprise: [number, number, number, number]
@@ -68,15 +80,20 @@ interface Props {
   onZoom: (z: number) => void
   /** Date affichée (pour l'eau d'époque : mer d'Aral d'avant l'assèchement…) */
   date?: string
+  vue?: Vue | null
+  /** Étape du récit en cours : route éclairée et lieux entourés */
+  etape?: Etape | null
 }
 
-export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date }: Props) {
+export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, vue, etape }: Props) {
   const conteneur = useRef<HTMLDivElement>(null)
   const dateRef = useRef(date)
   dateRef.current = date
   const carte = useRef<maplibregl.Map | null>(null)
   const prete = useRef(false)
   const etiquettes = useRef<maplibregl.Marker[]>([])
+  const faits = useRef<maplibregl.Marker[]>([])
+  const reperes = useRef<maplibregl.Marker[]>([])
   const places = useRef<Place[]>([])
   const obstacles = useRef<Obstacle[]>([])
   const derniers = useRef({ couches, calques, selection, onSelect, onZoom })
@@ -116,6 +133,9 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           parcours: { type: 'geojson', data: VIDE },
           villes: { type: 'geojson', data: VIDE },
           subdivisions: { type: 'geojson', data: VIDE },
+          rail: { type: 'geojson', data: VIDE, attribution: '<a href="https://doi.org/10.5281/zenodo.19572031" target="_blank">Rail : Litvine, Séguy, Thévenin et al.</a> (CC BY 4.0)' },
+          gares: { type: 'geojson', data: VIDE },
+          recit: { type: 'geojson', data: VIDE },
         },
         layers: [
           { id: 'mer', type: 'background', paint: { 'background-color': '#c6d6dd' } },
@@ -150,6 +170,12 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           { id: 'subdivisions-1', type: 'line', source: 'subdivisions', minzoom: ZOOM_SUBDIVISIONS[1], filter: ['==', ['get', 'echelon'], 1],
             layout: { 'line-join': 'round' },
             paint: { 'line-color': '#8a8377', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 9, 1.2] as unknown as number } },
+          // Voies ferrées (France) : trait fin et traverses, sous les frontières
+          { id: 'rail-trait', type: 'line', source: 'rail', minzoom: ZOOM_RAIL, layout: { 'line-join': 'round' },
+            paint: { 'line-color': '#4b4f5a', 'line-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.45, 8, 0.85] as unknown as number, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 9, 1.4, 12, 2] as unknown as number } },
+          { id: 'rail-traverses', type: 'line', source: 'rail', minzoom: 8, paint: { 'line-color': '#4b4f5a', 'line-opacity': 0.8, 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 3.5, 12, 7] as unknown as number, 'line-dasharray': [0.25, 1.6] } },
+          { id: 'rail-clic', type: 'line', source: 'rail', minzoom: 8, paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 9 } },
+          { id: 'gares', type: 'circle', source: 'gares', minzoom: ZOOM_GARES, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2, 12, 4.5] as unknown as number, 'circle-color': '#fffdf8', 'circle-stroke-color': '#4b4f5a', 'circle-stroke-width': 1.4 } },
           // Frontière d'État = gros trait foncé + liseré blanc, au-dessus du découpage ; puis on « gomme » les côtes
           // (le même trait sur tout le littoral serait trop lourd) et on redessine un trait de côte fin
           { id: 'etats-halo', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'profondeur'], 0], layout: { 'line-join': 'round' },
@@ -201,6 +227,9 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
               'circle-stroke-width': (i === 'A' ? 2 : 1.4) as number,
             },
           })),
+          // Récit : route éclairée
+          { id: 'recit-bord', type: 'line', source: 'recit', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#1a202b', 'line-width': 8 } },
+          { id: 'recit-trait', type: 'line', source: 'recit', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffc65c', 'line-width': 4.5 } },
           { id: 'selection-ligne', type: 'line', source: 'territoiresLignes', filter: ['==', ['get', 'entite_id'], ''],
             paint: { 'line-color': '#111', 'line-width': 3 } },
           { id: 'ponts', type: 'circle', source: 'ponts',
@@ -247,6 +276,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           if (!cote) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Limite de ${noms.get(voisins[0])} (voisin pas encore dessiné)` }
           continue
         }
+        if (f.layer.id === 'gares' || f.layer.id === 'rail-clic') { const quoi = f.layer.id === 'gares' ? 'gare' : 'voie'; return { selection: { kind: 'rail', quoi, du: Number(f.properties.du), au: Number(f.properties.au) } as Selection, titre: quoi === 'gare' ? 'Gare' : 'Voie ferrée' } }
         if (f.properties.id) return { selection: { kind: 'evenement', id: String(f.properties.id) } as Selection, titre: String(f.properties.titre ?? '') }
         const aplat = f.layer.id.startsWith('territoires-fond') || f.layer.id.startsWith('subdivisions-zone')
         const titre = f.layer.id === 'fronts-clic' ? `Ligne de front : ${f.properties.nom}` : f.layer.id === 'zones-clic' ? `Limite de zone : ${f.properties.nom_court ?? f.properties.nom}` : aplat ? '' : String(f.properties.nom ?? '')
@@ -272,12 +302,17 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       map.getContainer().classList.toggle('zoom-moyen', map.getZoom() < 5)
       map.getContainer().classList.toggle('zoom-regional', map.getZoom() < 6.5)
       map.getContainer().classList.toggle('zoom-local', map.getZoom() < 7.5)
+      map.getContainer().classList.toggle('zoom-pres', map.getZoom() >= 9)
     }
     map.on('zoom', majZoom)
     // noms des territoires : taille et visibilité recalculées au zoom (une fois par image au plus)
     let attente = 0
     map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []) }) })
     map.on('load', majZoom)
+    // Crédits repliés derrière le bouton ⓘ : ouverts, ils couvraient les fiches
+    map.on('load', () => map.getContainer().querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'))
+    // Le nom au survol ne reste pas affiché après la souris
+    map.on('mouseout', () => survol.remove())
     map.on('load', () => eauDuJour(map, dateRef.current))
     // Noms des mers, lacs et fleuves : posés une fois (ils ne dépendent pas de la date), visibles selon le zoom
     const nomsEaux: { el: HTMLElement; zoom: number }[] = []
@@ -296,11 +331,23 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       montrerEaux()
     })
     map.on('zoomend', montrerEaux)
+    // Le rail n'est chargé que quand on s'approche assez pour le voir
+    let railCharge = false
+    const chargerRail = () => {
+      if (railCharge || map.getZoom() < ZOOM_RAIL - 0.3 || !derniers.current.calques.rail) return
+      railCharge = true
+      ;(map.getSource('rail') as maplibregl.GeoJSONSource).setData(urlRail)
+      ;(map.getSource('gares') as maplibregl.GeoJSONSource).setData(urlGares)
+    }
+    map.on('zoomend', chargerRail)
+    map.on('load', chargerRail)
     map.on('load', () => {
       prete.current = true
       appliquer(map, derniers.current.couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s))
       visibilite(map, derniers.current.calques)
       placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : [])
+      placerFaits(map, faits, dateRef.current ?? '', derniers.current.calques.faits, (s) => derniers.current.onSelect(s))
+      railDuJour(map, dateRef.current)
       surligner(map, derniers.current.selection)
       derniers.current.onZoom(map.getZoom())
     })
@@ -321,7 +368,51 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     carte.current?.fitBounds(emprise, { padding: { top: 30, bottom: 140, left: 30, right: 30 }, duration: 800 })
   }, [emprise[0], emprise[1], emprise[2], emprise[3]])
   useEffect(() => { if (carte.current && prete.current) surligner(carte.current, selection) }, [selection])
-  useEffect(() => { if (carte.current && prete.current) eauDuJour(carte.current, date) }, [date])
+  useEffect(() => { if (carte.current && prete.current) { eauDuJour(carte.current, date); railDuJour(carte.current, date) } }, [date])
+  // Points des fiches : ils changent avec le mois
+  const mois = date?.slice(0, 7)
+  useEffect(() => {
+    if (carte.current && prete.current) placerFaits(carte.current, faits, dateRef.current ?? '', calques.faits, (s) => derniers.current.onSelect(s))
+  }, [mois, calques.faits])
+  useEffect(() => { for (const m of faits.current) m.getElement().classList.toggle('choisi', selection?.kind === 'fiche' && m.getElement().dataset.id === selection.id) }, [selection, mois])
+  // Vue demandée (récit, ou lien « Voir aussi »)
+  useEffect(() => {
+    const map = carte.current
+    if (!map || !vue) return
+    const tel = map.getContainer().clientWidth < 761
+    const padding = tel ? { top: 110, bottom: map.getContainer().clientHeight * 0.5, left: 20, right: 20 } : { top: 110, bottom: 100, left: 40, right: 470 }
+    const bords = (b: number[]) => map.fitBounds(b as [number, number, number, number], { padding, duration: 900, maxZoom: 10 })
+    if (vue.cadre) { const [x, y, l] = vue.cadre; bords([x - l / 2, y - l * 0.24, x + l / 2, y + l * 0.24]); return }
+    const s = vue.selection
+    let points: number[][] = vue.point ? [vue.point] : []
+    if (s?.kind === 'entite') {
+      const d = derniers.current.couches
+      const f = [...d.villes.features, ...d.subdivisions.features, ...d.territoires.features].find((x) => x.properties?.entite_id === s.id)
+      if (f) points = pointsDe(f.geometry)
+    } else if (s?.kind === 'limite') {
+      // bord commun : les sommets du premier territoire qui touchent la zone du second
+      const g = s.ids.map((id) => derniers.current.couches.territoires.features.find((x) => x.properties?.entite_id === id)).map((f) => (f ? pointsDe(f.geometry) : []))
+      const cle = (p: number[]) => `${p[0].toFixed(2)},${p[1].toFixed(2)}`, autres = new Set((g[1] ?? []).map(cle))
+      points = (g[0] ?? []).filter((p) => autres.has(cle(p)))
+    }
+    if (!points.length) return
+    const xs = points.map((p) => p[0]), ys = points.map((p) => p[1])
+    const min = (a: number[]) => a.reduce((m, v) => Math.min(m, v)), max = (a: number[]) => a.reduce((m, v) => Math.max(m, v))
+    const marge = points.length === 1 ? 0.9 : 0.05
+    bords([min(xs) - marge, min(ys) - marge * 0.6, max(xs) + marge, max(ys) + marge * 0.6])
+  }, [vue])
+  // Étape du récit : route éclairée, lieux entourés
+  useEffect(() => {
+    const map = carte.current
+    if (!map || !prete.current) return
+    ;(map.getSource('recit') as maplibregl.GeoJSONSource).setData(etape?.ligne ? { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: etape.ligne } } : VIDE)
+    reperes.current.forEach((m) => m.remove())
+    reperes.current = (etape?.lieux ?? []).map((l) => {
+      const el = document.createElement('div'); el.className = 'repere-recit'
+      const t = document.createElement('span'); t.textContent = l.nom; el.append(t)
+      return new maplibregl.Marker({ element: el }).setLngLat(l.point as [number, number]).addTo(map)
+    })
+  }, [etape])
 
   return <div ref={conteneur} className="carte" />
 }
@@ -381,8 +472,11 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const fort = document.createElement('strong')
     fort.textContent = nom
     el.append(fort)
+    // Lettres de la plaque à cette date, sous le nom du département (Guizmo, 29/12/2026)
+    const lettres = lettresPlaque(String(f.properties?.entite_id), date)[0] ?? ''
+    if (lettres) { const c = document.createElement('span'); c.className = 'code-plaque'; c.textContent = lettres; el.append(c) }
     const place = espaceLibre(f.geometry, pointRepresentatif(f.geometry as Polygon))
-    places.current.push({ el, ...place, largeur16: largeurNom(nom), largeurSous11: 0, profondeur: 0, parent: false,
+    places.current.push({ el, ...place, largeur16: largeurNom(nom), largeurSous11: lettres ? largeurSousTitre(lettres) + 8 : 0, profondeur: 0, parent: false,
       seuil: ZOOM_SUBDIVISIONS[n], tailleMaxi: TAILLE_MAX_SUBDIVISIONS[n] })
     return new maplibregl.Marker({ element: el }).setLngLat(place.point as [number, number]).addTo(map)
   }))
@@ -399,6 +493,8 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const span = document.createElement('span')
     span.textContent = nom
     el.append(span)
+    // Clic sur le nom de la ville = la ville (Guizmo, 30/12/2026) ; à côté, c'est le pays ou le département
+    rendreCliquable(span, () => choisir({ kind: 'entite', id: String(f.properties?.entite_id) }))
     const point = (f.geometry as GeoJSON.Point).coordinates
     obstacles.current.push({ point, largeur: largeurVille(nom, imp), seuil: ZOOM_VILLES[imp] ?? 6.5, el,
       rang: f.properties?.capitale ? 0 : 1 + 'ABCD'.indexOf(imp) })
@@ -415,6 +511,30 @@ function rendreCliquable(el: HTMLElement, action: () => void) {
     e.stopPropagation() // sinon la carte ouvrirait aussi ce qu'il y a dessous
     if (Math.hypot(e.clientX - x, e.clientY - y) < 6) action()
   })
+}
+
+const pointsDe = (g: GeoJSON.Geometry): number[][] =>
+  g.type === 'Point' ? [g.coordinates] : g.type === 'Polygon' ? g.coordinates.flat() : g.type === 'MultiPolygon' ? g.coordinates.flat(2) : g.type === 'LineString' ? g.coordinates : g.type === 'MultiLineString' ? g.coordinates.flat() : []
+
+/** Faits du mois (point rouge, un peu décalé pour ne pas cacher la ville) et lieux des fiches (postes de passage, villes sans fiche Atlas). */
+function placerFaits(map: maplibregl.Map, faits: React.MutableRefObject<maplibregl.Marker[]>, date: string, visibles: boolean, choisir: (s: Selection) => void) {
+  faits.current.forEach((m) => m.remove())
+  faits.current = !visibles ? [] : pointsDuJour(date).map((p) => {
+    const el = document.createElement('div')
+    el.className = `point-fiche point-${p.type === 'Fait' ? 'fait' : p.type === 'Passage' ? 'passage' : 'lieu'}`
+    el.dataset.id = p.id
+    el.append(document.createElement('i'))
+    const t = document.createElement('span'); t.textContent = p.nom; el.append(t)
+    el.title = p.nom
+    rendreCliquable(el, () => choisir({ kind: 'fiche', id: p.id }))
+    return new maplibregl.Marker({ element: el, offset: (p.decalage ?? [0, 0]) as [number, number] }).setLngLat(p.point).addTo(map)
+  })
+}
+
+/** Rail : seulement ce qui est en service cette année-là (la source donne des années) */
+function railDuJour(map: maplibregl.Map, date = '1945-01-01') {
+  const a = Number(date.slice(0, 4)), f = ['all', ['<=', ['get', 'du'], a], ['>=', ['get', 'au'], a]] as maplibregl.FilterSpecification
+  for (const id of ['rail-trait', 'rail-traverses', 'rail-clic', 'gares']) map.setFilter(id, f)
 }
 
 /** Eau d'époque : un lac disparu depuis (ex. la grande mer d'Aral) n'est montré qu'entre ses dates « du » et « au » (fin exclusive). */

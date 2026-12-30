@@ -14,6 +14,8 @@ interface Props {
   marques: Marque[]
   onChange: (d: string) => void
   titre?: string
+  /** Pendant un récit, la règle suit la date reçue et ne renvoie rien à la carte. */
+  pilote?: boolean
 }
 
 const MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
@@ -30,7 +32,7 @@ const iso = (d: Date) => d.toISOString().slice(0, 10)
 const parse = (s: string) => new Date(`${s}T00:00:00Z`)
 const jourLisible = (s: string) => { const d = parse(s); return `${d.getUTCDate() === 1 ? '1er' : d.getUTCDate()} ${MOIS_LONG[d.getUTCMonth()]} ${d.getUTCFullYear()}` }
 
-export default function RegleTemps({ date, debut, fin, marques, onChange, titre }: Props) {
+export default function RegleTemps({ date, debut, fin, marques, onChange, titre, pilote = false }: Props) {
   const regleRef = useRef<HTMLDivElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const total = ecartJours(debut, fin)
@@ -40,11 +42,13 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre 
   const [vitesse, setVitesse] = useState('')
   const [ouvert, setOuvert] = useState(false)
   const rappel = useRef(onChange); rappel.current = onChange
+  const piloteRef = useRef(pilote); piloteRef.current = pilote
   const marquesRef = useRef(marques); marquesRef.current = marques
 
   // Date changée de l'extérieur (sélecteur, fiche…) → la règle y va.
   useEffect(() => {
     const e = etat.current, i = ecartJours(debut, date)
+    if (piloteRef.current) { e.elan = 0; e.pos = e.cible = e.emis = Math.min(total, Math.max(0, i)); return }
     if (i !== e.emis) { e.elan = 0; e.cible = Math.min(total, Math.max(0, i)); e.emis = i }
   }, [date, debut, total])
 
@@ -122,7 +126,7 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre 
       if (s !== dernierAffiche) { dernierAffiche = s; setAffiche(s) }
       // la carte suit : au plus toutes les 80 ms pendant un défilement, et toujours à l'arrêt
       const maintenant = performance.now(), auRepos = e.elan === 0 && !tirRef.current && e.pos === e.cible
-      if (i !== e.emis && (auRepos || maintenant - e.emisA > 80)) { e.emis = i; e.emisA = maintenant; rappel.current(ajouterJours(debut, i)) }
+      if (!piloteRef.current && i !== e.emis && (auRepos || maintenant - e.emisA > 80)) { e.emis = i; e.emisA = maintenant; rappel.current(ajouterJours(debut, i)) }
       const v = Math.abs(e.elan) < 0.3 ? '' : `${e.elan > 0 ? '▶▶' : '◀◀'} ${e.coups <= 2 ? 'jours' : e.coups <= 5 ? 'mois' : 'années'}`
       if (v !== derniereVitesse) { derniereVitesse = v; setVitesse(v) }
       raf = requestAnimationFrame(boucle)

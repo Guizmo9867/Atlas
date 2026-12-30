@@ -14,6 +14,7 @@ et d'indiquer si vous avez modifié quelque chose.
 
 ## Ce que cette licence ne couvre pas
 
+- Les **textes rédigés des fiches** (`data/fiches/`) : lecture libre sur le site, réutilisation sur demande pour l'instant. Voir `data/fiches/LICENCE.md`.
 - Les **données de tiers** gardent leur propre licence et leurs propres obligations de crédit (OpenHistoricalMap, Natural Earth, Kartverket, GURS, OCHA…) : voir `docs/LICENCES_ET_ATTRIBUTIONS.md` et la propriété `licences_segments` de chaque fichier de géométrie. Les crédits correspondants doivent être conservés.
 - Les données issues d'**OpenStreetMap**, si elles sont ajoutées, seront rangées à part dans `data/osm/` sous licence **ODbL** (© OpenStreetMap contributors).
 - Les **documents historiques cités** (archives, livres, articles) restent la propriété de leurs auteurs : l'Atlas n'en reproduit que de courts extraits, avec leur référence.
