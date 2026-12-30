@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-30 (nuit : Espagne et Portugal 1945 sur le site)
+
+- **Espagne 1945** (136 fiches) et **Portugal 1945** (67 fiches) intégrés d'après les livraisons d'Ether `ESPAGNE_1945` et `PORTUGAL_1945` : pays avec récit, thèmes, villes, passages, frontières, faits. Les points « bloque » ne sont pas affichés (par exemple les morts sur la route en Espagne, le port de Lisbonne). *(Guizmo, fait par Claude)*
+- **Plaques** : lettres des 50 provinces espagnoles et des zones portugaises, écrites à côté de la ville principale, car ces découpages n'ont pas encore de contour. *(règle de Guizmo du 29/12)*
+- **Une fiche peut mener chez le voisin** (Irún vers Hendaye, Badajoz vers Elvas). Le contrôle des liens vaut maintenant pour tous les pays de la même année.
+- **France – Espagne** : l'accord de Canfranc est remis au 14 décembre 1945 (il apparaissait dès le 1er).
+- Les fiches s'écrivent dans `outils/fiches/<pays>_<année>.mjs`. Pas encore sur la carte : routes, voies ferrées et aérodromes des deux pays ; pas de contour pour les provinces et les districts.
+
 ## 2026-12-30 (soir : fin des régions de 1945)
 
 - **Les 18 régions quittent la carte le 1er avril 1946** : loi du 26 mars 1946, crédits limités au 31 mars, dissolution de Montpellier attestée ce jour-là. Elles ne sont pas remplacées : les pouvoirs passent aux préfets des départements (décret du 30 avril 1946). Les « igames » de 1948 coordonnent des groupes de départements, ce ne sont pas des régions. Après cette date, un département fait partie de la France directement. *(Guizmo, fait par Claude)*

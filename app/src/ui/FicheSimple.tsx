@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import type { Selection } from '../types'
-import { selectionDe, texteDuJour, type FicheTrouvee, type LignePlaque } from '../engine/fiches'
+import { ficheParId, selectionDe, texteDuJour, type FicheTrouvee, type LignePlaque } from '../engine/fiches'
 
 /** Forme commune à toutes les fiches : nom et date, une phrase, trois infos, des boutons, des liens, puis le détail replié. */
 export function Cadre({ type, titre, date, phrase, infos, drapeau, onClose, children }: {
@@ -20,7 +20,7 @@ export function Cadre({ type, titre, date, phrase, infos, drapeau, onClose, chil
 }
 
 export function Plaque({ avant, lettres, apres, note, fond = 'noir' }: { avant: string; lettres: string; apres: string; note?: string; fond?: string }) {
-  const colle = /^\d$/.test(apres)
+  const colle = /^(\d$|-)/.test(apres)
   return <><span className={`plaque plaque-${fond}`}>{avant && `${avant} `}<b>{lettres}</b>{colle ? apres : apres && ` ${apres}`}</span>{note && <small>{note}</small>}</>
 }
 
@@ -39,12 +39,12 @@ export function FicheSimple({ trouvee, date, dateTexte, drapeau, technique, onCl
 }) {
   const { id, fiche: f, lot } = trouvee
   const [compare, setCompare] = useState(false)
-  const bouton = (k: string) => lot.fiches[k] && <button key={k} onClick={() => onSelect(selectionDe({ id: k, fiche: lot.fiches[k] }), k)}>{lot.fiches[k].nom}</button>
+  const bouton = (k: string) => { const x = ficheParId(k, date, lot); return x && <button key={k} onClick={() => onSelect(selectionDe({ id: k, fiche: x }), k)}>{x.nom}</button> }
   // Une info peut ouvrir d'autres fiches (ville principale, région, départements) ; le texte n'est pas répété s'il est déjà le nom du lien
   const infos = f.infos.map(([a, v]) => {
     const t = texteDuJour(v, date), ids = f.liens?.[a] ?? []
     if (!t || !ids.length) return [a, t] as [string, ReactNode]
-    return [a, <>{lot.fiches[ids[0]]?.nom !== t && <span>{t}</span>}<span className="fs-liens">{ids.map(bouton)}</span></>] as [string, ReactNode]
+    return [a, <>{ficheParId(ids[0], date, lot)?.nom !== t && <span>{t}</span>}<span className="fs-liens">{ids.map(bouton)}</span></>] as [string, ReactNode]
   }).filter(([, t]) => t)
   if (f.plaque) infos.unshift(['Plaque', <Plaque {...f.plaque} />])
   return (

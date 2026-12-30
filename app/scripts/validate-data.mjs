@@ -191,6 +191,8 @@ for (const f of fichiers) {
 
 // --- 3 ter. Fiches par pays et par année (data/fiches/*.json) et lettres de plaques (data/plaques/*.json) ---
 const RE_JOUR = /^\d{4}-\d{2}-\d{2}$/
+const toutesFiches = new Map() // identifiant court -> fichier : unique d'un pays à l'autre, car « Voir aussi » peut mener chez un voisin
+for (const f of fichiers) if (f.json.format === 'fiches-annee-1') for (const id of Object.keys(f.json.fiches)) { if (toutesFiches.has(`${f.json.du} ${id}`)) err(f.nom, `fiche ${id} : identifiant déjà utilisé dans ${toutesFiches.get(`${f.json.du} ${id}`)}`); toutesFiches.set(`${f.json.du} ${id}`, f.nom) }
 for (const f of fichiers) {
   if (f.json.format === 'fiches-annee-1') {
     const { fiches, sources, du, au } = f.json
@@ -198,7 +200,7 @@ for (const f of fichiers) {
     for (const [id, x] of Object.entries(fiches)) {
       for (const e of [x.entite_id, ...(x.paire ?? [])]) if (e && !entites.has(e)) err(f.nom, `fiche ${id} : entité « ${e} » introuvable`)
       dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v)
-      for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!fiches[k]) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
+      for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!toutesFiches.has(`${du} ${k}`)) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
       for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
       if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)
       for (const r of x.recit ?? []) if (!RE_JOUR.test(r.date) || !r.sources.length) err(f.nom, `fiche ${id} : étape « ${r.titre} » sans date ou sans source`)

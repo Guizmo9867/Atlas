@@ -506,10 +506,13 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const span = document.createElement('span')
     span.textContent = nom
     el.append(span)
+    // Lettres de la plaque à côté de la ville principale, quand sa province n'a pas de contour (règle de Guizmo, 29/12/2026)
+    const lettres = lettresPlaque(String(f.properties?.entite_id), date)[0] ?? ''
+    if (lettres) { const c = document.createElement('small'); c.className = 'code-plaque'; c.textContent = lettres; span.append(c) }
     // Clic sur le nom de la ville = la ville (Guizmo, 30/12/2026) ; à côté, c'est le pays ou le département
     rendreCliquable(span, () => choisir({ kind: 'entite', id: String(f.properties?.entite_id) }))
     const point = (f.geometry as GeoJSON.Point).coordinates
-    obstacles.current.push({ point, largeur: largeurVille(nom, imp), seuil: ZOOM_VILLES[imp] ?? 6.5, el,
+    obstacles.current.push({ point, largeur: largeurVille(nom, imp) + (lettres ? 16 + lettres.length * 7 : 0), seuil: ZOOM_VILLES[imp] ?? 6.5, el,
       rang: f.properties?.capitale ? 0 : 1 + 'ABCD'.indexOf(imp) })
     return new maplibregl.Marker({ element: el, anchor: 'left', offset: [7, 0] }).setLngLat(point as [number, number]).addTo(map)
   }))
