@@ -126,6 +126,15 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
     </Cadre>
   )
   const entiteParId = (id: string) => corpus.entites.find((e) => e.entite_id === id)
+  // De quoi ça fait partie à la date affichée : si l'échelon du dessus a disparu (régions de France après mars 1946), on remonte d'un cran
+  const parentEnVigueur = (id?: string | null): Entite | undefined => {
+    for (let n = 0; id && n < 6; n++) {
+      const e = entiteParId(id)
+      if (!e || e.etats.some((x) => etatEstActif(x, date))) return e
+      id = e.etats[e.etats.length - 1]?.proprietes?.parent_id
+    }
+    return undefined
+  }
   const evenementParId = (id: string) => corpus.evenements.find((e) => e.id === id)
 
   if (selection.kind === 'evenement') {
@@ -191,7 +200,7 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
       const cote = (id: string, nom: string) => <button key={id} className="lien" onClick={() => onSelect({ kind: 'entite', id })}>{nom}</button>
       const plaques = cotes.map((c) => lettresPlaque(c.id, date)[0])
       const departements = plaques.every(Boolean)
-      const regions = [...new Set(cotes.map((c) => c.etat?.proprietes?.parent_id ?? ''))].map((id) => entiteParId(id)).filter((e) => e?.type_entite === 'subdivision')
+      const regions = [...new Set(cotes.map((c) => parentEnVigueur(c.etat?.proprietes?.parent_id)))].filter((e) => e?.type_entite === 'subdivision')
       const echelon1 = cotes.every((c) => Number((c.etat?.proprietes as Record<string, unknown> | undefined)?.niveau) === 1)
       const infos = cotes.map((c, i): [string, ReactNode] => [i ? 'Et' : 'Entre', <>{cote(c.id, c.e?.nom_court ?? c.nom)}{departements && <> · plaque <b>{plaques[i]}</b></>}</>])
       if (departements && regions.length) infos.push([regions.length > 1 ? 'Régions' : 'Région', <span className="fs-liens">{regions.map((e) => cote(e!.entite_id, e!.nom_court ?? e!.nom))}</span>])
@@ -244,7 +253,7 @@ export default function Fiche({ selection, date, corpus, masques = [], onClose, 
   // Pas encore de fiche écrite : la même forme, remplie avec ce que l'Atlas sait déjà
   const p = (actif?.proprietes ?? {}) as Record<string, unknown>
   const texte = (k: string) => (typeof p[k] === 'string' ? (p[k] as string) : '')
-  const parent = texte('parent_id') ? entiteParId(texte('parent_id')) : undefined
+  const parent = parentEnVigueur(texte('parent_id'))
   const infos: [string, ReactNode][] = []
   let type = 'Lieu'
   if (ent.type_entite === 'ville') {

@@ -2,6 +2,11 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-30 (soir : fin des régions de 1945)
+
+- **Les 18 régions quittent la carte le 1er avril 1946** : loi du 26 mars 1946, crédits limités au 31 mars, dissolution de Montpellier attestée ce jour-là. Elles ne sont pas remplacées : les pouvoirs passent aux préfets des départements (décret du 30 avril 1946). Les « igames » de 1948 coordonnent des groupes de départements, ce ne sont pas des régions. Après cette date, un département fait partie de la France directement. *(Guizmo, fait par Claude)*
+- **Liste exacte des départements par région** : demandée à Ether, après l'Espagne (`docs/pour_ether/2026-12-30_regions_france_1945.md`). *(Guizmo)*
+
 ## 2026-12-30 (après-midi : régions et limites cliquables)
 
 - **Une fiche pour chacune des 18 régions de 1945** (commissariats régionaux de la République) : ville principale, départements à ouvrir d'un clic, durée. Nom de la région dans un cadre pointillé, cliquable même de près. La fiche d'un département ouvre celle de sa région. *(Guizmo, fait par Claude)*
