@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-30 (nuit : trois régions de plus)
+
+- **Angers, Orléans et Poitiers ont leur liste complète et leur contour** (lot `REGIONS_FR_1945` d'Ether, preuves recontrôlées par Claude) : Indre-et-Loire à Angers, Cher à Orléans, Charente et Vienne à Poitiers. Outil `outils/subdivisions/completer_regions_fr_1945.py`. *(Guizmo, Ether, Claude)*
+- **Restent ouvertes : Bordeaux et Toulouse.** Aucun texte ne dit si toute la Gironde et toutes les Landes dépendent de Bordeaux le 1er janvier 1945 : pas de contour. Réserve R2FR-03 gardée pour elles.
+- **Aude** : Montpellier confirmé. **Corse** : aucune région depuis novembre 1944. **Moselle** : pouvoirs régionaux donnés à son préfet. **Paris et ses environs** : aucune région trouvée, règle à préciser.
+
 ## 2026-12-30 (nuit : Espagne et Portugal 1945 sur le site)
 
 - **Espagne 1945** (136 fiches) et **Portugal 1945** (67 fiches) intégrés d'après les livraisons d'Ether `ESPAGNE_1945` et `PORTUGAL_1945` : pays avec récit, thèmes, villes, passages, frontières, faits. Les points « bloque » ne sont pas affichés (par exemple les morts sur la route en Espagne, le port de Lisbonne). *(Guizmo, fait par Claude)*

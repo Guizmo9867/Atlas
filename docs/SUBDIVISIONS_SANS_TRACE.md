@@ -1,8 +1,8 @@
 # Subdivisions sans tracé sur la carte — suivi
 
-*Mis à jour le 25/10/2026 par `outils/subdivisions/suivi_traces.py` (demande de Guizmo du 24/10/2026 : garder dans un coin les pays qui posent problème). Les fiches existent toujours (noms, rangs, sources) ; seul le dessin manque. À reprendre plus tard, pays par pays.*
+*Mis à jour le 30/12/2026 par `outils/subdivisions/suivi_traces.py` (demande de Guizmo du 24/10/2026 : garder dans un coin les pays qui posent problème). Les fiches existent toujours (noms, rangs, sources) ; seul le dessin manque. À reprendre plus tard, pays par pays.*
 
-**En tout : 431 subdivisions tracées sur 976.**
+**En tout : 434 subdivisions tracées sur 976.**
 
 | Lot | Subdivisions | Tracées | État | Pourquoi | Pistes |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 2.NO | 20 | 0 | aucun tracé | cartes historiques Herredskart (Kartverket, 1918 mises à jour 1941, CC BY 4.0) disponibles, mais non géoréférencées ni vectorisées ; versions vectorielles officielles seulement depuis 1997 (R2NO-01). | vectoriser les feuilles historiques 6539 et 6526 de Kartverket seulement si elles montrent l'état de 1945 (date à vérifier) |
 | 2.PT | 33 | 0 | aucun tracé | CAOP seulement moderne ; reconstitution REGIS annoncée CC BY-NC (refusée) ; droits des tracés d'Alves 2024 non établis (R2PT-01). | demander la licence des tracés reconstitués d'Alves 2024 (état historique) ; sinon rien (pas d'adaptation de la CAOP moderne : règle du 25/10) |
 | 2.SM | 8 | 0 | aucun tracé | aucun tracé historique ni licence propre trouvés ; le cadastre ne connaît que les paroisses, la carte des castelli date de la loi de 2020 (R2SM-03). | voir réserves R2SM ; un tracé ancien des castelli à licence libre reste à trouver |
-| 2.FR | 108 | 103 | en partie | 5 régions (Angers, Bordeaux, Orléans, Poitiers, Toulouse) à la composition incomplète (R2FR-03). | compléter les compositions régionales, puis unir les départements déjà tracés |
+| 2.FR | 108 | 106 | en partie | 2 régions (Bordeaux, Toulouse) à la composition incomplète (R2FR-03) : sort de la Gironde et des Landes non prouvé. | compléter les compositions régionales, puis unir les départements déjà tracés |
 | 2.IS | 33 | 3 | en partie | 23 comtés sans tracé : la seule couche ouverte (« Gömlu sýslurnar », LMÍ) est fondée sur une carte de 1990, englobe des villes indépendantes et n'établit pas les limites de 1945 (R2IS-01) ; 7 villes sans tracé fiable (périodes incompatibles, Surtsey, Ísafjörður absent : R2IS-02, R2IS-06). | la carte des comtés de 1990 n'est pas retenue (règle du 25/10) ; chercher un tracé de l'état de 1945 ; la frise des communes (NÁTT, CC BY 4.0) seulement si elle donne les limites de 1945 |
 | 2.IT | 93 | 80 | en partie | 11 provinces écartées par prudence par Ether (tracés jugés douteux pour 1945 : voir les réserves R2IT). | relire les réserves R2IT et lever la marque province par province |
 | 2.LU | 15 | 11 | en partie | 4 cantons écartés par prudence par Ether (Vianden, Diekirch, Remich, Grevenmacher : rectifications de frontière). | vérifier les rectifications et lever la marque |
