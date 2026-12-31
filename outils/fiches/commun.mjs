@@ -22,3 +22,29 @@ export const sourcesDe = (delta, titres, relus = []) => {
   return Object.fromEntries(Object.entries(titres).map(([k, titre]) => { if (!u[k]) throw Error('repère inconnu ' + k); return [k, { titre, url: u[k], ...(relus.includes(k) ? { relu: true } : {}) }] }))
 }
 export const L = (nom, point) => ({ nom, point })
+/** Sources d'un lot sans réécrire les titres : « institution : titre », dans la langue d'origine. Seules celles citées dans les fiches sont gardées. */
+export const sourcesAuto = (delta, plus = {}) => {
+  const d = JSON.parse(fs.readFileSync(delta, 'utf8')), liste = Array.isArray(d) ? d : d.sources ?? Object.values(d).find(Array.isArray)
+  const s = {}
+  for (const x of liste) { const k = x.repere ?? x.source_id.split('-').pop(), i = x.institution ?? '', t = x.titre ?? ''; if (x.url) s[k] = { titre: i && !t.includes(i) ? `${i} : ${t}` : t, url: x.url } }
+  // sources déjà connues du registre : elles ne sont que dans PREUVES.md (« ## CODE · titre », puis l'adresse)
+  const p = delta.replace(/[^/]*$/, 'PREUVES.md')
+  if (fs.existsSync(p)) for (const m of fs.readFileSync(p, 'utf8').replace(/\r/g, '').matchAll(/^#+ (\S+) · (.+)\n([\s\S]*?)(?=^#+ |$(?![\s\S]))/gm)) { const u = m[3].match(/https?:\/\/[^\s)>\]]+/); if (u && !s[m[1]]) s[m[1]] = { titre: m[2].trim(), url: u[0] } }
+  return { ...s, ...plus }
+}
+let villes
+/** Position d'une ville de l'Atlas : V('nl-rotterdam') */
+export const V = (id) => {
+  villes ??= Object.fromEntries(fs.readdirSync(RACINE + 'data/snapshot0').filter((f) => /^villes.*json$/.test(f)).flatMap((f) => lire('data/snapshot0/' + f).entites).map((e) => [e.entite_id, e.etats[0].geometrie?.coordinates]))
+  const p = villes['ville-' + id]; if (!p) throw Error('ville inconnue ' + id); return p
+}
+/** Raccourcis d'écriture pour un pays : th = thème, ville, front = frontière, fait, pays */
+export const pays = (code, territoire, nom) => {
+  const F = {}
+  return { F,
+    pays: (phrase, i, r) => { F[code] = fiche('Pays', nom, phrase, i, { entite_id: territoire, ...r }) },
+    th: (id, n, phrase, i, r) => { F[`${code}-t-${id}`] = fiche('Thème', n, phrase, i, r) },
+    ville: (id, n, phrase, i, r) => { V(`${code}-${id}`); F[`${code}-${id}`] = fiche('Ville', n, phrase, i, { entite_id: `ville-${code}-${id}`, ...r }) },
+    front: (id, n, autre, phrase, i, r) => { F[`${code}-f-${id}`] = fiche('Frontière', n, phrase, i, { paire: [territoire, autre], ...r }) },
+    fait: (id, n, date, texte, phrase, i, r) => { F[`${code}-e-${id}`] = fiche('Fait', n, phrase, i, { date: `${AN}-${date}`, date_texte: texte, ...r }) } }
+}
