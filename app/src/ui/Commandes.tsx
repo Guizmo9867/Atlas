@@ -47,11 +47,11 @@ export type IdFond = 'plan' | 'relief' | 'naturel' | 'aerien' | 'satellite' | 'c
 const FONDS: { id: IdFond; nom: string; aide: string; pret: boolean; apercu: string }[] = [
   { id: 'plan', nom: 'Plan', aide: 'terres et mers, sans frontières modernes', pret: true, apercu: 'linear-gradient(135deg,#dfe7ec 0 45%,#ebe5d4 45%)' },
   { id: 'relief', nom: 'Relief', aide: 'montagnes ombrées — bientôt', pret: false, apercu: 'radial-gradient(circle at 35% 40%,#f3efe6 0 18%,#c9c0ad 40%,#e8e2d2 70%)' },
+  { id: 'reconstitue', nom: 'Satellite simulé', aide: 'champs, forêts, villes ; de près, vraies photos en France, Suisse et Espagne', pret: true, apercu: 'linear-gradient(135deg,#3f5733 0 30%,#b3a873 30% 62%,#a09a90 62% 74%,#7f9456 74%)' },
   { id: 'naturel', nom: 'Vue naturelle', aide: 'montagnes, plaines vertes, déserts (sans villes ni champs)', pret: true, apercu: 'linear-gradient(135deg,#6f8f5a 0 35%,#c8b27e 35% 60%,#8aa8c4 60%)' },
   { id: 'aerien', nom: 'Aérien historique', aide: 'photos d’époque, par endroits — plus tard', pret: false, apercu: 'linear-gradient(135deg,#5d5a52,#9a958a 50%,#6b6860)' },
   { id: 'satellite', nom: 'Satellite historique', aide: 'dès 1960 environ, par endroits — plus tard', pret: false, apercu: 'linear-gradient(135deg,#2c3a2a,#5b6a4a 50%,#1f3448)' },
   { id: 'carte_epoque', nom: 'Carte d’époque', aide: 'carte scannée superposée — plus tard', pret: false, apercu: 'linear-gradient(135deg,#e9dcb8,#cdb88a 50%,#e3d3a8)' },
-  { id: 'reconstitue', nom: 'Vue reconstituée', aide: 'l’époque recréée, annoncée comme telle — projet', pret: false, apercu: 'linear-gradient(135deg,#8c7a5b,#b9a57f 50%,#6d7f8c)' },
 ]
 
 type Pop = 'mode' | 'couches' | 'calques' | 'filtres' | null
@@ -226,4 +226,12 @@ export function Legende() {
       </button>
     </div>
   )
+}
+
+/** Ce que montre le satellite simulé, dit clairement à l'écran (pas de mensonge visuel) */
+export function MentionFond({ fond, zoom }: { fond: IdFond; zoom: number }) {
+  if (fond !== 'reconstitue') return null
+  return <div className="mention-fond">{zoom < 10.3
+    ? 'Vue simulée : champs, forêts et villes d’après des données de 1960'
+    : 'Vraies photos : France 1950-1965, Suisse 1946, Espagne 1956-1957. Ailleurs : vue simulée'}</div>
 }

@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-31 (satellite simulé et vraies photos aériennes)
+
+- **Nouveau fond « Satellite simulé », affiché par défaut** : Guizmo trouve la vue naturelle trop pauvre (aucune différence entre champ, forêt, ville). Place des champs, prés, forêts et villes : **HILDA+ v1.0, état 1960, 1 km** (Winkler et al., PANGAEA 921846, CC BY 4.0), l'année la plus ancienne de ce jeu. Relief : Natural Earth II. Le dessin des parcelles est un décor inventé. C'est écrit à l'écran.
+- **De près (France, Suisse, Espagne) : vraies photos aériennes**, chargées en direct chez les instituts, rien n'est copié : IGN 1950-1965 (Licence Ouverte 2.0), swisstopo 1946 (données libres, source citée), AMS 1956-1957 (CC BY 4.0 scne.es).
+- **Belgique 1947-1948 : photos trouvées mais pas utilisées**, l'usage commercial est interdit.
+- Zoom maximum porté de 12 à 15,5. Outil : `outils/fond/satellite_simule.py`. « Plan » et « Vue naturelle » restent au bouton Fond.
+
 ## 2026-12-31 (faits datés et vue naturelle)
 
 - **Un fait (point rouge) apparaît le jour où il commence et s'efface à sa fin**, avec au moins 14 jours à l'écran. Nouveau champ `fin` dans les fiches. Un fait sans date connue n'est plus posé sur la carte : il s'ouvre depuis les autres fiches. *(Guizmo)*

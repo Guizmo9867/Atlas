@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **31/12/2026 — fond « Satellite simulé » par défaut** (HILDA+ 1960) et vraies photos aériennes de près en France, Suisse, Espagne. Autres pays : chercher des photos libres. Belgique refusée (usage commercial interdit).
 - **31/12/2026 — faits datés et fond « Vue naturelle »** : un point rouge a une `date` et une `fin` ; fond par défaut dans `app/public/fond/naturel/` (choix à confirmer par Guizmo).
 - **31/12/2026 — Belgique, Luxembourg, Suisse, Monaco, Andorre 1945 intégrés** (128 fiches). Livrés par Ether et pas encore intégrés : Pays-Bas, Italie, Royaume-Uni, Irlande, Islande (dossiers `01_lots/<PAYS>_1945`).
 - **30/12/2026 — nouvelles fiches en ligne, France 1945 et voies ferrées** : forme simple pour tout ce qui se clique (`app/src/ui/FicheSimple.tsx`, `app/src/engine/fiches.ts`), textes dans `data/fiches/france_1945.json`, lettres de plaque (`data/plaques/`), rail et gares 1945-1949 (`data/reseaux/`, outil `outils/reseaux/rail_fr.py`). Consigne d'Ether complétée : les **tracés** (routes, rail, fleuves, aéroports) sont demandés (`docs/NOUVEAU_RATISSAGE.md` §3 bis). Suite : Espagne 1945. Boucle toujours arrêtée.

@@ -3,7 +3,7 @@ import MapView, { type Calques, type Vue } from './map/MapView'
 import RegleTemps from './timeline/RegleTemps'
 import type { Marque } from './timeline/Timeline'
 import Fiche from './ui/Fiche'
-import { Barre, Entete, FondCarte, Legende, type IdFond } from './ui/Commandes'
+import { Barre, Entete, FondCarte, Legende, MentionFond, type IdFond } from './ui/Commandes'
 import { chargerCorpus, geometriesSeules, type Corpus, type IdCorpus } from './data/corpus'
 import { construireCouches } from './engine/features'
 import { couleurPour } from './theme/palettes'
@@ -18,7 +18,7 @@ export default function App() {
   const [mode, setMode] = useState<ModeLecture>('alignement')
   const [selection, setSelection] = useState<Selection>(null)
   const [zoom, setZoom] = useState(3)
-  const [fond, setFond] = useState<IdFond>('naturel')
+  const [fond, setFond] = useState<IdFond>('reconstitue')
   const [calques, setCalques] = useState<Calques>({
     territoires: true, frontieres: true, fronts: true, ponts: true, evenements: true, parcours: true, villes: true, decoupage: true, eaux: true, faits: true, rail: true, reperesModernes: false,
   })
@@ -75,6 +75,7 @@ export default function App() {
             ? <Recit trouvee={conte} pas={recit.pas} setPas={(n) => allerA(recit.id, n)} onFin={() => setRecit(null)} />
             : <Fiche selection={selection} date={date} corpus={corpus} masques={couches?.masques ?? []} onClose={() => setSelection(null)} onSelect={choisir} onRecit={(id) => allerA(id, 0)} />}
         </>}
+        <MentionFond fond={fond} zoom={zoom} />
         <Entete fictif={corpus?.fictif ?? false} corpus={idCorpus} setCorpus={setIdCorpus} zoom={zoom} sansGeometrie={couches?.sansGeometrie ?? []} />
         <Barre mode={mode} setMode={setMode} calques={calques} setCalques={setCalques} valeursPresentes={valeursPresentes} />
         <FondCarte fond={fond} setFond={setFond} />

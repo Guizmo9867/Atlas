@@ -110,7 +110,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       bounds: emprise,
       fitBoundsOptions: { padding: { top: 90, bottom: 90, left: 30, right: 30 } },
       minZoom: 2,
-      maxZoom: 12,
+      maxZoom: 15.5,
       attributionControl: {
         compact: true,
         customAttribution: '<a href="https://www.openhistoricalmap.org/copyright" target="_blank">OpenHistoricalMap</a> (CC0) · Kartverket (CC BY 4.0) · GURS Slovénie (CC BY 4.0) · OCHA (CC BY-IGO) · Allemagne 1945-1949 : © <a href="https://www.bkg.bund.de" target="_blank">BKG</a> (2026) <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>, <a href="https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg-hist.pdf" target="_blank">Datenquellen</a> · départements 1940 : V. Gay, TRF-GIS (CC BY 4.0) · fronts : <a href="https://dhc.westpoint.edu/atlases/" target="_blank">West Point</a> · <a href="https://github.com/Guizmo9867/Atlas" target="_blank">Atlas Eurasie</a> (CC BY 4.0) · <a href="https://github.com/Guizmo9867/Atlas/blob/main/docs/LICENCES_ET_ATTRIBUTIONS.md" target="_blank">tous les crédits</a>',
@@ -126,6 +126,12 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           eauxHistoriques: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/eaux_historiques.geojson' },
           // Vue naturelle : végétation et relief, Natural Earth II (domaine public), sans rien d'humain ; tuiles faites par outils/fond/vue_naturelle.py
           naturel: { type: 'raster', tiles: [new URL(import.meta.env.BASE_URL + 'fond/naturel/', location.href).href + '{z}/{x}/{y}.webp'], tileSize: 512, maxzoom: 5, bounds: [-32, 14, 180, 84] },
+          // Satellite simulé : champs, forêts, prés et villes de 1960 (HILDA+, CC BY 4.0) sur le relief ; tuiles faites par outils/fond/satellite_simule.py
+          simule: { type: 'raster', tiles: [new URL(import.meta.env.BASE_URL + 'fond/satellite/', location.href).href + '{z}/{x}/{y}.webp'], tileSize: 512, maxzoom: 6, bounds: [-32, 14, 180, 84], attribution: '<a href="https://doi.org/10.1594/PANGAEA.921846" target="_blank">Champs et forêts : HILDA+</a> (CC BY 4.0)' },
+          // De près : vraies photos aériennes, chargées chez les instituts de cartographie (rien n'est copié dans le dépôt)
+          photoCh: { type: 'raster', tiles: ['https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=ch.swisstopo.swissimage-product_1946&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=512&HEIGHT=512&FORMAT=image/png&TRANSPARENT=true&TIME=1946'], tileSize: 512, minzoom: 9, maxzoom: 15, bounds: [5.9, 45.8, 10.55, 47.85], attribution: '© <a href="https://www.swisstopo.admin.ch" target="_blank">swisstopo</a> (photos 1946)' },
+          photoEs: { type: 'raster', tiles: ['https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=512&HEIGHT=512&FORMAT=image/png&TRANSPARENT=true'], tileSize: 512, minzoom: 9, maxzoom: 15, bounds: [-9.4, 35.9, 4.4, 43.85], attribution: 'AMS 1956-1957 CC BY 4.0 <a href="https://www.scne.es" target="_blank">scne.es</a>' },
+          photoFr: { type: 'raster', tiles: ['https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLE=BDORTHOHISTORIQUE&TILEMATRIXSET=PM&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&FORMAT=image/png'], tileSize: 256, minzoom: 10, maxzoom: 17, bounds: [-5.2, 41.3, 9.6, 51.15], attribution: '<a href="https://www.ign.fr" target="_blank">IGN</a> (photos 1950-1965, Licence Ouverte 2.0)' },
           merDessus: { type: 'geojson', data: VIDE },
           osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19, attribution: '© OpenStreetMap contributors' },
           // tolerance 0 : pas de simplification des territoires par la carte. Sinon, de loin, de petits trous tout près d'une frontière
@@ -149,7 +155,10 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // Terres « sans données » : gris clair neutre, pour ne pas les confondre avec les pays neutres (ivoire)
           { id: 'terres', type: 'fill', source: 'terres', paint: { 'fill-color': '#e2e0d9' } },
           { id: 'naturel', type: 'raster', source: 'naturel', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0 } },
+          { id: 'simule', type: 'raster', source: 'simule', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0 } },
           { id: 'mer-dessus', type: 'fill', source: 'merDessus', layout: { visibility: 'none' }, paint: { 'fill-color': '#c6d6dd', 'fill-antialias': false } },
+          // la photo grise laisse passer un peu des couleurs simulées
+          ...PHOTOS.map((id) => ({ id, type: 'raster' as const, source: id, minzoom: 10, layout: { visibility: 'none' as const }, paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 10, 0, 11, 0.82] as unknown as number, 'raster-contrast': 0.12, 'raster-brightness-min': 0.06 } })),
           { id: 'osm', type: 'raster', source: 'osm', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.55 } },
           // Un étage par profondeur (pays, puis zones « enfants », puis sous-zones) : un enfant masque d'abord
           // le fond ET les hachures de son parent (sinon les hachures du parent débordent sur une zone libérée).
@@ -564,14 +573,19 @@ function railDuJour(map: maplibregl.Map, date = '1945-01-01') {
   for (const id of ['rail-trait', 'rail-traverses', 'rail-clic', 'gares']) map.setFilter(id, f)
 }
 
-/** Fond « Vue naturelle » : l'image dessous, la mer redessinée par-dessus (même trait de côte), et des couleurs de camp légères.
+/** Vraies photos aériennes : Suisse 1946, Espagne 1956-1957, France 1950-1965 */
+const PHOTOS = ['photoCh', 'photoEs', 'photoFr']
+
+/** Fonds « Vue naturelle » et « Satellite simulé » : l'image dessous, la mer redessinée par-dessus (même trait de côte), et des couleurs de camp légères.
  *  Un pays sans camp (après la guerre) n'est plus colorié : on voit le paysage. */
 function poserFond(map: maplibregl.Map, fond = 'plan') {
-  const n = fond === 'naturel'
-  for (const id of ['naturel', 'mer-dessus']) map.setLayoutProperty(id, 'visibility', n ? 'visible' : 'none')
+  const sim = fond === 'reconstitue', n = sim || fond === 'naturel'
+  const voir = (id: string, oui: boolean) => map.setLayoutProperty(id, 'visibility', oui ? 'visible' : 'none')
+  voir('naturel', fond === 'naturel'); voir('mer-dessus', n); voir('simule', sim); PHOTOS.forEach((id) => voir(id, sim))
+  const teinte = (fort: number, pale: number) => ['case', ['==', ['get', 'valeur_mode'], ''], 0, ['==', ['get', 'trace'], 'a_redessiner'], pale, fort]
   for (const d of ETAGES) {
     map.setPaintProperty(couche('territoires-fond', d), 'fill-opacity', (n
-      ? ['case', ['==', ['get', 'valeur_mode'], ''], 0, ['==', ['get', 'trace'], 'a_redessiner'], 0.2, 0.42]
+      ? ['interpolate', ['linear'], ['zoom'], 9, teinte(sim ? 0.34 : 0.42, 0.18), 11, sim ? teinte(0.14, 0.07) : teinte(0.42, 0.2)]
       : ['case', ['==', ['get', 'trace'], 'a_redessiner'], 0.3, 0.62]) as unknown as number)
     if (d > 0) {
       map.setPaintProperty(`territoires-masque-${d}`, 'fill-color', n ? '#c3d3ac' : '#e2e0d9')
