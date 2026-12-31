@@ -43,6 +43,20 @@ export const sourcesParFait = (dossier, F, plus = {}) => {
   for (const f of Object.values(F)) { f.sources = relier(f.sources); for (const r of f.recit ?? []) r.sources = relier(r.sources) }
   return src
 }
+/** Villes d'un pays disparu, avec le code du pays d'aujourd'hui : v('cz-prague', …) donne la fiche « cs-v-cz-prague » */
+export const villesDe = (code, F) => (id, nom, phrase, i, r) => { V(id); F[`${code}-v-${id}`] = fiche('Ville', nom, phrase, i, { entite_id: `ville-${id}`, ...r }) }
+/** Un territoire à part (zone, province…) avec sa propre fiche */
+export const territoireDe = (code, F) => (id, entite, nom, phrase, i, r) => { F[`${code}-z-${id}`] = fiche('Territoire', nom, phrase, i, { entite_id: entite, ...r }) }
+/** Source donnée par un extrait du fait (« ~premiers mots ») : on retrouve ses repères dans la fiche d'Ether */
+export const parExtrait = (fichier, F) => {
+  const blocs = fs.readFileSync(fichier, 'utf8').replace(/\r/g, '').split(/<a id="[^"]+"><\/a>/), codes = (x) => {
+    if (x[0] !== '~') return [x]
+    const b = blocs.filter((t) => t.includes(x.slice(1))); if (b.length !== 1) throw Error(`extrait trouvé ${b.length} fois : ${x}`)
+    if (/\*\*bloque|\[bloque/.test(b[0])) throw Error('fait bloqué : ' + x)
+    const c = [...b[0].matchAll(/\[([^\]]+)\]\(PREUVES/g)]  .map((m) => m[1]).filter((r) => r !== 'AT').slice(0, 2); if (!c.length) throw Error('sans repère : ' + x); return c }
+  const tout = (l) => [...new Set(l.flatMap(codes))]
+  for (const f of Object.values(F)) { f.sources = tout(f.sources); for (const r of f.recit ?? []) r.sources = tout(r.sources) }
+}
 let villes
 /** Position d'une ville de l'Atlas : V('nl-rotterdam') */
 export const V = (id) => {

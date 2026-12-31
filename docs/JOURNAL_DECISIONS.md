@@ -17,6 +17,15 @@ Demandes de Guizmo, à la voix, en regardant la lecture. Conversation « détail
 - Satellite simulé : il n'est plus caché de près dans les zones occupées (Sarajevo, Slovaquie…). Fleuves plus larges de près.
 - **Pour « bac à sable visuel »** : le point de la fiche `de-e-remagen` est environ 1 km trop au sud ([7.24, 50.57]) ; le pont était vers [7.244, 50.5795].
 
+## 31/12/2026 — Sept pays de plus pour 1945
+
+- Fiches 1945 ajoutées d'après les livraisons d'Ether : Hongrie, Tchécoslovaquie, Bulgarie, Yougoslavie, Roumanie, Albanie, Grèce (216 fiches). Les points « bloque » ne sont pas affichés.
+- Zones à part avec leur propre fiche : État slovaque, sud de la Slovaquie, Ruthénie, Zaolzie, est de la Hongrie, Budapest encerclée, nord de la Transylvanie, zones allemande et partisane en Yougoslavie, Trieste et Istrie, Athènes, ouest de la Crète, Milos.
+- Les six républiques yougoslaves ne sont pas séparées : la carte n'a pas encore leur tracé de 1945.
+- Aucun code de plaque placé sur la carte pour ces pays : Ether n'a pas pu prouver les listes par région en 1945.
+- Point du pont de Remagen corrigé.
+- Il reste sept pays pour finir 1945 : Norvège, Suède, Finlande, Turquie, Mongolie, Vatican, Saint-Marin.
+
 ## 31/12/2026 (soir) — contours estimés de l'Ukraine et de la Biélorussie en 1945
 
 - Accord de Guizmo : « on fait estimé ». Le contour de 1946 redessiné par l'Atlas colle à 99,6 % (Ukraine, sans la Ruthénie subcarpatique) et 99,8 % (Biélorussie) avec la frontière de l'URSS déjà dessinée pour 1945. Il est donc repris et ajusté à l'ouest sur cette frontière.
