@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **31/12/2026 (nuit) — huit pays de plus en fiches 1945** (239 fiches) : Pays-Bas, Irlande, Islande, Danemark, Royaume-Uni, Italie, Pologne, Allemagne. Reste pour 1945 : Autriche, Liechtenstein et URSS (16 républiques à garder séparées), en cours chez Ether. Scènes 3D : en attente (Guizmo). Lecture ×5/×10 sans pause : confirmé. Lecture allégée (commit ff4a825) : à juger sur le PC de Guizmo. Tableau de suivi trié (à lancer → en cours → livrés → intégrés, puis par région) : https://claude.ai/artifact/Cy6tV92U334xTvQCTqFpEm ; à chaque intégration, déplacer le pays dans `ETAT` de la page.
 - **31/12/2026 — lecture de l'année 1945 dans l'Atlas** : bouton Lecture, vitesses, 28 moments forts, 5 flux avec véhicules, avancée des fronts estimée, détail imaginé du satellite en zoomant. Textes et flux : `outils/lecture/lecture_1945.mjs`. Détail des choix : journal du 31/12. Reste : vérifier 52 dates de villes, moments après 1945, scènes 3D (demandées par Guizmo, à cadrer), groupe 2 des fiches (Pays-Bas, Italie, Royaume-Uni, Irlande, Islande).
 - **31/12/2026 — fond « Satellite simulé » par défaut** (HILDA+ 1960) et vraies photos aériennes de près en France, Suisse, Espagne. Autres pays : chercher des photos libres. Belgique refusée (usage commercial interdit).
 - **31/12/2026 — faits datés et fond « Vue naturelle »** : un point rouge a une `date` et une `fin` ; fond par défaut dans `app/public/fond/naturel/` (choix à confirmer par Guizmo).

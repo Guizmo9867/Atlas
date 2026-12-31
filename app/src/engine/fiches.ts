@@ -13,6 +13,10 @@ import paysBas1945 from '../../../data/fiches/pays_bas_1945.json'
 import irlande1945 from '../../../data/fiches/irlande_1945.json'
 import islande1945 from '../../../data/fiches/islande_1945.json'
 import danemark1945 from '../../../data/fiches/danemark_1945.json'
+import royaumeUni1945 from '../../../data/fiches/royaume_uni_1945.json'
+import italie1945 from '../../../data/fiches/italie_1945.json'
+import pologne1945 from '../../../data/fiches/pologne_1945.json'
+import allemagne1945 from '../../../data/fiches/allemagne_1945.json'
 import plaquesFr from '../../../data/plaques/france_1928-1950.json'
 import plaquesEs from '../../../data/plaques/espagne_1934-1971.json'
 import plaquesPt from '../../../data/plaques/portugal_1937-1962.json'
@@ -22,6 +26,9 @@ import plaquesNl from '../../../data/plaques/pays-bas_1906-1951.json'
 import plaquesIe from '../../../data/plaques/irlande_1945.json'
 import plaquesDk from '../../../data/plaques/danemark_1930-1950.json'
 import plaquesIs from '../../../data/plaques/islande_1937.json'
+import plaquesGb from '../../../data/plaques/royaume-uni_1904.json'
+import plaquesIt from '../../../data/plaques/italie_1933.json'
+import plaquesDe from '../../../data/plaques/allemagne_1945_reich.json'
 
 type Date1 = [string, string][] // [à partir de cette date, texte]
 export interface Etape { date: string; quand: string; titre: string; texte: string; cadre?: number[]; ligne?: number[][]; lieux: { nom: string; point: number[] }[]; sources: string[] }
@@ -37,7 +44,7 @@ export interface FicheAnnee {
 }
 export interface SourceFiche { titre: string; url: string; relu?: boolean }
 interface Lot { pays: string; du: string; au: string; fiches: Record<string, FicheAnnee>; sources: Record<string, SourceFiche> }
-const LOTS = [france1945, espagne1945, portugal1945, belgique1945, luxembourg1945, suisse1945, monaco1945, andorre1945, paysBas1945, irlande1945, islande1945, danemark1945] as unknown as Lot[]
+const LOTS = [france1945, espagne1945, portugal1945, belgique1945, luxembourg1945, suisse1945, monaco1945, andorre1945, paysBas1945, irlande1945, islande1945, danemark1945, royaumeUni1945, italie1945, pologne1945, allemagne1945] as unknown as Lot[]
 
 const lotDu = (date: string) => LOTS.filter((l) => l.du <= date && date <= l.au)
 /** Le texte valable à cette date */
@@ -57,7 +64,7 @@ export function ficheDe(s: Selection, date: string): FicheTrouvee | null {
   return null
 }
 /** Une fiche par son nom court : dans le même pays d'abord, sinon chez un voisin (« Voir aussi ») */
-const PAYS: Record<string, string> = { fr: 'France', es: 'Espagne', pt: 'Portugal', be: 'Belgique', lu: 'Luxembourg', ch: 'Suisse', mc: 'Monaco', ad: 'Andorre', nl: 'Pays-Bas', ie: 'Irlande', is: 'Islande', dk: 'Danemark' }
+const PAYS: Record<string, string> = { fr: 'France', es: 'Espagne', pt: 'Portugal', be: 'Belgique', lu: 'Luxembourg', ch: 'Suisse', mc: 'Monaco', ad: 'Andorre', nl: 'Pays-Bas', ie: 'Irlande', is: 'Islande', dk: 'Danemark', gb: 'Royaume-Uni', it: 'Italie', pl: 'Pologne', de: 'Allemagne' }
 export const ficheParId = (id: string, date: string, lot: Lot): FicheAnnee | undefined => {
   if (lot.fiches[id]) return lot.fiches[id]
   const autre = lotDu(date).find((l) => l.fiches[id]), f = autre?.fiches[id]
@@ -80,7 +87,7 @@ export const pointsDuJour = (date: string): PointFiche[] => lotDu(date).flatMap(
   .filter(([, f]) => f.point && pendant(f, date))
   .map(([id, f]) => ({ id, nom: f.nom, type: f.type, point: f.point as [number, number], decalage: f.decalage })))
 
-const PLAQUES = [plaquesFr, plaquesEs, plaquesPt, plaquesCh, plaquesMc, plaquesNl, plaquesIe, plaquesDk, plaquesIs] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]
+const PLAQUES = [plaquesFr, plaquesEs, plaquesPt, plaquesCh, plaquesMc, plaquesNl, plaquesIe, plaquesDk, plaquesIs, plaquesGb, plaquesIt, plaquesDe] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]
 /** Dates où une plaque change (pour savoir quand redessiner la carte) */
 export const DATES_PLAQUES = PLAQUES.flatMap((p) => [p.du, p.au])
 /** Lettres de plaque d'un département, d'une province, ou de sa ville principale, à cette date (rien si la plaque ne le dit pas, ou si on ne sait pas) */

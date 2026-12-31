@@ -2,6 +2,17 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 31/12/2026 (nuit) — huit pays de plus en fiches 1945
+
+Demande de Guizmo : intégrer les ratissages livrés. Fiches écrites par Claude d'après les livraisons d'Ether : Pays-Bas 28, Irlande 20, Islande 15, Danemark 27 (avec les Féroé), Royaume-Uni 33 (avec Irlande du Nord, Jersey, Guernesey, Gibraltar, Malte, Chypre), Italie 34, Pologne 35, Allemagne 47. Total : 239 fiches.
+
+- Les points « bloque » d'Ether ne sont pas affichés. Quand rien n'est établi, la fiche dit « On ne sait pas ».
+- Camps, marches forcées, siège de Breslau, enfants de Windermere : faits et sources seulement, aucun nom de victime, rien d'imaginé.
+- Lettres de plaque sur la carte : Pays-Bas (provinces), Irlande, Islande, Danemark, Royaume-Uni (villes à une lettre et Irlande du Nord), Italie, Allemagne (système du Reich, jusqu'à la capitulation). Italie : cinq sigles viennent de la livraison, les autres sont les sigles officiels des provinces, **à recouper** avec le tableau de 1933. Pologne : pas de code sur la carte, la date de passage à la nouvelle série n'est pas établie.
+- Ponts de Kostrzyn (Küstrin) : les livraisons Pologne et Allemagne ne donnent pas le même jour (25-26 ou 28 mars) ; c'est écrit dans la fiche.
+- Outils : `outils/fiches/commun.mjs` sait lire les sources des livraisons (`sourcesAuto`, `sourcesParFait`).
+- Scènes 3D : en attente, décision de Guizmo. Lecture ×5 et ×10 sans pause : confirmé par Guizmo.
+
 ## 2026-12-31 (soir : lecture plus fluide)
 
 - **Avis de Guizmo** : la lecture lui plaît ; pas de pause à ×5 et ×10 confirmé ; ça saccadait sur son PC. Scènes 3D : gardées pour plus tard.

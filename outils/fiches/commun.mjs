@@ -26,11 +26,22 @@ export const L = (nom, point) => ({ nom, point })
 export const sourcesAuto = (delta, plus = {}) => {
   const d = JSON.parse(fs.readFileSync(delta, 'utf8')), liste = Array.isArray(d) ? d : d.sources ?? Object.values(d).find(Array.isArray)
   const s = {}
-  for (const x of liste) { const k = x.repere ?? x.source_id.split('-').pop(), i = x.institution ?? '', t = x.titre ?? ''; if (x.url) s[k] = { titre: i && !t.includes(i) ? `${i} : ${t}` : t, url: x.url } }
+  for (const x of liste) { const i = x.institution ?? '', t = (x.titre ?? '').replace(/^[a-z]{2,3}\d · /, ''); if (x.url) for (const k of (x.repere ?? x.source_id.split('-').pop()).split(' ')) s[k] = { titre: i && !t.includes(i) ? `${i} : ${t}` : t, url: x.url } }
   // sources déjà connues du registre : elles ne sont que dans PREUVES.md (« ## CODE · titre », puis l'adresse)
   const p = delta.replace(/[^/]*$/, 'PREUVES.md')
   if (fs.existsSync(p)) for (const m of fs.readFileSync(p, 'utf8').replace(/\r/g, '').matchAll(/^#+ (\S+) · (.+)\n([\s\S]*?)(?=^#+ |$(?![\s\S]))/gm)) { const u = m[3].match(/https?:\/\/[^\s)>\]]+/); if (u && !s[m[1]]) s[m[1]] = { titre: m[2].trim(), url: u[0] } }
   return { ...s, ...plus }
+}
+/** Lots où chaque fait a son propre code (Allemagne F001, Italie P001) : ramène ces codes à la vraie source (S001 de SOURCES.md) dans les fiches, et rend ces sources. */
+export const sourcesParFait = (dossier, F, plus = {}) => {
+  const lireMd = (f) => fs.readFileSync(`${dossier}/${f}`, 'utf8').replace(/\r/g, '')
+  const blocs = (t) => [...t.matchAll(/^#+ ([A-Z]\d{3}) · (.+)\n([\s\S]*?)(?=^#+ |$(?![\s\S]))/gm)], url = (t) => t.match(/https?:\/\/[^\s)>\]]+/)?.[0]
+  const src = { ...plus }, vers = {}
+  for (const [, k, titre, corps] of blocs(lireMd('SOURCES.md'))) if (url(corps)) src[k] ??= { titre: titre.trim(), url: url(corps) }
+  for (const [, k, , corps] of blocs(lireMd('PREUVES.md'))) { const s = corps.match(/\[(S\d{3})\]/)?.[1]; if (s) vers[k] = s; if (s && !src[s] && url(corps)) src[s] = { titre: corps.match(/\[S\d{3}\]\([^)]*\) · ([^\n]+)/)?.[1].trim() ?? s, url: url(corps) } }
+  const relier = (l) => [...new Set(l.map((c) => { const s = vers[c] ?? c; if (!src[s]) throw Error('source absente ' + c); return s }))]
+  for (const f of Object.values(F)) { f.sources = relier(f.sources); for (const r of f.recit ?? []) r.sources = relier(r.sources) }
+  return src
 }
 let villes
 /** Position d'une ville de l'Atlas : V('nl-rotterdam') */
