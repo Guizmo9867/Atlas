@@ -1,5 +1,6 @@
 import type * as maplibregl from 'maplibre-gl'
-import { ANNEE, force, jourDe, type Flux, type Moyen, type Trajet } from './donnees'
+import { ANNEE, force, jourDe, type Acteur, type Flux, type Moment, type Moyen, type Trajet } from './donnees'
+import { dessinerActeur, drapeau } from './scene'
 
 /**
  * Ce qui bouge par-dessus la carte : l'avancée estimée des fronts et les petits véhicules des grands flux.
@@ -12,7 +13,7 @@ interface Bloc { fin: number; r: number[][] }
 interface Front { zone: number[][]; jours: number[][][]; blocs: Bloc[]; poches: { nom: string; c: number[]; du: number; au: number }[] }
 interface Prepare { t: Trajet; f: Flux; r: number[][]; l: number[]; L: number; chemin: Path2D; phase: number }
 
-export interface EtatVivant { date: string; front: boolean; flux: boolean; vehicules: boolean; seul: string[] | null; grave: boolean }
+export interface EtatVivant { date: string; front: boolean; flux: boolean; vehicules: boolean; seul: string[] | null; grave: boolean; moment?: Moment | null }
 
 const versPx = (lo: number, la: number) => [((lo + 180) / 360) * W - OX, ((1 - Math.asinh(Math.tan((la * Math.PI) / 180)) / Math.PI) / 2) * W - OY]
 const cheminDe = (anneaux: number[][]) => {
@@ -30,6 +31,8 @@ export class CalqueVivant {
   private sprites = new Map<string, HTMLCanvasElement>()
   private calme = matchMedia('(prefers-reduced-motion: reduce)').matches
   private map: maplibregl.Map
+  private terre: Path2D | null = null; private petites = [document.createElement('canvas'), document.createElement('canvas')] // bande bleue du côté libéré
+  private scene: { a: Acteur; p: Prepare | null; fixe: number[] }[] = []; private momentScene: Moment | null = null; private debutScene = 0; private finScene = 0
 
   constructor(map: maplibregl.Map) {
     this.map = map
@@ -45,11 +48,18 @@ export class CalqueVivant {
 
   regler(e: EtatVivant) {
     this.etat = e; this.aRefaire = true
+    const m = e.moment ?? null
+    if (m !== this.momentScene) {
+      this.momentScene = m; this.debutScene = performance.now()
+      this.scene = (m?.scene ?? []).map((a) => ({ a, fixe: versPx(a.w[0][0], a.w[0][1]), p: a.w.length > 1 ? this.preparer(null as unknown as Flux, { w: a.w } as Trajet) : null }))
+      this.finScene = Math.max(0, ...this.scene.map(({ a, p }) => (a.boucle ? 1e9 : p && a.m !== 'fleche' && a.m !== 'trait' ? (a.d ?? 0) + DUREE + (a.n ?? 1) * ECART + 1 : 0)))
+    }
     if (e.front && !this.charge && e.date < '1945-05-10') {
       this.charge = true
       fetch(import.meta.env.BASE_URL + 'lecture/front_1945.json').then((r) => r.json()).then((d: Front) => {
         this.front = d; this.zone = cheminDe(d.zone); this.blocs = d.blocs.map((b) => ({ fin: b.fin, p: cheminDe(b.r) })); this.aRefaire = true
       }).catch(() => { this.charge = false })
+      fetch(import.meta.env.BASE_URL + 'lecture/terre_fronts.json').then((r) => r.json()).then((d: number[][]) => { this.terre = cheminDe(d); this.aRefaire = true }).catch(() => {})
     }
   }
 
@@ -91,6 +101,19 @@ export class CalqueVivant {
     if (this.jourTrace !== j) { this.jourTrace = j; this.trace = cheminDe(d.jours[j]) }
     g.setTransform(v.k * v.D, 0, 0, v.k * v.D, v.dx * v.D, v.dy * v.D)
     g.lineJoin = 'round'
+    // Bande bleue du côté libéré : on voit d'un coup d'œil les trois parties de l'Europe (Guizmo, 31/12/2026). S'efface en zoomant.
+    const bleu = Math.max(0, Math.min(1, (7.5 - v.z) / 2))
+    if (this.terre && bleu > 0) {
+      // zone encore tenue, en petit ; on floute son ombre bleue, puis on retire la zone elle-même
+      const R = 4, l = Math.ceil(v.l / R), h = Math.ceil(v.h / R), [a, b] = this.petites; a.width = b.width = l; a.height = b.height = h
+      const m = a.getContext('2d')!, n = b.getContext('2d')!
+      m.setTransform(v.k / R, 0, 0, v.k / R, v.dx / R, v.dy / R); m.fillStyle = '#2f8dff'
+      m.save(); m.clip(this.zone, 'evenodd'); m.fill(this.trace!, 'evenodd'); m.restore()
+      for (const x of this.blocs) if (j < x.fin) m.fill(x.p, 'evenodd')
+      n.shadowColor = '#2f8dff'; for (const f of [26, 13, 6]) { n.shadowBlur = f; n.drawImage(a, 0, 0) }
+      n.shadowBlur = 0; n.shadowColor = 'transparent'; n.globalCompositeOperation = 'destination-out'; n.drawImage(a, 0, 0); n.drawImage(a, 0, 0)
+      g.save(); g.clip(this.terre, 'evenodd'); g.setTransform(v.D, 0, 0, v.D, 0, 0); g.globalAlpha = 0.8 * bleu; g.drawImage(b, 0, 0, l * R, h * R); g.restore()
+    }
     const traits = (p: Path2D) => { g.strokeStyle = 'rgba(122,20,26,.35)'; g.lineWidth = 11 / v.k; g.stroke(p); g.strokeStyle = '#8f1d22'; g.lineWidth = 2.6 / v.k; g.stroke(p); g.strokeStyle = '#ffd9cf'; g.lineWidth = 0.9 / v.k; g.stroke(p) }
     g.fillStyle = `rgba(165,28,34,${Math.max(0.13, Math.min(0.3, 0.3 - (v.z - 6) * 0.07))})` // plus léger de près : on voit le paysage
     g.save(); g.clip(this.zone, 'evenodd'); g.fill(this.trace!, 'evenodd'); if (j > 0) traits(this.trace!); g.restore()
@@ -99,8 +122,9 @@ export class CalqueVivant {
   }
 
   private dessinerFlux(dt: number) {
-    const e = this.etat, j = jourDe(e.date), actifs = e.flux ? this.trajets.map((p) => ({ p, f: force(p.t, j) })).filter((x) => x.f > 0.03) : []
-    if (!actifs.length) { if (!this.vide) { this.haut.getContext('2d')!.clearRect(0, 0, this.haut.width, this.haut.height); this.vide = true } return }
+    const e = this.etat, j = jourDe(e.date), actifs = e.flux && e.seul?.length !== 0 ? this.trajets.map((p) => ({ p, f: force(p.t, j) })).filter((x) => x.f > 0.03) : []
+    const drapeaux = e.front && e.date < '1945-05-10' ? ANNEE.prises.filter((p) => p.date <= e.date) : []
+    if (!actifs.length && !this.scene.length && !drapeaux.length) { if (!this.vide) { this.haut.getContext('2d')!.clearRect(0, 0, this.haut.width, this.haut.height); this.vide = true } return }
     this.vide = false
     const v = this.vue(), g = this.haut.getContext('2d')!; this.taille(this.haut, v)
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, this.haut.width, this.haut.height)
@@ -136,6 +160,52 @@ export class CalqueVivant {
       }
     }
     g.globalAlpha = 1
+    g.setTransform(v.D, 0, 0, v.D, 0, 0)
+    // d'où part et où arrive chaque flux, écrit sur la carte
+    if (!e.moment && (e.seul || v.z >= 5)) for (const { p } of actifs) if (eclaire(p.f.id)) for (const k of [0, 1]) {
+      const [x, y] = this.point(p, k), X = x * v.k + v.dx, Y = y * v.k + v.dy, t = (k ? 'Arrivée : ' : 'Départ : ') + p.t.bouts[k]
+      if (!k) { g.beginPath(); g.arc(X, Y, 5, 0, 7); g.fillStyle = p.f.c; g.strokeStyle = '#1a202b'; g.lineWidth = 2; g.fill(); g.stroke() }
+      g.font = '600 13px system-ui, sans-serif'; const l = g.measureText(t).width + 12
+      g.fillStyle = 'rgba(20,24,32,.86)'; g.beginPath(); g.roundRect(X - l / 2, Y + 11, l, 21, 5); g.fill(); g.fillStyle = p.f.c; g.textBaseline = 'middle'; g.fillText(t, X - l / 2 + 6, Y + 22)
+    }
+    const temps = this.calme || e.grave ? 1e6 : (performance.now() - this.debutScene) / 1000
+    if (v.z >= 4 && !e.grave) for (const p of drapeaux) if (!(e.moment && p.date === e.date) || temps > DUREE + 1) {
+      const [x, y] = versPx(p.point[0], p.point[1]); g.drawImage(drapeau(p.camp), x * v.k + v.dx - 4, y * v.k + v.dy - 34, 30, 34)
+    }
+    for (const s of this.scene) this.jouer(g, v, s, temps)
+  }
+
+  /** Un dessin de la scène : il avance sur son trajet, puis reste sur place, rangé à côté des autres */
+  private jouer(g: CanvasRenderingContext2D, v: { k: number; dx: number; dy: number; z: number }, { a, p, fixe }: { a: Acteur; p: Prepare | null; fixe: number[] }, temps: number) {
+    const ecran = (q: number[]) => [q[0] * v.k + v.dx, q[1] * v.k + v.dy]
+    if (a.m === 'fleche' && p) {
+      const pts = p.r.map(ecran), [fx, fy] = pts[pts.length - 1], [ax, ay] = pts[Math.max(0, pts.length - 4)], an = Math.atan2(fy - ay, fx - ax)
+      for (const [c, l, T] of [['#0d2340', 13, 27], ['#5fb0ff', 8, 22]] as const) {
+        g.strokeStyle = g.fillStyle = c; g.lineWidth = l; g.lineCap = 'butt'; g.lineJoin = 'round'
+        g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.stroke()
+        const x = fx + 16 * Math.cos(an), y = fy + 16 * Math.sin(an); g.beginPath(); g.moveTo(x + (T - 22) * 0.6 * Math.cos(an), y + (T - 22) * 0.6 * Math.sin(an))
+        g.lineTo(x - T * Math.cos(an - 0.62), y - T * Math.sin(an - 0.62)); g.lineTo(x - T * Math.cos(an + 0.62), y - T * Math.sin(an + 0.62)); g.closePath(); g.fill()
+      }
+      return
+    }
+    if (a.m === 'trait' && p) {
+      g.beginPath(); p.r.map(ecran).forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)))
+      g.setLineDash([]); g.strokeStyle = 'rgba(20,24,32,.55)'; g.lineWidth = 5; g.stroke(); g.setLineDash([8, 7]); g.strokeStyle = '#fff8e8'; g.lineWidth = 2.5; g.stroke(); g.setLineDash([])
+      return
+    }
+    const s = dessinerActeur(a.m, a.camp), G = a.m === 'pont' ? 1.5 : 1, L = (s.width / 4) * G, H = (s.height / 4) * G
+    if (!p) { const [x, y] = ecran(fixe); g.drawImage(s, x - L / 2 + (a.dx ?? 0), y - H / 2 + (a.dy ?? 0), L, H); return }
+    const n = a.n ?? 1, vers = p.r[p.r.length - 1][0] < p.r[0][0] ? -1 : 1
+    for (let i = 0; i < n; i++) {
+      const t = temps - (a.d ?? 0) - i * ECART
+      if (t < 0) continue
+      const u = a.boucle ? (this.calme ? 0.5 : (t / 14) % 1) : Math.min(1, t / DUREE), d = u * (2 - u) // ralentit en arrivant
+      const q = this.point(p, a.boucle ? u : d), [x, y] = ecran(q), sens = a.boucle || u < 1 ? (Math.abs(q[2]) < 1e-6 ? vers : q[2] < 0 ? -1 : 1) : vers
+      // rang d'arrivée : en file derrière la ville, du côté d'où ils viennent
+      const r = a.boucle ? 0 : d, X = x - vers * (26 + (i % 2) * 38) * r, Y = y + (30 + (i >> 1) * 27) * r * (a.m === 'soldat' ? -1.25 : 1)
+      g.globalAlpha = Math.min(1, t * 3); g.save(); g.translate(X, Y); if (sens < 0) g.scale(-1, 1); g.drawImage(s, -L / 2, -H / 2, L, H); g.restore()
+    }
+    g.globalAlpha = 1
   }
 
   private sprite(m: Moyen, c: string) {
@@ -147,11 +217,13 @@ export class CalqueVivant {
     if (this.fini) return
     const dt = Math.min(0.06, (ms - this.avant) / 1000 || 0); this.avant = ms
     const bouge = this.etat.flux && this.etat.vehicules && !this.etat.grave && !this.calme
-    if (this.aRefaire || (bouge && !this.vide)) this.dessinerFlux(this.calme ? 0 : dt)
+    const enScene = this.scene.length > 0 && !this.calme && !this.etat.grave && (ms - this.debutScene) / 1000 < this.finScene
+    if (this.aRefaire || enScene || (bouge && !this.vide)) this.dessinerFlux(this.calme ? 0 : dt)
     if (this.aRefaire) { this.aRefaire = false; this.dessinerFront() }
     this.raf = requestAnimationFrame(this.boucle)
   }
 }
+const DUREE = 6, ECART = 0.9 // scène : secondes pour arriver, et entre deux dessins
 const VITESSE: Record<Moyen, number> = { pied: 9, bateau: 15, camion: 24, train: 32, avion: 60 } // px par seconde
 
 /** Petits véhicules vus de côté (l'avion vu de dessus), à la couleur de leur flux. Dessin de l'Atlas. */

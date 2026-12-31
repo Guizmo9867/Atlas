@@ -2,6 +2,21 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 31/12/2026 (soir) — détails visuels de la lecture 1945, première série
+
+Demandes de Guizmo, à la voix, en regardant la lecture. Conversation « détails visuels ».
+
+- **Les trois parties de l'Europe** : bande bleue du côté libéré le long des fronts (janvier-mai, s'efface en zoomant), calculée dans le navigateur à partir de l'avancée estimée ; terres neutres exclues (`outils/lecture/terre_fronts.py`). Au 1er janvier : zoom fixe 3,3, trois mots et trois flèches.
+- **Scènes** : de petits dessins montrent ce que dit le texte (chars, soldats, sous-marin, paquebot, navire, pont). Rouge à étoile = Armée rouge, bleu = Américains, vert d'eau = partisans yougoslaves. Ils arrivent puis restent sur place. Toujours dits « Dessins imaginés » ; les directions d'arrivée sont approximatives. `app/src/lecture/scene.ts`, champ `scene` des moments.
+- **Moments graves : dessins immobiles.** Wilhelm Gustloff : paquebot et sous-marin posés près du lieu du naufrage, trajet en pointillé, pas de scène de naufrage. Auschwitz : les deux camps situés, aucun dessin, et le décor imaginé est coupé.
+- **Zoom beaucoup plus près** sur chaque moment (`cadre`), puis une vue plus large pour certains (`puis`).
+- **Petit drapeau** sur les villes dont un moment raconte la prise, jusqu'au 9 mai.
+- **Flux** : une ligne « pourquoi », départ et arrivée écrits sur la carte, la carte va sur le flux cliqué. Échange Pologne-Ukraine expliqué (accord du 9 septembre 1944).
+- **Fiche d'un moment** : un clic dans le vide ne la ferme plus ; fermée, un bouton « Revoir » la rouvre.
+- Textes allongés avec sources : Sarajevo, Yalta (trois palais), Wilhelm Gustloff, Remagen, Vienne.
+- Satellite simulé : il n'est plus caché de près dans les zones occupées (Sarajevo, Slovaquie…). Fleuves plus larges de près.
+- **Pour « bac à sable visuel »** : le point de la fiche `de-e-remagen` est environ 1 km trop au sud ([7.24, 50.57]) ; le pont était vers [7.244, 50.5795].
+
 ## 31/12/2026 (soir) — contours estimés de l'Ukraine et de la Biélorussie en 1945
 
 - Accord de Guizmo : « on fait estimé ». Le contour de 1946 redessiné par l'Atlas colle à 99,6 % (Ukraine, sans la Ruthénie subcarpatique) et 99,8 % (Biélorussie) avec la frontière de l'URSS déjà dessinée pour 1945. Il est donc repris et ajusté à l'ouest sur cette frontière.

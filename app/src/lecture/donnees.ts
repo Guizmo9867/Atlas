@@ -3,19 +3,29 @@ import brut from '../../../data/lecture/1945.json'
 
 export type Niveau = 'prouve' | 'estime' | 'imagine'
 export type Moyen = 'pied' | 'train' | 'camion' | 'bateau' | 'avion'
+export type Camp = 'su' | 'us' | 'yu' | ''
+/** Un dessin de la scène d'un moment (imaginé). Un seul point = immobile ; sinon il avance jusqu'au bout du trajet et y reste. */
+export interface Acteur { m: Moyen | 'char' | 'soldat' | 'sousmarin' | 'paquebot' | 'navire' | 'pont' | 'fleche' | 'trait'; camp: Camp; w: number[][]; n?: number; d?: number; boucle?: boolean; dx?: number; dy?: number }
 export interface Moment {
   date: string; titre: string; texte: string[]; niveau: Niveau; sources: string[]
   lieux: { nom: string; point: number[] }[]
   /** Vue imposée [longitude, latitude, largeur] ; sinon la carte cadre tous les lieux, avec cette marge en degrés */
   cadre?: number[]; marge?: number
+  /** Vue imposée [longitude, latitude, zoom] */
+  centre?: number[]
+  /** Deuxième vue, plus large, après quelques secondes */
+  puis?: { apres: number; cadre: number[] }
+  scene?: Acteur[]
+  /** Mots écrits sur la carte */
+  mots?: { t: string; point: number[]; c: string }[]
   /** Flux éclairés pendant ce moment (absent = tous) */
   flux?: string[]
   /** Moment grave : ni véhicules, ni compte à rebours pressé */
   grave?: boolean
 }
-export interface Trajet { nom: string; m: Moyen; i: number[][]; w: number[][] }
-export interface Flux { id: string; c: string; nom: string; texte: string; chiffre: string; sources: string[]; trajets: Trajet[] }
-interface Annee { du: string; au: string; moments: Moment[]; flux: Flux[]; sources: Record<string, { titre: string; url?: string }> }
+export interface Trajet { nom: string; m: Moyen; i: number[][]; w: number[][]; bouts: [string, string] }
+export interface Flux { id: string; c: string; nom: string; pourquoi?: string; texte: string; chiffre: string; sources: string[]; trajets: Trajet[] }
+interface Annee { du: string; au: string; moments: Moment[]; flux: Flux[]; prises: { point: number[]; date: string; camp: Camp }[]; sources: Record<string, { titre: string; url?: string }> }
 
 export const ANNEE = brut as unknown as Annee
 export const MOMENTS = ANNEE.moments

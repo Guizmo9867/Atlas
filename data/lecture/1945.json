@@ -13,10 +13,81 @@
     "atl"
    ],
    "lieux": [],
-   "cadre": [
-    14,
-    50,
-    46
+   "flux": [],
+   "centre": [
+    16,
+    54,
+    3.3
+   ],
+   "mots": [
+    {
+     "t": "Les Alliés avancent",
+     "point": [
+      -9,
+      48.6
+     ],
+     "c": "bleu"
+    },
+    {
+     "t": "Tenu par l’Allemagne",
+     "point": [
+      7,
+      56.6
+     ],
+     "c": "rouge"
+    },
+    {
+     "t": "L’Armée rouge avance",
+     "point": [
+      35,
+      53.5
+     ],
+     "c": "bleu"
+    }
+   ],
+   "scene": [
+    {
+     "m": "fleche",
+     "camp": "",
+     "w": [
+      [
+       -3.5,
+       48.7
+      ],
+      [
+       4.4,
+       49.7
+      ]
+     ]
+    },
+    {
+     "m": "fleche",
+     "camp": "",
+     "w": [
+      [
+       28.5,
+       52.6
+      ],
+      [
+       22.6,
+       52.3
+      ]
+     ]
+    },
+    {
+     "m": "fleche",
+     "camp": "",
+     "w": [
+      [
+       13.6,
+       41.6
+      ],
+      [
+       11.6,
+       43.9
+      ]
+     ]
+    }
    ]
   },
   {
@@ -51,6 +122,92 @@
       19.94,
       50.06
      ]
+    }
+   ],
+   "cadre": [
+    21.03,
+    52.2,
+    0.5
+   ],
+   "puis": {
+    "apres": 9,
+    "cadre": [
+     20.3,
+     51.15,
+     5.6
+    ]
+   },
+   "scene": [
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       21.2,
+       52.08
+      ],
+      [
+       21.1,
+       52.17
+      ],
+      [
+       21.01,
+       52.23
+      ]
+     ],
+     "n": 3
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       20.8,
+       52.1
+      ],
+      [
+       20.9,
+       52.19
+      ],
+      [
+       21.01,
+       52.23
+      ]
+     ],
+     "n": 3,
+     "d": 1.5
+    },
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       20.6,
+       51.5
+      ],
+      [
+       19.46,
+       51.76
+      ]
+     ],
+     "n": 2,
+     "d": 10
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       20.7,
+       50.6
+      ],
+      [
+       19.94,
+       50.06
+      ]
+     ],
+     "n": 2,
+     "d": 10
     }
    ]
   },
@@ -98,6 +255,40 @@
    ],
    "flux": [
     "fuite"
+   ],
+   "cadre": [
+    19.5,
+    54.1,
+    0.7
+   ],
+   "puis": {
+    "apres": 9,
+    "cadre": [
+     19.5,
+     54.45,
+     2.6
+    ]
+   },
+   "scene": [
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       19.75,
+       53.95
+      ],
+      [
+       19.62,
+       54.07
+      ],
+      [
+       19.4,
+       54.16
+      ]
+     ],
+     "n": 4
+    }
    ]
   },
   {
@@ -115,60 +306,165 @@
     {
      "nom": "Auschwitz",
      "point": [
-      19.2,
-      50.03
+      19.2035,
+      50.027
+     ]
+    },
+    {
+     "nom": "Birkenau",
+     "point": [
+      19.178,
+      50.0345
      ]
     }
    ],
+   "flux": [],
    "grave": true,
-   "marge": 1.6
+   "cadre": [
+    19.19,
+    50.03,
+    0.2
+   ]
   },
   {
    "date": "1945-01-30",
    "titre": "Le Wilhelm Gustloff",
    "texte": [
-    "Dans la nuit, un sous-marin soviétique coule ce paquebot rempli de réfugiés. Des milliers de personnes meurent. Leur nombre exact reste discuté."
+    "Ce paquebot rempli de réfugiés part de Gotenhafen (aujourd’hui Gdynia) vers midi, pour Kiel. Le soir, un sous-marin soviétique le coule au large.",
+    "Des milliers de personnes meurent. Leur nombre exact reste discuté."
    ],
    "niveau": "prouve",
    "sources": [
+    "nwm",
     "han"
    ],
    "lieux": [
     {
-     "nom": "Dantzig",
+     "nom": "Gotenhafen : le départ",
      "point": [
-      18.65,
-      54.35
+      18.53,
+      54.52
+     ]
+    },
+    {
+     "nom": "Le lieu du naufrage",
+     "point": [
+      17.42,
+      55.07
      ]
     }
    ],
+   "flux": [],
    "grave": true,
    "cadre": [
-    17.6,
-    54.7,
-    4
+    17.95,
+    54.83,
+    1.9
+   ],
+   "scene": [
+    {
+     "m": "trait",
+     "camp": "",
+     "w": [
+      [
+       18.53,
+       54.52
+      ],
+      [
+       18.72,
+       54.56
+      ],
+      [
+       18.9,
+       54.6
+      ],
+      [
+       18.82,
+       54.76
+      ],
+      [
+       18.3,
+       54.98
+      ],
+      [
+       17.42,
+       55.07
+      ]
+     ]
+    },
+    {
+     "m": "paquebot",
+     "camp": "",
+     "w": [
+      [
+       17.42,
+       55.07
+      ]
+     ],
+     "dy": -36
+    },
+    {
+     "m": "sousmarin",
+     "camp": "su",
+     "w": [
+      [
+       17.42,
+       55.07
+      ]
+     ],
+     "dx": -26,
+     "dy": 42
+    }
    ]
   },
   {
    "date": "1945-02-04",
    "titre": "Yalta",
    "texte": [
-    "Churchill, Roosevelt et Staline se retrouvent au bord de la mer Noire. Jusqu’au 11 février, ils discutent de l’Europe d’après-guerre."
+    "Churchill, Roosevelt et Staline se retrouvent au bord de la mer Noire. Jusqu’au 11 février, ils discutent de l’Europe d’après-guerre.",
+    "Chacun loge dans un palais, au bord de la mer. Les grandes réunions ont lieu à Livadia, chez Roosevelt."
    ],
    "niveau": "prouve",
    "sources": [
-    "yal"
+    "yal",
+    "frus"
    ],
    "lieux": [
     {
      "nom": "Yalta",
      "point": [
-      34.17,
-      44.5
+      34.166,
+      44.495
+     ]
+    },
+    {
+     "nom": "Livadia : Roosevelt et les réunions",
+     "point": [
+      34.1436,
+      44.4678
+     ]
+    },
+    {
+     "nom": "Koreïz : Staline",
+     "point": [
+      34.088,
+      44.434
+     ]
+    },
+    {
+     "nom": "Aloupka : Churchill",
+     "point": [
+      34.055,
+      44.42
      ]
     }
    ],
-   "marge": 2.5
+   "flux": [],
+   "cadre": [
+    34.115,
+    44.455,
+    0.24
+   ]
   },
   {
    "date": "1945-02-13",
@@ -190,7 +486,53 @@
      ]
     }
    ],
-   "marge": 1.2
+   "flux": [],
+   "cadre": [
+    19.05,
+    47.5,
+    0.5
+   ],
+   "scene": [
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       19.27,
+       47.43
+      ],
+      [
+       19.14,
+       47.47
+      ],
+      [
+       19.04,
+       47.5
+      ]
+     ],
+     "n": 3
+    },
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       18.83,
+       47.6
+      ],
+      [
+       18.93,
+       47.55
+      ],
+      [
+       19.04,
+       47.5
+      ]
+     ],
+     "n": 3,
+     "d": 1
+    }
+   ]
   },
   {
    "date": "1945-02-23",
@@ -223,29 +565,95 @@
    "date": "1945-03-07",
    "titre": "Un pont sur le Rhin",
    "texte": [
-    "À Remagen, les Américains trouvent un pont encore debout. Ils passent le Rhin."
+    "À Remagen, les Américains trouvent un pont de train encore debout. Ils passent le Rhin. Dix jours plus tard, le pont s’écroule."
    ],
    "niveau": "prouve",
    "sources": [
-    "ush"
+    "ush",
+    "atl"
    ],
    "lieux": [
     {
      "nom": "Remagen",
      "point": [
-      7.23,
-      50.58
-     ]
-    },
-    {
-     "nom": "Cologne",
-     "point": [
-      6.96,
-      50.94
+      7.229,
+      50.5755
      ]
     }
    ],
-   "marge": 0.5
+   "flux": [],
+   "cadre": [
+    7.244,
+    50.58,
+    0.15
+   ],
+   "puis": {
+    "apres": 13,
+    "cadre": [
+     7.1,
+     50.75,
+     1.1
+    ]
+   },
+   "scene": [
+    {
+     "m": "pont",
+     "camp": "",
+     "w": [
+      [
+       7.2445,
+       50.5822
+      ]
+     ]
+    },
+    {
+     "m": "char",
+     "camp": "us",
+     "w": [
+      [
+       7.19,
+       50.567
+      ],
+      [
+       7.226,
+       50.5765
+      ],
+      [
+       7.2445,
+       50.5822
+      ],
+      [
+       7.268,
+       50.587
+      ]
+     ],
+     "n": 2
+    },
+    {
+     "m": "soldat",
+     "camp": "us",
+     "w": [
+      [
+       7.19,
+       50.567
+      ],
+      [
+       7.226,
+       50.5765
+      ],
+      [
+       7.2445,
+       50.5822
+      ],
+      [
+       7.266,
+       50.586
+      ]
+     ],
+     "n": 3,
+     "d": 2
+    }
+   ]
   },
   {
    "date": "1945-03-26",
@@ -282,17 +690,21 @@
    ],
    "flux": [
     "vivres"
-   ]
+   ],
+   "marge": 0.15
   },
   {
    "date": "1945-04-06",
    "titre": "Sarajevo",
    "texte": [
-    "Les partisans yougoslaves entrent dans la ville."
+    "Depuis avril 1941, la ville était tenue par l’Allemagne nazie et ses alliés croates, les oustachis.",
+    "Les partisans yougoslaves, la résistance dirigée par Tito, l’attaquent depuis le 28 mars. Ils y entrent, et la ville est libérée."
    ],
    "niveau": "prouve",
    "sources": [
-    "sud45"
+    "sud45",
+    "sar",
+    "n1"
    ],
    "lieux": [
     {
@@ -303,18 +715,65 @@
      ]
     }
    ],
-   "marge": 1.4
+   "flux": [],
+   "cadre": [
+    18.42,
+    43.87,
+    0.4
+   ],
+   "scene": [
+    {
+     "m": "soldat",
+     "camp": "yu",
+     "w": [
+      [
+       18.6,
+       43.9
+      ],
+      [
+       18.5,
+       43.87
+      ],
+      [
+       18.41,
+       43.86
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "m": "soldat",
+     "camp": "yu",
+     "w": [
+      [
+       18.27,
+       43.95
+      ],
+      [
+       18.33,
+       43.9
+      ],
+      [
+       18.41,
+       43.86
+      ]
+     ],
+     "n": 2,
+     "d": 1.5
+    }
+   ]
   },
   {
    "date": "1945-04-13",
    "titre": "Vienne",
    "texte": [
-    "L’Armée rouge tient toute la ville."
+    "L’Armée rouge est arrivée par la Hongrie. Ce jour-là, elle tient toute la ville. Les Allemands ne la contrôlent plus."
    ],
    "niveau": "prouve",
    "sources": [
     "tow",
-    "ww2"
+    "ww2",
+    "atl"
    ],
    "lieux": [
     {
@@ -325,7 +784,53 @@
      ]
     }
    ],
-   "marge": 1.2
+   "flux": [],
+   "cadre": [
+    16.38,
+    48.19,
+    0.5
+   ],
+   "scene": [
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       16.62,
+       48.06
+      ],
+      [
+       16.48,
+       48.14
+      ],
+      [
+       16.37,
+       48.21
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       16.3,
+       48.03
+      ],
+      [
+       16.33,
+       48.12
+      ],
+      [
+       16.37,
+       48.21
+      ]
+     ],
+     "n": 3,
+     "d": 1.5
+    }
+   ]
   },
   {
    "date": "1945-04-18",
@@ -356,7 +861,7 @@
    "flux": [
     "ouest"
    ],
-   "marge": 0.35
+   "marge": 0.12
   },
   {
    "date": "1945-04-25",
@@ -392,6 +897,52 @@
       52.52
      ]
     }
+   ],
+   "flux": [],
+   "cadre": [
+    13,
+    51.56,
+    0.7
+   ],
+   "puis": {
+    "apres": 12,
+    "cadre": [
+     13,
+     51.95,
+     3.6
+    ]
+   },
+   "scene": [
+    {
+     "m": "soldat",
+     "camp": "us",
+     "w": [
+      [
+       12.72,
+       51.5
+      ],
+      [
+       12.97,
+       51.56
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       13.3,
+       51.61
+      ],
+      [
+       13.04,
+       51.565
+      ]
+     ],
+     "n": 4
+    }
    ]
   },
   {
@@ -413,7 +964,53 @@
      ]
     }
    ],
-   "marge": 0.8
+   "flux": [],
+   "cadre": [
+    13.41,
+    52.51,
+    0.55
+   ],
+   "scene": [
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       13.66,
+       52.54
+      ],
+      [
+       13.5,
+       52.53
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       13.38,
+       52.36
+      ],
+      [
+       13.39,
+       52.45
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "n": 3,
+     "d": 1
+    }
+   ]
   },
   {
    "date": "1945-05-08",
@@ -689,7 +1286,44 @@
      ]
     }
    ],
-   "marge": 3
+   "marge": 2,
+   "scene": [
+    {
+     "m": "char",
+     "camp": "su",
+     "w": [
+      [
+       116.5,
+       50.2
+      ],
+      [
+       120,
+       48.4
+      ],
+      [
+       125.2,
+       46.1
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "m": "soldat",
+     "camp": "su",
+     "w": [
+      [
+       131.6,
+       44.9
+      ],
+      [
+       128,
+       45.6
+      ]
+     ],
+     "n": 3,
+     "d": 1
+    }
+   ]
   },
   {
    "date": "1945-09-02",
@@ -709,9 +1343,33 @@
       139.75,
       35.68
      ]
+    },
+    {
+     "nom": "Le navire de la signature",
+     "point": [
+      139.76,
+      35.355
+     ]
     }
    ],
-   "marge": 3
+   "cadre": [
+    139.8,
+    35.52,
+    0.9
+   ],
+   "scene": [
+    {
+     "m": "navire",
+     "camp": "us",
+     "w": [
+      [
+       139.76,
+       35.355
+      ]
+     ],
+     "dy": -34
+    }
+   ]
   },
   {
    "date": "1945-09-30",
@@ -785,7 +1443,29 @@
     }
    ],
    "flux": [],
-   "marge": 0.3
+   "marge": 0.2,
+   "scene": [
+    {
+     "m": "bateau",
+     "camp": "",
+     "w": [
+      [
+       2.92,
+       51.24
+      ],
+      [
+       2.1,
+       51.25
+      ],
+      [
+       1.2,
+       51.08
+      ]
+     ],
+     "n": 1,
+     "boucle": true
+    }
+   ]
   },
   {
    "date": "1945-11-20",
@@ -807,7 +1487,7 @@
     }
    ],
    "flux": [],
-   "marge": 1
+   "marge": 0.3
   },
   {
    "date": "1945-12-31",
@@ -891,6 +1571,10 @@
        10,
        53.6
       ]
+     ],
+     "bouts": [
+      "Prusse-Orientale",
+      "Nord de l’Allemagne"
      ]
     },
     {
@@ -935,6 +1619,10 @@
        12.37,
        51.34
       ]
+     ],
+     "bouts": [
+      "Silésie",
+      "Saxe"
      ]
     },
     {
@@ -987,6 +1675,10 @@
        10.3,
        54.45
       ]
+     ],
+     "bouts": [
+      "Pillau",
+      "Kiel"
      ]
     },
     {
@@ -1031,6 +1723,10 @@
        12.65,
        55.65
       ]
+     ],
+     "bouts": [
+      "Dantzig",
+      "Copenhague"
      ]
     },
     {
@@ -1075,6 +1771,10 @@
        12.37,
        51.34
       ]
+     ],
+     "bouts": [
+      "Sudètes",
+      "Saxe"
      ]
     },
     {
@@ -1111,6 +1811,10 @@
        13.4,
        52.45
       ]
+     ],
+     "bouts": [
+      "Breslau",
+      "Berlin"
      ]
     }
    ]
@@ -1119,6 +1823,7 @@
    "id": "ouest",
    "c": "#4fc3ff",
    "nom": "Retours vers l’ouest",
+   "pourquoi": "Libérés, ils rentrent chez eux",
    "texte": "Français, Belges, Néerlandais, Italiens : prisonniers, déportés et travailleurs forcés rentrent d’Allemagne.",
    "chiffre": "Jusqu’à 190 000 Français rentrés en une semaine, fin mai.",
    "sources": [
@@ -1193,6 +1898,10 @@
        2.35,
        48.86
       ]
+     ],
+     "bouts": [
+      "Nord de l’Allemagne",
+      "Paris"
      ]
     },
     {
@@ -1253,6 +1962,10 @@
        2.35,
        48.86
       ]
+     ],
+     "bouts": [
+      "Bavière",
+      "Paris"
      ]
     },
     {
@@ -1297,6 +2010,10 @@
        2.44,
        48.95
       ]
+     ],
+     "bouts": [
+      "Allemagne",
+      "Le Bourget"
      ]
     },
     {
@@ -1341,6 +2058,10 @@
        4.9,
        52.37
       ]
+     ],
+     "bouts": [
+      "Allemagne",
+      "Pays-Bas"
      ]
     },
     {
@@ -1389,6 +2110,10 @@
        11.34,
        44.49
       ]
+     ],
+     "bouts": [
+      "Bavière",
+      "Italie"
      ]
     }
    ]
@@ -1397,6 +2122,7 @@
    "id": "est",
    "c": "#ff5f86",
    "nom": "Retours vers l’Union soviétique",
+   "pourquoi": "Libérés, ils sont renvoyés dans leur pays",
    "texte": "Prisonniers et travailleurs emmenés de force en Allemagne. Certains ne voulaient pas repartir.",
    "chiffre": "1,5 million déjà rentrés début juillet.",
    "sources": [
@@ -1474,6 +2200,10 @@
        37.62,
        55.75
       ]
+     ],
+     "bouts": [
+      "Ouest de l’Allemagne",
+      "Moscou"
      ]
     },
     {
@@ -1534,6 +2264,10 @@
        30.5,
        50.45
       ]
+     ],
+     "bouts": [
+      "Bavière",
+      "Kiev"
      ]
     }
    ]
@@ -1542,10 +2276,14 @@
    "id": "pol",
    "c": "#c08cff",
    "nom": "Polonais et Ukrainiens déplacés",
-   "texte": "La Pologne perd ses terres de l’est et reçoit des terres allemandes. Les familles doivent suivre.",
-   "chiffre": "742 631 personnes quittent l’Union soviétique pour la Pologne en 1945.",
+   "pourquoi": "La frontière change : on échange les habitants",
+   "texte": "Ils ne fuient pas les combats. La Pologne perd ses terres de l’est. Un accord du 9 septembre 1944 prévoit un échange : les Polonais vont en Pologne, les Ukrainiens en Ukraine soviétique. Sur le papier, chacun choisit. En réalité, beaucoup sont forcés de partir.",
+   "chiffre": "De 1944 à 1946 : environ 790 000 personnes d’Ukraine vers la Pologne, et 483 000 Ukrainiens dans l’autre sens.",
    "sources": [
-    "sla"
+    "sla",
+    "ech",
+    "hal",
+    "lviv"
    ],
    "trajets": [
     {
@@ -1594,6 +2332,10 @@
        17.03,
        51.11
       ]
+     ],
+     "bouts": [
+      "Lwów",
+      "Breslau"
      ]
     },
     {
@@ -1642,10 +2384,14 @@
        18.6,
        54.3
       ]
+     ],
+     "bouts": [
+      "Wilno",
+      "Dantzig"
      ]
     },
     {
-     "nom": "Ukrainiens, de Pologne vers l’Union soviétique",
+     "nom": "Ukrainiens, de Pologne vers l’Ukraine soviétique",
      "m": "pied",
      "i": [
       [
@@ -1686,6 +2432,10 @@
        26.3,
        50.3
       ]
+     ],
+     "bouts": [
+      "Sud-est de la Pologne",
+      "Ukraine soviétique"
      ]
     }
    ]
@@ -1735,6 +2485,10 @@
        5.57,
        50.64
       ]
+     ],
+     "bouts": [
+      "Anvers",
+      "Liège"
      ]
     },
     {
@@ -1811,6 +2565,10 @@
        28.9,
        44.1
       ]
+     ],
+     "bouts": [
+      "Océan",
+      "Constanza"
      ]
     },
     {
@@ -1875,6 +2633,10 @@
        13.7,
        45.4
       ]
+     ],
+     "bouts": [
+      "Océan",
+      "Trieste"
      ]
     },
     {
@@ -1943,6 +2705,10 @@
        18.75,
        54.45
       ]
+     ],
+     "bouts": [
+      "Océan",
+      "Gdynia"
      ]
     },
     {
@@ -1979,6 +2745,10 @@
        21.01,
        52.23
       ]
+     ],
+     "bouts": [
+      "Dantzig",
+      "Varsovie"
      ]
     },
     {
@@ -2023,9 +2793,71 @@
        21.01,
        52.23
       ]
+     ],
+     "bouts": [
+      "Constanza",
+      "Varsovie"
      ]
     }
    ]
+  }
+ ],
+ "prises": [
+  {
+   "point": [
+    21.01,
+    52.23
+   ],
+   "date": "1945-01-17",
+   "camp": "su"
+  },
+  {
+   "point": [
+    19.46,
+    51.76
+   ],
+   "date": "1945-01-19",
+   "camp": "su"
+  },
+  {
+   "point": [
+    19.94,
+    50.06
+   ],
+   "date": "1945-01-19",
+   "camp": "su"
+  },
+  {
+   "point": [
+    19.04,
+    47.5
+   ],
+   "date": "1945-02-13",
+   "camp": "su"
+  },
+  {
+   "point": [
+    16.37,
+    48.21
+   ],
+   "date": "1945-04-13",
+   "camp": "su"
+  },
+  {
+   "point": [
+    13.4,
+    52.52
+   ],
+   "date": "1945-05-02",
+   "camp": "su"
+  },
+  {
+   "point": [
+    18.41,
+    43.86
+   ],
+   "date": "1945-04-06",
+   "camp": "yu"
   }
  ],
  "sources": {
@@ -2106,6 +2938,34 @@
   },
   "def": {
    "titre": "Ministère des Armées, le retour des déportés"
+  },
+  "nwm": {
+   "titre": "National WWII Museum, le naufrage du Wilhelm Gustloff",
+   "url": "https://www.nationalww2museum.org/war/articles/sinking-wilhelm-gustloff"
+  },
+  "frus": {
+   "titre": "Département d’État américain, journal de la conférence de Yalta",
+   "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d322"
+  },
+  "sar": {
+   "titre": "Office du tourisme de Sarajevo, la libération",
+   "url": "https://sarajevo.travel/en/text/april-6-sarajevos-liberation/182"
+  },
+  "n1": {
+   "titre": "N1, le 6 avril dans l’histoire de Sarajevo",
+   "url": "https://n1info.ba/english/news/day-of-city-of-sarajevo-april-6-was-a-pivotal-date-in-citys-history/"
+  },
+  "ech": {
+   "titre": "Springer, l’échange de population entre la Pologne et l’Ukraine soviétique",
+   "url": "https://link.springer.com/chapter/10.1057/9780230246935_8"
+  },
+  "hal": {
+   "titre": "B. Halczak, l’accord du 9 septembre 1944",
+   "url": "https://ceeol.com/search/article-detail?id=1108863"
+  },
+  "lviv": {
+   "titre": "Centre d’histoire urbaine de Lviv, les déplacements forcés",
+   "url": "https://lia.lvivcenter.org/en/themes/lost-home"
   },
   "atl": {
    "titre": "Atlas : nos tracés et nos fiches de 1945"

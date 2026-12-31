@@ -10,7 +10,7 @@ import { couleurPour } from './theme/palettes'
 import { ficheDe, pendant } from './engine/fiches'
 import { Recit } from './ui/FicheSimple'
 import { CarteMoment, CommandesLecture, PanneauFlux } from './lecture/Lecture'
-import { MOMENTS, type Moment } from './lecture/donnees'
+import { ANNEE, force, jourDe, MOMENTS, type Moment } from './lecture/donnees'
 import { ajouterJours, ecartJours } from './engine/temporal'
 import { bornesDe, jourPivot } from './engine/pivots'
 import type { ModeLecture, Selection } from './types'
@@ -61,14 +61,22 @@ export default function App() {
   const [vitesse, setVitesse] = useState(1)
   const [neuf, setNeuf] = useState(true)
   const [moment, setMoment] = useState<Moment | null>(null)
+  const [dernier, setDernier] = useState<Moment | null>(null) // pour rouvrir la fiche d'un moment fermée par erreur
   const [seul, setSeul] = useState<string | null>(null)
   const libre = useRef(false) // l'utilisateur a bougé la carte lui-même : on ne la lui reprend pas entre deux moments
   const dateRef = useRef(date); dateRef.current = date
   useEffect(() => { (window as unknown as { __atlasMoment?: (d: string) => void }).__atlasMoment = (d) => { const m = MOMENTS.find((x) => x.date === d); if (m) ouvrir(m) } }) // accès pour les tests automatiques
   const ouvrir = useCallback((m: Moment) => {
     setRecit(null); setSelection(null); setMoment(m); setDate(m.date); libre.current = false
-    setVue(m.cadre ? { cadre: m.cadre } : { points: m.lieux.map((l) => l.point), marge: m.marge })
+    setDernier(m)
+    setVue(m.centre ? { centre: m.centre } : m.cadre ? { cadre: m.cadre, lent: true } : { points: m.lieux.map((l) => l.point), marge: m.marge })
   }, [])
+  // Deuxième vue, plus large, une fois la scène de près jouée (sauf si l'utilisateur a bougé la carte)
+  useEffect(() => {
+    if (!moment?.puis) return
+    const { apres, cadre } = moment.puis, t = setTimeout(() => { if (!libre.current) setVue({ cadre, lent: true }) }, apres * 1000)
+    return () => clearTimeout(t)
+  }, [moment])
   const lancer = () => {
     setNeuf(false); setRecit(null); setSelection(null); setJoue(true)
     const m = MOMENTS.find((x) => x.date === dateRef.current)
@@ -97,7 +105,7 @@ export default function App() {
     raf = requestAnimationFrame(pas)
     return () => cancelAnimationFrame(raf)
   }, [joue, moment, corpus, vitesse, ouvrir])
-  const vivant = useMemo(() => ({ date, front: calques.frontEstime && !corpus?.fictif, flux: calques.flux && !corpus?.fictif, vehicules: true, seul: moment ? moment.flux ?? null : seul ? [seul] : null, grave: !!moment?.grave }), [date, calques, corpus, moment, seul])
+  const vivant = useMemo(() => ({ date, front: calques.frontEstime && !corpus?.fictif, flux: calques.flux && !corpus?.fictif, vehicules: true, seul: moment ? moment.flux ?? null : seul ? [seul] : null, grave: !!moment?.grave, moment }), [date, calques, corpus, moment, seul])
 
   // Récit en cours (« Raconte-moi ») : la date et la vue de la carte suivent l'étape
   const [recit, setRecit] = useState<{ id: string; pas: number } | null>(null)
@@ -111,6 +119,7 @@ export default function App() {
     setVue({ cadre: f.cadre ?? [2.3, 46.6, 14] })
   }
   const choisir = (s: Selection, idFiche?: string) => {
+    if (!s && moment) return // clic dans le vide : la fiche du moment reste ouverte
     setRecit(null); setMoment(null); if (s) setJoue(false); setSelection(s)
     const f = ficheDe(s, date)?.fiche
     if (f?.date && !pendant(f, date)) setDate(f.date)
@@ -127,7 +136,10 @@ export default function App() {
             onMarque={(k) => { const m = MOMENTS.find((x) => x.date === k.date && x.titre === k.titre); if (m) { setJoue(false); ouvrir(m) } else changerDate(k.date) }}
             titre={!corpus.fictif ? 'Snapshot 0 · 0 h 00' : undefined} />
           {!corpus.fictif && <CommandesLecture joue={joue} vitesse={vitesse} neuf={neuf} basculer={basculer} setVitesse={setVitesse} />}
-          {calques.flux && !corpus.fictif && <PanneauFlux date={date} moment={moment} seul={moment?.flux?.length === 1 ? moment.flux[0] : seul} setSeul={(id) => { setMoment(null); setJoue(false); setSeul(id) }} />}
+          {calques.flux && !corpus.fictif && <PanneauFlux date={date} moment={moment} seul={moment?.flux?.length === 1 ? moment.flux[0] : seul} setSeul={(id) => { setMoment(null); setJoue(false); setSeul(id)
+            const points = id ? ANNEE.flux.find((f) => f.id === id)!.trajets.filter((t) => force(t, jourDe(date)) > 0.03).flatMap((t) => t.w) : []
+            if (points.length) setVue({ points, marge: 0.8 }) }} />}
+          {!moment && !joue && !recit && dernier?.date === date && !corpus.fictif && <button className="moment-rouvrir" onClick={() => ouvrir(dernier)}>↩ Revoir : {dernier.titre}</button>}
           {moment ? <CarteMoment moment={moment} joue={joue} suite={lancer} rester={() => { setJoue(false); setMoment(null) }} />
             : conte && recit
             ? <Recit trouvee={conte} pas={recit.pas} setPas={(n) => allerA(recit.id, n)} onFin={() => setRecit(null)} />

@@ -3,6 +3,7 @@ import * as maplibregl from 'maplibre-gl'
 import './worker'
 import '../fond/detail'
 import { CalqueVivant, type EtatVivant } from '../lecture/calqueVivant'
+import type { Moment } from '../lecture/donnees'
 import type { FeatureCollection, Polygon } from 'geojson'
 import type { CouchesDuJour } from '../engine/features'
 import { pointRepresentatif } from '../engine/features'
@@ -39,8 +40,12 @@ export interface Calques {
 export interface Vue { cadre?: number[]; selection?: Selection; point?: number[]
   /** Plusieurs lieux à montrer ensemble, avec une marge en degrés */
   points?: number[][]; marge?: number
+  /** Vue imposée [longitude, latitude, zoom] */
+  centre?: number[]
   /** Aucune fiche à droite : on centre sur tout l'écran */
-  large?: boolean }
+  large?: boolean
+  /** Déplacement plus doux (moments de la lecture) */
+  lent?: boolean }
 const ZOOM_RAIL = 6, ZOOM_GARES = 9
 
 // Point de départ du nom pour les pays immenses (sinon le nom tombe en Sibérie ou dans une république fédérée).
@@ -95,7 +100,7 @@ interface Props {
   fond?: string
   vue?: Vue | null
   /** Étape du récit en cours : route éclairée et lieux entourés */
-  etape?: Pick<Etape, 'ligne' | 'lieux'> | null
+  etape?: (Pick<Etape, 'ligne' | 'lieux'> & Pick<Moment, 'mots' | 'grave'>) | null
   /** Ce qui bouge par-dessus la carte (front estimé, flux) */
   vivant: EtatVivant
   /** Guizmo déplace ou zoome la carte lui-même */
@@ -237,7 +242,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           { id: 'eaux-historiques-bord', type: 'line', source: 'eauxHistoriques', filter: ['==', ['get', 'du'], 'jamais'], paint: { 'line-color': '#9db8c4', 'line-width': 0.6 } },
           { id: 'fleuves-majeurs', type: 'line', source: 'fleuves', filter: ['<=', ['get', 'scalerank'], 6],
             layout: { 'line-cap': 'round', 'line-join': 'round' },
-            paint: { 'line-color': '#8fb3c4', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 2.2] } },
+            paint: { 'line-color': '#8fb3c4', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 2.2, 10, 5, 12, 14] } },
           { id: 'fleuves-mineurs', type: 'line', source: 'fleuves', minzoom: 5, filter: ['>', ['get', 'scalerank'], 6],
             layout: { 'line-cap': 'round', 'line-join': 'round' },
             paint: { 'line-color': '#8fb3c4', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.4, 9, 1.4] } },
@@ -445,7 +450,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     if (!map || !vue) return
     const tel = map.getContainer().clientWidth < 761
     const padding = vue.large ? { top: 110, bottom: 100, left: 40, right: 40 } : tel ? { top: 110, bottom: map.getContainer().clientHeight * 0.5, left: 20, right: 20 } : { top: 120, bottom: 110, left: Math.min(300, map.getContainer().clientWidth * 0.18), right: 470 }
-    const bords = (b: number[]) => map.fitBounds(b as [number, number, number, number], { padding, duration: vue.points || vue.large ? 1800 : 900, maxZoom: vue.points ? 9.4 : 10 })
+    const bords = (b: number[]) => map.fitBounds(b as [number, number, number, number], { padding, duration: vue.points || vue.large || vue.lent ? 2000 : 900, maxZoom: vue.points ? 11 : 12.5 })
+    if (vue.centre) { map.easeTo({ center: [vue.centre[0], vue.centre[1]], zoom: vue.centre[2] + (tel ? -1 : 0), padding: { top: 0, bottom: 0, left: 0, right: 0 }, duration: 1800 }); return }
     if (vue.cadre) { const [x, y, l] = vue.cadre; bords([x - l / 2, y - l * 0.24, x + l / 2, y + l * 0.24]); return }
     const s = vue.selection
     let points: number[][] = vue.points ?? (vue.point ? [vue.point] : [])
@@ -477,6 +483,12 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       const t = document.createElement('span'); t.textContent = l.nom; el.append(t)
       return new maplibregl.Marker({ element: el }).setLngLat(l.point as [number, number]).addTo(map)
     })
+    for (const m of etape?.mots ?? []) {
+      const el = document.createElement('div'); el.className = `mot-carte ${m.c}`; el.textContent = m.t
+      reperes.current.push(new maplibregl.Marker({ element: el }).setLngLat(m.point as [number, number]).addTo(map))
+    }
+    // Moment grave : pas de maisons ni de villages imaginés sous un lieu de mémoire
+    map.setPaintProperty('detail', 'raster-opacity', etape?.grave ? 0 : ['interpolate', ['linear'], ['zoom'], 7, 0, 7.4, 1])
   }, [etape])
 
   return <div ref={conteneur} className="carte" />
@@ -695,7 +707,7 @@ function poserFond(map: maplibregl.Map, fond = 'plan') {
       : ['case', ['==', ['get', 'trace'], 'a_redessiner'], 0.3, 0.62]) as unknown as number)
     if (d > 0) {
       map.setPaintProperty(`territoires-masque-${d}`, 'fill-color', n ? '#c3d3ac' : '#e2e0d9')
-      map.setPaintProperty(`territoires-masque-${d}`, 'fill-opacity', (n ? ['case', ['==', ['get', 'masque_parent'], true], 0.9, 0] : 1) as unknown as number)
+      map.setPaintProperty(`territoires-masque-${d}`, 'fill-opacity', (sim ? ['interpolate', ['linear'], ['zoom'], 6.5, ['case', ['==', ['get', 'masque_parent'], true], 0.9, 0], 8.5, 0] : n ? ['case', ['==', ['get', 'masque_parent'], true], 0.9, 0] : 1) as unknown as number)
     }
   }
   const mer = map.getSource('merDessus') as maplibregl.GeoJSONSource & { faite?: boolean }

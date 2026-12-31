@@ -387,11 +387,22 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .flux-trajet { display: flex; align-items: center; gap: 7px; color: #cfd4dc; }
 .flux-vehicule canvas { display: block; width: 30px; height: 22px; }
 .flux-ligne small { color: #a3aab6; padding-left: 37px; }
+.flux-pourquoi { display: block; padding-left: 11px; margin-bottom: 3px; color: #f2cf8a; }
+.legende-scene { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 12px 0 0 !important; font-size: 14px; }
+.legende-scene span { display: inline-flex; align-items: center; gap: 6px; }
+.legende-scene canvas { display: block; }
+.legende-scene small { color: #a3aab6; font-size: 12.5px; }
+.moment-rouvrir { position: absolute; z-index: 6; top: 92px; left: 50%; transform: translateX(-50%); max-width: calc(100% - 32px); padding: 9px 16px; border: 2px solid #1a202b; border-radius: 20px; background: #e0a94a; color: #17120a; font: 700 14.5px Georgia, 'Times New Roman', serif; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
+.moment-rouvrir:hover { background: #f2bf5e; }
+.mot-carte { pointer-events: none; z-index: 5; padding: 5px 12px; border-radius: 8px; white-space: nowrap; font: 700 17px Georgia, 'Times New Roman', serif; color: #fff; border: 2px solid #fff8e8; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.mot-carte.bleu { background: #1c5fae; }
+.mot-carte.rouge { background: #8f1d22; }
 .flux-detail { display: block; margin-top: 6px; }
 .flux-panneau > p { margin: 5px 9px 6px; font-size: 12px; color: #a3aab6; line-height: 1.35; }
 @media (max-width: 1130px) {
   .lecture-bouton { top: 78px; right: calc(50% + 4px); height: 48px; min-width: 48px; font-size: 16px; }
   .lecture-vitesses { top: 82px; left: calc(50% + 4px); }
   .flux-panneau { top: 134px; }
+  .moment-rouvrir { top: 138px; }
 }
 @media (max-width: 760px) { .flux-panneau { display: none; } .fiche.fiche-moment { max-height: 46vh; } }
