@@ -73,6 +73,8 @@ export const pointsDuJour = (date: string): PointFiche[] => lotDu(date).flatMap(
   .map(([id, f]) => ({ id, nom: f.nom, type: f.type, point: f.point as [number, number], decalage: f.decalage })))
 
 const PLAQUES = [plaquesFr, plaquesEs, plaquesPt, plaquesCh, plaquesMc] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]
+/** Dates où une plaque change (pour savoir quand redessiner la carte) */
+export const DATES_PLAQUES = PLAQUES.flatMap((p) => [p.du, p.au])
 /** Lettres de plaque d'un département, d'une province, ou de sa ville principale, à cette date (rien si la plaque ne le dit pas, ou si on ne sait pas) */
 export const lettresPlaque = (entiteId: string, date: string): string[] =>
   PLAQUES.find((p) => p.du <= date && date < p.au && p.codes[entiteId])?.codes[entiteId] ?? []

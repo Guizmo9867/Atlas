@@ -16,6 +16,10 @@ interface Props {
   titre?: string
   /** Pendant un récit, la règle suit la date reçue et ne renvoie rien à la carte. */
   pilote?: boolean
+  /** On touche à la règle (glisser, molette) : la lecture se met en pause */
+  onSaisie?: () => void
+  /** On touche la pastille d'un moment fort */
+  onMarque?: (m: Marque) => void
 }
 
 const MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
@@ -32,7 +36,7 @@ const iso = (d: Date) => d.toISOString().slice(0, 10)
 const parse = (s: string) => new Date(`${s}T00:00:00Z`)
 const jourLisible = (s: string) => { const d = parse(s); return `${d.getUTCDate() === 1 ? '1er' : d.getUTCDate()} ${MOIS_LONG[d.getUTCMonth()]} ${d.getUTCFullYear()}` }
 
-export default function RegleTemps({ date, debut, fin, marques, onChange, titre, pilote = false }: Props) {
+export default function RegleTemps({ date, debut, fin, marques, onChange, titre, pilote = false, onSaisie, onMarque }: Props) {
   const regleRef = useRef<HTMLDivElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const total = ecartJours(debut, fin)
@@ -44,6 +48,8 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre,
   const rappel = useRef(onChange); rappel.current = onChange
   const piloteRef = useRef(pilote); piloteRef.current = pilote
   const marquesRef = useRef(marques); marquesRef.current = marques
+  const saisieRef = useRef(onSaisie); saisieRef.current = onSaisie
+  const marqueRef = useRef(onMarque); marqueRef.current = onMarque
 
   // Date changée de l'extérieur (sélecteur, fiche…) → la règle y va.
   useEffect(() => {
@@ -107,7 +113,7 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre,
       for (const m of marquesRef.current) {
         const d = ecartJours(debut, m.date) - e.pos
         if (Math.abs(d) > D) continue
-        ctx.fillStyle = m.couleur; ctx.beginPath(); ctx.arc(X(d), base - 26, 2.5 + 1.5 * Math.pow(pente(d) / p0, 0.6), 0, Math.PI * 2); ctx.fill()
+        ctx.fillStyle = m.couleur; ctx.beginPath(); ctx.arc(X(d), base - 26, 3 + 2.5 * Math.pow(pente(d) / p0, 0.6), 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = 'rgba(255,248,232,.9)'; ctx.lineWidth = 1.2; ctx.stroke()
       }
       // curseur central
       ctx.strokeStyle = '#f2bf5e'; ctx.lineWidth = 2
@@ -132,12 +138,17 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre,
       raf = requestAnimationFrame(boucle)
     }
 
+    /** Pastille sous la souris (moment fort), s'il y en a une */
+    const marqueSous = (ev: PointerEvent) => { const r = regle.getBoundingClientRect(), x = ev.clientX - r.left; if (ev.clientY - r.top > H * 0.62) return null
+      let m: Marque | null = null, mini = 9; for (const k of marquesRef.current) { const d = ecartJours(debut, k.date) - e.pos; if (Math.abs(d) < D * 0.9 && Math.abs(X(d) - x) < mini) { mini = Math.abs(X(d) - x); m = k } } return m }
+    const survol = (ev: PointerEvent) => { const m = tirRef.current ? null : marqueSous(ev); regle.title = m ? m.titre : ''; regle.style.cursor = m ? 'pointer' : '' }
     const bas = (ev: PointerEvent) => { tirRef.current = { x: ev.clientX, depart: e.cible, bouge: false, elanAvant: e.elan, hist: [[ev.clientX, performance.now()]] }; e.elan = 0; regle.setPointerCapture(ev.pointerId) }
     const bouge = (ev: PointerEvent) => { const t = tirRef.current; if (!t) return; const dx = ev.clientX - t.x
-      if (Math.abs(dx) > 5) t.bouge = true
+      if (Math.abs(dx) > 5 && !t.bouge) { t.bouge = true; saisieRef.current?.() }
       if (t.bouge) { e.cible = borne(t.depart - dx / pente(0)); e.pos = e.cible; t.hist.push([ev.clientX, performance.now()]); if (t.hist.length > 6) t.hist.shift() } }
     const haut = (ev: PointerEvent) => { const t = tirRef.current; if (!t) return; tirRef.current = null
       if (!t.bouge) {
+        const touchee = marqueSous(ev); if (touchee && marqueRef.current) { marqueRef.current(touchee); return }
         if (Math.abs(t.elanAvant) > 0.3) { e.cible = Math.round(e.cible); return }
         const r = regle.getBoundingClientRect(); e.cible = borne(Math.round(e.pos + ecartDe(ev.clientX - r.left))); return
       }
@@ -150,20 +161,20 @@ export default function RegleTemps({ date, debut, fin, marques, onChange, titre,
     const molette = (ev: WheelEvent) => { ev.preventDefault()
       const delta = Math.abs(ev.deltaY) >= Math.abs(ev.deltaX) ? ev.deltaY : ev.deltaX; if (!delta) return
       const maintenant = performance.now(); if (maintenant - dernierCoup < 140) return
-      dernierCoup = maintenant; relancer(Math.sign(delta), BASE_MOLETTE) }
+      dernierCoup = maintenant; saisieRef.current?.(); relancer(Math.sign(delta), BASE_MOLETTE) }
     const clavier = (ev: KeyboardEvent) => {
       if ((ev.target as HTMLElement)?.closest?.('input, textarea, select')) return
       const pas = ev.shiftKey ? 7 : 1
       if (ev.key === 'ArrowRight') { e.elan = 0; e.cible = borne(Math.round(e.cible) + pas) }
       if (ev.key === 'ArrowLeft') { e.elan = 0; e.cible = borne(Math.round(e.cible) - pas) } }
 
-    regle.addEventListener('pointerdown', bas); regle.addEventListener('pointermove', bouge)
+    regle.addEventListener('pointermove', survol); regle.addEventListener('pointerdown', bas); regle.addEventListener('pointermove', bouge)
     regle.addEventListener('pointerup', haut); regle.addEventListener('pointercancel', annule)
     regle.addEventListener('wheel', molette, { passive: false }); addEventListener('keydown', clavier)
     raf = requestAnimationFrame(boucle)
     return () => {
       cancelAnimationFrame(raf); ro.disconnect(); removeEventListener('keydown', clavier)
-      regle.removeEventListener('pointerdown', bas); regle.removeEventListener('pointermove', bouge)
+      regle.removeEventListener('pointermove', survol); regle.removeEventListener('pointerdown', bas); regle.removeEventListener('pointermove', bouge)
       regle.removeEventListener('pointerup', haut); regle.removeEventListener('pointercancel', annule)
       regle.removeEventListener('wheel', molette)
     }

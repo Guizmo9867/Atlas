@@ -1,6 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import * as maplibregl from 'maplibre-gl'
 import './worker'
+import '../fond/detail'
+import { CalqueVivant, type EtatVivant } from '../lecture/calqueVivant'
 import type { FeatureCollection, Polygon } from 'geojson'
 import type { CouchesDuJour } from '../engine/features'
 import { pointRepresentatif } from '../engine/features'
@@ -27,10 +29,18 @@ export interface Calques {
   faits: boolean
   /** Voies ferrées et gares (France, 1945-1949) */
   rail: boolean
+  /** Grands flux de l'année (gens, vivres) : petits véhicules, trajets estimés */
+  flux: boolean
+  /** Avancée des fronts jour par jour, janvier-mai 1945 (estimée) */
+  frontEstime: boolean
   reperesModernes: boolean
 }
 /** Où emmener la carte : un cadre [longitude, latitude, largeur en degrés], ou ce qui est sélectionné */
-export interface Vue { cadre?: number[]; selection?: Selection; point?: number[] }
+export interface Vue { cadre?: number[]; selection?: Selection; point?: number[]
+  /** Plusieurs lieux à montrer ensemble, avec une marge en degrés */
+  points?: number[][]; marge?: number
+  /** Aucune fiche à droite : on centre sur tout l'écran */
+  large?: boolean }
 const ZOOM_RAIL = 6, ZOOM_GARES = 9
 
 // Point de départ du nom pour les pays immenses (sinon le nom tombe en Sibérie ou dans une république fédérée).
@@ -67,6 +77,7 @@ const GROUPES: Record<keyof Calques, string[]> = {
   rail: ['rail-trait', 'rail-traverses', 'rail-clic', 'gares'],
   reperesModernes: ['osm'],
   eaux: [], // noms en HTML (voir nomsEaux)
+  flux: [], frontEstime: [], // feuilles transparentes (voir lecture/calqueVivant.ts)
 }
 // Ordre = priorité au clic. Les traits (fronts, frontières, bords de zones) passent avant les aplats (demande de Guizmo, 25/12/2026).
 const CLIQUABLES = [...IMPORTANCES.map((i) => `villes-${i}`), ...PROFONDEURS.map((p) => `pastilles-${p}`), ...PROFONDEURS.map((p) => `parcours-${p}`), 'ponts', 'gares', 'fronts-clic', 'frontieres', 'etats-clic', 'zones-clic', 'rail-clic', 'subdivisions-clic-1', 'subdivisions-clic-2', 'subdivisions-zone-2', 'subdivisions-zone-1', ...[...ETAGES].reverse().map((d) => couche('territoires-fond', d))]
@@ -84,16 +95,23 @@ interface Props {
   fond?: string
   vue?: Vue | null
   /** Étape du récit en cours : route éclairée et lieux entourés */
-  etape?: Etape | null
+  etape?: Pick<Etape, 'ligne' | 'lieux'> | null
+  /** Ce qui bouge par-dessus la carte (front estimé, flux) */
+  vivant: EtatVivant
+  /** Guizmo déplace ou zoome la carte lui-même */
+  onBouge: () => void
 }
 
-export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, fond, vue, etape }: Props) {
+export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, fond, vue, etape, vivant, onBouge }: Props) {
   const conteneur = useRef<HTMLDivElement>(null)
   const dateRef = useRef(date)
   dateRef.current = date
   const fondRef = useRef(fond)
   fondRef.current = fond
   const carte = useRef<maplibregl.Map | null>(null)
+  const calqueVivant = useRef<CalqueVivant | null>(null)
+  const vivantRef = useRef(vivant); vivantRef.current = vivant
+  const bougeRef = useRef(onBouge); bougeRef.current = onBouge
   const prete = useRef(false)
   const etiquettes = useRef<maplibregl.Marker[]>([])
   const faits = useRef<maplibregl.Marker[]>([])
@@ -128,6 +146,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           naturel: { type: 'raster', tiles: [new URL(import.meta.env.BASE_URL + 'fond/naturel/', location.href).href + '{z}/{x}/{y}.webp'], tileSize: 512, maxzoom: 5, bounds: [-32, 14, 180, 84] },
           // Satellite simulé : champs, forêts, prés et villes de 1960 (HILDA+, CC BY 4.0) sur le relief ; tuiles faites par outils/fond/satellite_simule.py
           simule: { type: 'raster', tiles: [new URL(import.meta.env.BASE_URL + 'fond/satellite/', location.href).href + '{z}/{x}/{y}.webp'], tileSize: 512, maxzoom: 6, bounds: [-32, 14, 180, 84], attribution: '<a href="https://doi.org/10.1594/PANGAEA.921846" target="_blank">Champs et forêts : HILDA+</a> (CC BY 4.0)' },
+          // En zoomant : parcelles, bosquets et villages imaginés, fabriqués dans le navigateur à partir de l'image ci-dessus
+          detail: { type: 'raster', tiles: ['detail://{z}/{x}/{y}'], tileSize: 512, minzoom: 7, maxzoom: 11, bounds: [-32, 14, 180, 84] },
           // De près : vraies photos aériennes, chargées chez les instituts de cartographie (rien n'est copié dans le dépôt)
           photoCh: { type: 'raster', tiles: ['https://wms.geo.admin.ch/?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=ch.swisstopo.swissimage-product_1946&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=512&HEIGHT=512&FORMAT=image/png&TRANSPARENT=true&TIME=1946'], tileSize: 512, minzoom: 9, maxzoom: 15, bounds: [5.9, 45.8, 10.55, 47.85], attribution: '© <a href="https://www.swisstopo.admin.ch" target="_blank">swisstopo</a> (photos 1946)' },
           photoEs: { type: 'raster', tiles: ['https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=512&HEIGHT=512&FORMAT=image/png&TRANSPARENT=true'], tileSize: 512, minzoom: 9, maxzoom: 15, bounds: [-9.4, 35.9, 4.4, 43.85], attribution: 'AMS 1956-1957 CC BY 4.0 <a href="https://www.scne.es" target="_blank">scne.es</a>' },
@@ -156,6 +176,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           { id: 'terres', type: 'fill', source: 'terres', paint: { 'fill-color': '#e2e0d9' } },
           { id: 'naturel', type: 'raster', source: 'naturel', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0 } },
           { id: 'simule', type: 'raster', source: 'simule', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0 } },
+          { id: 'detail', type: 'raster', source: 'detail', minzoom: 7, layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 250, 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0, 7.4, 1] as unknown as number } },
           { id: 'mer-dessus', type: 'fill', source: 'merDessus', layout: { visibility: 'none' }, paint: { 'fill-color': '#c6d6dd', 'fill-antialias': false } },
           // la photo grise laisse passer un peu des couleurs simulées
           ...PHOTOS.map((id) => ({ id, type: 'raster' as const, source: id, minzoom: 10, layout: { visibility: 'none' as const }, paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 10, 0, 11, 0.82] as unknown as number, 'raster-contrast': 0.12, 'raster-brightness-min': 0.06 } })),
@@ -338,6 +359,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     let attente = 0
     map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []) }) })
     map.on('load', majZoom)
+    map.on('dragstart', () => bougeRef.current())
+    map.on('wheel', () => bougeRef.current())
     // Crédits repliés derrière le bouton ⓘ : ouverts, ils couvraient les fiches
     map.on('load', () => map.getContainer().querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'))
     // Le nom au survol ne reste pas affiché après la souris
@@ -382,8 +405,10 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       derniers.current.onZoom(map.getZoom())
     })
     carte.current = map
+    calqueVivant.current = new CalqueVivant(map)
+    calqueVivant.current.regler(vivantRef.current)
     ;(window as unknown as { __atlasCarte?: maplibregl.Map }).__atlasCarte = map // accès pour les tests automatiques
-    return () => { prete.current = false; map.remove(); carte.current = null }
+    return () => { prete.current = false; calqueVivant.current?.detruire(); map.remove(); carte.current = null }
   }, [])
 
   useEffect(() => {
@@ -399,8 +424,14 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   }, [emprise[0], emprise[1], emprise[2], emprise[3]])
   useEffect(() => { if (carte.current && prete.current) surligner(carte.current, selection) }, [selection])
   useEffect(() => { if (carte.current && prete.current) { eauDuJour(carte.current, date); railDuJour(carte.current, date) } }, [date])
-  // Points des fiches : ils changent avec le mois
-  const mois = date?.slice(0, 7)
+  useEffect(() => { calqueVivant.current?.regler(vivant) }, [vivant])
+  // Les vraies lignes de front du 1er janvier s'effacent dès que l'avancée estimée prend le relais
+  const relais = calques.frontEstime && !!date && date > '1945-01-01' && date < '1945-05-10'
+  useEffect(() => {
+    if (carte.current && prete.current) for (const id of GROUPES.fronts) carte.current.setLayoutProperty(id, 'visibility', calques.fronts && !relais ? 'visible' : 'none')
+  }, [relais, calques, couches])
+  // Points des fiches : redessinés seulement quand la liste du jour change
+  const mois = useMemo(() => pointsDuJour(date ?? '').map((p) => p.id).join(), [date])
   useEffect(() => {
     if (carte.current && prete.current) placerFaits(carte.current, faits, dateRef.current ?? '', calques.faits, (s) => derniers.current.onSelect(s))
   }, [mois, calques.faits])
@@ -410,11 +441,11 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     const map = carte.current
     if (!map || !vue) return
     const tel = map.getContainer().clientWidth < 761
-    const padding = tel ? { top: 110, bottom: map.getContainer().clientHeight * 0.5, left: 20, right: 20 } : { top: 110, bottom: 100, left: 40, right: 470 }
-    const bords = (b: number[]) => map.fitBounds(b as [number, number, number, number], { padding, duration: 900, maxZoom: 10 })
+    const padding = vue.large ? { top: 110, bottom: 100, left: 40, right: 40 } : tel ? { top: 110, bottom: map.getContainer().clientHeight * 0.5, left: 20, right: 20 } : { top: 120, bottom: 110, left: Math.min(300, map.getContainer().clientWidth * 0.18), right: 470 }
+    const bords = (b: number[]) => map.fitBounds(b as [number, number, number, number], { padding, duration: vue.points || vue.large ? 1800 : 900, maxZoom: vue.points ? 9.4 : 10 })
     if (vue.cadre) { const [x, y, l] = vue.cadre; bords([x - l / 2, y - l * 0.24, x + l / 2, y + l * 0.24]); return }
     const s = vue.selection
-    let points: number[][] = vue.point ? [vue.point] : []
+    let points: number[][] = vue.points ?? (vue.point ? [vue.point] : [])
     if (s?.kind === 'entite') {
       const d = derniers.current.couches
       const f = [...d.villes.features, ...d.subdivisions.features, ...d.territoires.features].find((x) => x.properties?.entite_id === s.id)
@@ -428,7 +459,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     if (!points.length) return
     const xs = points.map((p) => p[0]), ys = points.map((p) => p[1])
     const min = (a: number[]) => a.reduce((m, v) => Math.min(m, v)), max = (a: number[]) => a.reduce((m, v) => Math.max(m, v))
-    const marge = points.length === 1 ? 0.9 : 0.05
+    const marge = vue.marge ?? (points.length === 1 ? 0.9 : vue.points ? 0.8 : 0.05)
     bords([min(xs) - marge, min(ys) - marge * 0.6, max(xs) + marge, max(ys) + marge * 0.6])
   }, [vue])
   useEffect(() => { if (carte.current && prete.current) poserFond(carte.current, fond) }, [fond])
@@ -581,11 +612,11 @@ const PHOTOS = ['photoCh', 'photoEs', 'photoFr']
 function poserFond(map: maplibregl.Map, fond = 'plan') {
   const sim = fond === 'reconstitue', n = sim || fond === 'naturel'
   const voir = (id: string, oui: boolean) => map.setLayoutProperty(id, 'visibility', oui ? 'visible' : 'none')
-  voir('naturel', fond === 'naturel'); voir('mer-dessus', n); voir('simule', sim); PHOTOS.forEach((id) => voir(id, sim))
+  voir('naturel', fond === 'naturel'); voir('mer-dessus', n); voir('simule', sim); voir('detail', sim); PHOTOS.forEach((id) => voir(id, sim))
   const teinte = (fort: number, pale: number) => ['case', ['==', ['get', 'valeur_mode'], ''], 0, ['==', ['get', 'trace'], 'a_redessiner'], pale, fort]
   for (const d of ETAGES) {
     map.setPaintProperty(couche('territoires-fond', d), 'fill-opacity', (n
-      ? ['interpolate', ['linear'], ['zoom'], 9, teinte(sim ? 0.34 : 0.42, 0.18), 11, sim ? teinte(0.14, 0.07) : teinte(0.42, 0.2)]
+      ? ['interpolate', ['linear'], ['zoom'], sim ? 6 : 9, teinte(sim ? 0.34 : 0.42, 0.18), sim ? 8.5 : 11, sim ? teinte(0.13, 0.07) : teinte(0.42, 0.2)]
       : ['case', ['==', ['get', 'trace'], 'a_redessiner'], 0.3, 0.62]) as unknown as number)
     if (d > 0) {
       map.setPaintProperty(`territoires-masque-${d}`, 'fill-color', n ? '#c3d3ac' : '#e2e0d9')

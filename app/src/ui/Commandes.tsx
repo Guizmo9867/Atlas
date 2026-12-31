@@ -26,6 +26,8 @@ const CALQUES: { cle: keyof Calques | null; nom: string; aide?: string }[] = [
   { cle: 'territoires', nom: 'Territoires', aide: 'les aplats de couleur' },
   { cle: 'frontieres', nom: 'Frontières' },
   { cle: 'fronts', nom: 'Lignes de front' },
+  { cle: 'frontEstime', nom: 'Avancée des fronts', aide: 'janvier à mai 1945, estimée entre les dates connues' },
+  { cle: 'flux', nom: 'Flux', aide: 'gens et vivres en 1945 ; véhicules imaginés' },
   { cle: 'villes', nom: 'Villes', aide: 'capitales, puis grandes villes en zoomant' },
   { cle: 'decoupage', nom: 'Découpage administratif', aide: 'régions, puis départements en zoomant' },
   { cle: 'eaux', nom: 'Mers, lacs et fleuves', aide: 'leurs noms (Natural Earth)' },
@@ -231,7 +233,8 @@ export function Legende() {
 /** Ce que montre le satellite simulé, dit clairement à l'écran (pas de mensonge visuel) */
 export function MentionFond({ fond, zoom }: { fond: IdFond; zoom: number }) {
   if (fond !== 'reconstitue') return null
-  return <div className="mention-fond">{zoom < 10.3
+  return <div className="mention-fond">{zoom < 7.2
     ? 'Vue simulée : champs, forêts et villes d’après des données de 1960'
-    : 'Vraies photos : France 1950-1965, Suisse 1946, Espagne 1956-1957. Ailleurs : vue simulée'}</div>
+    : zoom < 10.3 ? 'Vue simulée : la place des champs, forêts et villes vient de données ; parcelles, maisons et villages sont imaginés'
+    : 'Vraies photos : France 1950-1965, Suisse 1946, Espagne 1956-1957. Ailleurs : vue simulée, parcelles et maisons imaginées'}</div>
 }

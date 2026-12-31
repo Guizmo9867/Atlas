@@ -354,3 +354,44 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .repere-recit span { position: absolute; left: 32px; top: -2px; white-space: nowrap; font: 700 13px Georgia, 'Times New Roman', serif; background: #e0a94a; color: #17120a; border-radius: 4px; padding: 3px 7px; }
 
 .mention-fond { width: max-content; position: absolute; left: 50%; bottom: 92px; transform: translateX(-50%); z-index: 3; max-width: calc(100vw - 32px); padding: 3px 10px; border-radius: 10px; background: rgba(26,32,43,.72); color: #f0ebe0; font-size: 11.5px; text-align: center; pointer-events: none; }
+
+/* --- Lecture : gros bouton, vitesses, moments forts, flux (Guizmo, 31/12/2026) --- */
+.feuille-vivante { position: absolute; top: 0; left: 0; pointer-events: none; }
+.lecture-bouton { position: absolute; z-index: 6; top: 12px; right: calc(50% + min(300px, 50% - 75px) + 10px); height: 62px; min-width: 62px; border-radius: 31px; border: 2px solid #1a202b; background: #e0a94a; color: #17120a;
+  display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 18px Georgia, 'Times New Roman', serif; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
+.lecture-bouton:hover { background: #f2bf5e; }
+.lecture-bouton svg { width: 27px; height: 27px; fill: currentColor; }
+.lecture-bouton.neuf { padding: 0 22px 0 16px; }
+.lecture-vitesses { position: absolute; z-index: 6; top: 26px; left: calc(50% + min(300px, 50% - 75px) + 10px); display: flex; gap: 2px; padding: 3px; border-radius: 12px; background: rgba(20,24,32,.74); border: 1px solid rgba(224,169,74,.32); }
+.lecture-vitesses button { min-width: 34px; height: 32px; padding: 0 5px; border: 0; border-radius: 9px; background: transparent; color: #ece7da; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.lecture-vitesses button:hover { background: rgba(255,255,255,.08); }
+.lecture-vitesses button[aria-pressed=true] { background: #e0a94a; color: #17120a; font-weight: 700; }
+.lecture-bouton:focus-visible, .lecture-vitesses button:focus-visible, .flux-panneau button:focus-visible, .fiche-moment button:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
+.fiche-moment .fs-phrase { margin: 10px 0 0; }
+.fiche-moment .fr-sources { margin-top: 10px; }
+.fiche-moment.grave { background: #101216; border-color: #101216; }
+.fiche-moment nav button.suite { position: relative; overflow: hidden; }
+.fiche-moment nav button.suite i { position: absolute; left: 0; bottom: 0; height: 4px; background: #17120a; }
+.fiche .niveau-vrai { display: flex; align-items: center; gap: 7px; margin: 12px 0 0; font-size: 14px; font-weight: 600; }
+.niveau-vrai::before { content: ''; width: 13px; height: 13px; border-radius: 50%; border: 2px solid currentColor; }
+.niveau-vrai.prouve::before { background: currentColor; }
+.niveau-vrai.estime::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.niveau-vrai.imagine::before { border-style: dotted; }
+.flux-panneau { position: absolute; z-index: 5; top: 88px; left: 12px; width: 268px; max-height: calc(100% - 190px); overflow-y: auto; padding: 5px; border-radius: 14px; background: rgba(20,24,32,.8); color: #ece7da; border: 1px solid rgba(224,169,74,.32); }
+.flux-titre { display: flex; justify-content: space-between; width: 100%; padding: 6px 9px; border: 0; background: none; color: #f2cf8a; font: 600 15px Georgia, 'Times New Roman', serif; }
+.flux-ligne { display: block; width: 100%; padding: 6px 9px; border: 0; border-radius: 9px; background: none; color: inherit; text-align: left; font-size: 13px; line-height: 1.3; }
+.flux-ligne:hover { background: rgba(255,255,255,.07); }
+.flux-ligne[aria-pressed=true] { background: rgba(224,169,74,.16); }
+.flux-ligne.pale { opacity: .5; }
+.flux-ligne b { display: block; font-size: 13.5px; border-left: 4px solid; padding-left: 7px; margin-bottom: 2px; }
+.flux-trajet { display: flex; align-items: center; gap: 7px; color: #cfd4dc; }
+.flux-vehicule canvas { display: block; width: 30px; height: 22px; }
+.flux-ligne small { color: #a3aab6; padding-left: 37px; }
+.flux-detail { display: block; margin-top: 6px; }
+.flux-panneau > p { margin: 5px 9px 6px; font-size: 12px; color: #a3aab6; line-height: 1.35; }
+@media (max-width: 1130px) {
+  .lecture-bouton { top: 78px; right: calc(50% + 4px); height: 48px; min-width: 48px; font-size: 16px; }
+  .lecture-vitesses { top: 82px; left: calc(50% + 4px); }
+  .flux-panneau { top: 134px; }
+}
+@media (max-width: 760px) { .flux-panneau { display: none; } .fiche.fiche-moment { max-height: 46vh; } }

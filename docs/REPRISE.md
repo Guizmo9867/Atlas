@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **31/12/2026 — lecture de l'année 1945 dans l'Atlas** : bouton Lecture, vitesses, 28 moments forts, 5 flux avec véhicules, avancée des fronts estimée, détail imaginé du satellite en zoomant. Textes et flux : `outils/lecture/lecture_1945.mjs`. Détail des choix : journal du 31/12. Reste : vérifier 52 dates de villes, moments après 1945, scènes 3D (demandées par Guizmo, à cadrer), groupe 2 des fiches (Pays-Bas, Italie, Royaume-Uni, Irlande, Islande).
 - **31/12/2026 — fond « Satellite simulé » par défaut** (HILDA+ 1960) et vraies photos aériennes de près en France, Suisse, Espagne. Autres pays : chercher des photos libres. Belgique refusée (usage commercial interdit).
 - **31/12/2026 — faits datés et fond « Vue naturelle »** : un point rouge a une `date` et une `fin` ; fond par défaut dans `app/public/fond/naturel/` (choix à confirmer par Guizmo).
 - **31/12/2026 — Belgique, Luxembourg, Suisse, Monaco, Andorre 1945 intégrés** (128 fiches). Livrés par Ether et pas encore intégrés : Pays-Bas, Italie, Royaume-Uni, Irlande, Islande (dossiers `01_lots/<PAYS>_1945`).

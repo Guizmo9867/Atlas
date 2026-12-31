@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import MapView, { type Calques, type Vue } from './map/MapView'
 import RegleTemps from './timeline/RegleTemps'
 import type { Marque } from './timeline/Timeline'
@@ -9,7 +9,15 @@ import { construireCouches } from './engine/features'
 import { couleurPour } from './theme/palettes'
 import { ficheDe, pendant } from './engine/fiches'
 import { Recit } from './ui/FicheSimple'
+import { CarteMoment, CommandesLecture, PanneauFlux } from './lecture/Lecture'
+import { MOMENTS, type Moment } from './lecture/donnees'
+import { ajouterJours, ecartJours } from './engine/temporal'
+import { bornesDe, jourPivot } from './engine/pivots'
 import type { ModeLecture, Selection } from './types'
+
+/** Vitesse de base de la lecture (×1) : jours par seconde */
+const JOURS_PAR_SECONDE = 4.2
+const EUROPE = [14, 50, 46]
 
 export default function App() {
   const [idCorpus, setIdCorpus] = useState<IdCorpus>('snapshot0')
@@ -20,7 +28,7 @@ export default function App() {
   const [zoom, setZoom] = useState(3)
   const [fond, setFond] = useState<IdFond>('reconstitue')
   const [calques, setCalques] = useState<Calques>({
-    territoires: true, frontieres: true, fronts: true, ponts: true, evenements: true, parcours: true, villes: true, decoupage: true, eaux: true, faits: true, rail: true, reperesModernes: false,
+    territoires: true, frontieres: true, fronts: true, ponts: true, evenements: true, parcours: true, villes: true, decoupage: true, eaux: true, faits: true, rail: true, flux: true, frontEstime: true, reperesModernes: false,
   })
 
   useEffect(() => {
@@ -35,15 +43,61 @@ export default function App() {
     return () => { annule = true }
   }, [idCorpus])
 
+  // La carte n'est recalculée que les jours où quelque chose change vraiment (indispensable pour la lecture)
+  const bornes = useMemo(() => (corpus ? bornesDe(corpus.entites, corpus.evenements) : []), [corpus])
+  const pivot = corpus?.fictif ? date : jourPivot(bornes, date)
   const couches = useMemo(() => corpus
-    ? construireCouches(corpus.entites, corpus.evenements, date, mode, geometriesSeules(corpus), corpus.recouvrements)
-    : null, [corpus, date, mode])
+    ? construireCouches(corpus.entites, corpus.evenements, pivot, mode, geometriesSeules(corpus), corpus.recouvrements)
+    : null, [corpus, pivot, mode])
   const valeursPresentes = useMemo(() => [...new Set((couches?.territoires.features ?? [])
     .map((f) => String(f.properties?.valeur_mode ?? '')))].sort((a, b) => (a === '' ? 1 : b === '' ? -1 : a.localeCompare(b))), [couches])
-  const marques: Marque[] = useMemo(() => (corpus?.evenements ?? []).map((e) => ({
-    date: e.date_precise, titre: e.titre, couleur: couleurPour('categorie', e.categories[0] ?? 'autre'),
-  })), [corpus])
-  const changerDate = useCallback((d: string) => { setRecit(null); setDate(d) }, [])
+  const marques: Marque[] = useMemo(() => corpus && !corpus.fictif
+    ? MOMENTS.map((m) => ({ date: m.date, titre: m.titre, couleur: m.grave ? '#6d7482' : '#e2382c' }))
+    : (corpus?.evenements ?? []).map((e) => ({ date: e.date_precise, titre: e.titre, couleur: couleurPour('categorie', e.categories[0] ?? 'autre') })), [corpus])
+  const changerDate = useCallback((d: string) => { setRecit(null); setMoment(null); setJoue(false); setDate(d) }, [])
+
+  // --- Lecture (Guizmo, 31/12/2026) : le temps défile, pause aux moments forts ---
+  const [joue, setJoue] = useState(false)
+  const [vitesse, setVitesse] = useState(1)
+  const [neuf, setNeuf] = useState(true)
+  const [moment, setMoment] = useState<Moment | null>(null)
+  const [seul, setSeul] = useState<string | null>(null)
+  const libre = useRef(false) // l'utilisateur a bougé la carte lui-même : on ne la lui reprend pas entre deux moments
+  const dateRef = useRef(date); dateRef.current = date
+  useEffect(() => { (window as unknown as { __atlasMoment?: (d: string) => void }).__atlasMoment = (d) => { const m = MOMENTS.find((x) => x.date === d); if (m) ouvrir(m) } }) // accès pour les tests automatiques
+  const ouvrir = useCallback((m: Moment) => {
+    setRecit(null); setSelection(null); setMoment(m); setDate(m.date); libre.current = false
+    setVue(m.cadre ? { cadre: m.cadre } : { points: m.lieux.map((l) => l.point), marge: m.marge })
+  }, [])
+  const lancer = () => {
+    setNeuf(false); setRecit(null); setSelection(null); setJoue(true)
+    const m = MOMENTS.find((x) => x.date === dateRef.current)
+    if (m && m !== moment && vitesse < 5) ouvrir(m)
+    else { setMoment(null); if (!libre.current || moment) { libre.current = false; setVue({ cadre: EUROPE, large: true }) } }
+  }
+  const basculer = () => { if (joue) setJoue(false); else lancer() }
+  const basculerRef = useRef(basculer); basculerRef.current = basculer
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => { if (e.code !== 'Space' || (e.target as HTMLElement)?.closest?.('button, input, a, summary')) return; e.preventDefault(); basculerRef.current() }
+    addEventListener('keydown', k); return () => removeEventListener('keydown', k)
+  }, [])
+  useEffect(() => {
+    if (!joue || moment || !corpus) return
+    const fin = ecartJours(corpus.debut, corpus.fin)
+    let t = ecartJours(corpus.debut, dateRef.current), avant = performance.now(), raf = 0
+    const pas = (ms: number) => {
+      const n = Math.min(fin, t + (Math.min(250, ms - avant) / 1000) * JOURS_PAR_SECONDE * vitesse); avant = ms
+      const m = vitesse < 5 ? MOMENTS.find((x) => { const j = ecartJours(corpus.debut, x.date); return j > Math.floor(t) && j <= n }) : undefined
+      if (m) { ouvrir(m); return }
+      if (Math.floor(n) !== Math.floor(t)) setDate(ajouterJours(corpus.debut, Math.floor(n)))
+      t = n
+      if (t >= fin) { setJoue(false); return }
+      raf = requestAnimationFrame(pas)
+    }
+    raf = requestAnimationFrame(pas)
+    return () => cancelAnimationFrame(raf)
+  }, [joue, moment, corpus, vitesse, ouvrir])
+  const vivant = useMemo(() => ({ date, front: calques.frontEstime && !corpus?.fictif, flux: calques.flux && !corpus?.fictif, vehicules: true, seul: moment ? moment.flux ?? null : seul ? [seul] : null, grave: !!moment?.grave }), [date, calques, corpus, moment, seul])
 
   // Récit en cours (« Raconte-moi ») : la date et la vue de la carte suivent l'étape
   const [recit, setRecit] = useState<{ id: string; pas: number } | null>(null)
@@ -53,11 +107,11 @@ export default function App() {
   const allerA = (id: string, pas: number) => {
     const f = ficheDe({ kind: 'fiche', id }, date)?.fiche.recit?.[pas]
     if (!f) return
-    setRecit({ id, pas }); if (f.date !== date) setDate(f.date)
+    setJoue(false); setMoment(null); setRecit({ id, pas }); if (f.date !== date) setDate(f.date)
     setVue({ cadre: f.cadre ?? [2.3, 46.6, 14] })
   }
   const choisir = (s: Selection, idFiche?: string) => {
-    setRecit(null); setSelection(s)
+    setRecit(null); setMoment(null); if (s) setJoue(false); setSelection(s)
     const f = ficheDe(s, date)?.fiche
     if (f?.date && !pendant(f, date)) setDate(f.date)
     if (idFiche) setVue({ selection: s, point: f?.point })
@@ -67,11 +121,15 @@ export default function App() {
     <div className="app">
       <main className="zone-carte">
         {couches && corpus && <>
-          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise} date={date} fond={fond} vue={vue} etape={etape}
+          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise} date={date} fond={fond} vue={vue} etape={etape ?? moment} vivant={vivant} onBouge={() => { libre.current = true }}
             onSelect={choisir} onZoom={setZoom} />
-          <RegleTemps date={date} debut={corpus.debut} fin={corpus.fin} marques={marques} onChange={changerDate} pilote={!!recit}
+          <RegleTemps date={date} debut={corpus.debut} fin={corpus.fin} marques={marques} onChange={changerDate} pilote={!!recit || joue || !!moment} onSaisie={() => { setJoue(false); setMoment(null) }}
+            onMarque={(k) => { const m = MOMENTS.find((x) => x.date === k.date && x.titre === k.titre); if (m) { setJoue(false); ouvrir(m) } else changerDate(k.date) }}
             titre={!corpus.fictif ? 'Snapshot 0 · 0 h 00' : undefined} />
-          {conte && recit
+          {!corpus.fictif && <CommandesLecture joue={joue} vitesse={vitesse} neuf={neuf} basculer={basculer} setVitesse={setVitesse} />}
+          {calques.flux && !corpus.fictif && <PanneauFlux date={date} moment={moment} seul={moment?.flux?.length === 1 ? moment.flux[0] : seul} setSeul={(id) => { setMoment(null); setJoue(false); setSeul(id) }} />}
+          {moment ? <CarteMoment moment={moment} joue={joue} suite={lancer} rester={() => { setJoue(false); setMoment(null) }} />
+            : conte && recit
             ? <Recit trouvee={conte} pas={recit.pas} setPas={(n) => allerA(recit.id, n)} onFin={() => setRecit(null)} />
             : <Fiche selection={selection} date={date} corpus={corpus} masques={couches?.masques ?? []} onClose={() => setSelection(null)} onSelect={choisir} onRecit={(id) => allerA(id, 0)} />}
         </>}

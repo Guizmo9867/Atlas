@@ -2,6 +2,18 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-31 (lecture de l'année 1945, dans l'Atlas)
+
+- **Bouton Lecture** à gauche de la règle du temps, vitesses ×1, ×2, ×3, ×5, ×10 à droite. Même disposition de l'Atlas. La lecture fait une pause aux moments forts (28 en 1945, d'Anvers à Tokyo) ; elle attend tant que la souris est sur la fiche. À ×5 et ×10 : pas de pause *(choix de Claude, à confirmer)*. *(Guizmo, après la maquette privée « 1945, l'année où tout bouge »)*
+- **Moments forts = pastilles rouges sur la règle** (grises pour les moments graves), cliquables. La carte zoome sur les lieux dont parle le texte, et les entoure.
+- **Trois niveaux dits à l'écran : Prouvé, Estimé, Imaginé.** Jamais inventés : un chiffre, une date, une frontière, une victime, les paroles ou les actes d'une personne réelle.
+- **Flux** : cinq grands mouvements, avec de petits véhicules (à pied, train, camion, bateau, avion) et une flèche d'arrivée. Pendant un moment fort, seul le flux dont on parle est éclairé ; un clic dans « Ce qui bouge » isole un flux. Trajets estimés, véhicules imaginés.
+- **Avancée des fronts, 1er janvier - 9 mai 1945 : estimée**, calculée entre 147 dates de prise de villes (`data/lecture/villes_prises_1945.json`, dont 52 « à vérifier »), dans la zone de nos tracés du 1er janvier.
+- **Satellite simulé : détail imaginé en zoomant** (parcelles, bosquets, maisons, villages), fabriqué dans le navigateur (`app/src/fond/detail.worker.ts`). La place des champs, forêts et villes reste celle des données de 1960. Dit à l'écran.
+- **Vitesse d'affichage** : la carte n'est recalculée que les jours où une donnée change (`app/src/engine/pivots.ts`) ; contrôlé sur 520 jours de 1945 à 1949, aucune différence.
+- **Plus tard, demandé par Guizmo** : scènes en 3D aux moments importants, moments et flux après 1945, autres époques.
+- Outils : `outils/lecture/lecture_1945.mjs` (textes, flux) et `outils/lecture/front_1945.py`.
+
 ## 2026-12-31 (satellite simulé et vraies photos aériennes)
 
 - **Nouveau fond « Satellite simulé », affiché par défaut** : Guizmo trouve la vue naturelle trop pauvre (aucune différence entre champ, forêt, ville). Place des champs, prés, forêts et villes : **HILDA+ v1.0, état 1960, 1 km** (Winkler et al., PANGAEA 921846, CC BY 4.0), l'année la plus ancienne de ce jeu. Relief : Natural Earth II. Le dessin des parcelles est un décor inventé. C'est écrit à l'écran.
