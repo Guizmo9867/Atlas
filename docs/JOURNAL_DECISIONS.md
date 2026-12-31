@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 31/12/2026 (soir, suite) — Autriche, Liechtenstein et URSS en fiches 1945
+
+- Autriche 40 fiches (avec les quatre zones), Liechtenstein 16, URSS 63. Total 119.
+- **Les seize républiques d'URSS ont chacune leur fiche et leur territoire**, comme demandé par Guizmo (utile pour les indépendances). Estonie, Lettonie, Lituanie : la fiche dit que l'annexion de 1940 est contestée. L'Ukraine et la Biélorussie n'ont pas de contour propre avant 1946 : un clic y ouvre la fiche URSS, d'où l'on ouvre la république.
+- Allemagne : cinq fiches ajoutées pour les quatre zones et la Sarre (à partir de juin 1945, un clic y ouvrait une fiche vide).
+- Plaques sur la carte : Autriche (lettres du Reich, jusqu'à la capitulation), Liechtenstein (FL). URSS : pas de lettres par région, les sources d'Ether se contredisent (points « bloque »).
+- Lancés par Guizmo chez Ether : Tchécoslovaquie, Hongrie, Yougoslavie, Bulgarie, Roumanie, Albanie, Grèce.
+- **Vision (Guizmo)** : une vue aérienne détaillée pour tout le territoire de l'Atlas. Essai en cours sur Strasbourg dans la conversation « routes France 1945 ». Rien à généraliser avant son avis sur l'essai.
+
 ## 31/12/2026 (nuit) — huit pays de plus en fiches 1945
 
 Demande de Guizmo : intégrer les ratissages livrés. Fiches écrites par Claude d'après les livraisons d'Ether : Pays-Bas 28, Irlande 20, Islande 15, Danemark 27 (avec les Féroé), Royaume-Uni 33 (avec Irlande du Nord, Jersey, Guernesey, Gibraltar, Malte, Chypre), Italie 34, Pologne 35, Allemagne 47. Total : 239 fiches.
