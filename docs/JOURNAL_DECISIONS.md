@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 31/12/2026 (soir) — deux conversations sans se gêner
+
+- Guizmo veut une conversation à part pour les détails visuels de 1945. Partage : **« intégration »** touche `data/fiches`, `data/plaques`, `outils/fiches` ; **« détails visuels »** touche `app/src`, `app/public`, `outils/lecture` et `data/lecture`. `docs/JOURNAL_DECISIONS.md` et `docs/REPRISE.md` sont communs.
+- Les fiches et les plaques sont maintenant lues toutes seules par le site (`app/src/engine/fiches.ts`) : ajouter un pays ou une année ne touche plus au code.
+- Envoi : `outils/envoi.sh <archive> "<message>" <commit de départ>`. Il s'arrête si une autre conversation a changé un des fichiers depuis ce commit, et n'envoie que les fichiers de l'archive.
+- **Pas d'explication à l'écran quand une donnée manque** (Guizmo) : on ne l'affiche pas, c'est tout. Retiré : « les sources se contredisent » (plaques d'URSS et de Bornholm).
+- **Le cœur de l'Atlas commence après la guerre** (Guizmo) : comment on est passé de 1945 à aujourd'hui (traités, routes, ponts, tunnels, indépendances, murs qui tombent, camions lituaniens à Lyon). Pour la fin de 1945 : premiers camions de fret, comment chaque pays a appris la fin de la guerre.
+- Départementales secondaires : pas nécessaires. Être au plus près de ce qui existait pour le reste.
+
 ## 31/12/2026 (soir, suite) — Autriche, Liechtenstein et URSS en fiches 1945
 
 - Autriche 40 fiches (avec les quatre zones), Liechtenstein 16, URSS 63. Total 119.
