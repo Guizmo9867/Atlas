@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 31/12/2026 (soir) — contours estimés de l'Ukraine et de la Biélorussie en 1945
+
+- Accord de Guizmo : « on fait estimé ». Le contour de 1946 redessiné par l'Atlas colle à 99,6 % (Ukraine, sans la Ruthénie subcarpatique) et 99,8 % (Biélorussie) avec la frontière de l'URSS déjà dessinée pour 1945. Il est donc repris et ajusté à l'ouest sur cette frontière.
+- Fichiers `…-1945-01-01-e.geojson` (`e` = estimé), script `outils/chronologie/contours_1945_ukraine_bielorussie.py`. Ruthénie subcarpatique ajoutée à l'Ukraine le 30/01/1946, date du traité. Recouvrements recalculés.
+- Les deux républiques sont cliquables dès janvier 1945 ; la fiche dit « Contour sur la carte : estimé, d'après celui de 1946 ».
+- Vue aérienne des pays sans photos utilisables (Belgique…) : simulée à partir de données libres, jamais redessinée d'après des photos interdites.
+
 ## 31/12/2026 (soir) — deux conversations sans se gêner
 
 - Guizmo veut une conversation à part pour les détails visuels de 1945. Partage : **« intégration »** touche `data/fiches`, `data/plaques`, `outils/fiches` ; **« détails visuels »** touche `app/src`, `app/public`, `outils/lecture` et `data/lecture`. `docs/JOURNAL_DECISIONS.md` et `docs/REPRISE.md` sont communs.
