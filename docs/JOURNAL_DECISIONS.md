@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-31 (soir : lecture plus fluide)
+
+- **Avis de Guizmo** : la lecture lui plaît ; pas de pause à ×5 et ×10 confirmé ; ça saccadait sur son PC. Scènes 3D : gardées pour plus tard.
+- **Corrigé** : seuls les tracés et les couleurs qui changent sont renvoyés à la carte (avant : 27 Mo à chaque changement), les noms ne sont plus recréés, et seuls ceux de la vue sont accrochés. Contrôle : mêmes données que par un chargement direct, à trois dates.
+- **À garder en tête pour la suite** : une partie payante, un usage pour les profs, et peut-être un logiciel plus tard. D'abord un site vu et apprécié. *(Guizmo)*
+
 ## 2026-12-31 (lecture de l'année 1945, dans l'Atlas)
 
 - **Bouton Lecture** à gauche de la règle du temps, vitesses ×1, ×2, ×3, ×5, ×10 à droite. Même disposition de l'Atlas. La lecture fait une pause aux moments forts (28 en 1945, d'Anvers à Tokyo) ; elle attend tant que la souris est sur la fiche. À ×5 et ×10 : pas de pause *(choix de Claude, à confirmer)*. *(Guizmo, après la maquette privée « 1945, l'année où tout bouge »)*

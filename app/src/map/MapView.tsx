@@ -113,7 +113,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   const vivantRef = useRef(vivant); vivantRef.current = vivant
   const bougeRef = useRef(onBouge); bougeRef.current = onBouge
   const prete = useRef(false)
-  const etiquettes = useRef<maplibregl.Marker[]>([])
+  const etiquettes = useRef<Etiquette[]>([])
   const faits = useRef<maplibregl.Marker[]>([])
   const reperes = useRef<maplibregl.Marker[]>([])
   const places = useRef<Place[]>([])
@@ -157,15 +157,15 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // tolerance 0 : pas de simplification des territoires par la carte. Sinon, de loin, de petits trous tout près d'une frontière
           // (enclaves allemandes du Vennbahn, Baarle) passent de l'autre côté du bord et le dessin « bave » : triangles foncés,
           // trait droit à travers la Belgique (signalé par Guizmo le 26/10/2026)
-          territoires: { type: 'geojson', data: VIDE, tolerance: 0 },
+          territoires: { type: 'geojson', data: VIDE, promoteId: 'cle', tolerance: 0 },
           // Copie simplifiée des territoires, seulement pour les TRAITS (les aplats gardent le tracé complet)
           territoiresLignes: { type: 'geojson', data: VIDE },
-          frontieres: { type: 'geojson', data: VIDE },
+          frontieres: { type: 'geojson', data: VIDE, promoteId: 'cle' },
           ponts: { type: 'geojson', data: VIDE },
           pastilles: { type: 'geojson', data: VIDE },
           parcours: { type: 'geojson', data: VIDE },
-          villes: { type: 'geojson', data: VIDE },
-          subdivisions: { type: 'geojson', data: VIDE },
+          villes: { type: 'geojson', data: VIDE, promoteId: 'cle' },
+          subdivisions: { type: 'geojson', data: VIDE, promoteId: 'cle' },
           rail: { type: 'geojson', data: VIDE, attribution: '<a href="https://doi.org/10.5281/zenodo.19572031" target="_blank">Rail : Litvine, Séguy, Thévenin et al.</a> (CC BY 4.0)' },
           gares: { type: 'geojson', data: VIDE },
           recit: { type: 'geojson', data: VIDE },
@@ -357,7 +357,10 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     map.on('zoom', majZoom)
     // noms des territoires : taille et visibilité recalculées au zoom (une fois par image au plus)
     let attente = 0
-    map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []) }) })
+    map.on('zoom', () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : []); accrocher(map, etiquettes.current) }) })
+    let quand = 0
+    map.on('move', () => { const t = performance.now(); if (t - quand > 160) { quand = t; accrocher(map, etiquettes.current) } })
+    map.on('moveend', () => accrocher(map, etiquettes.current))
     map.on('load', majZoom)
     map.on('dragstart', () => bougeRef.current())
     map.on('wheel', () => bougeRef.current())
@@ -397,7 +400,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     map.on('load', () => {
       prete.current = true
       appliquer(map, derniers.current.couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s))
-      visibilite(map, derniers.current.calques)
+      visibilite(map, derniers.current.calques, etiquettes.current)
       placerEtiquettes(map, places.current, derniers.current.calques.villes ? obstacles.current : [])
       placerFaits(map, faits, dateRef.current ?? '', derniers.current.calques.faits, (s) => derniers.current.onSelect(s))
       railDuJour(map, dateRef.current)
@@ -412,11 +415,11 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   }, [])
 
   useEffect(() => {
-    if (carte.current && prete.current) { appliquer(carte.current, couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s)); visibilite(carte.current, derniers.current.calques)
+    if (carte.current && prete.current) { appliquer(carte.current, couches, etiquettes, places, obstacles, derniers.current.calques.villes, dateRef.current ?? '', (s) => derniers.current.onSelect(s)); visibilite(carte.current, derniers.current.calques, etiquettes.current)
       placerEtiquettes(carte.current, places.current, derniers.current.calques.villes ? obstacles.current : []) }
   }, [couches])
   useEffect(() => {
-    if (carte.current && prete.current) { visibilite(carte.current, calques); placerEtiquettes(carte.current, places.current, calques.villes ? obstacles.current : []) }
+    if (carte.current && prete.current) { visibilite(carte.current, calques, etiquettes.current); placerEtiquettes(carte.current, places.current, calques.villes ? obstacles.current : []) }
   }, [calques])
   // Changement de corpus : on recadre la carte
   useEffect(() => {
@@ -479,21 +482,89 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   return <div ref={conteneur} className="carte" />
 }
 
-function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.MutableRefObject<maplibregl.Marker[]>, places: React.MutableRefObject<Place[]>,
+/** Un nom posé sur la carte. Seuls les noms utiles à ce zoom, dans la vue, sont vraiment accrochés à la carte : MapLibre replace tous les autres à chaque image. */
+interface Etiquette { cle: string; sig: string; genre: 'territoire' | 'subdivision' | 'ville'; geometrie: GeoJSON.Geometry; marker: maplibregl.Marker; el: HTMLElement; seuil: number; point: number[]; posee: boolean; place?: Place; obstacle?: Obstacle }
+function accrocher(map: maplibregl.Map, etiquettes: Etiquette[]) {
+  const z = map.getZoom() + 0.05, b = map.getBounds(), dx = (b.getEast() - b.getWest()) * 0.4, dy = (b.getNorth() - b.getSouth()) * 0.4
+  const o = b.getWest() - dx, e = b.getEast() + dx, s = b.getSouth() - dy, n = b.getNorth() + dy
+  for (const t of etiquettes) {
+    const voir = z >= t.seuil && t.point[0] > o && t.point[0] < e && t.point[1] > s && t.point[1] < n
+    if (voir !== t.posee) { t.posee = voir; if (voir) t.marker.addTo(map); else t.marker.remove() }
+  }
+}
+
+/** Données d'une source : la première fois, tout ; ensuite, seulement ce qui a changé (les tracés pèsent 27 Mo). */
+const dejaEnvoye = new WeakMap<maplibregl.GeoJSONSource, Map<string, { g: GeoJSON.Geometry; sig: string }>>()
+function majSource(source: maplibregl.GeoJSONSource, fc: FeatureCollection, entier = false) {
+  const avant = dejaEnvoye.get(source), apres = new Map<string, { g: GeoJSON.Geometry; sig: string }>(), add: GeoJSON.Feature[] = []
+  const update: maplibregl.GeoJSONFeatureDiff[] = []
+  for (const f of fc.features) {
+    const { cle: _, ...props } = f.properties ?? {}
+    let cle = String(props.entite_id); while (apres.has(cle)) cle += '+'
+    f.properties = { ...props, cle }
+    const sig = JSON.stringify(props), a = avant?.get(cle)
+    apres.set(cle, { g: f.geometry, sig })
+    if (!a || a.g !== f.geometry) add.push(f)
+    // même tracé, seule la couleur ou le nom change : on n'envoie que les propriétés
+    else if (a.sig !== sig) update.push({ id: cle, removeProperties: Object.keys(JSON.parse(a.sig)).filter((k) => !(k in props)), addOrUpdateProperties: Object.entries(f.properties).map(([key, value]) => ({ key, value })) })
+  }
+  dejaEnvoye.set(source, apres)
+  if (!avant || add.length > fc.features.length * 0.6) { source.setData(fc); return }
+  const remove = [...avant.keys()].filter((k) => !apres.has(k))
+  // (une mise à jour partielle perd la simplification des traits : ces petites sources repartent en entier, mais seulement si besoin)
+  if (entier) { if (add.length || remove.length || update.length) source.setData(fc); return }
+  if (add.length || remove.length || update.length) source.updateData({ remove: [...remove, ...add.map((f) => String(f.properties!.cle)).filter((k) => avant.has(k))], add, update })
+}
+
+/** Traits des territoires : tracé allégé (écart de 40 m environ), renvoyé seulement quand un tracé change. Ces traits ne dépendent pas des couleurs. */
+const allege = new WeakMap<GeoJSON.Geometry, GeoJSON.Geometry>()
+const traitsEnvoyes = new WeakMap<maplibregl.GeoJSONSource, string>()
+const numeros = new WeakMap<GeoJSON.Geometry, number>(); let numero = 0
+function alleger(g: GeoJSON.Geometry): GeoJSON.Geometry {
+  let a = allege.get(g); if (a) return a
+  const anneau = (r: number[][]) => {
+    if (r.length < 60) return r
+    const garde = new Uint8Array(r.length), m = r.length >> 1, pile = [0, m, m, r.length - 1]; garde[0] = garde[m] = garde[r.length - 1] = 1
+    while (pile.length) {
+      const j = pile.pop()!, i = pile.pop()!, [x, y] = r[i], dx = r[j][0] - x, dy = r[j][1] - y, l = dx * dx + dy * dy; let pire = 1.6e-7, ou = -1
+      for (let k = i + 1; k < j; k++) { const px = r[k][0] - x, py = r[k][1] - y, t = l ? Math.max(0, Math.min(1, (px * dx + py * dy) / l)) : 0, ex = px - t * dx, ey = py - t * dy, d = ex * ex + ey * ey; if (d > pire) { pire = d; ou = k } }
+      if (ou > 0) { garde[ou] = 1; pile.push(i, ou, ou, j) }
+    }
+    return r.filter((_, k) => garde[k])
+  }
+  a = g.type === 'Polygon' ? { ...g, coordinates: g.coordinates.map(anneau) } : g.type === 'MultiPolygon' ? { ...g, coordinates: g.coordinates.map((p) => p.map(anneau)) } : g
+  allege.set(g, a); return a
+}
+function majTraits(source: maplibregl.GeoJSONSource, fc: FeatureCollection) {
+  const sig = fc.features.map((f) => { let n = numeros.get(f.geometry); if (!n) { n = ++numero; numeros.set(f.geometry, n) } return `${f.properties?.entite_id}:${n}:${f.properties?.profondeur}` }).join()
+  if (traitsEnvoyes.get(source) === sig) return
+  traitsEnvoyes.set(source, sig)
+  source.setData({ type: 'FeatureCollection', features: fc.features.map((f) => ({ type: 'Feature', geometry: alleger(f.geometry), properties: { entite_id: f.properties?.entite_id, profondeur: f.properties?.profondeur, nom: f.properties?.nom, nom_court: f.properties?.nom_court } })) })
+}
+
+function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.MutableRefObject<Etiquette[]>, places: React.MutableRefObject<Place[]>,
   obstacles: React.MutableRefObject<Obstacle[]>, villesVisibles: boolean, date: string, choisir: (s: Selection) => void) {
   const src = (id: string) => map.getSource(id) as maplibregl.GeoJSONSource
-  src('territoires').setData(c.territoires)
-  src('territoiresLignes').setData(c.territoires)
-  src('frontieres').setData(c.frontieres)
+  majSource(src('territoires'), c.territoires)
+  majTraits(src('territoiresLignes'), c.territoires)
+  majSource(src('frontieres'), c.frontieres, true)
   src('ponts').setData(c.ponts)
   src('pastilles').setData(c.pastilles)
   src('parcours').setData(c.parcours)
-  src('villes').setData(c.villes)
-  src('subdivisions').setData(c.subdivisions)
+  majSource(src('villes'), c.villes)
+  majSource(src('subdivisions'), c.subdivisions, true)
   // Étiquettes des territoires (éléments HTML : pas besoin de serveur de polices)
-  etiquettes.current.forEach((m) => m.remove())
-  places.current = []
-  etiquettes.current = c.territoires.features.map((f) => {
+  // Une étiquette qui n'a pas changé est gardée telle quelle : tout refaire à chaque date faisait saccader la lecture (Guizmo, 31/12/2026)
+  const anciennes = new Map(etiquettes.current.map((e) => [e.cle, e]))
+  const garder = (genre: Etiquette['genre'], f: GeoJSON.Feature, plus: string, fabriquer: () => Pick<Etiquette, 'marker' | 'el' | 'seuil' | 'point' | 'place' | 'obstacle'>): Etiquette => {
+    let cle = `${genre}/${f.properties?.entite_id}`; while (vues.has(cle)) cle += '+'
+    vues.add(cle)
+    const sig = JSON.stringify(f.properties) + plus, a = anciennes.get(cle)
+    if (a && a.geometrie === f.geometry && a.sig === sig) { anciennes.delete(cle); return a }
+    return { cle, sig, genre, geometrie: f.geometry, posee: false, ...fabriquer() }
+  }
+  const vues = new Set<string>()
+  const nouvelles = c.territoires.features.map((f) => garder('territoire', f, Number(f.properties?.profondeur ?? 0) === 0 ? drapeauDuJour(String(f.properties?.entite_id), date)?.du ?? '' : '', () => {
     const el = document.createElement('div')
     el.className = 'etiquette'
     el.dataset.tient = '0' // visible seulement une fois placée (voir etiquettes.ts)
@@ -514,17 +585,17 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const repere = POINT_NOM[String(f.properties?.entite_id)]
     const place = espaceLibre(f.geometry, repere ?? pointRepresentatif(f.geometry as Polygon))
     const point = place.point
-    places.current.push({
+    const p: Place = {
       el, ...place,
       largeur16: largeurNom(nom), largeurSous11: largeurSousTitre(sousTitre),
       largeurDrapeau16: drapeau ? 16 * (0.71 * allure(drapeau) + 0.4) : 0, cadre: pays,
       profondeur: Number(f.properties?.profondeur ?? 0),
       parent: Boolean(f.properties?.a_enfants), // de près, on lit les zones plutôt que l'enveloppe
-    })
-    return new maplibregl.Marker({ element: el }).setLngLat(point as [number, number]).addTo(map)
-  })
+    }
+    return { el, place: p, point, seuil: pays ? 0 : 3.8, marker: new maplibregl.Marker({ element: el }).setLngLat(point as [number, number]) }
+  }))
   // Noms du découpage administratif : gris, petites capitales, à partir du seuil de zoom de leur échelon ; les noms de pays passent avant
-  etiquettes.current.push(...c.subdivisions.features.map((f) => {
+  nouvelles.push(...c.subdivisions.features.map((f) => garder('subdivision', f, lettresPlaque(String(f.properties?.entite_id), date)[0] ?? '', () => {
     const n = (Number(f.properties?.echelon) === 2 ? 2 : 1) as 1 | 2
     const nom = String(f.properties?.nom ?? '')
     const el = document.createElement('div')
@@ -540,14 +611,12 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     const lettres = lettresPlaque(String(f.properties?.entite_id), date)[0] ?? ''
     if (lettres) { const c = document.createElement('span'); c.className = 'code-plaque'; c.textContent = lettres; el.append(c) }
     const place = espaceLibre(f.geometry, pointRepresentatif(f.geometry as Polygon))
-    places.current.push({ el, ...place, largeur16: largeurNom(nom), largeurSous11: lettres ? largeurSousTitre(lettres) + 8 : 0, profondeur: 0, parent: false, cadre: n === 1,
-      seuil: ZOOM_SUBDIVISIONS[n], tailleMaxi: TAILLE_MAX_SUBDIVISIONS[n] })
-    return new maplibregl.Marker({ element: el }).setLngLat(place.point as [number, number]).addTo(map)
-  }))
-  ;(window as unknown as { __atlasPlaces?: Place[] }).__atlasPlaces = places.current // pour les tests automatiques
+    const p: Place = { el, ...place, largeur16: largeurNom(nom), largeurSous11: lettres ? largeurSousTitre(lettres) + 8 : 0, profondeur: 0, parent: false, cadre: n === 1,
+      seuil: ZOOM_SUBDIVISIONS[n], tailleMaxi: TAILLE_MAX_SUBDIVISIONS[n] }
+    return { el, place: p, point: place.point, seuil: ZOOM_SUBDIVISIONS[n], marker: new maplibregl.Marker({ element: el }).setLngLat(place.point as [number, number]) }
+  })))
   // Noms des villes : à droite du point (à gauche si la place est prise, cachés si aucune place : voir etiquettes.ts)
-  obstacles.current = []
-  etiquettes.current.push(...c.villes.features.map((f) => {
+  nouvelles.push(...c.villes.features.map((f) => garder('ville', f, lettresPlaque(String(f.properties?.entite_id), date)[0] ?? '', () => {
     const imp = String(f.properties?.importance ?? 'C') as keyof typeof ZOOM_VILLES
     const nom = String(f.properties?.nom ?? '')
     const el = document.createElement('div')
@@ -563,11 +632,17 @@ function appliquer(map: maplibregl.Map, c: CouchesDuJour, etiquettes: React.Muta
     // Clic sur le nom de la ville = la ville (Guizmo, 30/12/2026) ; à côté, c'est le pays ou le département
     rendreCliquable(span, () => choisir({ kind: 'entite', id: String(f.properties?.entite_id) }))
     const point = (f.geometry as GeoJSON.Point).coordinates
-    obstacles.current.push({ point, largeur: largeurVille(nom, imp) + (lettres ? 16 + lettres.length * 7 : 0), seuil: ZOOM_VILLES[imp] ?? 6.5, el,
-      rang: f.properties?.capitale ? 0 : 1 + 'ABCD'.indexOf(imp) })
-    return new maplibregl.Marker({ element: el, anchor: 'left', offset: [7, 0] }).setLngLat(point as [number, number]).addTo(map)
-  }))
+    const o: Obstacle = { point, largeur: largeurVille(nom, imp) + (lettres ? 16 + lettres.length * 7 : 0), seuil: ZOOM_VILLES[imp] ?? 6.5, el,
+      rang: f.properties?.capitale ? 0 : 1 + 'ABCD'.indexOf(imp) }
+    return { el, obstacle: o, point, seuil: ZOOM_VILLES[imp] ?? 6.5, marker: new maplibregl.Marker({ element: el, anchor: 'left', offset: [7, 0] }).setLngLat(point as [number, number]) }
+  })))
+  for (const e of anciennes.values()) e.marker.remove()
+  etiquettes.current = nouvelles
+  places.current = nouvelles.flatMap((e) => e.place ?? [])
+  obstacles.current = nouvelles.flatMap((e) => e.obstacle ?? [])
+  ;(window as unknown as { __atlasPlaces?: Place[] }).__atlasPlaces = places.current // pour les tests automatiques
   placerEtiquettes(map, places.current, villesVisibles ? obstacles.current : [])
+  accrocher(map, etiquettes.current)
 }
 
 /** Clic sur le cadre d'un nom de pays : ouvre sa fiche. Un glissé de la carte commencé sur le nom ne compte pas comme un clic. */
@@ -633,13 +708,12 @@ function eauDuJour(map: maplibregl.Map, date = '1945-01-01') {
   map.setFilter('eaux-historiques', f); map.setFilter('eaux-historiques-bord', f)
 }
 
-function visibilite(map: maplibregl.Map, calques: Calques) {
+function visibilite(map: maplibregl.Map, calques: Calques, etiquettes: Etiquette[]) {
   for (const [cle, ids] of Object.entries(GROUPES)) {
     for (const id of ids) map.setLayoutProperty(id, 'visibility', calques[cle as keyof Calques] ? 'visible' : 'none')
   }
-  document.querySelectorAll<HTMLElement>('.etiquette:not(.etiquette-subdiv)').forEach((el) => { el.style.display = calques.territoires ? '' : 'none' })
-  document.querySelectorAll<HTMLElement>('.etiquette-subdiv').forEach((el) => { el.style.display = calques.decoupage ? '' : 'none' })
-  document.querySelectorAll<HTMLElement>('.ville-nom').forEach((el) => { el.style.display = calques.villes ? '' : 'none' })
+  const vu = { territoire: calques.territoires, subdivision: calques.decoupage, ville: calques.villes }
+  for (const e of etiquettes) e.el.style.display = vu[e.genre] ? '' : 'none'
   map.getContainer().classList.toggle('sans-eaux', !calques.eaux)
 }
 
