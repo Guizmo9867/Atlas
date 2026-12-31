@@ -80,15 +80,19 @@ interface Props {
   onZoom: (z: number) => void
   /** Date affichée (pour l'eau d'époque : mer d'Aral d'avant l'assèchement…) */
   date?: string
+  /** Fond de carte choisi */
+  fond?: string
   vue?: Vue | null
   /** Étape du récit en cours : route éclairée et lieux entourés */
   etape?: Etape | null
 }
 
-export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, vue, etape }: Props) {
+export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, fond, vue, etape }: Props) {
   const conteneur = useRef<HTMLDivElement>(null)
   const dateRef = useRef(date)
   dateRef.current = date
+  const fondRef = useRef(fond)
+  fondRef.current = fond
   const carte = useRef<maplibregl.Map | null>(null)
   const prete = useRef(false)
   const etiquettes = useRef<maplibregl.Marker[]>([])
@@ -120,6 +124,9 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           fleuves: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/fleuves_10m.geojson' },
           // Eau d'époque (lacs disparus depuis) : affichée seulement entre ses dates du et au
           eauxHistoriques: { type: 'geojson', data: import.meta.env.BASE_URL + 'fond/eaux_historiques.geojson' },
+          // Vue naturelle : végétation et relief, Natural Earth II (domaine public), sans rien d'humain ; tuiles faites par outils/fond/vue_naturelle.py
+          naturel: { type: 'raster', tiles: [new URL(import.meta.env.BASE_URL + 'fond/naturel/', location.href).href + '{z}/{x}/{y}.webp'], tileSize: 512, maxzoom: 5, bounds: [-32, 14, 180, 84] },
+          merDessus: { type: 'geojson', data: VIDE },
           osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19, attribution: '© OpenStreetMap contributors' },
           // tolerance 0 : pas de simplification des territoires par la carte. Sinon, de loin, de petits trous tout près d'une frontière
           // (enclaves allemandes du Vennbahn, Baarle) passent de l'autre côté du bord et le dessin « bave » : triangles foncés,
@@ -141,6 +148,8 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           { id: 'mer', type: 'background', paint: { 'background-color': '#c6d6dd' } },
           // Terres « sans données » : gris clair neutre, pour ne pas les confondre avec les pays neutres (ivoire)
           { id: 'terres', type: 'fill', source: 'terres', paint: { 'fill-color': '#e2e0d9' } },
+          { id: 'naturel', type: 'raster', source: 'naturel', layout: { visibility: 'none' }, paint: { 'raster-fade-duration': 0 } },
+          { id: 'mer-dessus', type: 'fill', source: 'merDessus', layout: { visibility: 'none' }, paint: { 'fill-color': '#c6d6dd', 'fill-antialias': false } },
           { id: 'osm', type: 'raster', source: 'osm', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.55 } },
           // Un étage par profondeur (pays, puis zones « enfants », puis sous-zones) : un enfant masque d'abord
           // le fond ET les hachures de son parent (sinon les hachures du parent débordent sur une zone libérée).
@@ -325,6 +334,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     // Le nom au survol ne reste pas affiché après la souris
     map.on('mouseout', () => survol.remove())
     map.on('load', () => eauDuJour(map, dateRef.current))
+    map.on('load', () => poserFond(map, fondRef.current))
     // Noms des mers, lacs et fleuves : posés une fois (ils ne dépendent pas de la date), visibles selon le zoom
     const nomsEaux: { el: HTMLElement; zoom: number }[] = []
     const montrerEaux = () => { const z = map.getZoom(); for (const n of nomsEaux) n.el.dataset.zoomOk = z >= n.zoom ? '1' : '0' }
@@ -412,6 +422,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
     const marge = points.length === 1 ? 0.9 : 0.05
     bords([min(xs) - marge, min(ys) - marge * 0.6, max(xs) + marge, max(ys) + marge * 0.6])
   }, [vue])
+  useEffect(() => { if (carte.current && prete.current) poserFond(carte.current, fond) }, [fond])
   // Étape du récit : route éclairée, lieux entourés
   useEffect(() => {
     const map = carte.current
@@ -551,6 +562,24 @@ function placerFaits(map: maplibregl.Map, faits: React.MutableRefObject<maplibre
 function railDuJour(map: maplibregl.Map, date = '1945-01-01') {
   const a = Number(date.slice(0, 4)), f = ['all', ['<=', ['get', 'du'], a], ['>=', ['get', 'au'], a]] as maplibregl.FilterSpecification
   for (const id of ['rail-trait', 'rail-traverses', 'rail-clic', 'gares']) map.setFilter(id, f)
+}
+
+/** Fond « Vue naturelle » : l'image dessous, la mer redessinée par-dessus (même trait de côte), et des couleurs de camp légères.
+ *  Un pays sans camp (après la guerre) n'est plus colorié : on voit le paysage. */
+function poserFond(map: maplibregl.Map, fond = 'plan') {
+  const n = fond === 'naturel'
+  for (const id of ['naturel', 'mer-dessus']) map.setLayoutProperty(id, 'visibility', n ? 'visible' : 'none')
+  for (const d of ETAGES) {
+    map.setPaintProperty(couche('territoires-fond', d), 'fill-opacity', (n
+      ? ['case', ['==', ['get', 'valeur_mode'], ''], 0, ['==', ['get', 'trace'], 'a_redessiner'], 0.2, 0.42]
+      : ['case', ['==', ['get', 'trace'], 'a_redessiner'], 0.3, 0.62]) as unknown as number)
+    if (d > 0) {
+      map.setPaintProperty(`territoires-masque-${d}`, 'fill-color', n ? '#c3d3ac' : '#e2e0d9')
+      map.setPaintProperty(`territoires-masque-${d}`, 'fill-opacity', (n ? ['case', ['==', ['get', 'masque_parent'], true], 0.9, 0] : 1) as unknown as number)
+    }
+  }
+  const mer = map.getSource('merDessus') as maplibregl.GeoJSONSource & { faite?: boolean }
+  if (n && !mer.faite) { mer.faite = true; mer.setData(import.meta.env.BASE_URL + 'fond/mer_10m.geojson') }
 }
 
 /** Eau d'époque : un lac disparu depuis (ex. la grande mer d'Aral) n'est montré qu'entre ses dates « du » et « au » (fin exclusive). */

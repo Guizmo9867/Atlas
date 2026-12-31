@@ -203,6 +203,7 @@ for (const f of fichiers) {
       for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!toutesFiches.has(`${du} ${k}`)) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
       for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
       if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)
+      if (x.date && !RE_JOUR.test(x.date) || x.fin && (!x.date || !RE_JOUR.test(x.fin) || x.fin < x.date)) err(f.nom, `fiche ${id} : date ou fin invalide`)
       for (const r of x.recit ?? []) if (!RE_JOUR.test(r.date) || !r.sources.length) err(f.nom, `fiche ${id} : étape « ${r.titre} » sans date ou sans source`)
     }
   }

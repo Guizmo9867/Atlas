@@ -47,7 +47,7 @@ export type IdFond = 'plan' | 'relief' | 'naturel' | 'aerien' | 'satellite' | 'c
 const FONDS: { id: IdFond; nom: string; aide: string; pret: boolean; apercu: string }[] = [
   { id: 'plan', nom: 'Plan', aide: 'terres et mers, sans frontières modernes', pret: true, apercu: 'linear-gradient(135deg,#dfe7ec 0 45%,#ebe5d4 45%)' },
   { id: 'relief', nom: 'Relief', aide: 'montagnes ombrées — bientôt', pret: false, apercu: 'radial-gradient(circle at 35% 40%,#f3efe6 0 18%,#c9c0ad 40%,#e8e2d2 70%)' },
-  { id: 'naturel', nom: 'Vue naturelle', aide: 'forêts, déserts, glaciers — bientôt', pret: false, apercu: 'linear-gradient(135deg,#6f8f5a 0 35%,#c8b27e 35% 60%,#8aa8c4 60%)' },
+  { id: 'naturel', nom: 'Vue naturelle', aide: 'montagnes, plaines vertes, déserts (sans villes ni champs)', pret: true, apercu: 'linear-gradient(135deg,#6f8f5a 0 35%,#c8b27e 35% 60%,#8aa8c4 60%)' },
   { id: 'aerien', nom: 'Aérien historique', aide: 'photos d’époque, par endroits — plus tard', pret: false, apercu: 'linear-gradient(135deg,#5d5a52,#9a958a 50%,#6b6860)' },
   { id: 'satellite', nom: 'Satellite historique', aide: 'dès 1960 environ, par endroits — plus tard', pret: false, apercu: 'linear-gradient(135deg,#2c3a2a,#5b6a4a 50%,#1f3448)' },
   { id: 'carte_epoque', nom: 'Carte d’époque', aide: 'carte scannée superposée — plus tard', pret: false, apercu: 'linear-gradient(135deg,#e9dcb8,#cdb88a 50%,#e3d3a8)' },

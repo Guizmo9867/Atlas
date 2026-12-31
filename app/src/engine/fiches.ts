@@ -20,7 +20,7 @@ export interface Etape { date: string; quand: string; titre: string; texte: stri
 export interface LignePlaque { titre: string; avant: string; lettres: string; apres: string; note: string; fond: string }
 export interface FicheAnnee {
   type: string; nom: string; entite_id?: string; paire?: string[]; point?: number[]
-  date?: string; date_texte?: string; decalage?: number[]
+  date?: string; fin?: string; date_texte?: string; decalage?: number[]
   phrase: Date1; infos: [string, Date1][]
   liens?: Record<string, string[]> // fiches à ouvrir depuis une info : { Départements: ['dep-ain', …] }
   plaque?: { avant: string; lettres: string; apres: string; note: string; fond?: string }
@@ -60,9 +60,16 @@ export const selectionDe = ({ id, fiche }: { id: string; fiche: FicheAnnee }): S
   fiche.entite_id ? { kind: 'entite', id: fiche.entite_id } : fiche.paire ? { kind: 'limite', ids: fiche.paire } : { kind: 'fiche', id }
 
 export interface PointFiche { id: string; nom: string; type: string; point: [number, number]; decalage?: number[] }
-/** Les faits du mois affiché, et les lieux qui n'ont pas encore de fiche dans les villes de l'Atlas */
+/** Un fait apparaît le jour où il commence, et s'efface à sa fin (au moins 14 jours à l'écran, sinon on le rate). Guizmo, 31/12/2026 */
+const plusJours = (d: string, n: number) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10)
+export const pendant = (f: FicheAnnee, date: string) => {
+  if (!f.date) return f.type !== 'Fait' // un fait sans date connue n'est pas posé sur la carte : on l'ouvre depuis les autres fiches
+  const mini = plusJours(f.date, 14)
+  return f.date <= date && date <= (f.fin && f.fin > mini ? f.fin : mini)
+}
+/** Les faits en cours à cette date, et les lieux qui n'ont pas encore de fiche dans les villes de l'Atlas */
 export const pointsDuJour = (date: string): PointFiche[] => lotDu(date).flatMap((l) => Object.entries(l.fiches)
-  .filter(([, f]) => f.point && (!f.date || f.date.slice(0, 7) === date.slice(0, 7)))
+  .filter(([, f]) => f.point && pendant(f, date))
   .map(([id, f]) => ({ id, nom: f.nom, type: f.type, point: f.point as [number, number], decalage: f.decalage })))
 
 const PLAQUES = [plaquesFr, plaquesEs, plaquesPt, plaquesCh, plaquesMc] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]

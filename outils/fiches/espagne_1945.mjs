@@ -169,7 +169,7 @@ F['es-f-ad'] = fiche('Frontière', 'Espagne – Andorre', [['01-01', 'Au début 
 
 // --- Faits ---
 F['es-e-bois'] = fiche('Fait', 'Du bois, des camions et plus de pneus', 'Des camions descendent le bois de la montagne pour les voies ferrées. À la fin de l’année, presque aucun ne roule encore.',
-  { Transporté: '7 684 tonnes', Kilomètres: '180 263 km, dont 77 809 à vide' }, { point: P.Grado, decalage: [6, 14], date: '1945-06-01', date_texte: 'Juin à décembre 1945', voir: ['es-t-essence', 'es-t-metier', 'es-oviedo'], inconnu: ['Les ports du sud où partait le bois.', 'Le nom des chauffeurs.'], sources: ['C5'],
+  { Transporté: '7 684 tonnes', Kilomètres: '180 263 km, dont 77 809 à vide' }, { point: P.Grado, decalage: [6, 14], date: '1945-06-01', fin: '1945-12-31', date_texte: 'Juin à décembre 1945', voir: ['es-t-essence', 'es-t-metier', 'es-oviedo'], inconnu: ['Les ports du sud où partait le bois.', 'Le nom des chauffeurs.'], sources: ['C5'],
     recit: [
       etape('06-01', 'Juin', 'Un garage à Grado', 'La compagnie des trains, la RENFE, installe un atelier dans un local loué. Neuf gros camions arrivent.', [-6.2, 43.4, 0.9], [L('Grado', P.Grado)], ['C5']),
       etape('06-15', 'Dans la montagne', 'Des routes trop étroites', 'Les gros camions ne passent pas. Cinq petits camions descendent les traverses, les pièces de bois sous les rails, jusqu’à Cangas.', [-6.55, 43.18, 0.7], [L('Cangas de Narcea', P.Cangas)], ['C5']),
@@ -185,7 +185,7 @@ F['es-e-cadix'] = fiche('Fait', 'Le feu au port de Cadix', 'Un quai brûle. Le n
       etape('04-09', 'Dans la nuit', 'On coupe les amarres', 'Un pilote éloigne le navire et le met à l’abri dans la baie.', [-6.25, 36.55, 0.5], [L('La baie de Cadix', [-6.23, 36.56])], ['C7'], [P.Cadix, [-6.23, 36.56]]),
       etape('04-10', '10 avril, vers 7 heures', 'C’est fini', 'Le feu est éteint au matin.', [-6.29, 36.535, 0.5], [L('Cadix', P.Cadix)], ['C7']),
     ] })
-F['es-e-genes'] = fiche('Fait', 'Trois naissances en mer', 'Un navire ramène des Espagnols d’Europe centrale. Trois enfants naissent pendant le voyage.', { Aller: '200 Italiens rentrent chez eux', Retour: '604 Espagnols embarquent à Gênes' }, { point: P.Barcelone, decalage: [24, 18], date: '1945-11-23', date_texte: '23 novembre au 1er décembre 1945', voir: ['es-barcelone', 'es-e-cadix'], inconnu: ['Le jour de l’escale à Gênes.'], sources: ['C7'],
+F['es-e-genes'] = fiche('Fait', 'Trois naissances en mer', 'Un navire ramène des Espagnols d’Europe centrale. Trois enfants naissent pendant le voyage.', { Aller: '200 Italiens rentrent chez eux', Retour: '604 Espagnols embarquent à Gênes' }, { point: P.Barcelone, decalage: [24, 18], date: '1945-11-23', fin: '1945-12-01', date_texte: '23 novembre au 1er décembre 1945', voir: ['es-barcelone', 'es-e-cadix'], inconnu: ['Le jour de l’escale à Gênes.'], sources: ['C7'],
     recit: [
       etape('11-23', '23 novembre', 'Le départ', 'Le Plus Ultra quitte Barcelone. À bord, 200 Italiens rentrent chez eux.', [3, 41.6, 3], [L('Barcelone', P.Barcelone)], ['C7']),
       etape('11-25', 'À Gênes', '604 Espagnols', 'Ils viennent d’Europe centrale : des ouvriers, des ingénieurs, des familles.', [8.9, 44.4, 2.5], [L('Gênes', P.Genes)], ['C7'], [P.Barcelone, P.Genes]),

@@ -139,6 +139,13 @@ export function construireCouches(
     else if (ent.type_entite === 'pont') c.ponts.features.push(f)
   }
 
+  // Fond « Vue naturelle » : une zone ne cache son parent que s'il est colorié ou hachuré autrement qu'elle
+  const parId = new Map(c.territoires.features.map((f) => [f.properties!.entite_id as string, f.properties!]))
+  for (const f of c.territoires.features) {
+    const q = f.properties!, pp = parId.get(actifs.get(q.entite_id)?.proprietes?.parent_id ?? '')
+    q.masque_parent = !!pp && (!!pp.hachure || (pp.valeur_mode !== '' && pp.valeur_mode !== q.valeur_mode))
+  }
+
   for (const ev of evenements) {
     const phase = phaseEvenement(ev, date)
     if (phase === 'futur') continue

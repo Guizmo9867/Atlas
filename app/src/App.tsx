@@ -7,7 +7,7 @@ import { Barre, Entete, FondCarte, Legende, type IdFond } from './ui/Commandes'
 import { chargerCorpus, geometriesSeules, type Corpus, type IdCorpus } from './data/corpus'
 import { construireCouches } from './engine/features'
 import { couleurPour } from './theme/palettes'
-import { ficheDe } from './engine/fiches'
+import { ficheDe, pendant } from './engine/fiches'
 import { Recit } from './ui/FicheSimple'
 import type { ModeLecture, Selection } from './types'
 
@@ -18,7 +18,7 @@ export default function App() {
   const [mode, setMode] = useState<ModeLecture>('alignement')
   const [selection, setSelection] = useState<Selection>(null)
   const [zoom, setZoom] = useState(3)
-  const [fond, setFond] = useState<IdFond>('plan')
+  const [fond, setFond] = useState<IdFond>('naturel')
   const [calques, setCalques] = useState<Calques>({
     territoires: true, frontieres: true, fronts: true, ponts: true, evenements: true, parcours: true, villes: true, decoupage: true, eaux: true, faits: true, rail: true, reperesModernes: false,
   })
@@ -59,7 +59,7 @@ export default function App() {
   const choisir = (s: Selection, idFiche?: string) => {
     setRecit(null); setSelection(s)
     const f = ficheDe(s, date)?.fiche
-    if (f?.date && f.date !== date) setDate(f.date)
+    if (f?.date && !pendant(f, date)) setDate(f.date)
     if (idFiche) setVue({ selection: s, point: f?.point })
   }
 
@@ -67,7 +67,7 @@ export default function App() {
     <div className="app">
       <main className="zone-carte">
         {couches && corpus && <>
-          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise} date={date} vue={vue} etape={etape}
+          <MapView couches={couches} calques={calques} selection={selection} emprise={corpus.emprise} date={date} fond={fond} vue={vue} etape={etape}
             onSelect={choisir} onZoom={setZoom} />
           <RegleTemps date={date} debut={corpus.debut} fin={corpus.fin} marques={marques} onChange={changerDate} pilote={!!recit}
             titre={!corpus.fictif ? 'Snapshot 0 · 0 h 00' : undefined} />

@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-31 (faits datés et vue naturelle)
+
+- **Un fait (point rouge) apparaît le jour où il commence et s'efface à sa fin**, avec au moins 14 jours à l'écran. Nouveau champ `fin` dans les fiches. Un fait sans date connue n'est plus posé sur la carte : il s'ouvre depuis les autres fiches. *(Guizmo)*
+- **Nouveau fond « Vue naturelle », affiché par défaut** : relief et végétation (Natural Earth II, domaine public), sans villes, champs ni routes. Un pays sans camp après la guerre n'est plus colorié en beige, on voit le paysage. Le fond « Plan » reste au bouton Fond. *(demande de Guizmo : fond « satellite simulé » ou drapeaux ; choix fait par Claude, à confirmer)*
+- **Drapeaux transparents dans les pays : essayé, pas retenu**. Les bandes ressemblent à des zones (la Bretagne devient bleue).
+- Champs et bâtiments : pas ajoutés, car aucune source datée de 1945 pour toute l'Europe.
+- Outils : `outils/fond/vue_naturelle.py` (tuiles) et `outils/fond/mer.py`.
+
 ## 2026-12-31 (cinq voisins de la France, 1945)
 
 - **Belgique (26 fiches), Luxembourg (17), Suisse (60), Monaco (13) et Andorre (12)** intégrés d'après les livraisons d'Ether du 31/12. Les points « bloque » ne sont pas affichés. *(Guizmo, fait par Claude)*
