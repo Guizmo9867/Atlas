@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 2026-12-31 (cinq voisins de la France, 1945)
+
+- **Belgique (26 fiches), Luxembourg (17), Suisse (60), Monaco (13) et Andorre (12)** intégrés d'après les livraisons d'Ether du 31/12. Les points « bloque » ne sont pas affichés. *(Guizmo, fait par Claude)*
+- **Plaques** : lettres des 25 cantons suisses sous leur nom, MC à Monaco. Rien pour la Belgique et le Luxembourg (la plaque ne dit pas d'où vient le véhicule), ni pour l'Andorre (forme probable seulement). Un style de plaque ajouté : chiffres rouges sur blanc (Belgique).
+- **France – Luxembourg** : la fiche vide est remplie. France – Belgique et France – Suisse mènent aux fiches des voisins.
+- **Espagne – Andorre corrigé** : l'épisode de novembre 1945 près de Sant Julià est retiré, sa source se contredit sur l'année (1944 ou 1945).
+- Relus par Claude : 11 documents, marqués « relu » dans les fiches. Les autres sources viennent du contrôle d'Ether.
+- Pas de contour pour les provinces belges et les paroisses d'Andorre. Suite : Pays-Bas, Italie, Royaume-Uni, Irlande, Islande.
+
 ## 2026-12-30 (nuit : trois régions de plus)
 
 - **Angers, Orléans et Poitiers ont leur liste complète et leur contour** (lot `REGIONS_FR_1945` d'Ether, preuves recontrôlées par Claude) : Indre-et-Loire à Angers, Cher à Orléans, Charente et Vienne à Poitiers. Outil `outils/subdivisions/completer_regions_fr_1945.py`. *(Guizmo, Ether, Claude)*

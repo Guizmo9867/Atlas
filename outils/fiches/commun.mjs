@@ -16,3 +16,9 @@ export function ecrire(chemin, pays, sources, fiches) {
   fs.writeFileSync(RACINE + chemin, `{\n"format": "fiches-annee-1",\n"pays": ${s(pays)}, "du": "${AN}-01-01", "au": "${AN}-12-31",\n"licence": "Textes des fiches : réutilisation sur demande (voir data/fiches/LICENCE.md)",\n"sources": {\n${lignes(src)}\n},\n"fiches": {\n${lignes(fiches)}\n}\n}\n`)
   console.log(chemin, Object.keys(fiches).length, 'fiches', Object.keys(src).length, 'sources')
 }
+/** Sources d'un lot : adresses de la livraison d'Ether + nos titres en français ; « relu » = page relue par Claude */
+export const sourcesDe = (delta, titres, relus = []) => {
+  const u = Object.fromEntries(JSON.parse(fs.readFileSync(delta, 'utf8')).sources.map((s) => [s.repere, s.url]))
+  return Object.fromEntries(Object.entries(titres).map(([k, titre]) => { if (!u[k]) throw Error('repère inconnu ' + k); return [k, { titre, url: u[k], ...(relus.includes(k) ? { relu: true } : {}) }] }))
+}
+export const L = (nom, point) => ({ nom, point })

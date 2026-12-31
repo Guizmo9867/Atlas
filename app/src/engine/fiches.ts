@@ -4,9 +4,16 @@ import type { Selection } from '../types'
 import france1945 from '../../../data/fiches/france_1945.json'
 import espagne1945 from '../../../data/fiches/espagne_1945.json'
 import portugal1945 from '../../../data/fiches/portugal_1945.json'
+import belgique1945 from '../../../data/fiches/belgique_1945.json'
+import luxembourg1945 from '../../../data/fiches/luxembourg_1945.json'
+import suisse1945 from '../../../data/fiches/suisse_1945.json'
+import monaco1945 from '../../../data/fiches/monaco_1945.json'
+import andorre1945 from '../../../data/fiches/andorre_1945.json'
 import plaquesFr from '../../../data/plaques/france_1928-1950.json'
 import plaquesEs from '../../../data/plaques/espagne_1934-1971.json'
 import plaquesPt from '../../../data/plaques/portugal_1937-1962.json'
+import plaquesCh from '../../../data/plaques/suisse_depuis_1933.json'
+import plaquesMc from '../../../data/plaques/monaco_1928-1951.json'
 
 type Date1 = [string, string][] // [à partir de cette date, texte]
 export interface Etape { date: string; quand: string; titre: string; texte: string; cadre?: number[]; ligne?: number[][]; lieux: { nom: string; point: number[] }[]; sources: string[] }
@@ -22,7 +29,7 @@ export interface FicheAnnee {
 }
 export interface SourceFiche { titre: string; url: string; relu?: boolean }
 interface Lot { pays: string; du: string; au: string; fiches: Record<string, FicheAnnee>; sources: Record<string, SourceFiche> }
-const LOTS = [france1945, espagne1945, portugal1945] as unknown as Lot[]
+const LOTS = [france1945, espagne1945, portugal1945, belgique1945, luxembourg1945, suisse1945, monaco1945, andorre1945] as unknown as Lot[]
 
 const lotDu = (date: string) => LOTS.filter((l) => l.du <= date && date <= l.au)
 /** Le texte valable à cette date */
@@ -42,7 +49,7 @@ export function ficheDe(s: Selection, date: string): FicheTrouvee | null {
   return null
 }
 /** Une fiche par son nom court : dans le même pays d'abord, sinon chez un voisin (« Voir aussi ») */
-const PAYS: Record<string, string> = { fr: 'France', es: 'Espagne', pt: 'Portugal' }
+const PAYS: Record<string, string> = { fr: 'France', es: 'Espagne', pt: 'Portugal', be: 'Belgique', lu: 'Luxembourg', ch: 'Suisse', mc: 'Monaco', ad: 'Andorre' }
 export const ficheParId = (id: string, date: string, lot: Lot): FicheAnnee | undefined => {
   if (lot.fiches[id]) return lot.fiches[id]
   const autre = lotDu(date).find((l) => l.fiches[id]), f = autre?.fiches[id]
@@ -58,7 +65,7 @@ export const pointsDuJour = (date: string): PointFiche[] => lotDu(date).flatMap(
   .filter(([, f]) => f.point && (!f.date || f.date.slice(0, 7) === date.slice(0, 7)))
   .map(([id, f]) => ({ id, nom: f.nom, type: f.type, point: f.point as [number, number], decalage: f.decalage })))
 
-const PLAQUES = [plaquesFr, plaquesEs, plaquesPt] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]
+const PLAQUES = [plaquesFr, plaquesEs, plaquesPt, plaquesCh, plaquesMc] as unknown as { du: string; au: string; codes: Record<string, string[]> }[]
 /** Lettres de plaque d'un département, d'une province, ou de sa ville principale, à cette date (rien si la plaque ne le dit pas, ou si on ne sait pas) */
 export const lettresPlaque = (entiteId: string, date: string): string[] =>
   PLAQUES.find((p) => p.du <= date && date < p.au && p.codes[entiteId])?.codes[entiteId] ?? []
