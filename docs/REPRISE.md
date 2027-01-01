@@ -43,11 +43,11 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **01/01/2027 (nuit) — contours : file `claude/FILE_CONTOURS.md` du projet en cours**. Faits : Finlande (validée), Norvège, Danemark. Outil commun : `outils/geo/regions.py`. Détail en haut du journal.
+
 - **01/01/2027 (soir) — complément 1945 intégré, file d'attente pour Ether** : une fiche « Quand ça repart » dans les 33 pays (`outils/fiches/reprise_1945.mjs`, à relancer avant `lieux_1945.mjs` quand on refait la fiche d'un pays). Ether suit `00_FILE_ATTENTE_ETHER.md` (dossier d'échange, tenu par Claude) : France 1946 d'abord, puis arrêt pour l'avis de Guizmo. Ne pas faire recopier de demande à Guizmo.
 
 - **01/01/2027 — pile de feuilles prête** : une fiche par année (`data/fiches/<pays>_1946.json`, mêmes identifiants, seulement ce qui change). Les anciennes se ressortent en cliquant sur leur bord ; regroupées par dizaine au-delà de 5. Détail en haut du journal.
-- **01/01/2027 (soir) — contours : les 10 grandes régions de Finlande sont sur la carte** (essai). Outil `outils/geo/fi_laanit_1945.py`, détail en haut du journal. **Avis de Guizmo attendu avant la Norvège.** À dater : cinq communes d'Uusimaa passées à Kymi vers 1946-1949.
-
 - **01/01/2027 — nouvelle conversation « contours »** (frontières et régions : `data/geometries`, `data/chronologie`, `data/derives`, `data/snapshot0/subdivisions_*`, `outils/geo`, `outils/chronologie`, `outils/subdivisions`). Photos CC BY-SA acceptées (photos seulement). Scènes 3D : un bouton dans la fiche, jamais pendant la lecture.
 - **01/01/2027 (soir) — passage à 1946 réglé pour l'affichage** : une fiche sans nouveauté reste affichée avec « Dernier état connu : fin 1945 ». Bouton « Les régions » dans 15 pays. Pour 1946, Ether ne livre que ce qui change.
 - **01/01/2027 (après-midi) — plus de lieu vide en 1945** : 1 965 fiches courtes pour les villes, régions et zones qui n'en avaient pas (`outils/fiches/lieux_1945.mjs`, à relancer après chaque changement de pays), plaques des républiques d'URSS, frontières avec les pays hors de l'Atlas. Avant 1946 : garder les fiches d'une année à l'autre (elles disparaissent au 1er janvier 1946).

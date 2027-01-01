@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (nuit) — contours : Norvège et Danemark
+
+- **Feu vert de Guizmo** : Finlande validée. On enchaîne les pays de `claude/FILE_CONTOURS.md` (projet claude.ai) et on les publie sans attendre, jusqu'au prochain STOP.
+- **Outil commun** : `outils/geo/regions.py` (partition propre, calée sur le pays de l'Atlas), `ohm.py` (OpenHistoricalMap, avec contrôle des licences), `registre.py`.
+- **Norvège, 20 fylker** : limites officielles de 1998, moins chaque changement listé par SSB (Skoger, Innset, Øvre Jondalen, Flatnes, Aker, Bergen). Innset et Skoger contrôlés sur la carte officielle de 1941. Oslo absorbe Aker le 01/01/1948 : dessiné. Anciennes villes d'Oslo et de Bergen faites de quartiers entiers : un peu trop grandes (21 km² au lieu de 16 ; 48 au lieu de 36).
+- **Danemark, Copenhague et 22 amter, Féroé** : OpenHistoricalMap (CC0). Surfaces à moins de 3 % du tableau officiel de 1940 pour la plupart. Limite Haderslev – Tønder estimée sur 20 km environ.
+
 ## 01/01/2027 (17 h) — voile de l'URSS allégé, rivage de la Caspienne recalé (remarques de Guizmo)
 
 - **Voile** : l'URSS était peinte deux fois, le pays puis ses républiques. Une zone du même camp que son pays n'est plus repeinte (`deja_peint` dans `features.ts`), et la couleur des camps est un peu plus légère partout.

@@ -62,12 +62,12 @@
    "pistes": ""
   },
   "2.DK": {
-   "pourquoi": "piste DigDag (Rigsarkivet, CC BY 4.0) mais accès au service en échec (jeton, certificat expiré, disponibilité réduite), R2DK-01 ; Féroé : carte 2011 sous conditions propres, pas CC BY, R2DK-02.",
-   "pistes": "DigDag « Amt og Region » (polygones historiques calculés depuis les ejerlav) via un accès avec jeton Dataforsyningen ; à transformer en EPSG:4326."
+   "pourquoi": "les 23 unités du premier échelon sont dessinées depuis le 01/01/2027 (OpenHistoricalMap, `outils/geo/dk_amter_1945.py`), et Færø Amt. Restent les six sysler des Féroé.",
+   "pistes": "limite Haderslev – Tønder estimée sur 20 km : à remplacer par DigDag (Rigsarkivet, CC BY 4.0) si un compte Dataforsyningen est ouvert"
   },
   "2.NO": {
-   "pourquoi": "cartes historiques Herredskart (Kartverket, 1918 mises à jour 1941, CC BY 4.0) disponibles, mais non géoréférencées ni vectorisées ; versions vectorielles officielles seulement depuis 1997 (R2NO-01).",
-   "pistes": "vectoriser les feuilles historiques 6539 et 6526 de Kartverket seulement si elles montrent l'état de 1945 (date à vérifier)"
+   "pourquoi": "20 fylker dessinés le 01/01/2027 (`outils/geo/no_fylker_1945.py`), et Oslo agrandie en 1948.",
+   "pistes": "six très petits changements (fermes, forêts) non repris ; Bergen 1955 et 1972 à dessiner quand on y arrivera"
   },
   "2.SE": {
    "pourquoi": "23 tracés intégrés (histmaps, CC0) ; seuls Stockholm ville et Stockholms län manquent : contour « county » de la ville de 192,53 km² contre 142,78 km² au tableau SCB, marqué « ne pas intégrer » par Ether (R2SE-02).",

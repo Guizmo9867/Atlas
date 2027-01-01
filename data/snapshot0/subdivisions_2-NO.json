@@ -17,28 +17,7 @@
    "affichage : échelon 1 dès le zoom 5, échelon 2 dès le zoom 6,5, mêmes seuils pour tous les pays (calque « Découpage administratif »)",
    "tracés provisoires ; chefs-lieux proposés = référence, jamais validés sans preuve au 01/01/1945"
   ],
-  "sans_trace": [
-   "subdivision-no-ostfold",
-   "subdivision-no-akershus",
-   "subdivision-no-fylke-oslo",
-   "subdivision-no-hedmark",
-   "subdivision-no-oppland",
-   "subdivision-no-buskerud",
-   "subdivision-no-vestfold",
-   "subdivision-no-telemark",
-   "subdivision-no-aust-agder",
-   "subdivision-no-vest-agder",
-   "subdivision-no-rogaland",
-   "subdivision-no-hordaland",
-   "subdivision-no-fylke-bergen",
-   "subdivision-no-sogn-og-fjordane",
-   "subdivision-no-more-og-romsdal",
-   "subdivision-no-sor-trondelag",
-   "subdivision-no-nord-trondelag",
-   "subdivision-no-nordland",
-   "subdivision-no-troms",
-   "subdivision-no-finnmark"
-  ]
+  "sans_trace": []
  },
  "entites": [
   {
@@ -65,7 +44,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -92,8 +71,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Østfold",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-ostfold-1945-01-01"
     }
    ],
    "relations": []
@@ -111,8 +96,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-01-01",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_sous_reserves",
      "proprietes": {
@@ -122,7 +107,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Aker appartient encore à Akershus ; son rattachement à Oslo n’intervient que le 01/01/1948.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Aker appartient encore à Akershus ; son rattachement à Oslo n’intervient que le 01/01/1948. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -149,8 +134,53 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Akershus",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-akershus-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Akershus",
+      "niveau": 1,
+      "echelon": 1,
+      "statut_administratif": "fylke",
+      "parent_id": "territoire-no-norvege",
+      "souverainete_id": "norvege",
+      "note": "Akershus perd la commune d’Aker, réunie à Oslo le 1er janvier 1948.",
+      "reserves": [
+       "R2NO-01",
+       "R2NO-02",
+       "R2NO-04"
+      ]
+     },
+     "sources": [
+      {
+       "source_id": "src-ssb-juvkam1999-limites",
+       "locator": "p. 88, 0218 Aker → 0301 Oslo, 1.1.1948",
+       "usage": "changement et date"
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-no-akershus-1948-01-01"
     }
    ],
    "relations": []
@@ -168,8 +198,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1948-01-01",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_sous_reserves",
      "proprietes": {
@@ -179,7 +209,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Aker appartient encore à Akershus ; son rattachement à Oslo n’intervient que le 01/01/1948.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Aker appartient encore à Akershus ; son rattachement à Oslo n’intervient que le 01/01/1948. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -201,8 +231,53 @@
        "source_id": "src-ssb-juvkam1999-limites",
        "locator": "pp. 7–9, 51–52 et 87–89",
        "usage": "Contrôle des anachronismes et des limites de la reconstruction."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-fylke-oslo-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Oslo",
+      "niveau": 1,
+      "echelon": 1,
+      "statut_administratif": "fylke",
+      "parent_id": "territoire-no-norvege",
+      "souverainete_id": "norvege",
+      "note": "La ville d’Oslo absorbe la commune d’Aker le 1er janvier 1948 : elle devient environ 27 fois plus grande.",
+      "reserves": [
+       "R2NO-01",
+       "R2NO-02",
+       "R2NO-04"
+      ]
+     },
+     "sources": [
+      {
+       "source_id": "src-ssb-juvkam1999-limites",
+       "locator": "p. 88, 0218 Aker → 0301 Oslo, 1.1.1948",
+       "usage": "changement et date"
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-no-fylke-oslo-1948-01-01"
     }
    ],
    "relations": []
@@ -231,7 +306,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -258,8 +333,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Hedmark",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-hedmark-1945-01-01"
     }
    ],
    "relations": []
@@ -288,7 +369,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Graphie Opland reproduite des annuaires 1942 et 1943–1945 ; la fiche et l’ID emploient Oppland pour le repérage, sans dater ici le changement orthographique.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Graphie Opland reproduite des annuaires 1942 et 1943–1945 ; la fiche et l’ID emploient Oppland pour le repérage, sans dater ici le changement orthographique. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -316,8 +397,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Opland",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-oppland-1945-01-01"
     }
    ],
    "relations": []
@@ -346,7 +433,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -373,8 +460,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Buskerud",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-buskerud-1945-01-01"
     }
    ],
    "relations": []
@@ -403,7 +496,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -430,8 +523,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Vestfold",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-vestfold-1945-01-01"
     }
    ],
    "relations": []
@@ -460,7 +559,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -487,8 +586,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Telemark",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-telemark-1945-01-01"
     }
    ],
    "relations": []
@@ -517,7 +622,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -544,8 +649,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Aust-Agder",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-aust-agder-1945-01-01"
     }
    ],
    "relations": []
@@ -574,7 +685,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -601,8 +712,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Vest-Agder",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-vest-agder-1945-01-01"
     }
    ],
    "relations": []
@@ -631,7 +748,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -658,8 +775,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Rogaland",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-rogaland-1945-01-01"
     }
    ],
    "relations": []
@@ -688,7 +811,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Bergen est un fylke distinct ; ni l’extension de 1955 ni le regroupement du 01/01/1972 ne sont anticipés.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Bergen est un fylke distinct ; ni l’extension de 1955 ni le regroupement du 01/01/1972 ne sont anticipés. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -715,8 +838,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Hordaland",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-hordaland-1945-01-01"
     }
    ],
    "relations": []
@@ -745,7 +874,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Bergen est un fylke distinct ; ni l’extension de 1955 ni le regroupement du 01/01/1972 ne sont anticipés.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Bergen est un fylke distinct ; ni l’extension de 1955 ni le regroupement du 01/01/1972 ne sont anticipés. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -767,8 +896,14 @@
        "source_id": "src-ssb-juvkam1999-limites",
        "locator": "pp. 7–9, 51–52 et 87–89",
        "usage": "Contrôle des anachronismes et des limites de la reconstruction."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-fylke-bergen-1945-01-01"
     }
    ],
    "relations": []
@@ -797,7 +932,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -824,8 +959,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Sogn og Fjordane",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-sogn-og-fjordane-1945-01-01"
     }
    ],
    "relations": []
@@ -854,7 +995,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -881,8 +1022,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Møre og Romsdal",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-more-og-romsdal-1945-01-01"
     }
    ],
    "relations": []
@@ -911,7 +1058,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -938,8 +1085,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Sør-Trøndelag",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-sor-trondelag-1945-01-01"
     }
    ],
    "relations": []
@@ -968,7 +1121,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -995,8 +1148,14 @@
        "source_id": "src-kartverket-herredskart-6539-1941",
        "locator": "Feuille sud, inscription du fylke Nord-Trøndelag",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-nord-trondelag-1945-01-01"
     }
    ],
    "relations": []
@@ -1025,7 +1184,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -1052,8 +1211,14 @@
        "source_id": "src-kartverket-herredskart-6526-1941",
        "locator": "Feuille nord, inscription du fylke Nordland",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-nordland-1945-01-01"
     }
    ],
    "relations": []
@@ -1082,7 +1247,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -1109,8 +1274,14 @@
        "source_id": "src-kartverket-herredskart-6526-1941",
        "locator": "Feuille nord, inscription du fylke Troms",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-troms-1945-01-01"
     }
    ],
    "relations": []
@@ -1139,7 +1310,7 @@
       "statut_administratif": "fylke",
       "parent_id": "territoire-no-norvege",
       "souverainete_id": "norvege",
-      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Le fylke de droit n’est pas divisé suivant la surcouche militaire territoire-no-est-finnmark ; aucune limite de contrôle inventée.",
+      "note": "Découpage de droit ; le contrôle réel relève des territoires et fronts existants. La date est le début de la fenêtre observée, pas la création du fylke. Liste rapprochée de sources avant/après le Snapshot ; aucun chiffre postérieur rétrodaté. Le fylke de droit n’est pas divisé suivant la surcouche militaire territoire-no-est-finnmark ; aucune limite de contrôle inventée. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NO-01",
        "R2NO-02",
@@ -1167,8 +1338,14 @@
        "source_id": "src-kartverket-herredskart-6526-1941",
        "locator": "Feuille nord, inscription du fylke Finnmark",
        "usage": "Repérage géographique seulement ; aucune géométrie dérivée."
+      },
+      {
+       "source_id": "src-kartverket-limites-1998",
+       "locator": "AdmEnheter-Norge_jan1998.SOS",
+       "usage": "tracé des limites inchangées depuis 1945"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-no-finnmark-1945-01-01"
     }
    ],
    "relations": []
