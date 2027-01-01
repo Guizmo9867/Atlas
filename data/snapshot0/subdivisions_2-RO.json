@@ -1,0 +1,4503 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-RO",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Départements de Roumanie en 1945. Dix-sept ne sont pas dessinés (Transylvanie, Banat, Bucovine).",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-ro-arad",
+   "type_entite": "subdivision",
+   "nom": "Județ de Arad",
+   "nom_court": "Județ de Arad",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Arad",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-arad-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Arad",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-arad-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-arges",
+   "type_entite": "subdivision",
+   "nom": "Județ de Argeș",
+   "nom_court": "Județ de Argeș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Argeș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-arges-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Argeș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-arges-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-bacau",
+   "type_entite": "subdivision",
+   "nom": "Județ de Bacău",
+   "nom_court": "Județ de Bacău",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Bacău",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-bacau-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Bacău",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-bacau-1950-09-06"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-baia",
+   "type_entite": "subdivision",
+   "nom": "Județ de Baia",
+   "nom_court": "Județ de Baia",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Baia",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Le pays de Broșteni, dans la montagne, en fait partie ; rattachement confirmé par la surface officielle. Contour à vérifier : 3101 km² dessinés pour 3353 km² dans la liste de 1930."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-baia-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Baia",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-baia-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-botosani",
+   "type_entite": "subdivision",
+   "nom": "Județ de Botoșani",
+   "nom_court": "Județ de Botoșani",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Botoșani",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-botosani-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Botoșani",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-botosani-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-braila",
+   "type_entite": "subdivision",
+   "nom": "Județ de Brăila",
+   "nom_court": "Județ de Brăila",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Brăila",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-braila-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Brăila",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-braila-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-buzau",
+   "type_entite": "subdivision",
+   "nom": "Județ de Buzău",
+   "nom_court": "Județ de Buzău",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Buzău",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Contour à vérifier : 4507 km² dessinés pour 4936 km² dans la liste de 1930."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-buzau-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Buzău",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-buzau-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-ciuc",
+   "type_entite": "subdivision",
+   "nom": "Județ de Ciuc",
+   "nom_court": "Județ de Ciuc",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ciuc",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Revenu sous administration roumaine le 9 mars 1945. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ciuc-1945-03-09"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ciuc",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ciuc-1945-03-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-cluj",
+   "type_entite": "subdivision",
+   "nom": "Județ de Cluj",
+   "nom_court": "Județ de Cluj",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-05-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Cluj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Jusqu’au 1er mai 1945, Cluj et Turda forment un seul département ; celui-ci n’est pas dessiné. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-cluj-1945-05-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Cluj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-cluj-1945-05-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-constanta",
+   "type_entite": "subdivision",
+   "nom": "Județ de Constanța",
+   "nom_court": "Județ de Constanța",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Constanța",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-constanta-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Constanța",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-constanta-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-covurlui",
+   "type_entite": "subdivision",
+   "nom": "Județ de Covurlui",
+   "nom_court": "Județ de Covurlui",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Covurlui",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-covurlui-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Covurlui",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-covurlui-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-dambovita",
+   "type_entite": "subdivision",
+   "nom": "Județ de Dâmbovița",
+   "nom_court": "Județ de Dâmbovița",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dâmbovița",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dambovita-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dâmbovița",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dambovita-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-dolj",
+   "type_entite": "subdivision",
+   "nom": "Județ de Dolj",
+   "nom_court": "Județ de Dolj",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dolj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dolj-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dolj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dolj-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-dorohoi",
+   "type_entite": "subdivision",
+   "nom": "Județ de Dorohoi",
+   "nom_court": "Județ de Dorohoi",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dorohoi",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Plus petit qu’en 1930 : la région de Herța est soviétique."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dorohoi-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Dorohoi",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-dorohoi-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-fagaras",
+   "type_entite": "subdivision",
+   "nom": "Județ de Făgăraș",
+   "nom_court": "Județ de Făgăraș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Făgăraș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-fagaras-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Făgăraș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-fagaras-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-falciu",
+   "type_entite": "subdivision",
+   "nom": "Județ de Fălciu",
+   "nom_court": "Județ de Fălciu",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Fălciu",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-falciu-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Fălciu",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-falciu-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-gorj",
+   "type_entite": "subdivision",
+   "nom": "Județ de Gorj",
+   "nom_court": "Județ de Gorj",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Gorj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-gorj-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Gorj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-gorj-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-hunedoara",
+   "type_entite": "subdivision",
+   "nom": "Județ de Hunedoara",
+   "nom_court": "Județ de Hunedoara",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Hunedoara",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-hunedoara-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Hunedoara",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-hunedoara-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-ialomita",
+   "type_entite": "subdivision",
+   "nom": "Județ de Ialomița",
+   "nom_court": "Județ de Ialomița",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ialomița",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ialomita-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ialomița",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ialomita-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-iasi",
+   "type_entite": "subdivision",
+   "nom": "Județ de Iași",
+   "nom_court": "Județ de Iași",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Iași",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-iasi-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Iași",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-iasi-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-ilfov",
+   "type_entite": "subdivision",
+   "nom": "Județ de Ilfov",
+   "nom_court": "Județ de Ilfov",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ilfov",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. La ville de Bucarest, à part en droit, est comprise dans le dessin."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ilfov-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Ilfov",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ilfov-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-maramures",
+   "type_entite": "subdivision",
+   "nom": "Județ de Maramureș",
+   "nom_court": "Județ de Maramureș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Maramureș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Revenu sous administration roumaine le 9 mars 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-maramures-1945-03-09"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Maramureș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-maramures-1945-03-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-mehedinti",
+   "type_entite": "subdivision",
+   "nom": "Județ de Mehedinți",
+   "nom_court": "Județ de Mehedinți",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Mehedinți",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-mehedinti-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Mehedinți",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-mehedinti-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-muscel",
+   "type_entite": "subdivision",
+   "nom": "Județ de Muscel",
+   "nom_court": "Județ de Muscel",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Muscel",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-muscel-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Muscel",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-muscel-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-nasaud",
+   "type_entite": "subdivision",
+   "nom": "Județ de Năsăud",
+   "nom_court": "Județ de Năsăud",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Năsăud",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Revenu sous administration roumaine le 9 mars 1945. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-nasaud-1945-03-09"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Năsăud",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-nasaud-1945-03-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-neamt",
+   "type_entite": "subdivision",
+   "nom": "Județ de Neamț",
+   "nom_court": "Județ de Neamț",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Neamț",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Contour à vérifier : 4295 km² dessinés pour 3977 km² dans la liste de 1930."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-neamt-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Neamț",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-neamt-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-odorhei",
+   "type_entite": "subdivision",
+   "nom": "Județ de Odorhei",
+   "nom_court": "Județ de Odorhei",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Odorhei",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Revenu sous administration roumaine le 9 mars 1945. Tracé d’avant 1921 : les petits changements de 1925 ne sont pas repris."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-odorhei-1945-03-09"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Odorhei",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-odorhei-1945-03-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-olt",
+   "type_entite": "subdivision",
+   "nom": "Județ de Olt",
+   "nom_court": "Județ de Olt",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Olt",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-olt-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Olt",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-olt-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-prahova",
+   "type_entite": "subdivision",
+   "nom": "Județ de Prahova",
+   "nom_court": "Județ de Prahova",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Prahova",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-prahova-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Prahova",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-prahova-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-putna",
+   "type_entite": "subdivision",
+   "nom": "Județ de Putna",
+   "nom_court": "Județ de Putna",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Putna",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-putna-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Putna",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-putna-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-ramnicu-sarat",
+   "type_entite": "subdivision",
+   "nom": "Județ de Râmnicu Sărat",
+   "nom_court": "Județ de Râmnicu Sărat",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Râmnicu Sărat",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ramnicu-sarat-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Râmnicu Sărat",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-ramnicu-sarat-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-roman",
+   "type_entite": "subdivision",
+   "nom": "Județ de Roman",
+   "nom_court": "Județ de Roman",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Roman",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-roman-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Roman",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-roman-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-romanati",
+   "type_entite": "subdivision",
+   "nom": "Județ de Romanați",
+   "nom_court": "Județ de Romanați",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Romanați",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-romanati-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Romanați",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-romanati-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-tecuci",
+   "type_entite": "subdivision",
+   "nom": "Județ de Tecuci",
+   "nom_court": "Județ de Tecuci",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tecuci",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tecuci-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tecuci",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tecuci-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-teleorman",
+   "type_entite": "subdivision",
+   "nom": "Județ de Teleorman",
+   "nom_court": "Județ de Teleorman",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Teleorman",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Contour à vérifier : 5287 km² dessinés pour 4577 km² dans la liste de 1930."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-teleorman-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Teleorman",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-teleorman-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-timis-torontal",
+   "type_entite": "subdivision",
+   "nom": "Județ de Timiș-Torontal",
+   "nom_court": "Județ de Timiș-Torontal",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Timiș-Torontal",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-timis-torontal-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Timiș-Torontal",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-timis-torontal-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-tulcea",
+   "type_entite": "subdivision",
+   "nom": "Județ de Tulcea",
+   "nom_court": "Județ de Tulcea",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tulcea",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tulcea-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tulcea",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tulcea-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-tutova",
+   "type_entite": "subdivision",
+   "nom": "Județ de Tutova",
+   "nom_court": "Județ de Tutova",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tutova",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tutova-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Tutova",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-tutova-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-valcea",
+   "type_entite": "subdivision",
+   "nom": "Județ de Vâlcea",
+   "nom_court": "Județ de Vâlcea",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vâlcea",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945. Contour à vérifier : 4722 km² dessinés pour 4081 km² dans la liste de 1930."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-valcea-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vâlcea",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-valcea-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-vaslui",
+   "type_entite": "subdivision",
+   "nom": "Județ de Vaslui",
+   "nom_court": "Județ de Vaslui",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vaslui",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-vaslui-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vaslui",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-vaslui-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-vlasca",
+   "type_entite": "subdivision",
+   "nom": "Județ de Vlașca",
+   "nom_court": "Județ de Vlașca",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vlașca",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département du découpage d’avant-guerre, toujours en place en 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-vlasca-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1950-09-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Județ de Vlașca",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Supprimé le 6 septembre 1950, remplacé par de grandes régions. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "usage": "fin des départements le 06/09/1950"
+      },
+      {
+       "source_id": "src-geoboundaries-rou-adm2",
+       "locator": "ROU-ADM2",
+       "usage": "tracé des communes"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations des départements et comitats (voir le script)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-wikipedia-ro-communes",
+       "usage": "département d’époque de chaque commune"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-ro-vlasca-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-alba",
+   "type_entite": "subdivision",
+   "nom": "Județ de Alba",
+   "nom_court": "Județ de Alba",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Alba",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-bihor",
+   "type_entite": "subdivision",
+   "nom": "Județ de Bihor",
+   "nom_court": "Județ de Bihor",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Bihor",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-brasov",
+   "type_entite": "subdivision",
+   "nom": "Județ de Brașov",
+   "nom_court": "Județ de Brașov",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Brașov",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-campulung",
+   "type_entite": "subdivision",
+   "nom": "Județ de Câmpulung",
+   "nom_court": "Județ de Câmpulung",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Câmpulung",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-caras",
+   "type_entite": "subdivision",
+   "nom": "Județ de Caraș",
+   "nom_court": "Județ de Caraș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Caraș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-mures",
+   "type_entite": "subdivision",
+   "nom": "Județ de Mureș",
+   "nom_court": "Județ de Mureș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Mureș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-radauti",
+   "type_entite": "subdivision",
+   "nom": "Județ de Rădăuți",
+   "nom_court": "Județ de Rădăuți",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Rădăuți",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-salaj",
+   "type_entite": "subdivision",
+   "nom": "Județ de Sălaj",
+   "nom_court": "Județ de Sălaj",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Sălaj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-satu-mare",
+   "type_entite": "subdivision",
+   "nom": "Județ de Satu Mare",
+   "nom_court": "Județ de Satu Mare",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Satu Mare",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-severin",
+   "type_entite": "subdivision",
+   "nom": "Județ de Severin",
+   "nom_court": "Județ de Severin",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Severin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-sibiu",
+   "type_entite": "subdivision",
+   "nom": "Județ de Sibiu",
+   "nom_court": "Județ de Sibiu",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Sibiu",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-somes",
+   "type_entite": "subdivision",
+   "nom": "Județ de Someș",
+   "nom_court": "Județ de Someș",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Someș",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-suceava",
+   "type_entite": "subdivision",
+   "nom": "Județ de Suceava",
+   "nom_court": "Județ de Suceava",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Suceava",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-tarnava-mare",
+   "type_entite": "subdivision",
+   "nom": "Județ de Târnava Mare",
+   "nom_court": "Județ de Târnava Mare",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Târnava Mare",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-tarnava-mica",
+   "type_entite": "subdivision",
+   "nom": "Județ de Târnava Mică",
+   "nom_court": "Județ de Târnava Mică",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Târnava Mică",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-trei-scaune",
+   "type_entite": "subdivision",
+   "nom": "Județ de Trei Scaune",
+   "nom_court": "Județ de Trei Scaune",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-03-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Trei Scaune",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-ro-turda",
+   "type_entite": "subdivision",
+   "nom": "Județ de Turda",
+   "nom_court": "Județ de Turda",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-05-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Județ de Turda",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-ro-roumanie",
+      "souverainete_id": "roumanie",
+      "statut_administratif": "département (județ)",
+      "note": "Département de 1945, supprimé le 6 septembre 1950. Contour pas encore dessiné : aucune source libre assez sûre."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-ro-judete-interbelice",
+       "locator": "tableau des 71 départements de 1930",
+       "usage": "liste et surfaces"
+      }
+     ]
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

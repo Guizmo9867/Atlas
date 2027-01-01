@@ -2,7 +2,7 @@
 
 *Mis à jour le 01/01/2027 par `outils/subdivisions/suivi_traces.py` (demande de Guizmo du 24/10/2026 : garder dans un coin les pays qui posent problème). Les fiches existent toujours (noms, rangs, sources) ; seul le dessin manque. À reprendre plus tard, pays par pays.*
 
-**En tout : 729 subdivisions tracées sur 1092.**
+**En tout : 770 subdivisions tracées sur 1150.**
 
 | Lot | Subdivisions | Tracées | État | Pourquoi | Pistes |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | 2.IE | 31 | 29 | en partie | 27 comtés, Cork et Waterford dessinés depuis le 01/01/2027 (OpenHistoricalMap, `outils/geo/ohm_pays_1945.py`). Manquent les villes de Dublin et de Limerick, comprises dans leur comté. | Dublin : annexe de la loi de 1930 et ajouts de 1941-1942 ; Limerick : limite de ville à trouver |
 | 2.IS | 33 | 3 | en partie | 23 comtés sans tracé : la seule couche ouverte (« Gömlu sýslurnar », LMÍ) est fondée sur une carte de 1990, englobe des villes indépendantes et n'établit pas les limites de 1945 (R2IS-01) ; 7 villes sans tracé fiable (périodes incompatibles, Surtsey, Ísafjörður absent : R2IS-02, R2IS-06). | la carte des comtés de 1990 n'est pas retenue (règle du 25/10) ; chercher un tracé de l'état de 1945 ; la frise des communes (NÁTT, CC BY 4.0) seulement si elle donne les limites de 1945 |
 | 2.PT | 33 | 15 | en partie | les 11 provinces et les 4 districts des îles sont dessinés depuis le 01/01/2027 (`outils/geo/pt_provincias_1945.py`). Les 18 districts du continent, second découpage parallèle, ne sont pas dessinés : les deux se chevaucheraient sur la carte. | les dessiner si l’affichage permet de choisir l’un ou l’autre |
+| 2.RO | 58 | 41 | en partie | 41 départements sur 58 dessinés le 01/01/2027 (`outils/geo/ro_judete_1945.py`). Manquent 17 départements de Transylvanie, du Banat et de Bucovine : limites de 1925 sans source libre assez sûre. | recensement de 1930 (villages par plasa) pour répartir les communes ; RoHGIS et geo-spatial.org refusés (CC BY-SA) ; Cluj-Turda uni jusqu’au 01/05/1945 ; régions de 1950 à dessiner |
 | 2.LI | 0 | 0 | rien à tracer | territoire Liechtenstein créé le 24/10 ; pas de découpage interne retenu (Landschaften surtout électorales, décision de Guizmo). |  |
 | 2.MC | 0 | 0 | rien à tracer | pas de découpage utile en 1945 (rien à tracer). |  |
 | 2.VA | 0 | 0 | rien à tracer | pas de découpage utile en 1945 (rien à tracer). |  |

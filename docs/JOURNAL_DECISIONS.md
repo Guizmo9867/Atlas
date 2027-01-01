@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir, fin) — contours, bloc 2 : Roumanie
+
+- **Roumanie** : 41 départements (județe) dessinés sur 58. Ancien royaume et Dobroudja : communes actuelles réunies selon leur département d'avant 1950. Moldavie, Transylvanie et Banat : OpenHistoricalMap, seulement quand la surface colle à celle de 1930.
+- **Vâlcea et Teleorman** dépassent de 15 % la surface de 1930 alors que leurs voisins collent : dessinés, avec « contour à vérifier » dans la fiche.
+- **17 départements sans contour** (Alba, Bihor, Brașov, Câmpulung, Caraș, Mureș, Rădăuți, Sălaj, Satu Mare, Severin, Sibiu, Someș, Suceava, Târnava Mare, Târnava Mică, Trei Scaune, Turda) : question à Guizmo au STOP.
+- Refusé : RoHGIS, geo-spatial.org et ses copies (CC BY-SA), REGIS (NC).
+
 ## 01/01/2027 (soir, suite) — contours, bloc 2 : Yougoslavie et Bulgarie
 
 - **Yougoslavie** : un seul pays, six républiques à l'intérieur (unités fédérales jusqu'au 31/01/1946). Voïvodine et Kosovo-Métochie à l'intérieur de la Serbie à partir de septembre 1945. Istrie et littoral slovène arrivent le 15/09/1947. Ces limites internes pourront servir de base pour 1991-1992, après vérification.
