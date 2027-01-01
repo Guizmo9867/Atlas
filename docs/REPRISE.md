@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **01/01/2027 — pile de feuilles prête** : une fiche par année (`data/fiches/<pays>_1946.json`, mêmes identifiants, seulement ce qui change). Les anciennes se ressortent en cliquant sur leur bord ; regroupées par dizaine au-delà de 5. Détail en haut du journal.
 - **01/01/2027 (soir) — contours : les 10 grandes régions de Finlande sont sur la carte** (essai). Outil `outils/geo/fi_laanit_1945.py`, détail en haut du journal. **Avis de Guizmo attendu avant la Norvège.** À dater : cinq communes d'Uusimaa passées à Kymi vers 1946-1949.
 
 - **01/01/2027 — nouvelle conversation « contours »** (frontières et régions : `data/geometries`, `data/chronologie`, `data/derives`, `data/snapshot0/subdivisions_*`, `outils/geo`, `outils/chronologie`, `outils/subdivisions`). Photos CC BY-SA acceptées (photos seulement). Scènes 3D : un bouton dans la fiche, jamais pendant la lecture.

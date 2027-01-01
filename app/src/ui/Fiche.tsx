@@ -109,7 +109,7 @@ const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 const nomme = (v?: string) => (v ? LIBELLES[v] ?? majuscule(v.replace(/_/g, ' ')) : '')
 
 export default function Fiche({ selection, date, corpus, masques = [], onClose, onSelect, onRecit }: {
-  selection: Selection; date: string; corpus: Corpus; masques?: string[]; onClose: () => void; onSelect: (s: Selection, fiche?: string) => void; onRecit: (id: string) => void
+  selection: Selection; date: string; corpus: Corpus; masques?: string[]; onClose: () => void; onSelect: (s: Selection, fiche?: string) => void; onRecit: (id: string, date?: string) => void
 }) {
   if (!selection) return null
   const jour = new Date(`${date}T00:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/^1 /, '1er ')

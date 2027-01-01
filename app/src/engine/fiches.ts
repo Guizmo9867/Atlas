@@ -46,10 +46,17 @@ export function ficheDe(s: Selection, date: string): FicheTrouvee | null {
 /** Une fiche par son nom court : dans le même pays d'abord, sinon chez un voisin (« Voir aussi ») */
 const nomPays = (l: Lot) => l.fiches[l.pays]?.nom ?? l.pays
 export const ficheParId = (id: string, date: string, lot: Lot): FicheAnnee | undefined => {
-  if (lot.fiches[id]) return lot.fiches[id]
+  const pareil = lotDu(date).find((l) => l.pays === lot.pays && l.fiches[id]) // la feuille la plus récente du même pays
+  if (pareil) return pareil.fiches[id]
   const autre = lotDu(date).find((l) => l.fiches[id]), f = autre?.fiches[id]
   return f && f.type === 'Thème' ? { ...f, nom: `${f.nom} (${nomPays(autre!)})` } : f
 }
+/** La même chose, dans toutes les années écrites jusqu'à cette date (voir pile.ts) */
+export const toutesFeuilles = (t: FicheTrouvee, date: string): FicheTrouvee[] => lotDu(date).flatMap((lot) => {
+  if (lot.pays === t.lot.pays && lot.fiches[t.id]) return [{ id: t.id, fiche: lot.fiches[t.id], lot }]
+  const x = t.fiche.entite_id ? Object.entries(lot.fiches).find(([, f]) => f.entite_id === t.fiche.entite_id) : undefined
+  return x ? [{ id: x[0], fiche: x[1], lot }] : []
+})
 /** Ce qu'il faut sélectionner sur la carte quand on suit un lien « Voir aussi » */
 export const selectionDe = ({ id, fiche }: { id: string; fiche: FicheAnnee }): Selection =>
   fiche.entite_id ? { kind: 'entite', id: fiche.entite_id } : fiche.paire ? { kind: 'limite', ids: fiche.paire } : { kind: 'fiche', id }

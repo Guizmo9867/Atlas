@@ -120,8 +120,8 @@ export default function App() {
   const [vue, setVue] = useState<Vue | null>(null)
   const conte = recit ? ficheDe({ kind: 'fiche', id: recit.id }, date) : null
   const etape = recit && conte?.fiche.recit ? conte.fiche.recit[recit.pas] : null
-  const allerA = (id: string, pas: number) => {
-    const f = ficheDe({ kind: 'fiche', id }, date)?.fiche.recit?.[pas]
+  const allerA = (id: string, pas: number, annee = date) => {
+    const f = ficheDe({ kind: 'fiche', id }, annee)?.fiche.recit?.[pas]
     if (!f) return
     setJoue(false); setMoment(null); setSeul(null); setRecit({ id, pas }); if (f.date !== date) setDate(f.date)
     setVue({ cadre: f.cadre ?? [2.3, 46.6, 14] })
@@ -150,7 +150,7 @@ export default function App() {
             : fluxOuvert && !joue ? <CarteFlux flux={fluxOuvert} trajet={trajet} date={date} choisir={(t) => ouvrirFlux(fluxOuvert.id, t)} suite={lancer} fermer={() => setSeul(null)} />
             : conte && recit
             ? <Recit trouvee={conte} pas={recit.pas} setPas={(n) => allerA(recit.id, n)} onFin={() => setRecit(null)} />
-            : <Fiche selection={selection} date={date} corpus={corpus} masques={couches?.masques ?? []} onClose={() => setSelection(null)} onSelect={choisir} onRecit={(id) => allerA(id, 0)} />}
+            : <Fiche selection={selection} date={date} corpus={corpus} masques={couches?.masques ?? []} onClose={() => setSelection(null)} onSelect={choisir} onRecit={(id, d) => allerA(id, 0, d)} />}
         </>}
         <MentionFond fond={fond} zoom={zoom} />
         <Entete fictif={corpus?.fictif ?? false} corpus={idCorpus} setCorpus={setIdCorpus} zoom={zoom} sansGeometrie={couches?.sansGeometrie ?? []} />

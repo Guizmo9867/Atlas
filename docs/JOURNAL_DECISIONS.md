@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (16 h 30) — la pile de feuilles : une fiche par année, et on peut ressortir les anciennes
+
+- **Décision de Guizmo** : une feuille par année, posée sur les anciennes, jamais mélangées. Les bords des anciennes dépassent et se cliquent. Quand il y en a trop, on regroupe par dizaine (en 1970 : 1960, 1950, 1945) ; une dizaine cliquée montre ses années.
+- **Fait** : `app/src/engine/pile.ts`, `app/src/ui/Pile.tsx`, `FicheSimple.tsx`. Jusqu'à 5 anciennes feuilles, une par une ; au-delà, par dizaine. Seules les années qui ont une fiche apparaissent.
+- **Pour écrire 1946** : un fichier `data/fiches/<pays>_1946.json`, mêmes identifiants que 1945, avec seulement ce qui change et les chiffres de 1946. Capitale, pays, statut, plaque et boutons sont repris tout seuls de la feuille précédente (liste `DURABLE`). Un chiffre n'est jamais repris.
+- Invisible sur le site tant qu'aucune fiche de 1946 n'existe. Essayé avec de fausses fiches jusqu'en 1970, jamais mises en ligne.
+
 ## 01/01/2027 (soir) — contours : les 10 grandes régions de Finlande (essai)
 
 - **Méthode** : communes historiques SAPO (CC BY 4.0) réunies par province, d'après l'annuaire statistique finlandais 1944-45 (tableau 15). Liste de chaque commune : `outils/geo/fi_laanit_1945_communes.json` ; outil : `outils/geo/fi_laanit_1945.py`.
