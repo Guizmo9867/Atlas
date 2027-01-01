@@ -9,7 +9,7 @@ const json = (d) => fs.readdirSync(RACINE + d).filter((f) => f.endsWith('.json')
 const ENT = new Map()
 for (const [, j] of [...json('data/snapshot0'), ...json('data/chronologie')]) for (const e of j.entites ?? []) if (e?.entite_id && !ENT.has(e.entite_id)) ENT.set(e.entite_id, e)
 const ficheDe = new Map(), lots = {}
-for (const [f, j] of json('data/fiches')) if (/_1945\.json$/.test(f) && !/^lieux_/.test(f)) { lots[j.pays] = j; for (const [id, x] of Object.entries(j.fiches)) if (x.entite_id) ficheDe.set(x.entite_id, { id, pays: j.pays }) }
+for (const [f, j] of json('data/fiches')) if (/_1945\.json$/.test(f) && !/^(lieux|reprise)_/.test(f)) { lots[j.pays] = j; for (const [id, x] of Object.entries(j.fiches)) if (x.entite_id) ficheDe.set(x.entite_id, { id, pays: j.pays }) }
 const registre = Object.fromEntries(lire('data/sources/atlas_registre_sources.json').sources.map((s) => [s.source_id, s]))
 const actifs = (e) => e.etats.filter((s) => (s.valid_from?.date || '0') <= FIN && (s.valid_to?.date || '9') > D)
 const SRC = {}, F = {}

@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir) — complément 1945 d'Ether intégré, et une file d'attente pour Ether
+
+- **Une fiche « Quand ça repart » dans chaque pays (33)** : camions pendant la guerre, accords de commerce, ports, trains, passages à la frontière. Outil : `outils/fiches/reprise_1945.mjs`, puis relancer `lieux_1945.mjs`. Aucune première date de camion ou de train de commerce n'est assez prouvée : on ne l'écrit nulle part comme « le premier ».
+- **Plaques** : couleurs pour l'Islande (blanc sur noir), la Hongrie (noir sur blanc, blanc sur noir pour le transport public), la Turquie (couleurs d'Istanbul en 1938, dit sur la plaque). Finlande : deux couleurs possibles, expliquées.
+- **Ajouts** : traversée de la Kolyma gelée (5 et 12 décembre), routes de Tirstrup et de Bielsko – Cieszyn, bétail acheté au Xinjiang, commerce Turquie – Syrie.
+- **Gardé en réserve** : les deux dates possibles de l'accord commercial franco-belge (13 ou 22 février). Seul l'accord d'argent du 23 est affiché.
+- **File d'attente d'Ether** (demande de Guizmo : ne plus copier-coller) : `00_FILE_ATTENTE_ETHER.md` et `00_DEMANDE_ANNEE_SUIVANTE.md`, à la racine du dossier d'échange. Tenue par Claude. Premier essai : France 1946, puis arrêt pour l'avis de Guizmo.
+
 ## 01/01/2027 (16 h 30) — la pile de feuilles : une fiche par année, et on peut ressortir les anciennes
 
 - **Décision de Guizmo** : une feuille par année, posée sur les anciennes, jamais mélangées. Les bords des anciennes dépassent et se cliquent. Quand il y en a trop, on regroupe par dizaine (en 1970 : 1960, 1950, 1945) ; une dizaine cliquée montre ses années.

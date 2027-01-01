@@ -34,6 +34,17 @@ export const sourcesDe = (delta, titres, relus = []) => {
   const u = Object.fromEntries(JSON.parse(fs.readFileSync(delta, 'utf8')).sources.map((s) => [s.repere, s.url]))
   return Object.fromEntries(Object.entries(titres).map(([k, titre]) => { if (!u[k]) throw Error('repère inconnu ' + k); return [k, { titre, url: u[k], ...(relus.includes(k) ? { relu: true } : {}) }] }))
 }
+/** Sources du complément 1945 (PREUVES.md : « **CODE** · [titre](adresse) ») */
+export const sourcesComplement = (dossier) => Object.fromEntries(!fs.existsSync(dossier + '/PREUVES.md') ? [] : [...fs.readFileSync(dossier + '/PREUVES.md', 'utf8').matchAll(/^\*\*([^*]+)\*\* · \[(.+?)\]\((https?:.+?)\)\s*$/gm)].map((m) => [m[1], { titre: m[2].trim(), url: m[3] }]))
+/** Ajoute un bouton dans la fiche du pays (une seule ligne changée dans son fichier) : { no: 'no-reprise', … } */
+export const ajouterBouton = (boutons) => {
+  for (const f of fs.readdirSync(RACINE + 'data/fiches').filter((x) => /_1945\.json$/.test(x))) {
+    const t = fs.readFileSync(RACINE + 'data/fiches/' + f, 'utf8'), j = JSON.parse(t), k = boutons[j.pays], x = j.fiches[j.pays]
+    if (!k || !x || x.themes?.includes(k)) continue
+    const debut = `  ${JSON.stringify(j.pays)}: `, ligne = t.split('\n').find((m) => m.startsWith(debut + '{')); if (!ligne) throw Error('ligne du pays ' + f)
+    x.themes = [...(x.themes ?? []), k]; fs.writeFileSync(RACINE + 'data/fiches/' + f, t.replace(ligne, () => debut + JSON.stringify(x) + (ligne.endsWith(',') ? ',' : '')))
+  }
+}
 export const L = (nom, point) => ({ nom, point })
 /** Sources d'un lot sans réécrire les titres : « institution : titre », dans la langue d'origine. Seules celles citées dans les fiches sont gardées. */
 export const sourcesAuto = (delta, plus = {}) => {
@@ -43,7 +54,7 @@ export const sourcesAuto = (delta, plus = {}) => {
   // sources déjà connues du registre : elles ne sont que dans PREUVES.md (« ## CODE · titre », puis l'adresse)
   const p = delta.replace(/[^/]*$/, 'PREUVES.md')
   if (fs.existsSync(p)) for (const m of fs.readFileSync(p, 'utf8').replace(/\r/g, '').matchAll(/^#+ (\S+) · (.+)\n([\s\S]*?)(?=^#+ |$(?![\s\S]))/gm)) { const u = m[3].match(/https?:\/\/[^\s)>\]]+/); if (u && !s[m[1]]) s[m[1]] = { titre: m[2].trim(), url: u[0] } }
-  return { ...s, ...plus }
+  return { ...s, ...sourcesComplement(delta.replace(/[^/]*$/, '../COMPLEMENT_1945')), ...plus }
 }
 /** Lots où chaque fait a son propre code (Allemagne F001, Italie P001) : ramène ces codes à la vraie source (S001 de SOURCES.md) dans les fiches, et rend ces sources. */
 export const sourcesParFait = (dossier, F, plus = {}) => {

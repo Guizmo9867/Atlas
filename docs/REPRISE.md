@@ -43,6 +43,8 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **01/01/2027 (soir) — complément 1945 intégré, file d'attente pour Ether** : une fiche « Quand ça repart » dans les 33 pays (`outils/fiches/reprise_1945.mjs`, à relancer avant `lieux_1945.mjs` quand on refait la fiche d'un pays). Ether suit `00_FILE_ATTENTE_ETHER.md` (dossier d'échange, tenu par Claude) : France 1946 d'abord, puis arrêt pour l'avis de Guizmo. Ne pas faire recopier de demande à Guizmo.
+
 - **01/01/2027 — pile de feuilles prête** : une fiche par année (`data/fiches/<pays>_1946.json`, mêmes identifiants, seulement ce qui change). Les anciennes se ressortent en cliquant sur leur bord ; regroupées par dizaine au-delà de 5. Détail en haut du journal.
 - **01/01/2027 (soir) — contours : les 10 grandes régions de Finlande sont sur la carte** (essai). Outil `outils/geo/fi_laanit_1945.py`, détail en haut du journal. **Avis de Guizmo attendu avant la Norvège.** À dater : cinq communes d'Uusimaa passées à Kymi vers 1946-1949.
 
