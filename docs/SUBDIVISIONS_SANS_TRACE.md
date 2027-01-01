@@ -2,7 +2,7 @@
 
 *Mis à jour le 01/01/2027 par `outils/subdivisions/suivi_traces.py` (demande de Guizmo du 24/10/2026 : garder dans un coin les pays qui posent problème). Les fiches existent toujours (noms, rangs, sources) ; seul le dessin manque. À reprendre plus tard, pays par pays.*
 
-**En tout : 712 subdivisions tracées sur 1075.**
+**En tout : 729 subdivisions tracées sur 1092.**
 
 | Lot | Subdivisions | Tracées | État | Pourquoi | Pistes |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | 2.LI | 0 | 0 | rien à tracer | territoire Liechtenstein créé le 24/10 ; pas de découpage interne retenu (Landschaften surtout électorales, décision de Guizmo). |  |
 | 2.MC | 0 | 0 | rien à tracer | pas de découpage utile en 1945 (rien à tracer). |  |
 | 2.VA | 0 | 0 | rien à tracer | pas de découpage utile en 1945 (rien à tracer). |  |
+| 2.BG | 9 | 9 | tout tracé | 9 régions dessinées le 01/01/2027 (`outils/geo/bg_oblasti_1945.py`). | les 14 départements (okrugs) de septembre 1949 restent à dessiner |
 | 2.CH | 200 | 200 | tout tracé | plus rien : 200 contours affichés depuis le 17/10 (licence opendata.swiss acceptée). |  |
 | 2.CS | 3 | 3 | tout tracé | Bohême, Moravie-Silésie et Slovaquie dessinées le 01/01/2027 (`outils/geo/cs_pays_1945.py`). | les 19 régions (kraje) du 01/01/1949 restent à dessiner |
 | 2.FR | 108 | 108 | tout tracé | toutes les régions sont dessinées ; Bordeaux et Toulouse le sont en **estimé** depuis le 01/01/2027 (accord de Guizmo) : Gironde et Landes mises entières à Bordeaux. | trouver une liste de compétence civile des deux commissaires pour l’hiver 1944-1945 |
@@ -30,3 +31,4 @@
 | 2.NO | 20 | 20 | tout tracé | 20 fylker dessinés le 01/01/2027 (`outils/geo/no_fylker_1945.py`), et Oslo agrandie en 1948. | six très petits changements (fermes, forêts) non repris ; Bergen 1955 et 1972 à dessiner quand on y arrivera |
 | 2.PL | 19 | 19 | tout tracé | voïvodies de 1945 à 1949 dessinées le 01/01/2027 (`outils/geo/pl_wojewodztwa_1945.py`). | villes de Varsovie et de Łódź comprises dans leur voïvodie ; Łomża à préciser |
 | 2.SE | 25 | 25 | tout tracé | tout est dessiné depuis le 01/01/2027 : Stockholm ville (commune de 1916-1948, histmaps) et son comté, avec Spånga rattachée en 1949. |  |
+| 2.YU | 8 | 8 | tout tracé | six républiques, Voïvodine et Kosovo dessinés le 01/01/2027 (`outils/geo/yu_republiques_1945.py`). | petits échanges de villages entre républiques de 1945 à 1947 |

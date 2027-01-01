@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir, suite) — contours, bloc 2 : Yougoslavie et Bulgarie
+
+- **Yougoslavie** : un seul pays, six républiques à l'intérieur (unités fédérales jusqu'au 31/01/1946). Voïvodine et Kosovo-Métochie à l'intérieur de la Serbie à partir de septembre 1945. Istrie et littoral slovène arrivent le 15/09/1947. Ces limites internes pourront servir de base pour 1991-1992, après vérification.
+- **Bulgarie** : neuf régions, d'après la liste de fin 1945 relevée par Ether.
+- **Albanie bloquée** : les seuls districts libres sont trop gros (5 préfectures sur 10 avec 14 à 36 % d'écart). Question à Guizmo au STOP : contour estimé ?
+
 ## 01/01/2027 (soir) — contours, bloc 2 : France, Pologne, Tchécoslovaquie, Hongrie, Grèce
 
 - **Réponses de Guizmo au STOP du bloc 1** : Bordeaux et Toulouse en contour **estimé**, signalé comme tel ; Danemark, on garde les 20 km estimés ; Dublin et Limerick sans contour ; Royaume-Uni, chercher d'abord une source libre, **pas de CC BY-SA** ; feu vert pour le bloc 2.

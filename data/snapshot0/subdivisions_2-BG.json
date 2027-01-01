@@ -1,0 +1,704 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-BG",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Les neuf régions de Bulgarie en 1945.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-bg-sofia",
+   "type_entite": "subdivision",
+   "nom": "Région de Sofia",
+   "nom_court": "Région de Sofia",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Sofia",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945. La ville de Sofia, à part en droit, est comprise dans le dessin."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-sofia-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Sofia",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-sofia-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-plovdiv",
+   "type_entite": "subdivision",
+   "nom": "Région de Plovdiv",
+   "nom_court": "Région de Plovdiv",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Plovdiv",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-plovdiv-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Plovdiv",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-plovdiv-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-stara-zagora",
+   "type_entite": "subdivision",
+   "nom": "Région de Stara Zagora",
+   "nom_court": "Région de Stara Zagora",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Stara Zagora",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-stara-zagora-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Stara Zagora",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-stara-zagora-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-bourgas",
+   "type_entite": "subdivision",
+   "nom": "Région de Bourgas",
+   "nom_court": "Région de Bourgas",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Bourgas",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-bourgas-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Bourgas",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-bourgas-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-varna",
+   "type_entite": "subdivision",
+   "nom": "Région de Varna",
+   "nom_court": "Région de Varna",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Varna",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945. Choumen, siège en 1944, est réunie à Varna par un texte d’avril 1945 qui vaut depuis septembre 1944."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-varna-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Varna",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-varna-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-rousse",
+   "type_entite": "subdivision",
+   "nom": "Région de Roussé",
+   "nom_court": "Région de Roussé",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Roussé",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-rousse-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Roussé",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-rousse-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-pleven",
+   "type_entite": "subdivision",
+   "nom": "Région de Pleven",
+   "nom_court": "Région de Pleven",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Pleven",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-pleven-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Pleven",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-pleven-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-vratsa",
+   "type_entite": "subdivision",
+   "nom": "Région de Vratsa",
+   "nom_court": "Région de Vratsa",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Vratsa",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-vratsa-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Vratsa",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-vratsa-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-bg-gorna-djoumaya",
+   "type_entite": "subdivision",
+   "nom": "Région de Gorna Djoumaya",
+   "nom_court": "Région de Gorna Djoumaya",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Gorna Djoumaya",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Une des neuf régions de Bulgarie, d’après la liste de fin 1945. La ville s’appelle Blagoevgrad depuis 1950."
+     },
+     "sources": [
+      {
+       "source_id": "src-bg-annuaire-1946",
+       "locator": "p. 20-21, tableau 4 : 9 régions, 100 lignes d’arrondissements",
+       "usage": "composition au 31/12/1945"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-gorna-djoumaya-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-09-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Région de Gorna Djoumaya",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-bg-bulgarie",
+      "souverainete_id": "bulgarie",
+      "statut_administratif": "région (oblast)",
+      "note": "Remplacée par 14 départements (okrugs) en septembre 1949. Leur contour n’est pas encore dessiné : l’ancien reste affiché. Selon les sources, les régions perdent leur rôle dès la constitution de décembre 1947."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-bg-divisions",
+       "usage": "fin des régions, 14 okrugs de 1949"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-bgr",
+       "locator": "bgr_admin2",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-bg-gorna-djoumaya-1945-01-01"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

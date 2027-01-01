@@ -1,0 +1,702 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-YU",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Yougoslavie : un seul pays. Ses républiques sont des régions à l’intérieur, pas des pays.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-yu-slovenie",
+   "type_entite": "subdivision",
+   "nom": "Slovénie",
+   "nom_court": "Slovénie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Slovénie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, l’armée allemande l’occupe encore."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-slovenie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Slovénie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-slovenie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Slovénie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-slovenie-1947-09-15"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-croatie",
+   "type_entite": "subdivision",
+   "nom": "Croatie",
+   "nom_court": "Croatie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Croatie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, les partisans tiennent la Dalmatie ; un État croate allié de l’Allemagne tient encore Zagreb."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-croatie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Croatie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-croatie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Croatie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-croatie-1947-09-15"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-bosnie-herzegovine",
+   "type_entite": "subdivision",
+   "nom": "Bosnie-Herzégovine",
+   "nom_court": "Bosnie-Herzégovine",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Bosnie-Herzégovine",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, elle est partagée par les combats."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-bosnie-herzegovine-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Bosnie-Herzégovine",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-bosnie-herzegovine-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-serbie",
+   "type_entite": "subdivision",
+   "nom": "Serbie",
+   "nom_court": "Serbie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Serbie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, elle est presque entièrement libérée. La Voïvodine et le Kosovo ont alors leur propre administration, parfois militaire."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-serbie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Serbie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-serbie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-montenegro",
+   "type_entite": "subdivision",
+   "nom": "Monténégro",
+   "nom_court": "Monténégro",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Monténégro",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, il est libéré."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-montenegro-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Monténégro",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-montenegro-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-macedoine",
+   "type_entite": "subdivision",
+   "nom": "Macédoine",
+   "nom_court": "Macédoine",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Macédoine",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Une des six unités de la Yougoslavie fédérale, décidée par les partisans en novembre 1943. Ce n’est pas un pays : c’est une région de la Yougoslavie. En janvier 1945, elle est libérée."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-avnoj-1943",
+       "usage": "existence des six unités fédérales"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-macedoine-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-01-31",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Macédoine",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-yu-yougoslavie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "unité fédérale, république en 1946",
+      "note": "Devient une république populaire à l’intérieur de la Yougoslavie (constitution du 31 janvier 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-constitution-1946",
+       "usage": "république populaire"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-macedoine-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-voivodine",
+   "type_entite": "subdivision",
+   "nom": "Voïvodine",
+   "nom_court": "Voïvodine",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-09-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodine",
+      "niveau": 2,
+      "echelon": 2,
+      "parent_id": "subdivision-yu-serbie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "province autonome",
+      "note": "Province autonome de Serbie, organisée par la loi de septembre 1945. Siège à Novi Sad."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-loi-serbie-1945",
+       "locator": "loi 233, article 1, et lois spéciales",
+       "usage": "date et composition"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-voivodine-1945-09-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-yu-kosovo-metochie",
+   "type_entite": "subdivision",
+   "nom": "Kosovo-Métochie",
+   "nom_court": "Kosovo-Métochie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-09-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Kosovo-Métochie",
+      "niveau": 2,
+      "echelon": 2,
+      "parent_id": "subdivision-yu-serbie",
+      "souverainete_id": "yougoslavie",
+      "statut_administratif": "région autonome",
+      "note": "Région autonome de Serbie, organisée par la loi de septembre 1945. Siège provisoire à Prizren."
+     },
+     "sources": [
+      {
+       "source_id": "src-yu-loi-serbie-1945",
+       "locator": "loi 233, article 1, et lois spéciales",
+       "usage": "date et composition"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2855625 (Serbie 1946), 2879796 (Croatie 1947), 2694631 (Monténégro 1946)",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-srb",
+       "locator": "srb_admin2",
+       "usage": "tracé de la Voïvodine et du Kosovo"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-yu-kosovo-metochie-1945-09-09"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}
