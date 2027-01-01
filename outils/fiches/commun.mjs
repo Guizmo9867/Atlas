@@ -2,7 +2,9 @@
 import fs from 'node:fs'
 export const RACINE = new URL('../../', import.meta.url).pathname
 export const lire = (p) => JSON.parse(fs.readFileSync(RACINE + p, 'utf8'))
-export const AN = '1945'
+export let AN = '1945'
+/** À appeler en premier pour une autre année : annee('1946') */
+export const annee = (a) => { AN = a }
 /** « texte » = valable dès le 1er janvier ; ['01-01', texte], ['06-01', texte]… = change dans l'année */
 export const dater = (v) => (typeof v === 'string' ? [[`${AN}-01-01`, v]] : v.map(([d, t]) => [`${AN}-${d}`, t]))
 export const infos = (o) => Object.entries(o).map(([k, v]) => [k, dater(v)])
@@ -13,7 +15,7 @@ export const nettoyer = (f) => {
   const vide = (t) => /^On ne sait pas/.test(t), infos = []
   for (const [k, v] of f.infos) {
     const l = v.map(([d, t]) => [d, vide(t) ? '' : t]); while (l.length && !l[0][1]) l.shift()
-    if (l.length) infos.push([k, l]); else { const q = `${k} : pas trouvé pour 1945.`; if (!f.inconnu.includes(q)) f.inconnu.push(q) }
+    if (l.length) infos.push([k, l]); else { const q = `${k} : pas trouvé pour ${AN}.`; if (!f.inconnu.includes(q)) f.inconnu.push(q) }
   }
   f.infos = infos
   const note = (x) => { if (x?.note) x.note = x.note.replace(/, selon une liste à confirmer/, ', modèle probable').replace(/(Couleurs?|Modèle|Forme)( et \S+)? à confirmer/g, 'Modèle probable') }

@@ -200,7 +200,7 @@ for (const f of fichiers) {
     for (const [id, x] of Object.entries(fiches)) {
       for (const e of [x.entite_id, ...(x.paire ?? [])]) if (e && !entites.has(e)) err(f.nom, `fiche ${id} : entité « ${e} » introuvable`)
       dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v, true) // une info peut redevenir inconnue : texte vide, la ligne disparaît
-      for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!toutesFiches.has(`${du} ${k}`)) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
+      for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (![...toutesFiches.keys()].some((c) => c.slice(11) === k && c.slice(0, 10) <= du)) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
       for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
       if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)
       if (x.date && !RE_JOUR.test(x.date) || x.fin && (!x.date || !RE_JOUR.test(x.fin) || x.fin < x.date)) err(f.nom, `fiche ${id} : date ou fin invalide`)

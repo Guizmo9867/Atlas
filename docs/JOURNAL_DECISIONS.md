@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (18 h 30) — France 1946, première vraie feuille de la pile
+
+- **En ligne** : 126 fiches (`data/fiches/france_1946.json`, écrites par `outils/fiches/france_1946.mjs`). Mêmes identifiants qu'en 1945 ; nouveaux faits préfixés `e46-`. Modèle à suivre pour les autres pays.
+- **Décision de Guizmo** : Ether peut enchaîner les 32 autres pays de 1946. STOP enlevé de sa file d'attente ; le prochain est au bilan de 1946.
+- **Gardé hors de l'écran** (6 points « bloque » d'Ether) : cession de Tende dans un projet de traité, loi du 25 mai sur les transports, mouchard, 13 tonnes par essieu, plaques des deux-roues, tarifs de Vienne.
+- **Outils** : `annee('1946')` dans `commun.mjs` ; un lien « Voir aussi » peut mener à une feuille plus ancienne (validateur).
+- **Fiume (Carnaro)** a sa fiche de région, comme demandé par « contours ».
+
 ## 01/01/2027 (nuit, fin du bloc 1) — contours : Espagne, Portugal, Irlande
 
 - **Espagne, 50 provinces** : IGN (CC BY 4.0). Gátova rendue à Castellón (partie en 1995). San Quirce de Riopisuerga (Burgos, 1973) non rendu.
