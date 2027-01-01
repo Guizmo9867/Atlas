@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **01/01/2027 — 1945 complet côté fiches** : les sept derniers pays (Norvège, Suède, Finlande, Turquie, Mongolie, Vatican, Saint-Marin) sont intégrés. Plaques par région en plus pour la Norvège et la Suède.
 - **01/01/2027 — détails visuels, deuxième série** : fiche avec sources pour chaque flux (clic sur la carte ou dans le panneau), étiquettes transparentes de loin, photo d'archive pour Auschwitz. À faire quand les routes de France seront dessinées : faire passer les flux dessus (`w` des trajets dans `outils/lecture/lecture_1945.mjs`).
 
 - **31/12/2026 (soir) — détails visuels de la lecture, première série** : bande bleue le long des fronts, scènes (chars, soldats, sous-marin, pont…), zooms rapprochés, flux expliqués, bouton « Revoir ». Détail en haut du journal. Reste : Liège et les villes trop quadrillées de près, photos libres dans les moments, tracé exact des routes (conversation « routes »), avis de Guizmo sur cette série.

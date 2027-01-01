@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 — sept derniers pays de 1945 : toutes les fiches pays de 1945 sont faites
+
+- Intégrés d'après les livraisons d'Ether : Norvège (32 fiches), Suède (28), Finlande (29), Turquie (27), Mongolie (22), Vatican (13), Saint-Marin (15).
+- Plaques par région ajoutées : Norvège (20 lettres, 1931-1971) et Suède (25 codes, 1907-1973).
+- Plaques par usage dans les fiches. Mongolie : on montre les mots du règlement en cyrillique, le modèle du numéro est inconnu.
+- Vatican et Saint-Marin : lettres rouges ou bleues sur blanc, écrites en note (l'affichage ne sait pas encore colorer les lettres).
+- Mongolie et Chine : un thème, pas une frontière cliquable, car la Chine n'est pas dans l'Atlas.
+- Les points « bloque » d'Ether ne sont pas affichés.
+
 ## 01/01/2027 — plaques : civil, État, armée, et alphabets visibles
 
 - **Demande de Guizmo** : montrer les plaques par usage (civil, État, armée, police, taxi, diplomate, essai), par pays et par année, et de vrais alphabets étrangers.
