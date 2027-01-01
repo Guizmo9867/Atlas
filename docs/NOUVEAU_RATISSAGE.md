@@ -22,7 +22,7 @@
 ## 3. Les règles
 
 1. **La première fiche d'un pays** donne tout ce qui est en place. **Les suivantes** donnent seulement ce qui change dans l'année. Les chiffres annuels, eux, sont cherchés chaque année.
-2. **« Fait » veut dire année entière**, du 1er janvier au 31 décembre. Un point connu seulement au 1er janvier est « commencé ».
+2. **« Fait » veut dire année entière**, du 1er janvier au 31 décembre. Un point connu seulement sur une partie de l'année est « fait, données partielles ».
 3. **Pas de chiffre, pas d'affichage.** On n'estime pas, on n'invente pas.
 4. **Chercher sans trouver est un résultat** : on écrit « introuvable » et où on a cherché.
 5. Chaque fait a sa date, son lieu, sa source, et l'identifiant Atlas quand il existe.
@@ -31,7 +31,7 @@
 8. **URSS** : par république, en gardant le lien avec l'État fédéral. Les règles communes sont écrites une seule fois, dans la fiche URSS.
 9. Les observations de route de Guizmo restent privées : jamais dans le dépôt.
 
-**Statuts** : à faire, commencé, fait avec réserves, fait (année entière), introuvable, n'existait pas.
+**Statuts** : à faire, commencé, fait (année entière), fait avec réserves, fait données partielles (cherché aux deux passages, trouvé seulement en partie : écrire ce qui manque), introuvable, n'existait pas. **Jamais « commencé » dans une livraison finie** (Guizmo, 01/01/2027).
 
 ## 3 bis. Les tracés (ajouté le 30/12/2026, demande de Guizmo)
 

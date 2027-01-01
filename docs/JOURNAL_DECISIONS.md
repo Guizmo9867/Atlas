@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 — plaques « modèle probable », deux drapeaux albanais, fin des « commencé »
+
+- **Plaques (Guizmo)** : on montre à quoi ressemblait une plaque de l'époque, même sans la liste des régions. Exemples ajoutés pour la Bulgarie, la Grèce, la Yougoslavie (Slovénie) et l'Albanie, avec un numéro inventé et la mention « modèle probable ». Cette décision passe devant la règle « un point bloqué n'est pas affiché », pour les plaques seulement.
+- **Albanie** : sources en désaccord sur l'étoile en 1945, donc les deux drapeaux sont montrés côte à côte.
+- **Yougoslavie 1945** : un seul pays, les républiques ne sont pas séparées.
+- **Ratissage** : une livraison finie n'a plus de point « commencé ». À la place : « fait, données partielles », en écrivant ce qui manque. Le tableau de suivi compte ces points comme finis.
+
 ## 31/12/2026 (soir) — détails visuels de la lecture 1945, première série
 
 Demandes de Guizmo, à la voix, en regardant la lecture. Conversation « détails visuels ».
