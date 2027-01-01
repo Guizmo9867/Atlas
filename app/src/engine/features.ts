@@ -143,6 +143,8 @@ export function construireCouches(
   const parId = new Map(c.territoires.features.map((f) => [f.properties!.entite_id as string, f.properties!]))
   for (const f of c.territoires.features) {
     const q = f.properties!, pp = parId.get(actifs.get(q.entite_id)?.proprietes?.parent_id ?? '')
+    // même camp que son parent : on ne peint pas deux fois (l'URSS et ses républiques, Guizmo, 01/01/2027)
+    q.deja_peint = !!pp && !pp.hachure && pp.valeur_mode !== '' && pp.valeur_mode === q.valeur_mode
     q.masque_parent = !!pp && (!!pp.hachure || (pp.valeur_mode !== '' && pp.valeur_mode !== q.valeur_mode))
   }
 

@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (17 h) — voile de l'URSS allégé, rivage de la Caspienne recalé (remarques de Guizmo)
+
+- **Voile** : l'URSS était peinte deux fois, le pays puis ses républiques. Une zone du même camp que son pays n'est plus repeinte (`deja_peint` dans `features.ts`), et la couleur des camps est un peu plus légère partout.
+- **Caspienne et Aral** : le rivage de 1946 relevé à petite échelle ne suivait pas l'eau affichée. Résultat : des bandes sans république, et une côte prise pour une frontière « URSS – Iran, Afghanistan… ». Les républiques suivent maintenant le même trait de côte que l'URSS (`outils/chronologie/raccord_caspienne.py`, à relancer après `raccord_R1945-1949.py`).
+- **Limite à garder en tête** : ce rivage est récent, pas celui de 1945. À remplacer si on trouve un vrai relevé libre des années 1940.
+
 ## 01/01/2027 (soir) — complément 1945 d'Ether intégré, et une file d'attente pour Ether
 
 - **Une fiche « Quand ça repart » dans chaque pays (33)** : camions pendant la guerre, accords de commerce, ports, trains, passages à la frontière. Outil : `outils/fiches/reprise_1945.mjs`, puis relancer `lieux_1945.mjs`. Aucune première date de camion ou de train de commerce n'est assez prouvée : on ne l'écrit nulle part comme « le premier ».

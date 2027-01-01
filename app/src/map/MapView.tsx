@@ -705,10 +705,10 @@ function poserFond(map: maplibregl.Map, fond = 'plan') {
   const sim = fond === 'reconstitue', n = sim || fond === 'naturel'
   const voir = (id: string, oui: boolean) => map.setLayoutProperty(id, 'visibility', oui ? 'visible' : 'none')
   voir('naturel', fond === 'naturel'); voir('mer-dessus', n); voir('simule', sim); voir('detail', sim); PHOTOS.forEach((id) => voir(id, sim))
-  const teinte = (fort: number, pale: number) => ['case', ['==', ['get', 'valeur_mode'], ''], 0, ['==', ['get', 'trace'], 'a_redessiner'], pale, fort]
+  const teinte = (fort: number, pale: number) => ['case', ['any', ['==', ['get', 'valeur_mode'], ''], ['==', ['get', 'deja_peint'], true]], 0, ['==', ['get', 'trace'], 'a_redessiner'], pale, fort]
   for (const d of ETAGES) {
     map.setPaintProperty(couche('territoires-fond', d), 'fill-opacity', (n
-      ? ['interpolate', ['linear'], ['zoom'], sim ? 6 : 9, teinte(sim ? 0.34 : 0.42, 0.18), sim ? 8.5 : 11, sim ? teinte(0.13, 0.07) : teinte(0.42, 0.2)]
+      ? ['interpolate', ['linear'], ['zoom'], sim ? 6 : 9, teinte(sim ? 0.28 : 0.36, 0.16), sim ? 8.5 : 11, sim ? teinte(0.13, 0.07) : teinte(0.42, 0.2)]
       : ['case', ['==', ['get', 'trace'], 'a_redessiner'], 0.3, 0.62]) as unknown as number)
     if (d > 0) {
       map.setPaintProperty(`territoires-masque-${d}`, 'fill-color', n ? '#c3d3ac' : '#e2e0d9')
