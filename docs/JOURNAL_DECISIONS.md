@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir, suite) — « Continuer » ne boucle plus, idée de la pile de feuilles
+
+- **Lecture** : « Continuer » rouvrait parfois le même moment (procès de Nuremberg). Le compteur pouvait reculer d'un instant et repasser sur la même date. Corrigé dans `app/src/App.tsx` et `app/src/lecture/Lecture.tsx`. Même chose après la fiche d'un flux : le moment déjà vu ne se rouvre plus.
+- **Modène (Italie)** : un trou au milieu des provinces, car son contour de 1945 a été écarté par prudence (R2IT-06). À reprendre par la conversation « contours ».
+- **Passage d'une année à l'autre, idée de Guizmo** : une fiche par année, posée sur les anciennes comme des feuilles empilées ; on ne modifie jamais les anciennes. Retenue comme base pour 1946. À décider : peut-on cliquer sur une feuille du dessous ?
+
 ## 01/01/2027 (fin d'après-midi) — photos CC BY-SA, 3D en bonus, conversation « contours »
 
 - **Photos** : la licence CC BY-SA est acceptée par Guizmo, **pour les photos seulement** (nom du photographe écrit ; une photo retouchée reste partageable). Pour les contours et les données, rien ne change.

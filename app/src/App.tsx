@@ -81,7 +81,7 @@ export default function App() {
   const lancer = () => {
     setNeuf(false); setRecit(null); setSelection(null); setSeul(null); setJoue(true)
     const m = MOMENTS.find((x) => x.date === dateRef.current)
-    if (m && m !== moment && vitesse < 5) ouvrir(m)
+    if (m && m !== moment && m !== dernier && vitesse < 5) ouvrir(m) // un moment déjà vu ne se rouvre pas : « Revoir » est là pour ça
     else { setMoment(null); if (!libre.current || moment) { libre.current = false; setVue({ cadre: EUROPE, large: true }) } }
   }
   // Fiche d'un flux (Guizmo, 01/01/2027) : la lecture s'arrête, la carte va voir le flux, ou un seul de ses trajets
@@ -101,8 +101,8 @@ export default function App() {
     if (!joue || moment || !corpus) return
     const fin = ecartJours(corpus.debut, corpus.fin)
     let t = ecartJours(corpus.debut, dateRef.current), avant = performance.now(), raf = 0
-    const pas = (ms: number) => {
-      const n = Math.min(fin, t + (Math.min(250, ms - avant) / 1000) * JOURS_PAR_SECONDE * vitesse); avant = ms
+    const pas = (ms: number) => { // ms peut être un peu plus petit que « avant » : sans le max(0), on reculait d'un jour et le même moment revenait en boucle
+      const n = Math.min(fin, t + (Math.max(0, Math.min(250, ms - avant)) / 1000) * JOURS_PAR_SECONDE * vitesse); avant = ms
       const m = vitesse < 5 ? MOMENTS.find((x) => { const j = ecartJours(corpus.debut, x.date); return j > Math.floor(t) && j <= n }) : undefined
       if (m) { ouvrir(m); return }
       if (Math.floor(n) !== Math.floor(t)) setDate(ajouterJours(corpus.debut, Math.floor(n)))

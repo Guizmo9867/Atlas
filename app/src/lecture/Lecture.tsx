@@ -30,7 +30,7 @@ export function CarteMoment({ moment, joue, suite, rester }: { moment: Moment; j
     const duree = Math.max(moment.scene ? 13 : 0, moment.puis ? moment.puis.apres + 8 : 0, moment.grave ? 15 : 7 + moment.texte.join('').length / 26) * 1000
     let passe = 0, avant = performance.now(), raf = 0
     const pas = (ms: number) => {
-      if (!boite.current?.matches(':hover, :focus-within')) passe += Math.min(100, ms - avant)
+      if (!boite.current?.matches(':hover, :focus-within')) passe += Math.max(0, Math.min(100, ms - avant))
       avant = ms
       if (jauge.current) jauge.current.style.width = `${Math.min(100, (passe / duree) * 100)}%`
       if (passe >= duree) { rappel.current(); return }
