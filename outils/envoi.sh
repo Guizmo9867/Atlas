@@ -26,6 +26,6 @@ $G commit -q -m "$2
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" -- "${F[@]}"
 $G push origin HEAD:main 2>&1 | tail -1
-for l in $(find .git -maxdepth 1 -name '*.lock'); do mv "$l" ".git/stale-$(date +%s%N)-$(basename "$l")"; done
+for l in $(find .git -maxdepth 1 -name '*.lock' -not -name 'stale-*'); do mv "$l" ".git/stale-$(date +%s%N)"; done
 cp docs/REPRISE.md "$HOME/mnt/Desktop--Atlas/00_REPRISE.md"
 $G log --oneline -1
