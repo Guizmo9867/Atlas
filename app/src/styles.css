@@ -21,13 +21,17 @@ button { font: inherit; cursor: pointer; }
 .muet { color: var(--encre-2); font-size: 12.5px; }
 
 /* Étiquettes des territoires */
-.etiquette { pointer-events: none; text-align: center; font-family: Georgia, serif; color: var(--encre); text-shadow: 0 0 3px #fff, 0 0 6px #fff; line-height: 1.15; }
+.etiquette { pointer-events: none; text-align: center; font-family: Georgia, serif; color: var(--encre); text-shadow: 0 0 2px #fff, 0 0 4px #fff, 0 0 7px #fff; line-height: 1.15; }
 .etiquette strong { display: block; font-size: var(--taille-nom, 16px); letter-spacing: .12em; text-transform: uppercase; }
 .etiquette span { font-family: system-ui, sans-serif; font-size: var(--taille-sous, 11px); color: var(--encre-2); }
 /* Noms des territoires : taille et visibilité calculées selon le zoom (map/etiquettes.ts) */
 .etiquette[data-tient="0"], .etiquette[data-sous="0"] span { display: none; }
 /* Pays : cadre léger autour du nom (on clique dessus) et petit drapeau transparent devant (réglages choisis par Guizmo le 29/12/2026) */
-.etiquette-pays { box-sizing: border-box; padding: 2px 6px; border: 1px solid rgba(98,90,79,.55); border-radius: 6px; background: rgba(255,253,248,.55); pointer-events: auto; cursor: pointer; white-space: nowrap; }
+.etiquette-pays { box-sizing: border-box; padding: 2px 6px; border: 1px solid var(--bord-nom); border-radius: 6px; background: var(--fond-nom); pointer-events: auto; cursor: pointer; white-space: nowrap; }
+/* De loin, cadres presque effacés : trop de rectangles blancs sur la carte (Guizmo, 01/01/2027). Ils se voient au survol. */
+.carte { --fond-nom: rgba(255,253,248,.3); --bord-nom: rgba(98,90,79,.3); }
+.carte.zoom-regional { --fond-nom: rgba(255,253,248,.18); --bord-nom: rgba(98,90,79,.18); }
+.carte.zoom-moyen { --fond-nom: rgba(255,253,248,.1); --bord-nom: rgba(98,90,79,.1); }
 .etiquette-pays:hover { background: rgba(255,253,248,.92); border-color: #625a4f; }
 .etiquette .drapeau { display: inline-block; height: .71em; width: calc(.71em * var(--allure, 1.5)); margin-right: .4em; opacity: .45; outline: 1px solid rgba(0,0,0,.45); }
 .etiquette .drapeau svg, .fiche .drapeau-fiche svg { display: block; width: 100%; height: 100%; }
@@ -41,7 +45,7 @@ button { font: inherit; cursor: pointer; }
 .etiquette-subdiv strong { font-weight: 400; font-variant: small-caps; text-transform: none; letter-spacing: .06em; }
 .etiquette-subdiv[data-echelon="2"] { color: #5e584e; }
 .etiquette-subdiv[data-echelon="2"] strong { letter-spacing: .03em; }
-.etiquette-region { box-sizing: border-box; padding: 2px 6px; border: 1px dashed rgba(98,90,79,.5); border-radius: 6px; background: rgba(255,253,248,.5); pointer-events: auto; cursor: pointer; white-space: nowrap; }
+.etiquette-region { box-sizing: border-box; padding: 2px 6px; border: 1px dashed var(--bord-nom); border-radius: 6px; background: var(--fond-nom); pointer-events: auto; cursor: pointer; white-space: nowrap; }
 .etiquette-region:hover { background: rgba(255,253,248,.92); border-color: #625a4f; }
 .maplibregl-popup.survol .maplibregl-popup-content { padding: 5px 9px; font-size: 13px; border-radius: 6px; }
 
@@ -333,17 +337,17 @@ dd { margin: 0; overflow-wrap: anywhere; }
 }
 
 /* Nom de ville : dans un cadre léger, on clique dessus pour ouvrir la ville */
-.ville-nom span { pointer-events: auto; cursor: pointer; padding: 1px 4px; margin-left: -3px; border-radius: 4px; border: 1px solid rgba(98,90,79,.28); background: rgba(255,253,248,.55); }
+.ville-nom span { pointer-events: auto; cursor: pointer; padding: 1px 4px; margin-left: -3px; border-radius: 4px; border: 1px solid var(--bord-nom); background: var(--fond-nom); }
 .ville-nom span:hover { background: #fffdf8; border-color: #625a4f; }
 /* Lettres de la plaque sous le nom du département */
-.ville-nom .code-plaque { display: inline-block; margin-left: 5px; font: 700 10px/1 'Courier New', monospace; color: #fff; background: rgba(20,20,20,.72); padding: 2px 3px 1px; border-radius: 2px; vertical-align: 1px; }
-.etiquette .code-plaque { display: inline-block; font: 700 11px/1 'Courier New', monospace; color: #fff; background: rgba(20,20,20,.72); padding: 2px 4px 1px; border-radius: 2px; letter-spacing: .04em; text-shadow: none; }
+.ville-nom .code-plaque { display: inline-block; margin-left: 5px; font: 700 10px/1 'Courier New', monospace; color: #fff; background: rgba(20,20,20,.5); padding: 2px 3px 1px; border-radius: 2px; vertical-align: 1px; }
+.etiquette .code-plaque { display: inline-block; font: 700 11px/1 'Courier New', monospace; color: #fff; background: rgba(20,20,20,.5); padding: 2px 4px 1px; border-radius: 2px; letter-spacing: .04em; text-shadow: none; }
 /* Points des fiches : fait (rouge), poste de passage (carré bleu), ville sans fiche Atlas */
 .point-fiche { cursor: pointer; display: grid; place-items: center; width: 34px; height: 34px; z-index: 3; }
 .point-fiche i { width: 11px; height: 11px; background: #34508a; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
 .point-fait i { width: 19px; height: 19px; border-radius: 50%; background: #b3261e; border-width: 2.5px; }
 .point-lieu i { border-radius: 50%; background: #1f5f8b; width: 9px; height: 9px; }
-.point-fiche span { position: absolute; left: 30px; white-space: nowrap; font: 12px Georgia, 'Times New Roman', serif; color: var(--encre); background: rgba(255,253,248,.88); border: 1px solid rgba(98,90,79,.45); border-radius: 4px; padding: 1px 5px; }
+.point-fiche span { position: absolute; left: 30px; white-space: nowrap; font: 12px Georgia, 'Times New Roman', serif; color: var(--encre); background: rgba(255,253,248,.5); border: 1px solid rgba(98,90,79,.45); border-radius: 4px; padding: 1px 5px; }
 .point-fait span { font-weight: 700; border-color: #b3261e; }
 .point-fiche.choisi i { outline: 3px solid #e0a94a; }
 .zoom-local .point-passage, .zoom-moyen .point-lieu, .zoom-moyen .point-fait span, .zoom-faible .point-fait { display: none; }
@@ -384,10 +388,21 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .flux-ligne[aria-pressed=true] { background: rgba(224,169,74,.16); }
 .flux-ligne.pale { opacity: .5; }
 .flux-ligne b { display: block; font-size: 13.5px; border-left: 4px solid; padding-left: 7px; margin-bottom: 2px; }
-.flux-trajet { display: flex; align-items: center; gap: 7px; color: #cfd4dc; }
+.flux-trajet { display: flex; align-items: center; gap: 7px; color: #cfd4dc; padding-left: 11px; }
 .flux-vehicule canvas { display: block; width: 30px; height: 22px; }
 .flux-ligne small { color: #a3aab6; padding-left: 37px; }
-.flux-pourquoi { display: block; padding-left: 11px; margin-bottom: 3px; color: #f2cf8a; }
+.moment-photo { margin: 12px 0 0; }
+.moment-photo img { display: block; width: 100%; aspect-ratio: 116 / 82; object-fit: cover; border-radius: 6px; background: #22262e; }
+.moment-photo figcaption { margin-top: 6px; font-size: 13px; line-height: 1.35; color: #cfd4dc; }
+.moment-photo a { color: #a3aab6; }
+.fiche-flux h2 { border-left: 6px solid; padding-left: 11px; }
+.fiche-flux .flux-pourquoi { margin: 8px 0 0; font-weight: 600; color: #f2cf8a; }
+.fiche-flux .niveau-vrai small { font-weight: 400; color: #a3aab6; }
+.fiche-flux .niveau-vrai + .niveau-vrai { margin-top: 2px; }
+.flux-trajets { display: grid; gap: 4px; margin: 12px 0 0; }
+.flux-trajets button { display: flex; align-items: center; gap: 9px; padding: 5px 9px; border: 1px solid rgba(255,255,255,.14); border-radius: 9px; background: none; color: inherit; text-align: left; font-size: 14px; line-height: 1.3; }
+.flux-trajets button:hover { background: rgba(255,255,255,.07); }
+.flux-trajets button[aria-pressed=true] { background: rgba(224,169,74,.2); border-color: #e0a94a; }
 .legende-scene { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 12px 0 0 !important; font-size: 14px; }
 .legende-scene span { display: inline-flex; align-items: center; gap: 6px; }
 .legende-scene canvas { display: block; }
@@ -397,7 +412,6 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .mot-carte { pointer-events: none; z-index: 5; padding: 5px 12px; border-radius: 8px; white-space: nowrap; font: 700 17px Georgia, 'Times New Roman', serif; color: #fff; border: 2px solid #fff8e8; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
 .mot-carte.bleu { background: #1c5fae; }
 .mot-carte.rouge { background: #8f1d22; }
-.flux-detail { display: block; margin-top: 6px; }
 .flux-panneau > p { margin: 5px 9px 6px; font-size: 12px; color: #a3aab6; line-height: 1.35; }
 @media (max-width: 1130px) {
   .lecture-bouton { top: 78px; right: calc(50% + 4px); height: 48px; min-width: 48px; font-size: 16px; }

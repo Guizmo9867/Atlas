@@ -93,6 +93,8 @@ interface Props {
   calques: Calques
   selection: Selection
   onSelect: (s: Selection) => void
+  /** Clic sur un flux (trait ou véhicule) */
+  onFlux?: (id: string, trajet: string) => void
   onZoom: (z: number) => void
   /** Date affichée (pour l'eau d'époque : mer d'Aral d'avant l'assèchement…) */
   date?: string
@@ -107,7 +109,7 @@ interface Props {
   onBouge: () => void
 }
 
-export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, fond, vue, etape, vivant, onBouge }: Props) {
+export default function MapView({ emprise, couches, calques, selection, onSelect, onZoom, date, fond, vue, etape, vivant, onBouge, onFlux }: Props) {
   const conteneur = useRef<HTMLDivElement>(null)
   const dateRef = useRef(date)
   dateRef.current = date
@@ -125,6 +127,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
   const obstacles = useRef<Obstacle[]>([])
   const derniers = useRef({ couches, calques, selection, onSelect, onZoom })
   derniers.current = { couches, calques, selection, onSelect, onZoom }
+  const fluxRef = useRef(onFlux); fluxRef.current = onFlux
 
   // --- création de la carte (une seule fois) ---
   useEffect(() => {
@@ -340,12 +343,14 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       return null
     }
     map.on('mousemove', (e) => {
-      const c = choisir(e.point)
+      const x = calqueVivant.current?.trouver(e.point.x, e.point.y), c = x ? { selection: null, titre: x.trajet.nom } : choisir(e.point)
       map.getCanvas().style.cursor = c ? 'pointer' : ''
       if (c?.titre) survol.setLngLat(e.lngLat).setText(c.titre).addTo(map)
       else survol.remove()
     })
     map.on('click', (e) => {
+      const x = calqueVivant.current?.trouver(e.point.x, e.point.y, matchMedia('(pointer: coarse)').matches ? 20 : 11)
+      if (x && fluxRef.current) { survol.remove(); fluxRef.current(x.flux.id, x.trajet.nom); return }
       const c = choisir(e.point)
       derniers.current.onSelect(c ? c.selection : null)
     })

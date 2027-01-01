@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ANNEE, force, jourDe, NIVEAUX, type Acteur, type Moment, type Moyen } from './donnees'
+import { ANNEE, force, jourDe, NIVEAUX, type Acteur, type Flux, type Moment, type Moyen } from './donnees'
 import { dessinerVehicule } from './calqueVivant'
 import { CAMPS, dessinerActeur } from './scene'
 
@@ -45,10 +45,11 @@ export function CarteMoment({ moment, joue, suite, rester }: { moment: Moment; j
       <p className="fr-quand">{lisible(moment.date)}</p>
       <h2>{moment.titre}</h2>
       {moment.texte.map((t) => <p key={t} className="fs-phrase">{nb(t)}</p>)}
+      {moment.photo && <figure className="moment-photo"><img src={import.meta.env.BASE_URL + moment.photo.src} alt={moment.photo.alt} />
+        <figcaption>{moment.photo.legende} <a href={moment.photo.url} target="_blank" rel="noreferrer">{moment.photo.credit}</a></figcaption></figure>}
       <LegendeScene moment={moment} />
       <p className={`niveau-vrai ${moment.niveau}`}>{NIVEAUX[moment.niveau]}</p>
-      <p className="fr-sources">Source{moment.sources.length > 1 ? 's' : ''} : {moment.sources.map((k, i) => { const s = ANNEE.sources[k]
-        return <span key={k}>{i > 0 && ' · '}{s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a> : s.titre}</span> })}</p>
+      <Sources cles={moment.sources} />
       <nav><button className="suite" onClick={suite}>Continuer{joue && <i ref={jauge} />}</button><button onClick={rester}>Rester ici</button></nav>
     </aside>
   )
@@ -70,25 +71,44 @@ function Vehicule({ m, c }: { m: Moyen; c: string }) {
   return <span className="flux-vehicule" ref={ref} />
 }
 
-/** Ce qui bouge à cette date : un flux par ligne, avec son moyen de transport. Cliquer = ne garder que lui. */
-export function PanneauFlux({ date, seul, moment, setSeul }: { date: string; seul: string | null; moment: Moment | null; setSeul: (id: string | null) => void }) {
+const Sources = ({ cles }: { cles: string[] }) => <p className="fr-sources">Source{cles.length > 1 ? 's' : ''} : {cles.map((k, i) => { const s = ANNEE.sources[k]
+  return <span key={k}>{i > 0 && ' · '}{s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.titre}</a> : s.titre}</span> })}</p>
+const actifsDe = (f: Flux, j: number) => f.trajets.filter((x) => force(x, j) > 0.03).sort((a, b) => force(b, j) - force(a, j))
+
+/** Fiche d'un flux, comme celle d'un moment fort : pourquoi, combien, sources. Cliquer sur un trajet = aller le voir. */
+export function CarteFlux({ flux: f, trajet, date, choisir, suite, fermer }: { flux: Flux; trajet: string | null; date: string; choisir: (t: string | null) => void; suite: () => void; fermer: () => void }) {
+  const t = actifsDe(f, jourDe(date))
+  return (
+    <aside className="fiche fiche-recit fiche-moment fiche-flux" aria-live="polite">
+      <button className="fermer" onClick={fermer} aria-label="Fermer">✕</button>
+      <p className="fr-quand">{lisible(date)}</p>
+      <h2 style={{ borderColor: f.c }}>{f.nom}</h2>
+      {f.pourquoi && <p className="flux-pourquoi">{f.pourquoi}</p>}
+      <p className="fs-phrase">{f.texte}</p>
+      <p className="fs-phrase"><b>{nb(f.chiffre)}</b></p>
+      <div className="flux-trajets">{t.map((x) => <button key={x.nom} aria-pressed={trajet === x.nom} onClick={() => choisir(trajet === x.nom ? null : x.nom)}><Vehicule m={x.m} c={f.c} />{x.nom}</button>)}</div>
+      <p className="niveau-vrai prouve">{NIVEAUX.prouve} <small>le texte et les chiffres</small></p>
+      <p className="niveau-vrai estime">{NIVEAUX.estime} <small>les trajets ; véhicules imaginés</small></p>
+      <Sources cles={f.sources} />
+      <nav><button className="suite" onClick={suite}>Continuer</button><button onClick={fermer}>Rester ici</button></nav>
+    </aside>
+  )
+}
+
+/** Ce qui bouge à cette date : une ligne par flux. Le détail est dans la fiche du flux (clic ici ou sur la carte). */
+export function PanneauFlux({ date, seul, moment, ouvrir }: { date: string; seul: string | null; moment: Moment | null; ouvrir: (id: string | null) => void }) {
   const [replie, setReplie] = useState(false)
   const j = jourDe(date)
-  const actifs = ANNEE.flux.map((f) => ({ f, t: f.trajets.filter((x) => force(x, j) > 0.03).sort((a, b) => force(b, j) - force(a, j)) })).filter((x) => x.t.length && (!moment?.flux || moment.flux.includes(x.f.id)))
+  const actifs = ANNEE.flux.map((f) => ({ f, t: actifsDe(f, j) })).filter((x) => x.t.length && (!moment?.flux || moment.flux.includes(x.f.id)))
   if (!actifs.length || moment?.grave) return null
-  const court = actifs.length > 3 ? 1 : 2 // beaucoup de flux à la fois : une ligne chacun
   return (
     <section className="flux-panneau" aria-label="Ce qui bouge">
       <button className="flux-titre" onClick={() => setReplie(!replie)} aria-expanded={!replie}>Ce qui bouge<span>{replie ? '▸' : '▾'}</span></button>
-      {!replie && actifs.map(({ f, t }) => { const choisi = seul === f.id
-        return <button key={f.id} className={`flux-ligne ${seul && !choisi ? 'pale' : ''}`} aria-pressed={choisi} onClick={() => setSeul(choisi ? null : f.id)}>
-          <b style={{ borderColor: f.c }}>{f.nom}</b>
-          {f.pourquoi && <span className="flux-pourquoi">{f.pourquoi}</span>}
-          {(choisi ? t : t.slice(0, court)).map((x) => <span key={x.nom} className="flux-trajet"><Vehicule m={x.m} c={f.c} />{x.nom}</span>)}
-          {!choisi && t.length > court && <small>et {t.length - court} autre{t.length > court + 1 ? 's' : ''}</small>}
-          {choisi && <span className="flux-detail">{f.texte} {nb(f.chiffre)}</span>}
-        </button> })}
-      {!replie && <p>{moment?.flux ? '' : seul ? 'Clique encore pour tout revoir.' : 'Clique sur un flux pour ne voir que lui.'} Trajets estimés, véhicules imaginés.</p>}
+      {!replie && actifs.map(({ f, t }) => <button key={f.id} className={`flux-ligne ${seul && seul !== f.id ? 'pale' : ''}`} aria-pressed={seul === f.id} onClick={() => ouvrir(seul === f.id && !moment ? null : f.id)}>
+        <b style={{ borderColor: f.c }}>{f.nom}</b>
+        <span className="flux-trajet">{[...new Set(t.map((x) => x.m))].map((m) => <Vehicule key={m} m={m} c={f.c} />)}</span>
+      </button>)}
+      {!replie && <p>Clique sur un flux, ici ou sur la carte, pour le comprendre.</p>}
     </section>
   )
 }

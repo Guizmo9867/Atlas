@@ -16,6 +16,8 @@ export interface Moment {
   /** Deuxième vue, plus large, après quelques secondes */
   puis?: { apres: number; cadre: number[] }
   scene?: Acteur[]
+  /** Photo libre de droits (domaine public, CC BY). Jamais de victime reconnaissable. */
+  photo?: { src: string; alt: string; legende: string; credit: string; url: string }
   /** Mots écrits sur la carte */
   mots?: { t: string; point: number[]; c: string }[]
   /** Flux éclairés pendant ce moment (absent = tous) */

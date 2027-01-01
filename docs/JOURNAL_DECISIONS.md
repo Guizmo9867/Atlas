@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 — flux cliquables, étiquettes transparentes, photo d'Auschwitz
+
+Demandes de Guizmo. Conversation « détails visuels ».
+
+- **Chaque flux a sa fiche**, comme un moment fort : pourquoi, combien, trajets, sources. On l'ouvre en cliquant sur le flux (trait ou véhicule, sur la carte) ou dans le panneau « Ce qui bouge ». La lecture s'arrête, la carte va voir le trajet cliqué. Le panneau ne garde que les noms et les véhicules : plus de résumé dedans.
+- **Étiquettes (pays, régions, villes, plaques) presque transparentes de loin**, un peu plus visibles de près, pleines au survol. Variables `--fond-nom` et `--bord-nom` dans `styles.css`.
+- **Photo dans un moment** : champ `photo`. Première : le camp principal d'Auschwitz vu d'avion le 21/12/1944 (NARA 306035, domaine public). Écartées : la vue de Birkenau du 25/08/1944, où l'on voit des prisonniers menés aux chambres à gaz, et les vues annotées par la CIA.
+- **Décidé, pas encore fait** : les flux suivront les vraies routes et voies ferrées dessinées, pays par pays, quand elles seront prêtes (France d'abord). La vue de près (Liège…) est traitée par les vues aériennes, pas ici.
+
 ## 01/01/2027 — plaques « modèle probable », deux drapeaux albanais, fin des « commencé »
 
 - **Plaques (Guizmo)** : on montre à quoi ressemblait une plaque de l'époque, même sans la liste des régions. Exemples ajoutés pour la Bulgarie, la Grèce, la Yougoslavie (Slovénie) et l'Albanie, avec un numéro inventé et la mention « modèle probable ». Cette décision passe devant la règle « un point bloqué n'est pas affiché », pour les plaques seulement.

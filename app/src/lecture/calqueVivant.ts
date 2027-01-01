@@ -13,7 +13,7 @@ interface Bloc { fin: number; r: number[][] }
 interface Front { zone: number[][]; jours: number[][][]; blocs: Bloc[]; poches: { nom: string; c: number[]; du: number; au: number }[] }
 interface Prepare { t: Trajet; f: Flux; r: number[][]; l: number[]; L: number; chemin: Path2D; phase: number }
 
-export interface EtatVivant { date: string; front: boolean; flux: boolean; vehicules: boolean; seul: string[] | null; grave: boolean; moment?: Moment | null }
+export interface EtatVivant { date: string; front: boolean; flux: boolean; vehicules: boolean; seul: string[] | null; /** Trajet choisi dans le flux : les autres pâlissent */ trajet?: string | null; grave: boolean; moment?: Moment | null }
 
 const versPx = (lo: number, la: number) => [((lo + 180) / 360) * W - OX, ((1 - Math.asinh(Math.tan((la * Math.PI) / 180)) / Math.PI) / 2) * W - OY]
 const cheminDe = (anneaux: number[][]) => {
@@ -61,6 +61,18 @@ export class CalqueVivant {
       }).catch(() => { this.charge = false })
       fetch(import.meta.env.BASE_URL + 'lecture/terre_fronts.json').then((r) => r.json()).then((d: number[][]) => { this.terre = cheminDe(d); this.aRefaire = true }).catch(() => {})
     }
+  }
+
+  /** Le flux dessiné sous ce point de l'écran (trait ou véhicule), pour l'ouvrir d'un clic */
+  trouver(x: number, y: number, large = 11): { flux: Flux; trajet: Trajet } | null {
+    const e = this.etat, j = jourDe(e.date); if (!e.flux || e.grave || e.seul?.length === 0) return null
+    const v = this.vue(), X = (x - v.dx) / v.k, Y = (y - v.dy) / v.k
+    let mieux: Prepare | null = null, d = large / v.k
+    for (const p of this.trajets) if (force(p.t, j) > 0.03 && (!e.seul || e.seul.includes(p.f.id))) for (let i = 1; i < p.r.length; i++) {
+      const [ax, ay] = p.r[i - 1], bx = p.r[i][0] - ax, by = p.r[i][1] - ay, u = Math.max(0, Math.min(1, ((X - ax) * bx + (Y - ay) * by) / (bx * bx + by * by || 1)))
+      const q = Math.hypot(X - ax - u * bx, Y - ay - u * by); if (q < d) { d = q; mieux = p }
+    }
+    return mieux && { flux: mieux.f, trajet: mieux.t }
   }
 
   private preparer(f: Flux, t: Trajet): Prepare {
@@ -131,9 +143,9 @@ export class CalqueVivant {
     g.lineCap = 'round'; g.lineJoin = 'round'
     // les flux mis de côté d'abord, très pâles ; les flux éclairés par-dessus
     const eclaire = (id: string) => !e.seul || e.seul.includes(id)
-    actifs.sort((a, b) => Number(eclaire(a.p.f.id)) - Number(eclaire(b.p.f.id)))
+    actifs.sort((a, b) => Number(eclaire(a.p.f.id)) - Number(eclaire(b.p.f.id)) || Number(a.p.t.nom === e.trajet) - Number(b.p.t.nom === e.trajet))
     for (const { p, f } of actifs) {
-      const oui = eclaire(p.f.id), fort = e.grave ? 0.25 : oui ? 1 : 0.13
+      const oui = eclaire(p.f.id) && (!e.trajet || e.trajet === p.t.nom), fort = e.grave ? 0.25 : oui ? 1 : 0.13
       g.setTransform(v.k * v.D, 0, 0, v.k * v.D, v.dx * v.D, v.dy * v.D)
       g.setLineDash(p.t.m === 'bateau' || p.t.m === 'avion' ? [7 / v.k, 6 / v.k] : [])
       g.globalAlpha = fort * 0.6; g.strokeStyle = '#1a202b'; g.lineWidth = (3.4 + 2.5 * f) / v.k; g.stroke(p.chemin)
@@ -162,7 +174,7 @@ export class CalqueVivant {
     g.globalAlpha = 1
     g.setTransform(v.D, 0, 0, v.D, 0, 0)
     // d'où part et où arrive chaque flux, écrit sur la carte
-    if (!e.moment && (e.seul || v.z >= 5)) for (const { p } of actifs) if (eclaire(p.f.id)) for (const k of [0, 1]) {
+    if (!e.moment && (e.seul || v.z >= 5)) for (const { p } of actifs) if (eclaire(p.f.id) && (!e.trajet || e.trajet === p.t.nom)) for (const k of [0, 1]) {
       const [x, y] = this.point(p, k), X = x * v.k + v.dx, Y = y * v.k + v.dy, t = (k ? 'Arrivée : ' : 'Départ : ') + p.t.bouts[k]
       if (!k) { g.beginPath(); g.arc(X, Y, 5, 0, 7); g.fillStyle = p.f.c; g.strokeStyle = '#1a202b'; g.lineWidth = 2; g.fill(); g.stroke() }
       g.font = '600 13px system-ui, sans-serif'; const l = g.measureText(t).width + 12
