@@ -34,7 +34,7 @@ export function ficheDe(s: Selection, date: string): FicheTrouvee | null {
     if (s.kind === 'fiche') { const fiche = lot.fiches[s.id]; if (fiche) return { id: s.id, fiche, lot }; continue }
     for (const [id, fiche] of Object.entries(lot.fiches)) {
       if (s.kind === 'entite' && fiche.entite_id === s.id) return { id, fiche, lot }
-      if (s.kind === 'limite' && fiche.paire && s.ids.length === 2 && fiche.paire.every((p) => s.ids.includes(p))) return { id, fiche, lot }
+      if (s.kind === 'limite' && fiche.paire && s.ids.length === fiche.paire.length && fiche.paire.every((p) => s.ids.includes(p))) return { id, fiche, lot }
     }
   }
   return null

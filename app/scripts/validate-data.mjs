@@ -196,10 +196,10 @@ for (const f of fichiers) if (f.json.format === 'fiches-annee-1') for (const id 
 for (const f of fichiers) {
   if (f.json.format === 'fiches-annee-1') {
     const { fiches, sources, du, au } = f.json
-    const dater = (id, v) => { if (!v?.length) err(f.nom, `fiche ${id} : texte vide`); v?.forEach(([d, t], i) => { if (!RE_JOUR.test(d) || d < du || d > au || !t) err(f.nom, `fiche ${id} : date ou texte invalide (${d})`); if (i && d <= v[i - 1][0]) err(f.nom, `fiche ${id} : dates dans le désordre (${d})`) }) }
+    const dater = (id, v, vide) => { if (!v?.length) err(f.nom, `fiche ${id} : texte vide`); v?.forEach(([d, t], i) => { if (!RE_JOUR.test(d) || d < du || d > au || (!t && !(i && vide))) err(f.nom, `fiche ${id} : date ou texte invalide (${d})`); if (i && d <= v[i - 1][0]) err(f.nom, `fiche ${id} : dates dans le désordre (${d})`) }) }
     for (const [id, x] of Object.entries(fiches)) {
       for (const e of [x.entite_id, ...(x.paire ?? [])]) if (e && !entites.has(e)) err(f.nom, `fiche ${id} : entité « ${e} » introuvable`)
-      dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v)
+      dater(id, x.phrase); for (const [, v] of x.infos) dater(id, v, true) // une info peut redevenir inconnue : texte vide, la ligne disparaît
       for (const k of [...x.voir, ...(x.themes ?? []), ...Object.values(x.liens ?? {}).flat()]) if (!toutesFiches.has(`${du} ${k}`)) err(f.nom, `fiche ${id} : lien vers « ${k} » introuvable`)
       for (const s of [...x.sources, ...(x.recit ?? []).flatMap((r) => r.sources)]) if (!sources[s]?.url) err(f.nom, `fiche ${id} : source « ${s} » absente`)
       if (!x.sources.length && !x.inconnu.length) err(f.nom, `fiche ${id} : ni source, ni « ce qu'on ne sait pas »`)

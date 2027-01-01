@@ -43,6 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
+- **01/01/2027 (après-midi) — plus de lieu vide en 1945** : 1 965 fiches courtes pour les villes, régions et zones qui n'en avaient pas (`outils/fiches/lieux_1945.mjs`, à relancer après chaque changement de pays), plaques des républiques d'URSS, frontières avec les pays hors de l'Atlas. Avant 1946 : garder les fiches d'une année à l'autre (elles disparaissent au 1er janvier 1946).
 - **01/01/2027 — 1945 complet côté fiches** : les sept derniers pays (Norvège, Suède, Finlande, Turquie, Mongolie, Vatican, Saint-Marin) sont intégrés. Plaques par région en plus pour la Norvège et la Suède.
 - **01/01/2027 — détails visuels, deuxième série** : fiche avec sources pour chaque flux (clic sur la carte ou dans le panneau), étiquettes transparentes de loin, photo d'archive pour Auschwitz. À faire quand les routes de France seront dessinées : faire passer les flux dessus (`w` des trajets dans `outils/lecture/lecture_1945.mjs`).
 

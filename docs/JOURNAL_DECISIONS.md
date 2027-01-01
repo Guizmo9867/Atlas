@@ -2,6 +2,17 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (après-midi) — plus de lieu vide en 1945, plaques des républiques, frontières avec les pays hors de l'Atlas
+
+Décisions de Guizmo : les fiches servent à donner les données, pas à dire « à compléter » ; on ne dessine pas la Chine ni le Moyen-Orient, mais on montre la frontière.
+
+- **Lieux sans fiche** : `outils/fiches/lieux_1945.mjs` écrit une fiche courte pour les 1 965 lieux qui n'en avaient pas (villes, régions, zones, fronts). La base vient de l'Atlas (pays, rôle, nom de 1945) ; les faits datés sont dans `lieux_1945_faits.mjs`. **À relancer après chaque changement des fiches d'un pays** : `node outils/fiches/lieux_1945.mjs <dossier des lots>`. Une fiche écrite à la main passe toujours devant.
+- **Plaques des républiques d'URSS** : 15 sur 16, « modèle probable » (liste de collectionneurs). Moldavie : rien trouvé.
+- **Frontière avec un pays hors de l'Atlas** : une fiche peut avoir une `paire` d'un seul territoire (`fiches.ts`, une ligne). Faites : Mongolie – Chine, Turquie – Syrie/Irak/Iran, URSS – Iran/Afghanistan/Chine/Corée.
+- **« On ne sait pas » et « à confirmer »** : la ligne disparaît tant que la donnée manque ; le manque va dans « Ce qu'on ne sait pas encore » (`nettoyer` dans `commun.mjs`). Le validateur accepte une info qui redevient inconnue (texte vide).
+- **Bilan d'Ether (1945)** : dates corrigées (douane de Čop, prix grec, véhicules mongols, Narvik, Suisse – Liechtenstein, Transylvanie du Nord), cardinaux ajoutés aux plaques rouges du Vatican.
+- **À faire avant 1946** : le 1er janvier 1946, toutes les fiches disparaissent (le moteur ne lit que l'année demandée). Il faut garder le dernier état connu.
+
 ## 01/01/2027 — sept derniers pays de 1945 : toutes les fiches pays de 1945 sont faites
 
 - Intégrés d'après les livraisons d'Ether : Norvège (32 fiches), Suède (28), Finlande (29), Turquie (27), Mongolie (22), Vatican (13), Saint-Marin (15).

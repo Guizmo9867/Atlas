@@ -325,7 +325,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
           // un seul territoire : c'est une côte (on passe), sinon une limite dont le voisin n'est pas encore dessiné
           const p = map.project(map.unproject(point))
           const cote = map.queryRenderedFeatures([[p.x - 5, p.y - 5], [p.x + 5, p.y + 5]], { layers: ['cote-trait'] }).length > 0
-          if (!cote) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Limite de ${noms.get(voisins[0])} (voisin pas encore dessiné)` }
+          if (!cote) return { selection: { kind: 'limite', ids: voisins } as Selection, titre: `Frontière : ${noms.get(voisins[0])} / pays hors de l’Atlas` }
           continue
         }
         // limite entre deux régions, ou entre deux départements ; un seul côté dessiné (côte, voisin sans contour) : on passe à la suite

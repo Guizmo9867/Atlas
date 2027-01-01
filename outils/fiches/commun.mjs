@@ -8,7 +8,20 @@ export const dater = (v) => (typeof v === 'string' ? [[`${AN}-01-01`, v]] : v.ma
 export const infos = (o) => Object.entries(o).map(([k, v]) => [k, dater(v)])
 export const fiche = (type, nom, phrase, i, reste) => ({ type, nom, ...(reste.entite_id ? { entite_id: reste.entite_id } : {}), phrase: dater(phrase), infos: infos(i), ...reste, voir: reste.voir ?? [], inconnu: reste.inconnu ?? [], sources: reste.sources ?? [] })
 export const etape = (jour, quand, titre, texte, cadre, lieux, sources, ligne) => ({ date: `${AN}-${jour}`, quand, titre, texte, ...(cadre ? { cadre } : {}), ...(ligne ? { ligne } : {}), lieux, sources })
+/** Pas de « on ne sait pas » ni de « à confirmer » à l'écran (Guizmo, 31/12/2026 et 01/01/2027) : la ligne disparaît tant que la donnée manque, et le manque va dans « Ce qu'on ne sait pas encore ». */
+export const nettoyer = (f) => {
+  const vide = (t) => /^On ne sait pas/.test(t), infos = []
+  for (const [k, v] of f.infos) {
+    const l = v.map(([d, t]) => [d, vide(t) ? '' : t]); while (l.length && !l[0][1]) l.shift()
+    if (l.length) infos.push([k, l]); else { const q = `${k} : pas trouvé pour 1945.`; if (!f.inconnu.includes(q)) f.inconnu.push(q) }
+  }
+  f.infos = infos
+  const note = (x) => { if (x?.note) x.note = x.note.replace(/, selon une liste à confirmer/, ', modèle probable').replace(/(Couleurs?|Modèle|Forme)( et \S+)? à confirmer/g, 'Modèle probable') }
+  note(f.plaque); if (f.comparer?.type === 'plaques') f.comparer.lignes.forEach(note)
+  return f
+}
 export function ecrire(chemin, pays, sources, fiches) {
+  Object.values(fiches).forEach(nettoyer)
   const utiles = new Set(Object.values(fiches).flatMap((f) => [...f.sources, ...(f.recit ?? []).flatMap((r) => r.sources)]))
   const s = JSON.stringify, lignes = (o) => Object.entries(o).map(([k, v]) => `  ${s(k)}: ${s(v)}`).join(',\n')
   const src = Object.fromEntries(Object.entries(sources).filter(([k]) => utiles.has(k)))
