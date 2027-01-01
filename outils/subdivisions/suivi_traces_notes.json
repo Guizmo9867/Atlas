@@ -2,8 +2,8 @@
  "note": "Suivi des États dont les subdivisions de 1945 n'ont pas (ou pas toutes) de tracé sur la carte. Demande de Guizmo du 24/10/2026 : garder la liste à jour à chaque lot 2.x (la boucle complète « pourquoi » et « pistes » ; le reste est calculé par outils/subdivisions/suivi_traces.py). Règle de Guizmo du 25/10/2026 : pas de donnée de 1945, pas de tracé ; pas d'adaptation d'une carte d'une autre date.",
  "lots": {
   "2.FR": {
-   "pourquoi": "2 régions (Bordeaux, Toulouse) à la composition incomplète (R2FR-03) : sort de la Gironde et des Landes non prouvé.",
-   "pistes": "compléter les compositions régionales, puis unir les départements déjà tracés"
+   "pourquoi": "toutes les régions sont dessinées ; Bordeaux et Toulouse le sont en **estimé** depuis le 01/01/2027 (accord de Guizmo) : Gironde et Landes mises entières à Bordeaux.",
+   "pistes": "trouver une liste de compétence civile des deux commissaires pour l’hiver 1944-1945"
   },
   "2.BE": {
    "pourquoi": "les 9 provinces sont dessinées depuis le 01/01/2027 (OpenHistoricalMap d’après Statbel, `outils/geo/ohm_pays_1945.py`). Restent les 41 arrondissements.",
@@ -80,6 +80,22 @@
   "2.IS": {
    "pourquoi": "23 comtés sans tracé : la seule couche ouverte (« Gömlu sýslurnar », LMÍ) est fondée sur une carte de 1990, englobe des villes indépendantes et n'établit pas les limites de 1945 (R2IS-01) ; 7 villes sans tracé fiable (périodes incompatibles, Surtsey, Ísafjörður absent : R2IS-02, R2IS-06).",
    "pistes": "la carte des comtés de 1990 n'est pas retenue (règle du 25/10) ; chercher un tracé de l'état de 1945 ; la frise des communes (NÁTT, CC BY 4.0) seulement si elle donne les limites de 1945"
+  },
+  "2.PL": {
+   "pourquoi": "voïvodies de 1945 à 1949 dessinées le 01/01/2027 (`outils/geo/pl_wojewodztwa_1945.py`).",
+   "pistes": "villes de Varsovie et de Łódź comprises dans leur voïvodie ; Łomża à préciser"
+  },
+  "2.CS": {
+   "pourquoi": "Bohême, Moravie-Silésie et Slovaquie dessinées le 01/01/2027 (`outils/geo/cs_pays_1945.py`).",
+   "pistes": "les 19 régions (kraje) du 01/01/1949 restent à dessiner"
+  },
+  "2.HU": {
+   "pourquoi": "25 comitats dessinés le 01/01/2027 (`outils/geo/hu_megyek_1945.py`).",
+   "pistes": "autres petits transferts du décret du 8 juillet 1945"
+  },
+  "2.GR": {
+   "pourquoi": "nomes de 1945 à 1949 dessinés le 01/01/2027 (`outils/geo/gr_nomes_1945.py`).",
+   "pistes": "date de création du nome de Leucade (1946 ou 1955) ; Spetses, passée à l’Attique en 1948"
   }
  }
 }

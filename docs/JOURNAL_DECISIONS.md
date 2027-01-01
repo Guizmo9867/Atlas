@@ -2,6 +2,16 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir) — contours, bloc 2 : France, Pologne, Tchécoslovaquie, Hongrie, Grèce
+
+- **Réponses de Guizmo au STOP du bloc 1** : Bordeaux et Toulouse en contour **estimé**, signalé comme tel ; Danemark, on garde les 20 km estimés ; Dublin et Limerick sans contour ; Royaume-Uni, chercher d'abord une source libre, **pas de CC BY-SA** ; feu vert pour le bloc 2.
+- **Pologne** : voïvodies à chaque date de loi, de janvier 1945 à 1949 (10 au 1er janvier 1945, 14 en juin 1946). Contrôlées avec les surfaces de 1946 : presque toutes à moins de 3 %.
+- **Tchécoslovaquie** : Bohême, Moravie-Silésie, Slovaquie. Les 19 régions de 1949 restent à dessiner.
+- **Hongrie** : 25 comitats dans les frontières de 1938 ; Balatonfüred passe à Veszprém en juillet 1945.
+- **Grèce** : 45 nomes et le mont Athos en 1945 ; Imathie (1946), Piérie, Argolide et Corinthie (1949), Dodécanèse (1947).
+- **Sources refusées** : base REGIS (usage non commercial, annexe p. 85-87), geo-spatial.org (CC BY-SA), Albanie de HDX (tirée de GADM), Monténégro de HDX (OpenStreetMap).
+- Outil commun nouveau : `outils/geo/pays_neuf.py` (morceaux dessinés une fois, assemblés à chaque date).
+
 ## 01/01/2027 (18 h 30) — France 1946, première vraie feuille de la pile
 
 - **En ligne** : 126 fiches (`data/fiches/france_1946.json`, écrites par `outils/fiches/france_1946.mjs`). Mêmes identifiants qu'en 1945 ; nouveaux faits préfixés `e46-`. Modèle à suivre pour les autres pays.

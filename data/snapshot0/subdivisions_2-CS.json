@@ -1,0 +1,248 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-CS",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Bohême, Moravie-Silésie et Slovaquie. La Ruthénie subcarpatique est un territoire à part dans l’Atlas.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-cs-boheme",
+   "type_entite": "subdivision",
+   "nom": "Bohême",
+   "nom_court": "Bohême",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Bohême",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (země)",
+      "note": "Découpage de droit de la Tchécoslovaquie. Au 1er janvier 1945, l’Allemagne occupe le pays et le découpe autrement (Protectorat de Bohême-Moravie et région des Sudètes). Les pays tchèques sont officiellement remis en place en novembre 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-decret-121-1945",
+       "locator": "découpage de 1938 repris, sièges à Prague et à Brno",
+       "usage": "nom et existence"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-boheme-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Bohême",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (země)",
+      "note": "Supprimé le 1er janvier 1949, quand 19 régions (kraje) remplacent les anciens pays. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-loi-280-1948",
+       "usage": "remplacement par 19 régions le 01/01/1949"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-boheme-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-cs-moravie-silesie",
+   "type_entite": "subdivision",
+   "nom": "Moravie-Silésie",
+   "nom_court": "Moravie-Silésie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Moravie-Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (země)",
+      "note": "Découpage de droit de la Tchécoslovaquie. Au 1er janvier 1945, l’Allemagne occupe le pays et le découpe autrement (Protectorat de Bohême-Moravie et région des Sudètes). Les pays tchèques sont officiellement remis en place en novembre 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-decret-121-1945",
+       "locator": "découpage de 1938 repris, sièges à Prague et à Brno",
+       "usage": "nom et existence"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-moravie-silesie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Moravie-Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (země)",
+      "note": "Supprimé le 1er janvier 1949, quand 19 régions (kraje) remplacent les anciens pays. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-loi-280-1948",
+       "usage": "remplacement par 19 régions le 01/01/1949"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-moravie-silesie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-cs-slovaquie",
+   "type_entite": "subdivision",
+   "nom": "Slovaquie",
+   "nom_court": "Slovaquie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Slovaquie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (krajina)",
+      "note": "Slovaquie dans ses limites d’avant 1938. Au 1er janvier 1945, un État slovaque allié de l’Allemagne existe encore, et la Hongrie occupe le sud ; ces zones ont leur propre fiche."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-decret-121-1945",
+       "locator": "découpage de 1938 repris, sièges à Prague et à Brno",
+       "usage": "nom et existence"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-slovaquie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Slovaquie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-cs-tchecoslovaquie",
+      "souverainete_id": "tchecoslovaquie",
+      "statut_administratif": "pays (krajina)",
+      "note": "Supprimé le 1er janvier 1949, quand 19 régions (kraje) remplacent les anciens pays. Leur contour n’est pas encore dessiné : l’ancien reste affiché."
+     },
+     "sources": [
+      {
+       "source_id": "src-cs-loi-280-1948",
+       "usage": "remplacement par 19 régions le 01/01/1949"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "relations 2856852 (Země Česká) et 2857449 (Země Moravskoslezská)",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-cs-slovaquie-1945-01-01"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

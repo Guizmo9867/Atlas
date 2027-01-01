@@ -1,0 +1,1351 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-HU",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Les 25 comitats de Hongrie, 1945-1949. Budapest et les villes à droit municipal sont comprises dans leur comitat.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-hu-baranya",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Baranya",
+   "nom_court": "Comitat de Baranya",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Baranya",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-baranya-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-bekes",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Békés",
+   "nom_court": "Comitat de Békés",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Békés",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-bekes-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-csanad",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Csanád",
+   "nom_court": "Comitat de Csanád",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Csanád",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-csanad-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-csongrad",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Csongrád",
+   "nom_court": "Comitat de Csongrád",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Csongrád",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-csongrad-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-fejer",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Fejér",
+   "nom_court": "Comitat de Fejér",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Fejér",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-fejer-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-gyor-moson",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Győr-Moson",
+   "nom_court": "Comitat de Győr-Moson",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Győr-Moson",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-gyor-moson-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Győr-Moson",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-gyor-moson-1947-09-15"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-hajdu",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Hajdú",
+   "nom_court": "Comitat de Hajdú",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Hajdú",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-hajdu-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-heves",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Heves",
+   "nom_court": "Comitat de Heves",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Heves",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-heves-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-jasz-nagykun-szolnok",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Jász-Nagykun-Szolnok",
+   "nom_court": "Comitat de Jász-Nagykun-Szolnok",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Jász-Nagykun-Szolnok",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-jasz-nagykun-szolnok-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-komarom-esztergom",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Komárom-Esztergom",
+   "nom_court": "Comitat de Komárom-Esztergom",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Komárom-Esztergom",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient. Il réunit ce qui reste de Komárom et d’Esztergom ; ce nom est fixé par le décret du 8 juillet 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-komarom-esztergom-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-pest-pilis-solt-kiskun",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Pest-Pilis-Solt-Kiskun",
+   "nom_court": "Comitat de Pest-Pilis-Solt-Kiskun",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Pest-Pilis-Solt-Kiskun",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient. Budapest, ville à part en droit, est comprise dans le dessin."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-pest-pilis-solt-kiskun-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-tolna",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Tolna",
+   "nom_court": "Comitat de Tolna",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Tolna",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-tolna-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-veszprem",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Veszprém",
+   "nom_court": "Comitat de Veszprém",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-07-08",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Veszprém",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-veszprem-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-07-08",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Veszprém",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Le décret du 8 juillet 1945 rattache le canton de Balatonfüred, venu de Zala. Date de prise en charge réelle non connue."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-veszprem-1945-07-08"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-abauj",
+   "type_entite": "subdivision",
+   "nom": "Comitat d’Abaúj",
+   "nom_court": "Comitat d’Abaúj",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat d’Abaúj",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-abauj-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-bacs-bodrog",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Bács-Bodrog",
+   "nom_court": "Comitat de Bács-Bodrog",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Bács-Bodrog",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-bacs-bodrog-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-bihar",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Bihar",
+   "nom_court": "Comitat de Bihar",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Bihar",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-bihar-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-borsod-gomor",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Borsod-Gömör",
+   "nom_court": "Comitat de Borsod-Gömör",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Borsod-Gömör",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient. Il réunit Borsod et ce qui reste de Gömör et Kishont ; ce nom est fixé par le décret du 8 juillet 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-borsod-gomor-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-nograd-hont",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Nógrád-Hont",
+   "nom_court": "Comitat de Nógrád-Hont",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Nógrád-Hont",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient. Il réunit ce qui reste de Nógrád et de Hont ; ce nom est fixé par le décret du 8 juillet 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-nograd-hont-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-somogy",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Somogy",
+   "nom_court": "Comitat de Somogy",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Somogy",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-somogy-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-sopron",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Sopron",
+   "nom_court": "Comitat de Sopron",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Sopron",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-sopron-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-szabolcs",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Szabolcs",
+   "nom_court": "Comitat de Szabolcs",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Szabolcs",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-szabolcs-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-szatmar-bereg",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Szatmár-Bereg",
+   "nom_court": "Comitat de Szatmár-Bereg",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Szatmár-Bereg",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient. Il réunit ce qui reste de Szatmár, Ugocsa et Bereg ; ce nom est fixé par le décret du 8 juillet 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-szatmar-bereg-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-vas",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Vas",
+   "nom_court": "Comitat de Vas",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Vas",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-vas-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-zala",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Zala",
+   "nom_court": "Comitat de Zala",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-07-08",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Zala",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-zala-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-07-08",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Zala",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Le décret du 8 juillet 1945 donne à Veszprém le canton de Balatonfüred. Date de prise en charge réelle non connue."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-me-4330-1945",
+       "usage": "noms et rattachements de juillet 1945"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-zala-1945-07-08"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-hu-zemplen",
+   "type_entite": "subdivision",
+   "nom": "Comitat de Zemplén",
+   "nom_court": "Comitat de Zemplén",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Comitat de Zemplén",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-hu-hongrie",
+      "souverainete_id": "hongrie",
+      "statut_administratif": "comitat (vármegye)",
+      "note": "Comitat dans les frontières de 1938, rétablies par l’armistice du 20 janvier 1945. Au 1er janvier, la Hongrie applique encore le découpage agrandi de 1941 dans ce qu’elle tient."
+     },
+     "sources": [
+      {
+       "source_id": "src-hu-tet-hajdu-terfelosztas",
+       "locator": "25 comitats en 1945",
+       "usage": "nombre et noms des comitats"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "comitats de 1867-1946",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-lechner-hu-jarasok",
+       "locator": "canton actuel de Balatonfüred",
+       "usage": "tracé du canton rattaché en 1945"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-hu-zemplen-1945-01-01"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

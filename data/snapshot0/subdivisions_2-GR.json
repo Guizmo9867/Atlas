@@ -1,0 +1,2286 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-GR",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Nomes de Grèce, 1945-1949. La Grèce a aussi des gouvernements généraux (Macédoine, Thrace, Épire, Crète…), un second découpage non dessiné.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-gr-attique",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Attique",
+   "nom_court": "Nome d’Attique",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Attique",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Comprend Athènes, Le Pirée et les îles de Salamine, Égine, Poros, Hydra et Cythère."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-gr-toponymes-attique",
+       "locator": "îles rattachées à l’Attique, loi 3787 de 1929",
+       "usage": "rattachement de Cythère, Poros et Hydra"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-attique-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-beotie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Béotie",
+   "nom_court": "Nome de Béotie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Béotie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-beotie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-eubee",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Eubée",
+   "nom_court": "Nome d’Eubée",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Eubée",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-eubee-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-phthiotide",
+   "type_entite": "subdivision",
+   "nom": "Nome de Phthiotide",
+   "nom_court": "Nome de Phthiotide",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Phthiotide",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-phthiotide-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-phocide",
+   "type_entite": "subdivision",
+   "nom": "Nome de Phocide",
+   "nom_court": "Nome de Phocide",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Phocide",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-phocide-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-eurytanie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Eurytanie",
+   "nom_court": "Nome d’Eurytanie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Eurytanie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-eurytanie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-etolie-acarnanie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Étolie-Acarnanie",
+   "nom_court": "Nome d’Étolie-Acarnanie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Étolie-Acarnanie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-etolie-acarnanie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-larissa",
+   "type_entite": "subdivision",
+   "nom": "Nome de Larissa",
+   "nom_court": "Nome de Larissa",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Larissa",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Comprend encore Deskati."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-larissa-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-magnesie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Magnésie",
+   "nom_court": "Nome de Magnésie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Magnésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-magnesie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-trikala",
+   "type_entite": "subdivision",
+   "nom": "Nome de Trikala",
+   "nom_court": "Nome de Trikala",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Trikala",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-trikala-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-karditsa",
+   "type_entite": "subdivision",
+   "nom": "Nome de Karditsa",
+   "nom_court": "Nome de Karditsa",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Karditsa",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-karditsa-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-arta",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Arta",
+   "nom_court": "Nome d’Arta",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Arta",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-arta-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-thesprotie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Thesprotie",
+   "nom_court": "Nome de Thesprotie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Thesprotie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-thesprotie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-ioannina",
+   "type_entite": "subdivision",
+   "nom": "Nome de Ioannina",
+   "nom_court": "Nome de Ioannina",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Ioannina",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-ioannina-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-corfou",
+   "type_entite": "subdivision",
+   "nom": "Nome de Corfou",
+   "nom_court": "Nome de Corfou",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Corfou",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-corfou-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-cephalonie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Céphalonie",
+   "nom_court": "Nome de Céphalonie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Céphalonie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-cephalonie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-zante",
+   "type_entite": "subdivision",
+   "nom": "Nome de Zante",
+   "nom_court": "Nome de Zante",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Zante",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-zante-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-achaie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Achaïe",
+   "nom_court": "Nome d’Achaïe",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Achaïe",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-achaie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-elide",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Élide",
+   "nom_court": "Nome d’Élide",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Élide",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-elide-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-messenie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Messénie",
+   "nom_court": "Nome de Messénie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Messénie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-messenie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-laconie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Laconie",
+   "nom_court": "Nome de Laconie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Laconie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-laconie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-arcadie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Arcadie",
+   "nom_court": "Nome d’Arcadie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Arcadie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-arcadie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-kilkis",
+   "type_entite": "subdivision",
+   "nom": "Nome de Kilkis",
+   "nom_court": "Nome de Kilkis",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Kilkis",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-kilkis-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-pella",
+   "type_entite": "subdivision",
+   "nom": "Nome de Pella",
+   "nom_court": "Nome de Pella",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Pella",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-pella-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-chalcidique",
+   "type_entite": "subdivision",
+   "nom": "Nome de Chalcidique",
+   "nom_court": "Nome de Chalcidique",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Chalcidique",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-chalcidique-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-florina",
+   "type_entite": "subdivision",
+   "nom": "Nome de Florina",
+   "nom_court": "Nome de Florina",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Florina",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-florina-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-kastoria",
+   "type_entite": "subdivision",
+   "nom": "Nome de Kastoria",
+   "nom_court": "Nome de Kastoria",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Kastoria",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-kastoria-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-serres",
+   "type_entite": "subdivision",
+   "nom": "Nome de Serrès",
+   "nom_court": "Nome de Serrès",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Serrès",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-serres-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-drama",
+   "type_entite": "subdivision",
+   "nom": "Nome de Drama",
+   "nom_court": "Nome de Drama",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Drama",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-drama-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-kavala",
+   "type_entite": "subdivision",
+   "nom": "Nome de Kavala",
+   "nom_court": "Nome de Kavala",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Kavala",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-kavala-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-xanthi",
+   "type_entite": "subdivision",
+   "nom": "Nome de Xanthi",
+   "nom_court": "Nome de Xanthi",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Xanthi",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-xanthi-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-rhodope",
+   "type_entite": "subdivision",
+   "nom": "Nome du Rhodope",
+   "nom_court": "Nome du Rhodope",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome du Rhodope",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-rhodope-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-evros",
+   "type_entite": "subdivision",
+   "nom": "Nome de l’Évros",
+   "nom_court": "Nome de l’Évros",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de l’Évros",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-evros-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-la-canee",
+   "type_entite": "subdivision",
+   "nom": "Nome de La Canée",
+   "nom_court": "Nome de La Canée",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de La Canée",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Une garnison allemande tient encore La Canée jusqu’en mai 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-la-canee-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-rethymnon",
+   "type_entite": "subdivision",
+   "nom": "Nome de Réthymnon",
+   "nom_court": "Nome de Réthymnon",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Réthymnon",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-rethymnon-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-heraklion",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Héraklion",
+   "nom_court": "Nome d’Héraklion",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Héraklion",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-heraklion-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-lassithi",
+   "type_entite": "subdivision",
+   "nom": "Nome de Lassithi",
+   "nom_court": "Nome de Lassithi",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Lassithi",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-lassithi-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-lesbos",
+   "type_entite": "subdivision",
+   "nom": "Nome de Lesbos",
+   "nom_court": "Nome de Lesbos",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Lesbos",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-lesbos-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-chios",
+   "type_entite": "subdivision",
+   "nom": "Nome de Chios",
+   "nom_court": "Nome de Chios",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Chios",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-chios-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-samos",
+   "type_entite": "subdivision",
+   "nom": "Nome de Samos",
+   "nom_court": "Nome de Samos",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Samos",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-samos-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-cyclades",
+   "type_entite": "subdivision",
+   "nom": "Nome des Cyclades",
+   "nom_court": "Nome des Cyclades",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome des Cyclades",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Milos est encore tenue par une garnison allemande jusqu’en mai 1945."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-cyclades-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-kozani",
+   "type_entite": "subdivision",
+   "nom": "Nome de Kozani",
+   "nom_court": "Nome de Kozani",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Kozani",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Comprend encore Grevena."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-kozani-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-preveza",
+   "type_entite": "subdivision",
+   "nom": "Nome de Préveza",
+   "nom_court": "Nome de Préveza",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Préveza",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile. Comprend l’île de Leucade. Les sources ne sont pas d’accord sur la date où elle devient un nome à part (1946 ou 1955) : elle est laissée ici."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-preveza-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-argolide-corinthie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Argolide et Corinthie",
+   "nom_court": "Nome d’Argolide et Corinthie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Argolide et Corinthie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-argolide-corinthie-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-argolide",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Argolide",
+   "nom_court": "Nome d’Argolide",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Argolide",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Né du partage de l’Argolide-Corinthie (loi 960 du 29 avril 1949). L’île de Spetses, passée à l’Attique en 1948, est encore dessinée ici."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-argolide-1949-04-29"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-corinthie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Corinthie",
+   "nom_court": "Nome de Corinthie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Corinthie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Né du partage de l’Argolide-Corinthie (loi 960 du 29 avril 1949)."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-corinthie-1949-04-29"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-thessalonique",
+   "type_entite": "subdivision",
+   "nom": "Nome de Thessalonique",
+   "nom_court": "Nome de Thessalonique",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-02-06",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Thessalonique",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome en place au 1er janvier 1945, dans un pays en guerre civile."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-thessalonique-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-02-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Thessalonique",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Véria et Naoussa forment le nouveau nome d’Imathie (loi 903 de 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-thessalonique-1946-02-06"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Thessalonique",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Katerini et sa région forment le nouveau nome de Piérie (loi 960 de 1949)."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-thessalonique-1949-04-29"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-imathie",
+   "type_entite": "subdivision",
+   "nom": "Nome d’Imathie",
+   "nom_court": "Nome d’Imathie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1946-02-06",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome d’Imathie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome créé avec des cantons de Thessalonique (loi 903 de 1946)."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-imathie-1946-02-06"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-pierie",
+   "type_entite": "subdivision",
+   "nom": "Nome de Piérie",
+   "nom_court": "Nome de Piérie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1949-04-29",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Nome de Piérie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "nome (département)",
+      "note": "Nome créé avec un canton de Thessalonique (loi 960 du 29 avril 1949)."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-pierie-1949-04-29"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-mont-athos",
+   "type_entite": "subdivision",
+   "nom": "Mont Athos",
+   "nom_court": "Mont Athos",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Mont Athos",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "territoire monastique autonome",
+      "note": "Communauté de monastères autonome, sous souveraineté grecque."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-mont-athos-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-gr-dodecanese",
+   "type_entite": "subdivision",
+   "nom": "Dodécanèse",
+   "nom_court": "Dodécanèse",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1947-09-15",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Dodécanèse",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-gr-grece",
+      "souverainete_id": "grece",
+      "statut_administratif": "administration générale",
+      "note": "Îles cédées par l’Italie à la Grèce par le traité de paix de 1947. Elles deviennent un nome plus tard."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-el-nomoi",
+       "locator": "liste historique 1930-1949",
+       "usage": "liste des nomes et dates"
+      },
+      {
+       "source_id": "src-hdx-cod-ab-grc",
+       "locator": "grc_admin3",
+       "usage": "tracé des communes"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-gr-dodecanese-1947-09-15"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}

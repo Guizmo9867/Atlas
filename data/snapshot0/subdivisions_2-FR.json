@@ -15,13 +15,7 @@
    "tracés : reconstitution TRF-GIS millésime 1940 (CC BY 4.0, Victor Gay), statut provisoire ; R2FR-01",
    "chef_lieu_propose = référence 1940, jamais publiée comme chef-lieu 1945 validé (R2FR-05)"
   ],
-  "sans_trace": [
-   "subdivision-fr-commissariat-angers",
-   "subdivision-fr-commissariat-bordeaux",
-   "subdivision-fr-commissariat-orleans",
-   "subdivision-fr-commissariat-poitiers",
-   "subdivision-fr-commissariat-toulouse"
-  ],
+  "sans_trace": [],
   "decision_guizmo": "15/10/2026 : tracés reconstitués affichés, réserve alpine, 18 régions dont 13 tracées, affichage par échelons et zoom fixe"
  },
  "entites": [
@@ -6532,7 +6526,7 @@
        "40"
       ],
       "nature_preuve": "reconstruction_depuis_reponse_ministerielle_retrospective",
-      "note": "27/06 et 29/11/1944 ; Gironde et Landes fractionnés en 1941, réunion complète non démontrée. Le siège désigne la circonscription ; les adresses successives des services ne sont pas documentées.",
+      "note": "27/06 et 29/11/1944 ; Gironde et Landes fractionnés en 1941, réunion complète non démontrée. Le siège désigne la circonscription ; les adresses successives des services ne sont pas documentées. Contour estimé par l’Atlas : Basses-Pyrénées et Lot-et-Garonne sont prouvés ; la Gironde et les Landes sont mises entières à Bordeaux, sans preuve pour leur ancienne partie non occupée.",
       "reserves": [
        "R2FR-01",
        "R2FR-06",
@@ -6556,8 +6550,13 @@
        "source_id": "src-cairn-commissaires-republique-suppression-1946",
        "locator": "loi du 26 mars 1946, article 1er ; crédits limités au 31 mars 1946",
        "usage": "fin du commissariat régional"
+      },
+      {
+       "source_id": "src-trfgis-departements-1940",
+       "usage": "tracé des départements"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fr-commissariat-bordeaux-1945-01-01"
     }
    ],
    "relations": []
@@ -7578,7 +7577,7 @@
        "40"
       ],
       "nature_preuve": "reconstruction_depuis_reponse_ministerielle_retrospective",
-      "note": "19/04 et 24/09/1941 ; Basses-Pyrénées puis Lot-et-Garonne vers Bordeaux en 1944 ; reliquats des fractions de 1941 non résolus. Le siège désigne la circonscription ; les adresses successives des services ne sont pas documentées.",
+      "note": "19/04 et 24/09/1941 ; Basses-Pyrénées puis Lot-et-Garonne vers Bordeaux en 1944 ; reliquats des fractions de 1941 non résolus. Le siège désigne la circonscription ; les adresses successives des services ne sont pas documentées. Contour estimé par l’Atlas : les sept départements prouvés ; une partie de la Gironde et des Landes a pu dépendre encore de Toulouse, sans preuve.",
       "reserves": [
        "R2FR-01",
        "R2FR-06",
@@ -7602,8 +7601,13 @@
        "source_id": "src-cairn-commissaires-republique-suppression-1946",
        "locator": "loi du 26 mars 1946, article 1er ; crédits limités au 31 mars 1946",
        "usage": "fin du commissariat régional"
+      },
+      {
+       "source_id": "src-trfgis-departements-1940",
+       "usage": "tracé des départements"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fr-commissariat-toulouse-1945-01-01"
     }
    ],
    "relations": []

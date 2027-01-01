@@ -1,0 +1,1693 @@
+{
+ "metadata_lot": {
+  "nom": "snapshot0_subdivisions_2-PL",
+  "date_reference": "1945-01-01",
+  "heure_reference": "00:00",
+  "version": "1.0",
+  "statut": "fait_par_claude",
+  "date_integration": "2027-01-01",
+  "gabarit_source": "gabarits/gabarit_entite_temporelle_atlas.json",
+  "note": "Voïvodies de Pologne, 1945-1949. Les villes de Varsovie et de Łódź, à part en droit, sont comprises dans la voïvodie qui les entoure.",
+  "regles": [
+   "échelon 1 = premier niveau sous l'État ; le terme local reste dans statut_administratif",
+   "une subdivision porte la souveraineté de droit ; le contrôle réel vient des territoires et des lignes de front",
+   "contours reconstitués par l’Atlas"
+  ],
+  "sans_trace": []
+ },
+ "entites": [
+  {
+   "entite_id": "subdivision-pl-varsovie",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Varsovie",
+   "nom_court": "Voïvodie de Varsovie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Varsovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne. La ville de Varsovie, à part en droit, est comprise dans le dessin."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-varsovie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Varsovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Łomża passe à Białystok."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-varsovie-1945-08-18"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Varsovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Siedlce arrive de Lublin."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-varsovie-1949-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-lodz",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Łódź",
+   "nom_court": "Voïvodie de Łódź",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Łódź",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne. La ville de Łódź, à part depuis septembre 1944, est comprise dans le dessin."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lodz-1945-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-poznan",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Poznań",
+   "nom_court": "Voïvodie de Poznań",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Poznań",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-poznan-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Poznań",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-poznan-1945-08-01"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Poznań",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La voïvodie reçoit une partie des anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-poznan-1946-06-28"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-pomeranie",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Poméranie",
+   "nom_court": "Voïvodie de Poméranie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-04-07",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Poméranie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-pomeranie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-04-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Poméranie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Six cantons du nord forment, avec Dantzig, la voïvodie de Gdańsk."
+     },
+     "sources": [
+      {
+       "source_id": "src-s1945-eli57",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-pomeranie-1945-04-07"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-gdansk",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Gdańsk",
+   "nom_court": "Voïvodie de Gdańsk",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-04-07",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Gdańsk",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Voïvodie créée avec l’ancienne ville libre de Dantzig et six cantons de Poméranie."
+     },
+     "sources": [
+      {
+       "source_id": "src-s1945-eli57",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-gdansk-1945-04-07"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Gdańsk",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La voïvodie reçoit une partie des anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-gdansk-1946-06-28"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-bialystok",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Białystok",
+   "nom_court": "Voïvodie de Białystok",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Białystok",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-bialystok-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Białystok",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Łomża arrive de Varsovie."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-bialystok-1945-08-18"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Białystok",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La voïvodie reçoit une partie des anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-bialystok-1946-06-28"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-lublin",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Lublin",
+   "nom_court": "Voïvodie de Lublin",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-09",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Lublin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lublin-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Lublin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La commune de Tarnoszyn et ses voisines, restes de la voïvodie de Lwów, rejoignent Lublin."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-160",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lublin-1945-08-09"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Lublin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Siedlce passe à Varsovie."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lublin-1949-01-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-kielce",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Kielce",
+   "nom_court": "Voïvodie de Kielce",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-04-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Kielce",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-kielce-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-04-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Kielce",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Miechów passe à Cracovie."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-38",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-kielce-1945-04-01"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Kielce",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Będzin et Zawiercie passent à la Silésie, Olkusz à Cracovie."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-kielce-1945-08-18"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-cracovie",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Cracovie",
+   "nom_court": "Voïvodie de Cracovie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-04-01",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Cracovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-cracovie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-04-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Cracovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Le canton de Miechów arrive de Kielce."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-38",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-cracovie-1945-04-01"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Cracovie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Quatre cantons de l’est passent à Rzeszów ; Olkusz arrive de Kielce."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-cracovie-1945-08-18"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-silesie",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Silésie",
+   "nom_court": "Voïvodie de Silésie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-silesie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Będzin et Zawiercie arrivent de Kielce."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-silesie-1945-08-18"
+    },
+    {
+     "etat_id": "etat-03",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La Silésie d’Opole rejoint la voïvodie."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-silesie-1946-06-28"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-lwow",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Lwów, partie ouest",
+   "nom_court": "Voïvodie de Lwów, partie ouest",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-09",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Lwów, partie ouest",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Découpage d’avant-guerre, remis en place par la Pologne en août 1944. Au 1er janvier 1945, l’ouest du pays est encore occupé par l’Allemagne. Lwów et l’est de la voïvodie sont côté soviétique ; l’ouest est déjà dirigé depuis Rzeszów."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lwow-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1945-08-09",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Lwów, partie ouest",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La commune de Tarnoszyn et ses voisines passent à Lublin."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-160",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-lwow-1945-08-09"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-rzeszow",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Rzeszów",
+   "nom_court": "Voïvodie de Rzeszów",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-08-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Rzeszów",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Voïvodie créée avec l’ouest de l’ancienne voïvodie de Lwów et quatre cantons de Cracovie."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-rzeszow-1945-08-18"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Rzeszów",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-du-1945-168",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-rzeszow-1948-05-26"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-okreg-slask-opolski",
+   "type_entite": "subdivision",
+   "nom": "District I, Silésie d’Opole",
+   "nom_court": "District I, Silésie d’Opole",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "District I, Silésie d’Opole",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "district administratif (okręg)",
+      "note": "District administratif créé le 14 mars 1945 dans les anciennes terres allemandes ; montré à partir du 1er août 1945, quand la frontière de l’Oder et de la Neisse est sur la carte. À partir du 25 septembre 1945, des voïvodes voisins y gèrent plusieurs cantons, sans changer la limite de droit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-rymar-gorzow",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-okreg-slask-opolski-1945-08-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-okreg-dolny-slask",
+   "type_entite": "subdivision",
+   "nom": "District II, Basse-Silésie",
+   "nom_court": "District II, Basse-Silésie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "District II, Basse-Silésie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "district administratif (okręg)",
+      "note": "District administratif créé le 14 mars 1945 dans les anciennes terres allemandes ; montré à partir du 1er août 1945, quand la frontière de l’Oder et de la Neisse est sur la carte. À partir du 25 septembre 1945, des voïvodes voisins y gèrent plusieurs cantons, sans changer la limite de droit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-rymar-gorzow",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-okreg-dolny-slask-1945-08-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-okreg-pomorze-zachodnie",
+   "type_entite": "subdivision",
+   "nom": "District III, Poméranie occidentale",
+   "nom_court": "District III, Poméranie occidentale",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "District III, Poméranie occidentale",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "district administratif (okręg)",
+      "note": "District administratif créé le 14 mars 1945 dans les anciennes terres allemandes ; montré à partir du 1er août 1945, quand la frontière de l’Oder et de la Neisse est sur la carte. À partir du 25 septembre 1945, des voïvodes voisins y gèrent plusieurs cantons, sans changer la limite de droit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-rymar-gorzow",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-okreg-pomorze-zachodnie-1945-08-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1946-02-05",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "District III, Poméranie occidentale",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "district administratif (okręg)",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-rymar-gorzow",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-okreg-pomorze-zachodnie-1946-02-05"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-okreg-mazurski",
+   "type_entite": "subdivision",
+   "nom": "District IV, Mazurie",
+   "nom_court": "District IV, Mazurie",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1945-08-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "District IV, Mazurie",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "district administratif (okręg)",
+      "note": "District administratif créé le 14 mars 1945 dans les anciennes terres allemandes ; montré à partir du 1er août 1945, quand la frontière de l’Oder et de la Neisse est sur la carte. À partir du 25 septembre 1945, des voïvodes voisins y gèrent plusieurs cantons, sans changer la limite de droit."
+     },
+     "sources": [
+      {
+       "source_id": "src-pl-rymar-gorzow",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-okreg-mazurski-1945-08-01"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-wroclaw",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Wrocław",
+   "nom_court": "Voïvodie de Wrocław",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Wrocław",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Nouvelle voïvodie créée dans les anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-wroclaw-1946-06-28"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-szczecin",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie de Szczecin",
+   "nom_court": "Voïvodie de Szczecin",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Szczecin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Nouvelle voïvodie créée dans les anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-szczecin-1946-06-28"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1948-05-26",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie de Szczecin",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "La frontière du pays change à cette date ; la région la suit."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-szczecin-1948-05-26"
+    }
+   ],
+   "relations": []
+  },
+  {
+   "entite_id": "subdivision-pl-olsztyn",
+   "type_entite": "subdivision",
+   "nom": "Voïvodie d’Olsztyn",
+   "nom_court": "Voïvodie d’Olsztyn",
+   "etats": [
+    {
+     "etat_id": "etat-01",
+     "valid_from": {
+      "date": "1946-06-28",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "contour_reconstitue_par_l_atlas",
+     "proprietes": {
+      "nom": "Voïvodie d’Olsztyn",
+      "niveau": 1,
+      "echelon": 1,
+      "parent_id": "territoire-pl-pologne",
+      "souverainete_id": "pologne",
+      "statut_administratif": "voïvodie",
+      "note": "Nouvelle voïvodie créée dans les anciennes terres allemandes."
+     },
+     "sources": [
+      {
+       "source_id": "src-wikipedia-pl-podzial-1944-1950",
+       "usage": "date et contenu du changement"
+      },
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "voïvodies de 1919-1939, districts de 1945, cantons allemands",
+       "usage": "tracé"
+      },
+      {
+       "source_id": "src-t4549-prg",
+       "locator": "communes actuelles",
+       "usage": "limites de cantons absentes d’OpenHistoricalMap"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-pl-olsztyn-1946-06-28"
+    }
+   ],
+   "relations": []
+  }
+ ]
+}
