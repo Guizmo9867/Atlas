@@ -2,6 +2,14 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 — plaques : civil, État, armée, et alphabets visibles
+
+- **Demande de Guizmo** : montrer les plaques par usage (civil, État, armée, police, taxi, diplomate, essai), par pays et par année, et de vrais alphabets étrangers.
+- Bouton « Voir les plaques » ajouté pour l'URSS, la Bulgarie, la Grèce, la Yougoslavie, l'Albanie, la Hongrie, la Roumanie, la Tchécoslovaquie, la Pologne, l'Allemagne et l'Autriche. Numéros toujours inventés ; « couleurs à confirmer » quand la couleur n'est pas prouvée.
+- Exemples choisis pour que le cyrillique se voie (ФЮ, Шн). Les lettres par région de l'URSS viennent d'une liste à confirmer. À Berlin, les lettres russes БГ sont retrouvées à partir d'une transcription latine (BG).
+- Pour chaque année suivante : reprendre ces types et noter ce qui change.
+- **Photos libres** : à décider par Guizmo (licence CC BY-SA, pas encore dans la liste acceptée ; l'affichage d'une photo dans une fiche touche `app/src`).
+
 ## 01/01/2027 — flux cliquables, étiquettes transparentes, photo d'Auschwitz
 
 Demandes de Guizmo. Conversation « détails visuels ».
