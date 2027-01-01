@@ -18,12 +18,10 @@
    "tracés provisoires ; chefs-lieux proposés = référence, jamais validés sans preuve au 01/01/1945"
   ],
   "sans_trace": [
-   "subdivision-fi-laani-uusimaa",
    "subdivision-fi-kihlakunta-raasepori",
    "subdivision-fi-kihlakunta-lohja",
    "subdivision-fi-kihlakunta-helsinki",
    "subdivision-fi-kihlakunta-pernaja",
-   "subdivision-fi-laani-turku-pori",
    "subdivision-fi-kihlakunta-vehmaa",
    "subdivision-fi-kihlakunta-mynamaki",
    "subdivision-fi-kihlakunta-piikkio",
@@ -33,32 +31,26 @@
    "subdivision-fi-kihlakunta-ikaalinen",
    "subdivision-fi-kihlakunta-tyrvaa",
    "subdivision-fi-kihlakunta-loimaa",
-   "subdivision-fi-aland",
    "subdivision-fi-kihlakunta-aland",
-   "subdivision-fi-laani-hame",
    "subdivision-fi-kihlakunta-tammela",
    "subdivision-fi-kihlakunta-pirkkala",
    "subdivision-fi-kihlakunta-ruovesi",
    "subdivision-fi-kihlakunta-jamsa",
    "subdivision-fi-kihlakunta-hauho",
    "subdivision-fi-kihlakunta-hollola",
-   "subdivision-fi-laani-viipuri",
    "subdivision-fi-kihlakunta-kymi",
    "subdivision-fi-kihlakunta-lappee",
    "subdivision-fi-kihlakunta-jaaski",
-   "subdivision-fi-laani-mikkeli",
    "subdivision-fi-kihlakunta-heinola",
    "subdivision-fi-kihlakunta-mikkeli",
    "subdivision-fi-kihlakunta-juva",
    "subdivision-fi-kihlakunta-rantasalmi",
-   "subdivision-fi-laani-kuopio",
    "subdivision-fi-kihlakunta-rautalampi",
    "subdivision-fi-kihlakunta-kuopio",
    "subdivision-fi-kihlakunta-iisalmi",
    "subdivision-fi-kihlakunta-liperi",
    "subdivision-fi-kihlakunta-ilomantsi",
    "subdivision-fi-kihlakunta-pielisjarvi",
-   "subdivision-fi-laani-vaasa",
    "subdivision-fi-kihlakunta-narpio",
    "subdivision-fi-kihlakunta-ilmajoki",
    "subdivision-fi-kihlakunta-korsholm",
@@ -67,12 +59,10 @@
    "subdivision-fi-kihlakunta-kuortane",
    "subdivision-fi-kihlakunta-laukaa",
    "subdivision-fi-kihlakunta-viitasaari",
-   "subdivision-fi-laani-oulu",
    "subdivision-fi-kihlakunta-saloinen",
    "subdivision-fi-kihlakunta-haapajarvi",
    "subdivision-fi-kihlakunta-kajaani",
    "subdivision-fi-kihlakunta-oulu",
-   "subdivision-fi-laani-laponie",
    "subdivision-fi-kihlakunta-rovaniemi",
    "subdivision-fi-kihlakunta-kemi",
    "subdivision-fi-kihlakunta-kittila"
@@ -103,7 +93,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Nylands län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. La zone louée de Porkkala demeure une superposition de contrôle soviétique déjà portée par territoire-fi-porkkala ; ne pas transformer cette occupation en nouvelle province.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Nylands län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. La zone louée de Porkkala demeure une superposition de contrôle soviétique déjà portée par territoire-fi-porkkala ; ne pas transformer cette occupation en nouvelle province.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -121,8 +111,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-uusimaa-1945-01-01"
     }
    ],
    "relations": []
@@ -343,7 +339,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Åbo-Björneborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Åbo-Björneborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -360,8 +356,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-turku-pori-1945-01-01"
     }
    ],
    "relations": []
@@ -813,7 +815,7 @@
       "statut_administratif": "maakunta",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Landskapet Åland. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. Pays autonome (maakunta/landskap) au sein de la Finlande, et circonscription d’administration de l’État. Une seule fiche représente ici ce niveau territorial ; le gouverneur de l’État et l’administration autonome ne sont pas deux territoires. La loi de 1920 atteste le principe d’autonomie, les organes et la représentation de l’État ; la version originale ne vaut pas consolidation de toutes les compétences au 1.1.1945.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Landskapet Åland. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. Pays autonome (maakunta/landskap) au sein de la Finlande, et circonscription d’administration de l’État. Une seule fiche représente ici ce niveau territorial ; le gouverneur de l’État et l’administration autonome ne sont pas deux territoires. La loi de 1920 atteste le principe d’autonomie, les organes et la représentation de l’État ; la version originale ne vaut pas consolidation de toutes les compétences au 1.1.1945.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -836,8 +838,14 @@
        "source_id": "src-lagtinget-autonomie-aland-1920",
        "locator": "Loi du 6.5.1920, §§1–4, p. 954 (PDF 1) ; page de contexte du Lagting",
        "usage": "Principe d’autonomie, Landsting, landskapsnämnd, gouverneur représentant la République"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-aland-1945-01-01"
     }
    ],
    "relations": []
@@ -914,7 +922,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Tavastehus län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Tavastehus län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -931,8 +939,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-hame-1945-01-01"
     }
    ],
    "relations": []
@@ -1243,7 +1257,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Viborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. La fiche ne comprend que le territoire demeuré finlandais après les cessions de 1944. Viipuri reste le nom du tableau daté ; la mention rétrospective Kymen lääni du tableau 15, publié en 1946, ne prouve pas une substitution au 1er janvier 1945. La ville cédée de Viipuri/Vyborg n’est ni une dépendance finlandaise ni un chef-lieu proposé. L’ID désigne ici le reste finlandais de la province, pas la ville désormais soviétique.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Viborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. La fiche ne comprend que le territoire demeuré finlandais après les cessions de 1944. Viipuri reste le nom du tableau daté ; la mention rétrospective Kymen lääni du tableau 15, publié en 1946, ne prouve pas une substitution au 1er janvier 1945. La ville cédée de Viipuri/Vyborg n’est ni une dépendance finlandaise ni un chef-lieu proposé. L’ID désigne ici le reste finlandais de la province, pas la ville désormais soviétique.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -1272,8 +1286,14 @@
        "source_id": "src-kansallisarkisto-carelie-cedee",
        "locator": "Sections communes et registres de la Carélie cédée",
        "usage": "Séparer registres évacués et territoire sous souveraineté finlandaise"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-viipuri-1945-01-01"
     }
    ],
    "relations": []
@@ -1449,7 +1469,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : S:t Michels län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : S:t Michels län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -1466,8 +1486,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-mikkeli-1945-01-01"
     }
    ],
    "relations": []
@@ -1684,7 +1710,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Kuopio län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. Les parties restées finlandaises d’Uukuniemi et Korpiselkä sont transférées à cette province au 1.1.1945 selon les notes 5 et 6 du tableau 15 p. 24–25.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Kuopio län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. Les parties restées finlandaises d’Uukuniemi et Korpiselkä sont transférées à cette province au 1.1.1945 selon les notes 5 et 6 du tableau 15 p. 24–25.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -1707,8 +1733,14 @@
        "source_id": "src-statfi-annuaire-1944-1945-finlande",
        "locator": "Tableau 15 p. 24–25 (PDF 42), notes 5–6 ; p. 28–31 (PDF 44–45)",
        "usage": "Transferts d’Uukuniemi vers Liperi et de Korpiselkä vers Ilomantsi au jour du Snapshot"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-kuopio-1945-01-01"
     }
    ],
    "relations": []
@@ -2031,7 +2063,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Vasa län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Vasa län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -2048,8 +2080,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-vaasa-1945-01-01"
     }
    ],
    "relations": []
@@ -2454,7 +2492,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Uleåborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. Les parties cédées de Kuusamo ne sont pas rétablies par cette fiche.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Uleåborgs län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. Les parties cédées de Kuusamo ne sont pas rétablies par cette fiche.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -2472,8 +2510,14 @@
        "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
        "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
        "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-oulu-1945-01-01"
     }
    ],
    "relations": []
@@ -2679,8 +2723,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1947-04-18",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_sous_reserves",
      "proprietes": {
@@ -2690,7 +2734,7 @@
       "statut_administratif": "lääni",
       "parent_id": "territoire-fi-finlande",
       "souverainete_id": "finlande",
-      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Lapplands län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Aucun tracé validé livré. Petsamo cédé à l’URSS n’est pas rattaché à cette fiche. Inari et Utsjoki passent au district de Kittilä au 1.1.1945 (note 2 p. 36–37, image vérifiée malgré l’OCR fautif). Le contrôle allemand du nord-ouest relève de la superposition canonique existante, sans seconde province.",
+      "note": "Découpage de droit au 1er janvier 1945. Le début de validité est celui du Snapshot, pas la création de la province. Forme suédoise du tableau : Lapplands län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. Petsamo cédé à l’URSS n’est pas rattaché à cette fiche. Inari et Utsjoki passent au district de Kittilä au 1.1.1945 (note 2 p. 36–37, image vérifiée malgré l’OCR fautif). Le contrôle allemand du nord-ouest relève de la superposition canonique existante, sans seconde province.",
       "reserves": [
        "R2FI-01",
        "R2FI-02",
@@ -2713,8 +2757,74 @@
        "source_id": "src-statfi-annuaire-1944-1945-finlande",
        "locator": "Tableau 15, p. 36–37 (PDF 48), colonne des noms et superficie terrestre au 1.1.1945 ; note 2",
        "usage": "Transfert d’Inari et Utsjoki, exclusion de Petsamo cédé"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-laponie-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1947-04-18",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Lapin lääni",
+      "niveau": 1,
+      "echelon": 1,
+      "statut_administratif": "lääni",
+      "parent_id": "territoire-fi-finlande",
+      "souverainete_id": "finlande",
+      "note": "La province perd 176 km² au nord-est : Jäniskoski et Niskakoski passent à l’URSS le 18 avril 1947. Forme suédoise du tableau : Lapplands län. Les chefs-lieux et codes ne sont pas déduits des noms. Les districts ruraux ne constituent pas une partition de toutes les villes. Contour reconstitué par l’Atlas à partir des communes de l’époque. Petsamo cédé à l’URSS n’est pas rattaché à cette fiche. Inari et Utsjoki passent au district de Kittilä au 1.1.1945 (note 2 p. 36–37, image vérifiée malgré l’OCR fautif). Le contrôle allemand du nord-ouest relève de la superposition canonique existante, sans seconde province.",
+      "reserves": [
+       "R2FI-01",
+       "R2FI-02",
+       "R2FI-06",
+       "R2FI-04"
+      ]
+     },
+     "sources": [
+      {
+       "source_id": "src-s4649-v216",
+       "locator": "Traité 2939, PDF p. 254 et 260, art. 1 et note 1",
+       "usage": "176 km² cédés, effet à l’échange des ratifications"
+      },
+      {
+       "source_id": "src-s4649-fi",
+       "locator": "Traité 2939, entrée en vigueur",
+       "usage": "échange des ratifications le 18 avril 1947"
+      },
+      {
+       "source_id": "src-statfi-annuaire-1944-1945-finlande",
+       "locator": "Tableau 2 p. 1 (PDF 25), ligne Laponie ; tableau 3 p. 2–3 (PDF 26) ; tableau 15 PDF 48",
+       "usage": "Existence et nom à la date ; distinction province/districts et villes"
+      },
+      {
+       "source_id": "src-kansallisarkisto-histoire-laaninhallitukset",
+       "locator": "Sections sur les lääninhallitukset et leur organisation dans la Finlande indépendante",
+       "usage": "Nature administrative de la province, sans importer les compétences de 2026"
+      },
+      {
+       "source_id": "src-statfi-annuaire-1944-1945-finlande",
+       "locator": "Tableau 15, p. 36–37 (PDF 48), colonne des noms et superficie terrestre au 1.1.1945 ; note 2",
+       "usage": "Transfert d’Inari et Utsjoki, exclusion de Petsamo cédé"
+      },
+      {
+       "source_id": "src-sorvi-sapo-communes-historiques-finlande",
+       "locator": "communes historiques SAPO réunies par province",
+       "usage": "tracé reconstitué"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-fi-laani-laponie-1947-04-18"
     }
    ],
    "relations": []

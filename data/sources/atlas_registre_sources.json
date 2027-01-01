@@ -55522,14 +55522,14 @@
     "subdivision-fi-kihlakunta-kittila"
    ],
    "locator": "Article, rubriques attribution et limitations ; data/kunnat1865_2021.rda, data/polygons1909_2009.rda et R/select_municipalities_by_year.R à la révision indiquée.",
-   "resume_passage": "« the rural municipality polygon is too simplified and has no holes » ; « Some municipality enclaves or exclaves might not be properly represented. » ; « Data attribution: FinnONTO Consortium. » Sert seulement de piste de tracés (aucun tracé importé).",
+   "resume_passage": "« the rural municipality polygon is too simplified and has no holes » ; « Some municipality enclaves or exclaves might not be properly represented. » ; « Data attribution: FinnONTO Consortium. » Depuis le 01/01/2027 : sert aux contours des 10 provinces de 1945 (outils/geo/fi_laanit_1945.py).",
    "archive_locale": null,
    "verification_claude": "ok",
    "verification_ether": {
     "statut": "lu_parties_utilisees",
     "date": "2026-10-25"
    },
-   "notes": "Proposée par Ether (lot 2.FI, cycle 1). Ce que la source prouve selon Ether : Piste de contours historiques communaux évaluée ; justification technique de l’absence de contours provinciaux/districts livrés.. Limite annoncée par Ether : Données communales, non provinciales. Jointure exacte datée 1945 : 547 instances, 463 associées à une géométrie et 84 sans. La fonction R remplace certains manques par une géométrie plus ancienne ; cette reprise n’est pas utilisée. Pas de rattachement provincial historique complet fourni ; aucune agrégation de province prétendument validée. Relecture Claude 2026-10-25 : « the rural municipality polygon is too simplified and has no holes » ; « Some municipality enclaves or exclaves might not be properly represented. » ; « Data attribution: FinnONTO Consortium. » Sert seulement de piste de tracés (aucun tracé importé).",
+   "notes": "Proposée par Ether (lot 2.FI, cycle 1). Ce que la source prouve selon Ether : Piste de contours historiques communaux évaluée ; justification technique de l’absence de contours provinciaux/districts livrés.. Limite annoncée par Ether : Données communales, non provinciales. Jointure exacte datée 1945 : 547 instances, 463 associées à une géométrie et 84 sans. La fonction R remplace certains manques par une géométrie plus ancienne ; cette reprise n’est pas utilisée. Pas de rattachement provincial historique complet fourni ; aucune agrégation de province prétendument validée. Relecture Claude 2026-10-25 : « the rural municipality polygon is too simplified and has no holes » ; « Some municipality enclaves or exclaves might not be properly represented. » ; « Data attribution: FinnONTO Consortium. » Depuis le 01/01/2027 : sert aux contours des 10 provinces de 1945 (outils/geo/fi_laanit_1945.py).",
    "auteur": "Pyry Kantanen (traitement Sorvi/rOpenGov) ; FinnONTO Consortium / Semantic Computing Research Group (SeCo), Aalto University (données SAPO)",
    "archives_locales": [
     "01_lots/2.FI/preuves/sorvi_histoire.html",

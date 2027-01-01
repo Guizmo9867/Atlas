@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir) — contours : les 10 grandes régions de Finlande (essai)
+
+- **Méthode** : communes historiques SAPO (CC BY 4.0) réunies par province, d'après l'annuaire statistique finlandais 1944-45 (tableau 15). Liste de chaque commune : `outils/geo/fi_laanit_1945_communes.json` ; outil : `outils/geo/fi_laanit_1945.py`.
+- **Les communes sans contour de 1945 ne gênent pas** : 78 ont un contour d'une autre année, posé seulement dans les vides ; 11 très petites ou sans dessin vont à la province voisine.
+- **Contrôle** : surfaces comparées au tableau 2 de l'annuaire (début 1945). Écart de 0,1 à 0,6 % pour sept provinces ; Turku et Pori -2,8 %, Uusimaa -4,1 %, Åland -28 % : petites îles absentes de nos côtes (Natural Earth).
+- **Statut** : « reconstitué » ; limites intérieures justes à 1 ou 2 km près.
+- **Par changement** : un seul changement dessiné, la Laponie perd Jäniskoski-Niskakoski (176 km²) le 18/04/1947. Repéré, pas appliqué : cinq communes d'Uusimaa passent à Kymi vers 1946-1949, date à prouver. Viipuri devient Kymi en 1945, jour inconnu (R2FI-03).
+- **En attente** : avis de Guizmo avant de passer à la Norvège.
+
 ## 01/01/2027 (soir, suite) — « Continuer » ne boucle plus, idée de la pile de feuilles
 
 - **Lecture** : « Continuer » rouvrait parfois le même moment (procès de Nuremberg). Le compteur pouvait reculer d'un instant et repasser sur la même date. Corrigé dans `app/src/App.tsx` et `app/src/lecture/Lecture.tsx`. Même chose après la fiche d'un flux : le moment déjà vu ne se rouvre plus.
