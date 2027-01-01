@@ -31,10 +31,10 @@ def partition(parts, pays, crs, simplifier=300, marge=3000, prioritaires=()):
     sur = {k: surf(p[k].difference(double, grid_size=0.1)) for k in K}
     reste = surf(zone.difference(shapely.union_all(list(sur.values()), grid_size=0.1), grid_size=0.1))
     if not reste.is_empty:
-        pres = reste.buffer(1); shapely.prepare(pres); pts, qui = [], []
+        pres = reste.simplify(20).buffer(120); shapely.prepare(pres); pts, qui = [], []
         for n, k in enumerate(K):
             c = shapely.get_coordinates(shapely.segmentize(sur[k].simplify(30).boundary, 300)) if not sur[k].is_empty else np.empty((0, 2))
-            c = c[shapely.dwithin(shapely.points(c), reste, 60)] if len(c) else c
+            c = c[shapely.contains_xy(pres, c)] if len(c) else c
             pts.append(c); qui += [n] * len(c)
         pts, idx = np.unique(np.round(np.vstack(pts), 1), axis=0, return_index=True); qui = np.array(qui)[idx]
         mp = shapely.points(pts); cel = shapely.get_parts(shapely.voronoi_polygons(MultiPoint(mp), extend_to=zone))

@@ -43,7 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
-- **01/01/2027 (nuit) — contours : file `claude/FILE_CONTOURS.md` du projet en cours**. Faits : Finlande (validée), Norvège, Danemark, Italie, Suède, Pays-Bas, Luxembourg, Belgique. Outil commun : `outils/geo/regions.py`. Détail en haut du journal.
+- **01/01/2027 (nuit) — contours : file `claude/FILE_CONTOURS.md` du projet en cours**. Faits : Finlande (validée), Norvège, Danemark, Italie, Suède, Pays-Bas, Luxembourg, Belgique, Espagne, Portugal, Irlande. **STOP du bloc 1 : questions posées à Guizmo.** Outil commun : `outils/geo/regions.py`. Détail en haut du journal.
 
 - **01/01/2027 (soir) — complément 1945 intégré, file d'attente pour Ether** : une fiche « Quand ça repart » dans les 33 pays (`outils/fiches/reprise_1945.mjs`, à relancer avant `lieux_1945.mjs` quand on refait la fiche d'un pays). Ether suit `00_FILE_ATTENTE_ETHER.md` (dossier d'échange, tenu par Claude) : France 1946 d'abord, puis arrêt pour l'avis de Guizmo. Ne pas faire recopier de demande à Guizmo.
 

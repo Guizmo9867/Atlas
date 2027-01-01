@@ -22,12 +22,12 @@
    "pistes": ""
   },
   "2.ES": {
-   "pourquoi": "aucun tracé de 1945 sous licence libre : l'IGN n'a que des scans de cartes, la base ouverte commence en 1998 (R2ES-01).",
-   "pistes": "chercher une reconstitution ou une base historique de l'état de 1945 sous licence libre (pas d'adaptation d'une carte moderne : règle du 25/10)"
+   "pourquoi": "les 50 provinces sont dessinées depuis le 01/01/2027 (IGN, CC BY 4.0, `outils/geo/es_provinces_1945.py`). Restent les 7 îles à cabildo.",
+   "pistes": "îles : découper le contour des Canaries de l’Atlas"
   },
   "2.PT": {
-   "pourquoi": "CAOP seulement moderne ; reconstitution REGIS annoncée CC BY-NC (refusée) ; droits des tracés d'Alves 2024 non établis (R2PT-01).",
-   "pistes": "demander la licence des tracés reconstitués d'Alves 2024 (état historique) ; sinon rien (pas d'adaptation de la CAOP moderne : règle du 25/10)"
+   "pourquoi": "les 11 provinces et les 4 districts des îles sont dessinés depuis le 01/01/2027 (`outils/geo/pt_provincias_1945.py`). Les 18 districts du continent, second découpage parallèle, ne sont pas dessinés : les deux se chevaucheraient sur la carte.",
+   "pistes": "les dessiner si l’affichage permet de choisir l’un ou l’autre"
   },
   "2.IT": {
    "pourquoi": "les 94 provinces sont dessinées depuis le 01/01/2027 (`outils/geo/it_trous_1945.py`), avec les pertes du traité de paix du 15/09/1947.",
@@ -38,8 +38,8 @@
    "pistes": "décider si on accepte CC BY-SA pour les tracés historiques de GB Historical GIS (question pour Guizmo) ; pas d'adaptation de limites modernes (règle du 25/10)"
   },
   "2.IE": {
-   "pourquoi": "candidat Tailte 2024 (CC BY 4.0) mais pas encore rapproché des 31 unités de 1945 (R2IE-01).",
-   "pistes": "chercher une reconstitution ou une base historique de l'état de 1945 sous licence libre (pas d'adaptation d'une carte moderne : règle du 25/10)"
+   "pourquoi": "27 comtés, Cork et Waterford dessinés depuis le 01/01/2027 (OpenHistoricalMap, `outils/geo/ohm_pays_1945.py`). Manquent les villes de Dublin et de Limerick, comprises dans leur comté.",
+   "pistes": "Dublin : annexe de la loi de 1930 et ajouts de 1941-1942 ; Limerick : limite de ville à trouver"
   },
   "2.AD": {
    "pourquoi": "6 paroisses sans tracé libre.",

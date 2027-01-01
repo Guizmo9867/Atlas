@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (nuit, fin du bloc 1) — contours : Espagne, Portugal, Irlande
+
+- **Espagne, 50 provinces** : IGN (CC BY 4.0). Gátova rendue à Castellón (partie en 1995). San Quirce de Riopisuerga (Burgos, 1973) non rendu.
+- **Portugal, 11 provinces de 1936 et 4 districts des îles** : communes actuelles réunies d'après l'étude de Tomás et Valério (université de Lisbonne), qui cite le décret de 1936. Alcochete, Moita et Montijo sont en Estremadura, contrairement à ce qu'écrit Wikipédia. Les 18 districts du continent ne sont pas dessinés, pour ne pas croiser deux découpages sur la carte.
+- **Irlande, 27 comtés, Cork et Waterford** : OpenHistoricalMap. Dublin et Limerick (les villes) manquent.
+- **STOP du bloc 1.** Questions à Guizmo : Bordeaux et Toulouse (contour estimé ?), limite Haderslev – Tønder (garder l'estimation ou ouvrir un compte danois gratuit), licence du Royaume-Uni.
+
 ## 01/01/2027 (nuit, suite) — contours : trous d’Italie, de Suède, des Pays-Bas et du Luxembourg ; Belgique
 
 - **Italie, 94 provinces sur 94** : les 11 contours écartés en octobre étaient bons à l'intérieur ; il leur manquait les terres cédées en 1947. Elles vont maintenant jusqu'à la frontière de 1945 (Turin +146 km², Coni +450). Trieste et Carnaro (Fiume) : OpenHistoricalMap. Gorizia et Istrie : ce qui reste, à 1 % des surfaces officielles. Modène n'est plus un trou.
