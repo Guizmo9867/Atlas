@@ -17,9 +17,7 @@
    "affichage : échelon 1 dès le zoom 5, échelon 2 dès le zoom 6,5, mêmes seuils pour tous les pays (calque « Découpage administratif »)",
    "tracés provisoires ; chefs-lieux proposés = référence, jamais validés sans preuve au 01/01/1945"
   ],
-  "sans_trace": [
-   "subdivision-nl-brabant-septentrional"
-  ]
+  "sans_trace": []
  },
  "entites": [
   {
@@ -509,7 +507,7 @@
       "parent_id": "territoire-nl-pays-bas",
       "souverainete_id": "pays_bas",
       "preuve_temporelle": "CBS : colonne au 01/01/1945 ; contour NLGIS annuel 1945",
-      "note": "Découpage de droit. La forme néerlandaise suit le CBS (publication de 1947, colonnes 1944–1946) ; orthographe d’un acte provincial non contrôlée. Le contrôle réel reste dans les territoires et fronts.",
+      "note": "Découpage de droit. La forme néerlandaise suit le CBS (publication de 1947, colonnes 1944–1946) ; orthographe d’un acte provincial non contrôlée. Le contrôle réel reste dans les territoires et fronts. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2NL-01",
        "R2NL-04",
@@ -528,8 +526,13 @@
        "source_id": "src-boonstra-nlgis-1945",
        "locator": "nl_1945 corrigé le 26/05/2009 ; composition_provinces_1945.json, groupe 10",
        "usage": "reconstitution des contours communaux et regroupement contrôlé"
+      },
+      {
+       "source_id": "src-boonstra-nlgis-1945",
+       "usage": "tracé"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-nl-brabant-septentrional-1945-01-01"
     }
    ],
    "relations": []

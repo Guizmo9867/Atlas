@@ -93,3 +93,11 @@ class Lot:
     def enregistrer(self):
         if 'sans_trace' in self.d.get('metadata_lot', {}): self.d['metadata_lot']['sans_trace'] = [e['entite_id'] for e in self.d['entites'] if not any(s.get('geometrie_ref') for s in e['etats'])]
         ind = len(self.t.split('\n')[1]) - len(self.t.split('\n')[1].lstrip()); self.f.write_text(json.dumps(self.d, ensure_ascii=False, indent=ind or None) + '\n', encoding='utf-8')
+def completer(parts, voisins, pays, crs, simplifier=200, pres=4000, ouverture=250, limite=None, **k):
+    """Ajoute les régions qui manquent, sans toucher aux contours déjà publiés (voisins) : elles remplissent exactement le vide."""
+    vide = proj(pays.difference(shapely.union_all(voisins).buffer(0)), 4326, crs).buffer(0)
+    vide = vide.buffer(-ouverture).buffer(ouverture * 1.02, join_style='mitre').intersection(vide)      # sans les languettes de bordure
+    if limite: vide = vide.intersection(shapely.union_all([p.buffer(limite) for p in parts.values()]))   # ne pas avaler les grandes eaux voisines
+    autour = shapely.union_all([p.buffer(pres) for p in parts.values()])
+    vide = MultiPolygon([x for x in polys(vide) if x.intersects(autour) and x.area > 2e5])
+    return partition(parts, proj(vide, crs, 4326).buffer(0), crs, simplifier=simplifier, **k)

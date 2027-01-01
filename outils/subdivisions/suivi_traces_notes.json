@@ -6,16 +6,16 @@
    "pistes": "compléter les compositions régionales, puis unir les départements déjà tracés"
   },
   "2.BE": {
-   "pourquoi": "aucun tracé de 1945 sous licence libre trouvé (R2BE-01).",
-   "pistes": "chercher une reconstitution ou une base historique de l'état de 1945 sous licence libre (pas d'adaptation d'une carte moderne : règle du 25/10)"
+   "pourquoi": "les 9 provinces sont dessinées depuis le 01/01/2027 (OpenHistoricalMap d’après Statbel, `outils/geo/ohm_pays_1945.py`). Restent les 41 arrondissements.",
+   "pistes": "réunir les secteurs statistiques de Statbel par arrondissement"
   },
   "2.LU": {
-   "pourquoi": "4 cantons écartés par prudence par Ether (Vianden, Diekirch, Remich, Grevenmacher : rectifications de frontière).",
-   "pistes": "vérifier les rectifications et lever la marque"
+   "pourquoi": "tout est dessiné depuis le 01/01/2027 ; le Kammerwald est ajouté le 23/04/1949.",
+   "pistes": ""
   },
   "2.NL": {
-   "pourquoi": "Brabant-Septentrional écarté par prudence (enclaves de Baarle).",
-   "pistes": "accepter le tracé avec réserve, ou découper les enclaves"
+   "pourquoi": "tout est dessiné depuis le 01/01/2027, sans les minuscules enclaves de Baarle.",
+   "pistes": ""
   },
   "2.CH": {
    "pourquoi": "plus rien : 200 contours affichés depuis le 17/10 (licence opendata.swiss acceptée).",
@@ -30,8 +30,8 @@
    "pistes": "demander la licence des tracés reconstitués d'Alves 2024 (état historique) ; sinon rien (pas d'adaptation de la CAOP moderne : règle du 25/10)"
   },
   "2.IT": {
-   "pourquoi": "11 provinces écartées par prudence par Ether (tracés jugés douteux pour 1945 : voir les réserves R2IT).",
-   "pistes": "relire les réserves R2IT et lever la marque province par province"
+   "pourquoi": "les 94 provinces sont dessinées depuis le 01/01/2027 (`outils/geo/it_trous_1945.py`), avec les pertes du traité de paix du 15/09/1947.",
+   "pistes": "Caserta, recréée le 11/06/1945 à partir de Naples : à dessiner"
   },
   "2.GB": {
    "pourquoi": "GB Historical GIS est sous CC BY-SA (refusée par notre liste) ; ONS 1921 (OGL) n'a pas le bon découpage ; rien pour l'Irlande du Nord ni l'Écosse (R2GB-01).",
@@ -70,8 +70,8 @@
    "pistes": "six très petits changements (fermes, forêts) non repris ; Bergen 1955 et 1972 à dessiner quand on y arrivera"
   },
   "2.SE": {
-   "pourquoi": "23 tracés intégrés (histmaps, CC0) ; seuls Stockholm ville et Stockholms län manquent : contour « county » de la ville de 192,53 km² contre 142,78 km² au tableau SCB, marqué « ne pas intégrer » par Ether (R2SE-02).",
-   "pistes": "couche « municipal » 1916–1948 de histmaps (147,25 km²) à recouper avec le tableau SCB ; Spånga seulement après 1949."
+   "pourquoi": "tout est dessiné depuis le 01/01/2027 : Stockholm ville (commune de 1916-1948, histmaps) et son comté, avec Spånga rattachée en 1949.",
+   "pistes": ""
   },
   "2.FI": {
    "pourquoi": "les 10 grandes régions sont dessinées depuis le 01/01/2027 (communes SAPO réunies, `outils/geo/fi_laanit_1945.py`). Les 48 districts (kihlakunnat) restent sans tracé.",

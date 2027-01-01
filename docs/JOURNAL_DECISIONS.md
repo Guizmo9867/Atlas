@@ -2,6 +2,15 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (nuit, suite) — contours : trous d’Italie, de Suède, des Pays-Bas et du Luxembourg ; Belgique
+
+- **Italie, 94 provinces sur 94** : les 11 contours écartés en octobre étaient bons à l'intérieur ; il leur manquait les terres cédées en 1947. Elles vont maintenant jusqu'à la frontière de 1945 (Turin +146 km², Coni +450). Trieste et Carnaro (Fiume) : OpenHistoricalMap. Gorizia et Istrie : ce qui reste, à 1 % des surfaces officielles. Modène n'est plus un trou.
+- **Carnaro (Fiume) avait été reportée** (R2IT-08) : fiche créée, `subdivision-hr-carnaro`. À faire par « bac à sable visuel » : relancer `outils/fiches/lieux_1945.mjs`.
+- **15/09/1947** : Trieste, Istrie, Zara et Carnaro s'arrêtent ; Turin, Coni, Imperia, Aoste et Gorizia sont réduites.
+- **Suède** : Stockholm et son comté, puis Spånga rattachée à la ville le 01/01/1949. **Pays-Bas** : Brabant-Septentrional. **Luxembourg** : Diekirch, Grevenmacher, Remich, Vianden, puis le Kammerwald le 23/04/1949.
+- **Belgique, 9 provinces** d'avant la frontière linguistique de 1963 (Comines et Mouscron en Flandre, Fourons à Liège).
+- **France** : Bordeaux et Toulouse restent sans contour (Gironde et Landes non prouvées) ; question gardée pour le prochain STOP.
+
 ## 01/01/2027 (nuit) — contours : Norvège et Danemark
 
 - **Feu vert de Guizmo** : Finlande validée. On enchaîne les pays de `claude/FILE_CONTOURS.md` (projet claude.ai) et on les publie sans attendre, jusqu'au prochain STOP.

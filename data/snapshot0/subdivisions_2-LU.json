@@ -17,12 +17,7 @@
    "affichage : échelon 1 dès le zoom 5, échelon 2 dès le zoom 6,5, mêmes seuils pour tous les pays (calque « Découpage administratif »)",
    "tracés provisoires ; chefs-lieux proposés = référence, jamais validés sans preuve au 01/01/1945"
   ],
-  "sans_trace": [
-   "subdivision-lu-district-diekirch",
-   "subdivision-lu-canton-vianden",
-   "subdivision-lu-district-grevenmacher",
-   "subdivision-lu-canton-remich"
-  ]
+  "sans_trace": []
  },
  "entites": [
   {
@@ -352,8 +347,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-04-23",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_par_recoupement",
      "proprietes": {
@@ -370,7 +365,7 @@
        "R2LU-06",
        "R2LU-03"
       ],
-      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts.",
+      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts. Contour reconstitué par l’Atlas.",
       "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977",
       "chef_lieu_propose": {
        "nom": "Diekirch",
@@ -407,7 +402,53 @@
        "locator": "p.148, PDF6",
        "usage": "alerte sur le changement de frontière de1949, non anticipé au Snapshot"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-lu-district-diekirch-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_par_recoupement",
+     "proprietes": {
+      "nom": "Diekirch",
+      "echelon": 1,
+      "niveau": 1,
+      "statut_administratif": "district",
+      "parent_id": "territoire-lu-luxembourg",
+      "souverainete_id": "luxembourg",
+      "reserves": [
+       "R2LU-01",
+       "R2LU-02",
+       "R2LU-05",
+       "R2LU-06",
+       "R2LU-03"
+      ],
+      "note": "Le Luxembourg occupe la forêt du Kammerwald, prise à l’Allemagne, à partir du 23 avril 1949.",
+      "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977",
+      "chef_lieu_propose": {
+       "nom": "Diekirch",
+       "annee_preuve": 2018,
+       "source_id": "src-mint-lu-legislation-communale-2018",
+       "locator": "p.5, historique des districts",
+       "statut": "reference_retrospective_non_validee_au_01_01_1945",
+       "reserve_id": "R2LU-05"
+      }
+     },
+     "sources": [
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "Luxembourg au 23/04/1949",
+       "usage": "frontière"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-lu-district-diekirch-1949-04-23"
     }
    ],
    "relations": []
@@ -605,8 +646,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-04-23",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_par_recoupement",
      "proprietes": {
@@ -623,7 +664,7 @@
        "R2LU-06",
        "R2LU-03"
       ],
-      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts.",
+      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts. Contour reconstitué par l’Atlas.",
       "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977"
      },
      "sources": [
@@ -652,7 +693,45 @@
        "locator": "p.148, PDF6",
        "usage": "alerte sur le changement de frontière de1949, non anticipé au Snapshot"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-lu-canton-vianden-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-04-23",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_par_recoupement",
+     "proprietes": {
+      "nom": "Vianden",
+      "echelon": 2,
+      "niveau": 2,
+      "statut_administratif": "canton",
+      "parent_id": "subdivision-lu-district-diekirch",
+      "souverainete_id": "luxembourg",
+      "reserves": [
+       "R2LU-01",
+       "R2LU-02",
+       "R2LU-05",
+       "R2LU-06",
+       "R2LU-03"
+      ],
+      "note": "Le Luxembourg occupe la forêt du Kammerwald, prise à l’Allemagne, à partir du 23 avril 1949.",
+      "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977"
+     },
+     "sources": [
+      {
+       "source_id": "src-openhistoricalmap",
+       "locator": "Luxembourg au 23/04/1949",
+       "usage": "frontière"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-lu-canton-vianden-1949-04-23"
     }
    ],
    "relations": []
@@ -748,7 +827,7 @@
        "R2LU-06",
        "R2LU-07"
       ],
-      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts.",
+      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts. Contour reconstitué par l’Atlas.",
       "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977",
       "chef_lieu_propose": {
        "nom": "Grevenmacher",
@@ -780,7 +859,8 @@
        "locator": "sections sur1944–1945",
        "usage": "libération et reprise des combats ; distinction du contrôle et de la souveraineté"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-lu-district-grevenmacher-1945-01-01"
     }
    ],
    "relations": []
@@ -936,7 +1016,7 @@
        "R2LU-06",
        "R2LU-07"
       ],
-      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts.",
+      "note": "Découpage de droit proposé par recoupement institutionnel. Les cantons sont des divisions territoriales ; aucun exécutif cantonal propre n’est déduit. Le contrôle réel demeure dans les couches de territoires et de fronts. Contour reconstitué par l’Atlas.",
       "preuve_temporelle": "sources_retrospectives_et_base_historique_1920_1977"
      },
      "sources": [
@@ -960,7 +1040,8 @@
        "locator": "sections sur1944–1945",
        "usage": "libération et reprise des combats ; distinction du contrôle et de la souveraineté"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-lu-canton-remich-1945-01-01"
     }
    ],
    "relations": []

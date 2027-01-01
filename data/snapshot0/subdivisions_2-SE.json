@@ -17,10 +17,7 @@
    "affichage : échelon 1 dès le zoom 5, échelon 2 dès le zoom 6,5, mêmes seuils pour tous les pays (calque « Découpage administratif »)",
    "tracés provisoires ; chefs-lieux proposés = référence, jamais validés sans preuve au 01/01/1945"
   ],
-  "sans_trace": [
-   "subdivision-se-stad-stockholm",
-   "subdivision-se-lan-stockholm"
-  ]
+  "sans_trace": []
  },
  "entites": [
   {
@@ -36,8 +33,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-01-01",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_sous_reserves",
      "proprietes": {
@@ -47,7 +44,7 @@
       "statut_administratif": "stad sous Överståthållarämbetet",
       "parent_id": "territoire-se-suede",
       "souverainete_id": "suede",
-      "note": "Premier niveau de droit au 01/01/1945. Date de début de fenêtre, non date de création. Les län ne sont ni les landskap historiques ni les districts des conseils généraux. Aucun code ni siège administratif rétrodaté depuis histmaps. Ville distincte du län, sous Överståthållarämbetet ; circonscription de premier niveau, pas ajout d’une nouvelle fiche ville.",
+      "note": "Premier niveau de droit au 01/01/1945. Date de début de fenêtre, non date de création. Les län ne sont ni les landskap historiques ni les districts des conseils généraux. Aucun code ni siège administratif rétrodaté depuis histmaps. Ville distincte du län, sous Överståthållarämbetet ; circonscription de premier niveau, pas ajout d’une nouvelle fiche ville. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2SE-01",
        "R2SE-04",
@@ -75,8 +72,49 @@
        "source_id": "src-riksarkivet-stockholm-overstathallarambetet",
        "locator": "Vilken är källan?",
        "usage": "Statut de l’Överståthållarämbetet."
+      },
+      {
+       "source_id": "src-junkka-histmaps-historique-suede",
+       "locator": "geom_sp, commune SE/018000008 (1916–1948) et comté SE/010000000",
+       "usage": "tracé"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-se-stad-stockholm-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Stockholms stad",
+      "niveau": 1,
+      "echelon": 1,
+      "statut_administratif": "stad sous Överståthållarämbetet",
+      "parent_id": "territoire-se-suede",
+      "souverainete_id": "suede",
+      "note": "Stockholm absorbe la commune de Spånga le 1er janvier 1949.",
+      "reserves": [
+       "R2SE-01",
+       "R2SE-04",
+       "R2SE-05",
+       "R2SE-02"
+      ]
+     },
+     "sources": [
+      {
+       "source_id": "src-junkka-histmaps-historique-suede",
+       "locator": "geom_sp, commune SE/018000008 (1916–1948) et comté SE/010000000",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-se-stad-stockholm-1949-01-01"
     }
    ],
    "relations": []
@@ -94,8 +132,8 @@
       "precision": "exacte"
      },
      "valid_to": {
-      "date": "",
-      "precision": "inconnue"
+      "date": "1949-01-01",
+      "precision": "exacte"
      },
      "statut": "decoupage_de_droit_propose_sous_reserves",
      "proprietes": {
@@ -105,7 +143,7 @@
       "statut_administratif": "län",
       "parent_id": "territoire-se-suede",
       "souverainete_id": "suede",
-      "note": "Premier niveau de droit au 01/01/1945. Date de début de fenêtre, non date de création. Les län ne sont ni les landskap historiques ni les districts des conseils généraux. Aucun code ni siège administratif rétrodaté depuis histmaps.",
+      "note": "Premier niveau de droit au 01/01/1945. Date de début de fenêtre, non date de création. Les län ne sont ni les landskap historiques ni les districts des conseils généraux. Aucun code ni siège administratif rétrodaté depuis histmaps. Contour reconstitué par l’Atlas.",
       "reserves": [
        "R2SE-01",
        "R2SE-04",
@@ -128,8 +166,49 @@
        "source_id": "src-lansstyrelsen-stockholm-histoire-lan",
        "locator": "Stockholms länsvapen, 1941 et 1968",
        "usage": "Séparation administrative de la ville et du län."
+      },
+      {
+       "source_id": "src-junkka-histmaps-historique-suede",
+       "locator": "geom_sp, commune SE/018000008 (1916–1948) et comté SE/010000000",
+       "usage": "tracé"
       }
-     ]
+     ],
+     "geometrie_ref": "geom-subdivision-se-lan-stockholm-1945-01-01"
+    },
+    {
+     "etat_id": "etat-02",
+     "valid_from": {
+      "date": "1949-01-01",
+      "precision": "exacte"
+     },
+     "valid_to": {
+      "date": "",
+      "precision": "inconnue"
+     },
+     "statut": "decoupage_de_droit_propose_sous_reserves",
+     "proprietes": {
+      "nom": "Stockholms län",
+      "niveau": 1,
+      "echelon": 1,
+      "statut_administratif": "län",
+      "parent_id": "territoire-se-suede",
+      "souverainete_id": "suede",
+      "note": "Le comté perd la commune de Spånga, réunie à Stockholm le 1er janvier 1949.",
+      "reserves": [
+       "R2SE-01",
+       "R2SE-04",
+       "R2SE-05",
+       "R2SE-02"
+      ]
+     },
+     "sources": [
+      {
+       "source_id": "src-junkka-histmaps-historique-suede",
+       "locator": "geom_sp, commune SE/018000008 (1916–1948) et comté SE/010000000",
+       "usage": "tracé"
+      }
+     ],
+     "geometrie_ref": "geom-subdivision-se-lan-stockholm-1949-01-01"
     }
    ],
    "relations": []
