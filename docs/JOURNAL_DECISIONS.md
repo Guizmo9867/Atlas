@@ -2,6 +2,13 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (soir) — les fiches passent d'une année à l'autre, régions de tous les pays, étiquette des flux
+
+- **Passage à 1946** : sans nouvelle fiche, la dernière écrite reste affichée, avec « Dernier état connu : fin 1945 » à la place de la date (`lotDu` et `ancienne` dans `app/src/engine/fiches.ts`). Ether ne livre donc que **ce qui change** en 1946. Reste à faire avec le premier pays de 1946 : mélanger les nouveautés de 1946 et l'état de 1945 dans une même fiche, sans faire passer un chiffre de 1945 pour un chiffre de 1946.
+- **Régions** : bouton « Les régions » dans la fiche de 15 pays. Elles existaient déjà dans l'Atlas, mais leur contour manque sur la carte pour plusieurs pays (Finlande, Norvège, Danemark, Espagne, Portugal, Royaume-Uni, Irlande, Belgique…).
+- **Flux** : plus d'étiquette au-dessus du curseur ; on clique pour lire (demande de Guizmo).
+- **Plus tard** : photos libres des camions et véhicules de l'époque dans les fiches (exemple : le Sisu S-22).
+
 ## 01/01/2027 (après-midi) — plus de lieu vide en 1945, plaques des républiques, frontières avec les pays hors de l'Atlas
 
 Décisions de Guizmo : les fiches servent à donner les données, pas à dire « à compléter » ; on ne dessine pas la Chine ni le Moyen-Orient, mais on montre la frontière.

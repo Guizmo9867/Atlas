@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import type { Selection } from '../types'
-import { ficheParId, selectionDe, texteDuJour, type FicheTrouvee, type LignePlaque } from '../engine/fiches'
+import { ancienne, ficheParId, selectionDe, texteDuJour, type FicheTrouvee, type LignePlaque } from '../engine/fiches'
 
 /** Forme commune à toutes les fiches : nom et date, une phrase, trois infos, des boutons, des liens, puis le détail replié. */
 export function Cadre({ type, titre, date, phrase, infos, drapeau, onClose, children }: {
@@ -48,7 +48,7 @@ export function FicheSimple({ trouvee, date, dateTexte, drapeau, technique, onCl
   }).filter(([, t]) => t)
   if (f.plaque) infos.unshift(['Plaque', <Plaque {...f.plaque} />])
   return (
-    <Cadre type={f.type} titre={f.nom} date={f.date_texte ?? dateTexte} phrase={texteDuJour(f.phrase, date)} infos={infos} drapeau={drapeau} onClose={onClose}>
+    <Cadre type={f.type} titre={f.nom} date={f.date_texte ?? (ancienne(lot, date) || dateTexte)} phrase={texteDuJour(f.phrase, date)} infos={infos} drapeau={drapeau} onClose={onClose}>
       {(f.recit || f.comparer) && <div className="fs-actions">
         {f.recit && <button onClick={() => onRecit(id)}>Raconte-moi</button>}
         {f.comparer && <button aria-expanded={compare} onClick={() => setCompare(!compare)}>{compare ? 'Fermer' : f.comparer.bouton}</button>}

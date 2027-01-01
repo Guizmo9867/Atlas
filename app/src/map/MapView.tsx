@@ -343,7 +343,7 @@ export default function MapView({ emprise, couches, calques, selection, onSelect
       return null
     }
     map.on('mousemove', (e) => {
-      const x = calqueVivant.current?.trouver(e.point.x, e.point.y), c = x ? { selection: null, titre: x.trajet.nom } : choisir(e.point)
+      const x = calqueVivant.current?.trouver(e.point.x, e.point.y), c = x ? { selection: null, titre: '' } : choisir(e.point) // pas d'étiquette sur un flux : on clique pour le lire (Guizmo, 01/01/2027)
       map.getCanvas().style.cursor = c ? 'pointer' : ''
       if (c?.titre) survol.setLngLat(e.lngLat).setText(c.titre).addTo(map)
       else survol.remove()

@@ -20,9 +20,13 @@ interface Lot { pays: string; du: string; au: string; fiches: Record<string, Fic
  *  Ordre : quand deux pays décrivent la même frontière, la fiche du premier de cette liste s'ouvre ; un pays absent de la liste vient après. */
 const ORDRE = 'fr es pt be lu ch mc ad nl ie is dk gb it pl de at li su'.split(' ')
 const rang = (p: string) => (ORDRE.indexOf(p) + 1 || 99)
-const LOTS = Object.values(import.meta.glob('../../../data/fiches/*_[0-9][0-9][0-9][0-9].json', { eager: true, import: 'default' }) as Record<string, Lot>).sort((a, b) => rang(a.pays) - rang(b.pays) || (a.pays < b.pays ? -1 : 1))
+const LOTS = Object.values(import.meta.glob('../../../data/fiches/*_[0-9][0-9][0-9][0-9].json', { eager: true, import: 'default' }) as Record<string, Lot>).sort((a, b) => rang(a.pays) - rang(b.pays) || (a.pays === b.pays ? (a.du < b.du ? 1 : -1) : a.pays < b.pays ? -1 : 1))
 
-const lotDu = (date: string) => LOTS.filter((l) => l.du <= date && date <= l.au)
+/** Les fichiers utiles à cette date : ceux de l'année, puis les années d'avant. Une fiche ne disparaît jamais au 1er janvier :
+ *  sans nouvelle fiche, on garde la dernière écrite, et l'écran dit de quand elle date (Guizmo, 01/01/2027). */
+const lotDu = (date: string) => LOTS.filter((l) => l.du <= date)
+/** La fiche vient d'une année passée : on l'écrit à la place de la date */
+export const ancienne = (lot: Lot, date: string) => (date > lot.au ? `Dernier état connu : fin ${lot.au.slice(0, 4)}` : '')
 /** Le texte valable à cette date */
 export const texteDuJour = (v: Date1, date: string) => { let r = ''; for (const [d, t] of v) if (d <= date) r = t; return r }
 
@@ -60,7 +64,7 @@ export const pendant = (f: FicheAnnee, date: string) => {
 }
 /** Les faits en cours à cette date, et les lieux qui n'ont pas encore de fiche dans les villes de l'Atlas */
 export const pointsDuJour = (date: string): PointFiche[] => lotDu(date).flatMap((l) => Object.entries(l.fiches)
-  .filter(([, f]) => f.point && pendant(f, date))
+  .filter(([id, f]) => f.point && pendant(f, date) && lotDu(date).find((x) => x.fiches[id]) === l)
   .map(([id, f]) => ({ id, nom: f.nom, type: f.type, point: f.point as [number, number], decalage: f.decalage })))
 
 const PLAQUES = Object.values(import.meta.glob('../../../data/plaques/*.json', { eager: true, import: 'default' }) as Record<string, { du: string; au: string; codes: Record<string, string[]> }>)

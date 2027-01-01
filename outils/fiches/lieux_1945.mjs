@@ -66,15 +66,19 @@ const sourceLot = (lot, code) => {
   const s = sources[lot][code]; if (!s) throw Error(`source ${code} absente de ${lot}`)
   const k = `${lot.slice(0, 4)}-${code}`; SRC[k] = s; return k
 }
+// Provinces d'Istrie, de Zara, de Gorizia : aujourd'hui en Croatie ou en Slovénie, italiennes en 1945
+const pays45 = (c, p) => (/^(hr|si)$/.test(c) && p?.parent_id?.startsWith('territoire-it') ? 'it' : c)
 // --- régions ---
 const GENRE = { provincia: 'Province', Bezirk: 'District', 'county borough': 'Ville-comté', 'administrative county': 'Comté', kihlakunta: 'District', District: 'District', 'arrondissement administratif': 'Arrondissement', county: 'Comté', 'county (administrative county)': 'Comté', 'län': 'Région (län)', Amtsbezirk: 'District', amt: 'Région (amt)', 'sýsla (sýslufélag)': 'Région (sýsla)', fylke: 'Région (fylke)', distrito: 'District', canton: 'Canton', 'província': 'Province', provincie: 'Province', 'kaupstaður': 'Ville à part', Distretto: 'District', province: 'Province', 'lääni': 'Province (lääni)', castello: 'Commune (castello)', 'isla (Cabildo insular)': 'Île', 'parròquia': 'Paroisse', district: 'District', syssel: 'Région (syssel)', Amt: 'District', 'distrito autónomo': 'District autonome', 'city — county of a city': 'Ville-comté' }
+// Finlande : lettres d'un musée, modèle probable (Ether, PLAQUES.md)
+const FI = { 'laani-uusimaa': ['U', 'Uusimaa, autour de Helsinki'], 'laani-turku-pori': ['T', 'Turku et Pori'], 'laani-hame': ['H', 'Le Häme'], 'laani-viipuri': ['Vi', 'Viipuri'], 'laani-mikkeli': ['M', 'Mikkeli'], 'laani-kuopio': ['K', 'Kuopio'], 'laani-vaasa': ['V', 'Vaasa'], 'laani-oulu': ['O', 'Oulu'], 'laani-laponie': ['L', 'La Laponie'], aland: ['ÅL', 'Les îles d’Åland'] }
 const PLAQUES = json('data/plaques').map(([, j]) => j)
 function construire(ZONES) {
   let n = 0
   for (const e of ENT.values()) {
     if (ficheDe.has(e.entite_id)) continue
     const act = actifs(e); if (!act.length) continue
-    const [genre, c, ...r] = e.entite_id.split('-'), slug = r.join('-'), p = act[0].proprietes ?? {}
+    const [genre, c0, ...r] = e.entite_id.split('-'), slug = r.join('-'), p = act[0].proprietes ?? {}, c = genre === 'subdivision' ? pays45(c0, p) : c0
     if (genre === 'ville') {
       if (!P[c] && !REP[c] && !ILES[c]) throw Error('pays ? ' + e.entite_id)
       const roles = p.roles ?? [], [de, pays, liens] = appartenance(c, slug), faits = FAITS[`${c}-${slug}`] ?? []
@@ -98,6 +102,7 @@ function construire(ZONES) {
       if (/Ville/.test(type)) f.phrase = dater(`Une ville ${cp} qui se gère seule, à part de la région autour.`)
       const modele = lots[P[c]?.[1]]?.fiches[`${P[c]?.[1]}-t-plaques`]?.plaque
       if (code && modele) f.plaque = { ...modele, lettres: code, note: `Exemple inventé. ${code} : ${f.nom}.` }
+      const fin = FI[slug]; if (c === 'fi' && fin) { f.plaque = { ...modele, lettres: fin[0], apres: fin[0] === 'ÅL' ? '384' : '-731', ...(fin[0] === 'ÅL' ? { fond: 'blanc' } : {}), note: `Exemple inventé, modèle probable. ${fin[0]} : ${fin[1]}.` }; f.phrase = dater(`${fin[1]}, une région de Finlande.`) }
       const chef = p.chef_lieu_nom ?? p.chef_lieu_propose?.nom
       f.infos = [['Statut', dater(type)]]; if (chef) f.infos.push(['Ville principale', dater(chef)]); if (pa) f.infos.push(['Fait partie de', dater(pa)])
       const pt = P[c] && lots[P[c][1]]?.fiches[`${P[c][1]}-t-plaques`] ? [`${P[c][1]}-t-plaques`] : []
@@ -109,6 +114,24 @@ function construire(ZONES) {
     const e = ENT.get(id); if (!e) throw Error('zone ? ' + id)
     if (ficheDe.has(id)) { console.log('zone déjà écrite :', id); continue }
     F['l-' + id.replace(/^territoire-|^ligne_/, '')] = { type: z.type, nom: z.nom, entite_id: id, phrase: dater(z.phrase), infos: enInfos(z.infos), voir: z.voir, inconnu: [], sources: sourceAtlas(e) }
+  }
+  // Une fiche « Les régions » par pays : on peut les ouvrir même quand leur contour manque sur la carte (Guizmo, 01/01/2027)
+  const regions = {}
+  for (const e of ENT.values()) {
+    const [genre, c0] = e.entite_id.split('-'), p = actifs(e)[0]?.proprietes, c = pays45(c0, p)
+    if (genre !== 'subdivision' || !p || Number(p.niveau) !== 1 || !p.parent_id?.startsWith('territoire') || !P[c] || GENRE[p.statut_administratif] === 'Ville-comté') continue
+    const id = ficheDe.get(e.entite_id)?.id ?? 'l-' + e.entite_id.slice(12); if (c !== 'fr' && c !== 'ch') (regions[c] ??= []).push(id)
+  }
+  for (const [c, l] of Object.entries(regions)) {
+    const nom = (k) => F[k]?.nom ?? lots[P[c][1]].fiches[k]?.nom ?? k
+    F[`l-${c}-regions`] = { type: 'Régions', nom: 'Les régions', phrase: dater(`Les grandes régions ${P[c][0]}, en 1945.`), infos: [['Nombre', dater(String(l.length))]], liens: { Nombre: l.sort((a, b) => nom(a).localeCompare(nom(b), 'fr')) }, voir: [P[c][1]], inconnu: [], sources: [...new Set(l.flatMap((k) => F[k]?.sources ?? []))].slice(0, 4) }
+  }
+  // … et son bouton dans la fiche du pays (une seule ligne changée dans le fichier du pays)
+  for (const [f, j] of json('data/fiches')) for (const c of Object.keys(regions)) if (P[c][1] === j.pays && /_1945\.json$/.test(f)) {
+    const k = `l-${c}-regions`, x = j.fiches[j.pays]; if (x.themes?.includes(k)) continue
+    const avant = JSON.stringify(x); x.themes = [...(x.themes ?? []), k]
+    const t = fs.readFileSync(RACINE + 'data/fiches/' + f, 'utf8'), ligne = t.split('\n').find((m) => m.startsWith(`  "${j.pays}": `) && JSON.stringify(JSON.parse(m.slice(m.indexOf('{')).replace(/,$/, ''))) === avant); if (!ligne) throw Error('ligne du pays ' + f)
+    fs.writeFileSync(RACINE + 'data/fiches/' + f, t.replace(ligne, () => `  "${j.pays}": ${JSON.stringify(x)}${ligne.endsWith(',') ? ',' : ''}`)); console.log('régions ajoutées :', f)
   }
   for (const v of Object.keys(FAITS)) if (!F[`l-${v}`]) console.log('fait sans ville à remplir :', v)
   for (const f of Object.values(F)) { f.voir = f.voir.filter((k) => F[k] || Object.values(lots).some((l) => l.fiches[k])); if (!f.sources.length && !f.inconnu.length) f.inconnu = ['Ce qui a changé ici pendant l’année.'] }
