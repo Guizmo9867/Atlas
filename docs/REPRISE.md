@@ -43,7 +43,7 @@ Pas de contact direct entre Claude et Ether : tout passe par le dossier d'échan
 
 ## 5. État (mis à jour à chaque lot)
 
-- **01/01/2027 (soir) — contours : bloc 2 en cours** (`claude/FILE_CONTOURS.md` du projet). Faits : Bordeaux et Toulouse (estimés), Pologne (1945-1949), Tchécoslovaquie, Hongrie, Grèce. Un pays neuf = un fichier `data/snapshot0/subdivisions_2-XX.json` écrit par `outils/geo/pays_neuf.py`. « Bac à sable visuel » : relancer `outils/fiches/lieux_1945.mjs` pour les régions nouvelles.
+- **01/01/2027 (20 h 20) — contours : bloc 2 fini, 770 régions sur 1150** (`claude/FILE_CONTOURS.md` du projet). Faits : Bordeaux et Toulouse (estimés), Pologne, Tchécoslovaquie, Hongrie, Roumanie (41 sur 58), Bulgarie, Yougoslavie, Grèce. Albanie bloquée. **STOP du bloc 2 : questions posées à Guizmo.** Un pays neuf = un fichier `data/snapshot0/subdivisions_2-XX.json`, créé avec `outils/geo/pays_neuf.py`. Les 33 `CONTOURS.md` de 1946 d'Ether sont lus et rangés dans la file.
 
 - **01/01/2027 (18 h 30) — France 1946 en ligne, feu vert pour tout 1946** : première vraie feuille de la pile (`outils/fiches/france_1946.mjs`, modèle pour les autres pays). Ether enchaîne seule les 32 autres pays ; conversation « bac à sable visuel » : les intégrer au fur et à mesure.
 
