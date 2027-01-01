@@ -2,6 +2,12 @@
 
 Une ligne par décision, datée. Plus récente en haut. Ce journal remplace les versions éparpillées dans les conversations : si ce n'est pas ici, ce n'est pas décidé.
 
+## 01/01/2027 (fin d'après-midi) — photos CC BY-SA, 3D en bonus, conversation « contours »
+
+- **Photos** : la licence CC BY-SA est acceptée par Guizmo, **pour les photos seulement** (nom du photographe écrit ; une photo retouchée reste partageable). Pour les contours et les données, rien ne change.
+- **Scènes 3D** : du bonus. Elles ne s'ouvrent pas pendant la lecture. Un bouton dans la fiche de l'événement ouvre la scène quand il y en a une.
+- **Contours des régions et des frontières** : une conversation à part. On dessine par changement, pas par année ; les grandes régions d'abord.
+
 ## 01/01/2027 (soir) — les fiches passent d'une année à l'autre, régions de tous les pays, étiquette des flux
 
 - **Passage à 1946** : sans nouvelle fiche, la dernière écrite reste affichée, avec « Dernier état connu : fin 1945 » à la place de la date (`lotDu` et `ancienne` dans `app/src/engine/fiches.ts`). Ether ne livre donc que **ce qui change** en 1946. Reste à faire avec le premier pays de 1946 : mélanger les nouveautés de 1946 et l'état de 1945 dans une même fiche, sans faire passer un chiffre de 1945 pour un chiffre de 1946.
